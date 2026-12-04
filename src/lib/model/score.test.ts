@@ -1,0 +1,85 @@
+import { describe, expect, it } from 'vitest';
+import { athlete, sport, sportValues } from './fixtures';
+import { buildContext, eraModernity, scoreAthlete } from './score';
+import { DEFAULT_SETTINGS, type Settings } from './settings';
+
+// Three sports so the E baseline (median) is the middle one.
+const rich = sport('rich', sportValues(2.5e8, 200, 2e7)); // E = 100
+const mid = sport('mid', sportValues(2.5e8, 200, 6.3e5)); // E ≈ 50
+const poor = sport('poor', sportValues(2.5e8, 200, 2e4)); // E = 0
+const ctx = buildContext([rich, mid, poor], 2026);
+
+const with_ = (patch: Partial<Settings>): Settings => ({ ...DEFAULT_SETTINGS, ...patch });
+
+describe('scoreAthlete', () => {
+	it('normalises by the weight sum and contributions add up to the total', () => {
+		const s = scoreAthlete(athlete('a', { sport: 'rich' }), DEFAULT_SETTINGS, ctx);
+		const sum = Object.values(s.contributions).reduce((a, b) => a + b, 0);
+		expect(s.total).toBeCloseTo(sum);
+		expect(s.total).toBeLessThanOrEqual(100);
+	});
+
+	it('removes a dimension entirely at weight 0', () => {
+		const settings = with_({ weights: { D: 1, P: 0, B: 0, E: 0, C: 0 } });
+		const a = athlete('a', { sport: 'rich', peak: 80, longevity: 80 });
+		const b = athlete('b', { sport: 'poor', peak: 80, longevity: 80 });
+		expect(scoreAthlete(a, settings, ctx).total).toBeCloseTo(80);
+		expect(scoreAthlete(b, settings, ctx).total).toBeCloseTo(80);
+	});
+
+	it('blends peak and longevity by the balance', () => {
+		const settings = with_({ weights: { D: 1, P: 0, B: 0, E: 0, C: 0 }, peakBalance: 0.75 });
+		const a = athlete('a', { sport: 'mid', peak: 100, longevity: 60 });
+		expect(scoreAthlete(a, settings, ctx).total).toBeCloseTo(90);
+	});
+
+	it('ignores field depth when the slider is 0', () => {
+		const thin = athlete('a', { sport: 'mid', depth: 20 });
+		const full = athlete('b', { sport: 'mid', depth: 100 });
+		expect(scoreAthlete(thin, DEFAULT_SETTINGS, ctx).total).toBeCloseTo(
+			scoreAthlete(full, DEFAULT_SETTINGS, ctx).total
+		);
+	});
+
+	it('discounts P and B by a thin field when the slider is on', () => {
+		const s = scoreAthlete(
+			athlete('a', { sport: 'mid', depth: 50 }),
+			with_({ fieldDepth: 1 }),
+			ctx
+		);
+		expect(s.values.P).toBeCloseTo(50);
+		expect(s.values.B).toBeCloseTo(50);
+	});
+});
+
+describe('era correction', () => {
+	const oldCareer = { start: 1920, end: 1935 };
+
+	it('pulls an old high-E athlete down to the baseline', () => {
+		const s = scoreAthlete(
+			athlete('a', { sport: 'rich', career: oldCareer }),
+			DEFAULT_SETTINGS,
+			ctx
+		);
+		expect(s.values.E).toBeCloseTo(ctx.eBaseline);
+	});
+
+	it('never lowers an old low-E athlete (it is a pull to the baseline, not a discount)', () => {
+		const a = athlete('a', { sport: 'poor', career: oldCareer });
+		const off = scoreAthlete(a, with_({ eraCorrection: 0 }), ctx);
+		const on = scoreAthlete(a, DEFAULT_SETTINGS, ctx);
+		expect(off.values.E).toBeCloseTo(0);
+		expect(on.values.E).toBeGreaterThan(off.values.E);
+	});
+
+	it('leaves modern careers untouched', () => {
+		const s = scoreAthlete(athlete('a', { sport: 'rich' }), DEFAULT_SETTINGS, ctx);
+		expect(s.values.E).toBeCloseTo(100);
+	});
+
+	it('ramps between 1960 and 1990 on the career midpoint, using now for active careers', () => {
+		expect(eraModernity({ start: 1950, end: 1960 }, 2026)).toBe(0);
+		expect(eraModernity({ start: 1970, end: 1980 }, 2026)).toBeCloseTo(0.5);
+		expect(eraModernity({ start: 2010, end: null }, 2026)).toBe(1);
+	});
+});

@@ -1,0 +1,63 @@
+{
+	"id": "Q216256",
+	"slug": "marit-bjorgen",
+	"name": "Marit Bjørgen",
+	"sport": "cross-country-skiing",
+	"gender": "f",
+	"countries": ["NOR"],
+	"career": {
+		"start": 1999,
+		"end": 2018
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Eight Olympic golds; won most titles in her prime seasons.",
+				"sv": "Åtta OS-guld; vann det mesta under sina bästa säsonger."
+			}
+		},
+		"longevity": {
+			"value": 97,
+			"rationale": {
+				"en": "Won Olympic medals from 2002 to 2018 and world titles from 2003 to 2017.",
+				"sv": "Tog OS-medaljer från 2002 till 2018 och VM-guld från 2003 till 2017."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "Modern field, if narrow: a sport dominated by a few Nordic and Alpine nations.",
+				"sv": "Modern men smal konkurrens: sporten domineras av ett fåtal nordiska och alpina länder."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A national hero in Norway, but little known outside the Nordic countries and winter sports.",
+				"sv": "Nationalhjälte i Norge, men föga känd utanför Norden och vintersporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight Olympic gold medals and 15 Olympic medals, a record for a woman at the Winter Olympics.",
+				"sv": "Åtta OS-guld och 15 OS-medaljer, rekord för en kvinna i vinter-OS."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marit_Bjørgen"
+		},
+		{
+			"text": {
+				"en": "18 World Championship gold medals.",
+				"sv": "18 VM-guld."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marit_Bjørgen"
+		}
+	],
+	"wikipedia": {
+		"en": "Marit Bjørgen",
+		"sv": "Marit Bjørgen"
+	},
+	"researched": "2026-12-04"
+}

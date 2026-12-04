@@ -1,0 +1,710 @@
+[
+	{
+		"id": "football",
+		"name": {
+			"en": "Football",
+			"sv": "Fotboll"
+		},
+		"category": "team",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 230000000.0,
+					"basis": "FIFA Big Count 2006 reported ~265M players (registered + regular unregistered), ~90% male; held roughly flat.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 210,
+					"basis": "Men's World Cup qualifying is entered by essentially every FIFA member (~210).",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 18000000.0,
+					"basis": "Club wages: the ~50th best-paid footballer earns roughly $15–20M/yr in salary.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 35000000.0,
+					"basis": "FIFA Big Count 2006 ~26M female players; strong growth since (FIFA women's football surveys).",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 172,
+					"basis": "Women's World Cup 2023 qualifying entries (~170 teams).",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 200000.0,
+					"basis": "Top women's club salaries ~$0.5–1M; the ~50th best-paid around $200k.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			}
+		}
+	},
+	{
+		"id": "athletics",
+		"name": {
+			"en": "Athletics",
+			"sv": "Friidrott"
+		},
+		"category": "athletics",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 40000000.0,
+					"basis": "Club athletics plus organised road/trail racing (race finishers), male share; casual jogging excluded.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 195,
+					"basis": "World Athletics Championships 2023 had ~195 participating nations (universality places included).",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 200000.0,
+					"basis": "Prize money + appearance fees (Diamond League, majors); the ~50th best-earning man about $200k.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 25000000.0,
+					"basis": "As for men, female share of club athletics and organised racing.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 170,
+					"basis": "Most nations at the Worlds enter women; universality places push it high.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 180000.0,
+					"basis": "Equal Diamond League prize money; slightly fewer high-fee road races.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			}
+		}
+	},
+	{
+		"id": "swimming",
+		"name": {
+			"en": "Swimming",
+			"sv": "Simning"
+		},
+		"category": "aquatics",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 15000000.0,
+					"basis": "Club/competitive swimmers worldwide (incl. masters, school teams); leisure swimming excluded.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 190,
+					"basis": "World Aquatics Championships 2023: ~190 nations (universality places).",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 80000.0,
+					"basis": "Little prize money; national-federation stipends and meet prizes; ~50th man about $80k.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 14000000.0,
+					"basis": "As for men; near gender parity in club swimming.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 175,
+					"basis": "Most nations enter women at the Worlds.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 80000.0,
+					"basis": "As for men.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			}
+		}
+	},
+	{
+		"id": "basketball",
+		"name": {
+			"en": "Basketball",
+			"sv": "Basket"
+		},
+		"category": "team",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 150000000.0,
+					"basis": "FIBA cites ~450M 'players' incl. casual; regular male players estimated at about a third.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 150,
+					"basis": "Nations entering FIBA World Cup pre-qualifying and qualifying windows.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 35000000.0,
+					"basis": "NBA salaries: the ~50th highest-paid player earns about $35M.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 50000000.0,
+					"basis": "Regular female players; well below men's participation.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 120,
+					"basis": "Nations entering the Women's World Cup qualifying pathway.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 250000.0,
+					"basis": "WNBA salaries plus overseas club contracts; ~50th best-paid around $250k.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			}
+		}
+	},
+	{
+		"id": "tennis",
+		"name": {
+			"en": "Tennis",
+			"sv": "Tennis"
+		},
+		"category": "racket",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 50000000.0,
+					"basis": "ITF Global Tennis Report 2021: ~87M players; male share ~57%.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 140,
+					"basis": "Nations entering the Davis Cup.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 1300000.0,
+					"basis": "ATP prize money: the #50 man earns about $1.3M per season.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 37000000.0,
+					"basis": "ITF Global Tennis Report 2021, female share ~43%.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 115,
+					"basis": "Nations entering the Billie Jean King Cup.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 1000000.0,
+					"basis": "WTA prize money: the #50 woman earns about $1M per season.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			}
+		}
+	},
+	{
+		"id": "boxing",
+		"name": {
+			"en": "Boxing",
+			"sv": "Boxning"
+		},
+		"category": "combat",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 10000000.0,
+					"basis": "Regular boxing training/competition (clubs, amateur programmes), male.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 110,
+					"basis": "Nations at the most recent amateur world championships.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 1000000.0,
+					"basis": "Pro purses: the ~50th best-paid boxer earns roughly $1M/yr.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 2000000.0,
+					"basis": "Female boxing participation, growing since Olympic inclusion in 2012.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 70,
+					"basis": "Nations entering women at the amateur world championships.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 100000.0,
+					"basis": "Women's pro purses are far smaller below the top few names.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			}
+		}
+	},
+	{
+		"id": "cricket",
+		"name": {
+			"en": "Cricket",
+			"sv": "Cricket"
+		},
+		"category": "team",
+		"regional": true,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 40000000.0,
+					"basis": "Regular male players; heavily concentrated in South Asia, England and Australasia.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 90,
+					"basis": "Nations entering the T20 World Cup pathway (regional qualifiers).",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 2000000.0,
+					"basis": "IPL contracts plus central contracts; the ~50th best-paid about $2M.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 4000000.0,
+					"basis": "Regular female players; small but growing.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 70,
+					"basis": "Nations entering the Women's T20 World Cup pathway.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 150000.0,
+					"basis": "WPL contracts plus central contracts; the ~50th best-paid about $150k.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			}
+		}
+	},
+	{
+		"id": "ice-hockey",
+		"name": {
+			"en": "Ice hockey",
+			"sv": "Ishockey"
+		},
+		"category": "team",
+		"regional": true,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 2000000.0,
+					"basis": "IIHF member survey: ~1.9M registered players, mostly male; regular unregistered play added.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 50,
+					"basis": "Nations entering the IIHF World Championship across all divisions.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 10000000.0,
+					"basis": "NHL salaries: the ~50th best-paid player about $10M.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 300000.0,
+					"basis": "IIHF survey: female registrations, mainly North America and the Nordics.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 40,
+					"basis": "Nations entering the IIHF Women's World Championship divisions.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 60000.0,
+					"basis": "PWHL and European club salaries; ~50th best-paid about $60k.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			}
+		}
+	},
+	{
+		"id": "wrestling",
+		"name": {
+			"en": "Wrestling",
+			"sv": "Brottning"
+		},
+		"category": "combat",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 8000000.0,
+					"basis": "Olympic-style wrestling (freestyle + Greco-Roman) clubs and school wrestling, male.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 95,
+					"basis": "Nations at the most recent senior world championships.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 50000.0,
+					"basis": "Little prize money; state salaries and medal bonuses; ~50th about $50k.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 1500000.0,
+					"basis": "Women's freestyle wrestling, growing since Olympic inclusion in 2004.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 60,
+					"basis": "Nations entering women at the senior world championships.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 30000.0,
+					"basis": "As for men, but smaller state programmes.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Freestyle and Greco-Roman together; the style is the athlete's discipline."
+	},
+	{
+		"id": "cross-country-skiing",
+		"name": {
+			"en": "Cross-country skiing",
+			"sv": "Längdskidåkning"
+		},
+		"category": "winter",
+		"regional": true,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 3000000.0,
+					"basis": "Club and race participants (e.g. Vasaloppet-type citizen races), male; leisure touring excluded.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 60,
+					"basis": "Nations at the most recent FIS Nordic World Ski Championships.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 150000.0,
+					"basis": "FIS prize money plus national-team stipends; ~50th man about $150k.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 2000000.0,
+					"basis": "As for men, female share.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 45,
+					"basis": "Nations entering women at the Nordic Worlds.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 130000.0,
+					"basis": "Equal FIS prize money; slightly smaller stipends.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			}
+		}
+	},
+	{
+		"id": "baseball",
+		"name": {
+			"en": "Baseball",
+			"sv": "Baseboll"
+		},
+		"category": "team",
+		"regional": true,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 25000000.0,
+					"basis": "WBSC cites ~65M baseball/softball players; male baseball the larger share.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 30,
+					"basis": "Nations entering the World Baseball Classic incl. qualifiers.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 25000000.0,
+					"basis": "MLB salaries: the ~50th highest-paid player about $25M.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			}
+		}
+	},
+	{
+		"id": "american-football",
+		"name": {
+			"en": "American football",
+			"sv": "Amerikansk fotboll"
+		},
+		"category": "team",
+		"regional": true,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 6000000.0,
+					"basis": "US high school (~1M), youth and college tackle football, plus small international participation.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 15,
+					"basis": "Nations entering the IFAF world championship and qualifiers.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 30000000.0,
+					"basis": "NFL salaries: the ~50th highest-paid player about $30M.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			}
+		}
+	},
+	{
+		"id": "motorsport",
+		"name": {
+			"en": "Motorsport (car racing)",
+			"sv": "Motorsport (bilracing)"
+		},
+		"category": "motor",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 2000000.0,
+					"basis": "Licensed racers worldwide incl. competitive karting, male.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 35,
+					"basis": "Nations with drivers in the FIA single-seater ladder (F1–F3) and world championships.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 4000000.0,
+					"basis": "F1, IndyCar, NASCAR and endurance factory drivers; the ~50th best-paid about $4M.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Car racing at world level (F1, IndyCar, NASCAR, WEC). Motorcycle racing is separate."
+	},
+	{
+		"id": "gymnastics",
+		"name": {
+			"en": "Gymnastics",
+			"sv": "Gymnastik"
+		},
+		"category": "gymnastics",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 2000000.0,
+					"basis": "Club artistic gymnastics (competitive), male.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 75,
+					"basis": "Nations at the most recent artistic gymnastics World Championships.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 30000.0,
+					"basis": "Little prize money; state support and stipends; ~50th man about $30k.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 5000000.0,
+					"basis": "Club artistic gymnastics (competitive), female; larger than men's.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 75,
+					"basis": "Nations entering women at the artistic Worlds.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 50000.0,
+					"basis": "Mostly stipends and sponsorships; ~50th woman about $50k in competition income.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Artistic gymnastics. Rhythmic and trampoline are separate sports if added."
+	},
+	{
+		"id": "table-tennis",
+		"name": {
+			"en": "Table tennis",
+			"sv": "Bordtennis"
+		},
+		"category": "racket",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 30000000.0,
+					"basis": "ITTF cites ~300M players incl. casual; regular competitive/club players far fewer, male.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 100,
+					"basis": "Nations at the most recent World Table Tennis Championships.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 200000.0,
+					"basis": "WTT prize money plus Chinese/Japanese/German league salaries; ~50th about $200k.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 15000000.0,
+					"basis": "As for men, female share.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 85,
+					"basis": "Nations entering women at the Worlds.",
+					"sources": [],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 120000.0,
+					"basis": "As for men, somewhat lower league salaries.",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			}
+		}
+	}
+]

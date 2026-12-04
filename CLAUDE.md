@@ -22,6 +22,7 @@ data.
 - Build / preview: `pnpm build` · `pnpm preview` (also port 3005)
 - Test: `pnpm test` (Vitest, `TZ=Europe/Stockholm`) · watch: `pnpm test:watch`
 - Format: `pnpm format`
+- Data: `pnpm data:validate` (part of `pnpm check`) · `pnpm data:rank [--gender m|f] [--set wE=0 ...]`
 
 # Conventions
 
@@ -55,16 +56,23 @@ data.
 
 # Domain rules
 
-- P (practitioners), B (country breadth) and E (economic pull) are **sport-level** values in
-  `data/sports.json`. They are never stored per athlete. D (dominance) is per athlete and scored
-  against `data/rubric.md`.
-- The era correction pulls an old athlete's E toward a baseline. It must never multiply E down,
-  which would penalise exactly the athletes it is meant to protect.
+- **Sport values are per sport × gender**, stored in `data/sports.json` as raw numbers
+  (`practitioners`, `nations`, `earnings`), each with a basis, sources and a `confidence`. They
+  become P/B/E scores only through `src/lib/model/sportScores.ts`. Never store P/B/E per athlete.
+- **Athlete scores** are `peak`, `longevity`, `fieldDepth` and `culturalImpact` (0–100, each
+  with an en/sv rationale). They are always relative to the athlete's own sport and gender, and
+  judged against `data/rubric.md` and its anchor athletes.
+- The era correction pulls an old career's E toward the baseline (median E). It must never
+  multiply E down. It lowers old athletes from today's rich sports and raises old athletes from
+  poor ones.
+- The sport level is the unit. The discipline (sprint, Greco-Roman, ...) is a display label only.
 - Excluded by rule: Paralympic/adaptive sports. Don't reintroduce the abandoned approaches listed
   in `docs/methodology.md` (individual career earnings, raw or era-adjusted).
-- Athlete identity is the Wikidata QID. Images come only from Wikimedia Commons, self-hosted as
-  WebP renditions with attribution stored in the data. Never commit downloaded originals (they
-  go in `.cache/`).
+- Athlete identity is the Wikidata QID. Country codes are IOC codes from `data/countries.json`.
+  Images come only from Wikimedia Commons, self-hosted as WebP renditions with attribution
+  stored in the data. Never commit downloaded originals (they go in `.cache/`).
+- After changing model code, defaults or anchors, run `pnpm data:rank` (with `--set`
+  variants) and check that the anchors still look sane.
 
 # Behavior Rules
 

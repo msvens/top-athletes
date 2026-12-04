@@ -1,0 +1,63 @@
+{
+	"id": "Q12897",
+	"slug": "pele",
+	"name": "Pelé",
+	"sport": "football",
+	"gender": "m",
+	"countries": ["BRA"],
+	"career": {
+		"start": 1956,
+		"end": 1977
+	},
+	"scores": {
+		"peak": {
+			"value": 97,
+			"rationale": {
+				"en": "Three World Cups (1958, 1962, 1970) and an extraordinary scoring rate; the benchmark of his era.",
+				"sv": "Tre VM-guld (1958, 1962, 1970) och en extraordinär målfrekvens; måttstocken för sin era."
+			}
+		},
+		"longevity": {
+			"value": 85,
+			"rationale": {
+				"en": "Elite from age 17 in 1958 to the 1970 World Cup, about 13 years at the top.",
+				"sv": "I eliten från 17 års ålder 1958 till VM 1970, cirka 13 år i toppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 70,
+			"rationale": {
+				"en": "Global but thinner than today: fewer competitive nations, no free movement of players, and much of his club career in Brazil.",
+				"sv": "Global men tunnare än i dag: färre konkurrenskraftiga nationer, ingen fri spelarrörlighet och stora delar av klubbkarriären i Brasilien."
+			}
+		},
+		"culturalImpact": {
+			"value": 98,
+			"rationale": {
+				"en": "A world-historical figure who made football the global game; a symbol of Brazil and the developing world.",
+				"sv": "En världshistorisk gestalt som gjorde fotbollen global; en symbol för Brasilien och utvecklingsländerna."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Only player to win three FIFA World Cups (1958, 1962, 1970).",
+				"sv": "Ende spelaren som vunnit tre VM (1958, 1962, 1970)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Pelé"
+		},
+		{
+			"text": {
+				"en": "Brazil's joint all-time top scorer with 77 goals in 92 matches.",
+				"sv": "Delad bästa målskytt i Brasiliens landslag med 77 mål på 92 matcher."
+			},
+			"source": "https://en.wikipedia.org/wiki/Pelé"
+		}
+	],
+	"wikipedia": {
+		"en": "Pelé",
+		"sv": "Pelé"
+	},
+	"researched": "2026-12-04"
+}

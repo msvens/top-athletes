@@ -1,0 +1,67 @@
+{
+	"id": "Q137374",
+	"slug": "katie-ledecky",
+	"name": "Katie Ledecky",
+	"sport": "swimming",
+	"discipline": {
+		"en": "Freestyle",
+		"sv": "Frisim"
+	},
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 2012,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 98,
+			"rationale": {
+				"en": "Has won distance freestyle races by margins unseen in modern swimming; holds the 800 m and 1500 m world records.",
+				"sv": "Har vunnit distanslopp i frisim med marginaler utan motstycke i modern simning; innehar världsrekorden på 800 och 1500 m."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "Olympic champion from 2012 to 2024: four Games, over a decade at the top.",
+				"sv": "Olympisk mästare från 2012 till 2024: fyra OS och över ett decennium i toppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 92,
+			"rationale": {
+				"en": "A global field, though women's distance freestyle is somewhat narrower than the sprints.",
+				"sv": "Global konkurrens, även om damernas distansfrisim är något smalare än sprintgrenarna."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "Famous within swimming and in the US; less of a global household name.",
+				"sv": "Känd inom simningen och i USA; mindre av ett globalt känt namn."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Nine Olympic gold medals (2012–2024), including four straight 800 m freestyle titles.",
+				"sv": "Nio OS-guld (2012–2024), bland annat fyra raka segrar på 800 m frisim."
+			},
+			"source": "https://en.wikipedia.org/wiki/Katie_Ledecky"
+		},
+		{
+			"text": {
+				"en": "World record holder in the 800 m and 1500 m freestyle.",
+				"sv": "Världsrekordhållare på 800 och 1500 m frisim."
+			},
+			"source": "https://en.wikipedia.org/wiki/Katie_Ledecky"
+		}
+	],
+	"wikipedia": {
+		"en": "Katie Ledecky",
+		"sv": "Katie Ledecky"
+	},
+	"researched": "2026-12-04"
+}

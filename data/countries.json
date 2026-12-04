@@ -1,0 +1,16 @@
+{
+	"ARG": { "en": "Argentina", "sv": "Argentina" },
+	"AUS": { "en": "Australia", "sv": "Australien" },
+	"BRA": { "en": "Brazil", "sv": "Brasilien" },
+	"CAN": { "en": "Canada", "sv": "Kanada" },
+	"CHN": { "en": "China", "sv": "Kina" },
+	"FIN": { "en": "Finland", "sv": "Finland" },
+	"GBR": { "en": "Great Britain", "sv": "Storbritannien" },
+	"JAM": { "en": "Jamaica", "sv": "Jamaica" },
+	"KEN": { "en": "Kenya", "sv": "Kenya" },
+	"NOR": { "en": "Norway", "sv": "Norge" },
+	"RUS": { "en": "Russia", "sv": "Ryssland" },
+	"SUI": { "en": "Switzerland", "sv": "Schweiz" },
+	"URS": { "en": "Soviet Union", "sv": "Sovjetunionen" },
+	"USA": { "en": "United States", "sv": "USA" }
+}

@@ -1,0 +1,63 @@
+{
+	"id": "Q11459",
+	"slug": "serena-williams",
+	"name": "Serena Williams",
+	"sport": "tennis",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1995,
+		"end": 2022
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "23 Grand Slam singles titles in the Open Era, the record; overwhelming at her best.",
+				"sv": "23 Grand Slam-titlar i singel under Open Era, rekord; överlägsen när hon var som bäst."
+			}
+		},
+		"longevity": {
+			"value": 96,
+			"rationale": {
+				"en": "Won Grand Slams from 1999 to 2017, an 18-year span.",
+				"sv": "Vann Grand Slam-titlar från 1999 till 2017, ett spann på 18 år."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "Modern, global professional women's tennis.",
+				"sv": "Modern, global professionell damtennis."
+			}
+		},
+		"culturalImpact": {
+			"value": 92,
+			"rationale": {
+				"en": "Transcended tennis as a cultural and social figure.",
+				"sv": "Blev större än tennisen som kulturell och samhällelig gestalt."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "23 Grand Slam singles titles, the most in the Open Era.",
+				"sv": "23 Grand Slam-titlar i singel, flest under Open Era."
+			},
+			"source": "https://en.wikipedia.org/wiki/Serena_Williams"
+		},
+		{
+			"text": {
+				"en": "Four Olympic gold medals (one singles, three doubles).",
+				"sv": "Fyra OS-guld (ett i singel, tre i dubbel)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Serena_Williams"
+		}
+	],
+	"wikipedia": {
+		"en": "Serena Williams",
+		"sv": "Serena Williams"
+	},
+	"researched": "2026-12-04"
+}

@@ -1,0 +1,63 @@
+{
+	"id": "Q7520267",
+	"slug": "simone-biles",
+	"name": "Simone Biles",
+	"sport": "gymnastics",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 2013,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 99,
+			"rationale": {
+				"en": "Won world all-around titles by margins far larger than the norm; has five skills named after her.",
+				"sv": "Har vunnit VM-titlar i mångkamp med marginaler långt över det normala; har fem element uppkallade efter sig."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "World champion from 2013 to 2023 and Olympic champion again in 2024, very long for gymnastics.",
+				"sv": "Världsmästare 2013–2023 och olympisk mästare igen 2024, mycket länge för en gymnast."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "Modern, global women's gymnastics.",
+				"sv": "Modern, global damgymnastik."
+			}
+		},
+		"culturalImpact": {
+			"value": 85,
+			"rationale": {
+				"en": "A global star and an important voice on mental health in sport.",
+				"sv": "En global stjärna och en viktig röst för psykisk hälsa inom idrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Most decorated gymnast in history, with 30 World Championship medals.",
+				"sv": "Historiens mest meriterade gymnast med 30 VM-medaljer."
+			},
+			"source": "https://en.wikipedia.org/wiki/Simone_Biles"
+		},
+		{
+			"text": {
+				"en": "Olympic all-around champion in 2016 and 2024.",
+				"sv": "Olympisk mästare i mångkamp 2016 och 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Simone_Biles"
+		}
+	],
+	"wikipedia": {
+		"en": "Simone Biles",
+		"sv": "Simone Biles"
+	},
+	"researched": "2026-12-04"
+}

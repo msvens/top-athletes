@@ -1,0 +1,63 @@
+{
+	"id": "Q39562",
+	"slug": "michael-phelps",
+	"name": "Michael Phelps",
+	"sport": "swimming",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 2000,
+		"end": 2016
+	},
+	"scores": {
+		"peak": {
+			"value": 99,
+			"rationale": {
+				"en": "Eight golds at the 2008 Olympics; the most decorated Olympian ever by a wide margin.",
+				"sv": "Åtta guld vid OS 2008; den mest meriterade olympiern genom tiderna med bred marginal."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Won Olympic golds across four Games (2004–2016).",
+				"sv": "Vann OS-guld vid fyra olympiska spel (2004–2016)."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "Modern global swimming field.",
+				"sv": "Modern global simkonkurrens."
+			}
+		},
+		"culturalImpact": {
+			"value": 85,
+			"rationale": {
+				"en": "Took swimming to a global mainstream audience.",
+				"sv": "Lyfte simningen till en global masspublik."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "23 Olympic gold medals and 28 medals in total, both records.",
+				"sv": "23 OS-guld och 28 OS-medaljer totalt, båda rekord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Michael_Phelps"
+		},
+		{
+			"text": {
+				"en": "Eight gold medals at the 2008 Beijing Olympics, a single-Games record.",
+				"sv": "Åtta guld vid OS i Peking 2008, rekord för ett enskilt OS."
+			},
+			"source": "https://en.wikipedia.org/wiki/Michael_Phelps"
+		}
+	],
+	"wikipedia": {
+		"en": "Michael Phelps",
+		"sv": "Michael Phelps"
+	},
+	"researched": "2026-12-04"
+}

@@ -1,0 +1,67 @@
+{
+	"id": "Q187247",
+	"slug": "aleksandr-karelin",
+	"name": "Aleksandr Karelin",
+	"sport": "wrestling",
+	"discipline": {
+		"en": "Greco-Roman",
+		"sv": "Grekisk-romersk stil"
+	},
+	"gender": "m",
+	"countries": ["URS", "RUS"],
+	"career": {
+		"start": 1987,
+		"end": 2000
+	},
+	"scores": {
+		"peak": {
+			"value": 99,
+			"rationale": {
+				"en": "Unbeaten in international competition for 13 years, conceding no points for six of them.",
+				"sv": "Obesegrad i internationella tävlingar i 13 år, varav sex år utan att släppa en enda poäng."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Dominant from 1987 to 2000.",
+				"sv": "Dominant från 1987 till 2000."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "Strong international Greco-Roman field, deepest in Eastern Europe.",
+				"sv": "Stark internationell konkurrens i grekisk-romersk stil, djupast i Östeuropa."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A legend within wrestling and in Russia.",
+				"sv": "En legend inom brottningen och i Ryssland."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Three Olympic gold medals (1988, 1992, 1996) and nine world titles.",
+				"sv": "Tre OS-guld (1988, 1992, 1996) och nio VM-guld."
+			},
+			"source": "https://en.wikipedia.org/wiki/Aleksandr_Karelin"
+		},
+		{
+			"text": {
+				"en": "Unbeaten in international competition from 1987 to 2000.",
+				"sv": "Obesegrad i internationella tävlingar från 1987 till 2000."
+			},
+			"source": "https://en.wikipedia.org/wiki/Aleksandr_Karelin"
+		}
+	],
+	"wikipedia": {
+		"en": "Aleksandr Karelin",
+		"sv": "Aleksandr Karelin"
+	},
+	"researched": "2026-12-04"
+}

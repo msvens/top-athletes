@@ -13,13 +13,15 @@
 		"build": "vite build",
 		"preview": "vite preview",
 		"prepare": "svelte-kit sync || echo ''",
-		"check": "pnpm check:svelte && pnpm lint && pnpm test && pnpm build",
+		"check": "pnpm check:svelte && pnpm lint && pnpm data:validate && pnpm test && pnpm build",
 		"check:svelte": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
 		"check:svelte:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
 		"lint": "prettier --check . && eslint .",
 		"format": "prettier --write .",
 		"test": "TZ=Europe/Stockholm vitest run",
-		"test:watch": "TZ=Europe/Stockholm vitest"
+		"test:watch": "TZ=Europe/Stockholm vitest",
+		"data:validate": "tsx scripts/validate.ts",
+		"data:rank": "tsx scripts/rank.ts"
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
@@ -47,6 +49,7 @@
 		"typescript": "^6.0.3",
 		"typescript-eslint": "^8.71.0",
 		"vite": "^8.3.1",
-		"vitest": "^5.0.2"
+		"vitest": "^5.0.2",
+		"zod": "^4.6.7"
 	}
 }

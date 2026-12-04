@@ -1,0 +1,63 @@
+{
+	"id": "Q213812",
+	"slug": "babe-ruth",
+	"name": "Babe Ruth",
+	"sport": "baseball",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1914,
+		"end": 1935
+	},
+	"scores": {
+		"peak": {
+			"value": 99,
+			"rationale": {
+				"en": "In 1920 he hit more home runs than most entire teams; changed how the game was played.",
+				"sv": "1920 slog han fler homeruns än de flesta hela lag; förändrade hur spelet spelades."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Dominant hitter from 1919 to the early 1930s, after an elite pitching start.",
+				"sv": "Dominant slagman från 1919 till början av 1930-talet, efter en start som elitpitcher."
+			}
+		},
+		"fieldDepth": {
+			"value": 45,
+			"rationale": {
+				"en": "MLB excluded Black players until 1947, and international players were rare.",
+				"sv": "MLB stängde ute svarta spelare fram till 1947, och internationella spelare var sällsynta."
+			}
+		},
+		"culturalImpact": {
+			"value": 92,
+			"rationale": {
+				"en": "The first sports superstar of the mass-media age in America.",
+				"sv": "Massmedieålderns första idrottssuperstjärna i USA."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "714 career home runs, a record that stood until 1974.",
+				"sv": "714 homeruns under karriären, ett rekord som stod sig till 1974."
+			},
+			"source": "https://en.wikipedia.org/wiki/Babe_Ruth"
+		},
+		{
+			"text": {
+				"en": "Seven World Series championships (three with Boston, four with the Yankees).",
+				"sv": "Sju World Series-titlar (tre med Boston, fyra med Yankees)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Babe_Ruth"
+		}
+	],
+	"wikipedia": {
+		"en": "Babe Ruth",
+		"sv": "Babe Ruth"
+	},
+	"researched": "2026-12-04"
+}

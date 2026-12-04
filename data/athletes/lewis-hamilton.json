@@ -1,0 +1,67 @@
+{
+	"id": "Q9673",
+	"slug": "lewis-hamilton",
+	"name": "Lewis Hamilton",
+	"sport": "motorsport",
+	"discipline": {
+		"en": "Formula One",
+		"sv": "Formel 1"
+	},
+	"gender": "m",
+	"countries": ["GBR"],
+	"career": {
+		"start": 2007,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Record 105 Grand Prix wins and 104 pole positions; six titles in seven years (2014–2020).",
+				"sv": "Rekordmånga 105 Grand Prix-segrar och 104 pole positions; sex titlar på sju år (2014–2020)."
+			}
+		},
+		"longevity": {
+			"value": 94,
+			"rationale": {
+				"en": "Won races in every season from 2007 to 2021, and again in 2024.",
+				"sv": "Vann race varje säsong från 2007 till 2021, och igen 2024."
+			}
+		},
+		"fieldDepth": {
+			"value": 98,
+			"rationale": {
+				"en": "The modern F1 grid is the global elite of car racing.",
+				"sv": "Det moderna F1-fältet är den globala eliten inom bilracing."
+			}
+		},
+		"culturalImpact": {
+			"value": 82,
+			"rationale": {
+				"en": "A global star and an active voice on diversity in motorsport.",
+				"sv": "En global stjärna och en aktiv röst för mångfald inom motorsporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven Formula One World Championships, a joint record.",
+				"sv": "Sju världsmästartitlar i Formel 1, delat rekord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lewis_Hamilton"
+		},
+		{
+			"text": {
+				"en": "Most Grand Prix wins (105) and pole positions (104) in history.",
+				"sv": "Flest Grand Prix-segrar (105) och pole positions (104) i historien."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lewis_Hamilton"
+		}
+	],
+	"wikipedia": {
+		"en": "Lewis Hamilton",
+		"sv": "Lewis Hamilton"
+	},
+	"researched": "2026-12-04"
+}

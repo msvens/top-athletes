@@ -1,0 +1,83 @@
+{
+	"id": "Q2151006",
+	"slug": "birgit-fischer",
+	"name": "Birgit Fischer",
+	"summary": {
+		"en": "Eight Olympic kayak golds spanning 24 years and 28 world titles, unmatched in the sport. Canoeing is a small, mostly European sport with little money, which holds her back.",
+		"sv": "Åtta OS-guld i kajak under 24 år och 28 VM-guld, oöverträffat i sporten. Kanot är en liten, mest europeisk idrott med lite pengar, vilket håller henne tillbaka."
+	},
+	"sport": "canoeing",
+	"gender": "f",
+	"countries": ["GDR", "GER"],
+	"career": {
+		"start": 1978,
+		"end": 2005
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "The defining women's kayaker: Olympic K-1 champion at 18 and winner of most world titles through the 1980s.",
+				"sv": "Damkajakens främsta namn: olympisk mästare i K-1 som 18-åring och vann de flesta VM-titlarna under 1980-talet."
+			}
+		},
+		"longevity": {
+			"value": 99,
+			"rationale": {
+				"en": "Olympic champion in 1980 and again in 2004, the youngest and oldest Olympic canoeing champion.",
+				"sv": "Olympisk mästare 1980 och igen 2004, både yngsta och äldsta olympiska mästaren i kanot."
+			}
+		},
+		"fieldDepth": {
+			"value": 75,
+			"rationale": {
+				"en": "A narrow, largely European field dominated by Eastern Bloc nations, and the 1984 boycott cost her a Games.",
+				"sv": "En smal, mest europeisk konkurrens dominerad av östblocket, och bojkotten 1984 kostade henne ett OS."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A sporting hero in Germany, but little known outside canoeing and the Olympics.",
+				"sv": "Idrottshjälte i Tyskland, men föga känd utanför kanotsporten och OS."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight Olympic gold and four silver medals across six Games from 1980 to 2004.",
+				"sv": "Åtta OS-guld och fyra OS-silver vid sex olympiska spel 1980–2004."
+			},
+			"source": "https://en.wikipedia.org/wiki/Birgit_Fischer"
+		},
+		{
+			"text": {
+				"en": "28 world championship gold medals and 38 world championship medals in all.",
+				"sv": "28 VM-guld och totalt 38 VM-medaljer."
+			},
+			"source": "https://en.wikipedia.org/wiki/Birgit_Fischer"
+		},
+		{
+			"text": {
+				"en": "The youngest (18) and oldest (42) Olympic champion in canoeing.",
+				"sv": "Den yngsta (18 år) och äldsta (42 år) olympiska mästaren i kanot."
+			},
+			"source": "https://en.wikipedia.org/wiki/Birgit_Fischer"
+		}
+	],
+	"wikipedia": {
+		"en": "Birgit Fischer",
+		"sv": "Birgit Fischer"
+	},
+	"image": {
+		"file": "Birgit Fischer.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Birgit_Fischer.jpg",
+		"author": "Kanufisch",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Kanufisch&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Birgit Fischer.jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

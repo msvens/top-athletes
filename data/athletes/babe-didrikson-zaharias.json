@@ -1,0 +1,83 @@
+{
+	"id": "Q231983",
+	"slug": "babe-didrikson-zaharias",
+	"name": "Babe Didrikson Zaharias",
+	"summary": {
+		"en": "Ten majors and 41 LPGA wins after two Olympic athletics golds. Golf has many players and pays women relatively well, but fewer nations take it seriously than the most global sports.",
+		"sv": "Tio majors och 41 segrar på LPGA-touren efter två OS-guld i friidrott. Golfen har många utövare och betalar kvinnor förhållandevis bra, men färre nationer satsar seriöst på den än på de mest globala idrotterna."
+	},
+	"sport": "golf",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1935,
+		"end": 1955
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Won 17 straight amateur events and three U.S. Women's Opens, the dominant woman golfer of the late 1940s and early 1950s.",
+				"sv": "Vann 17 amatörtävlingar i rad och tre U.S. Women's Open; den dominerande kvinnliga golfaren under sent 1940-tal och tidigt 1950-tal."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "At the top of women's golf from 1946 until cancer ended her career in 1955.",
+				"sv": "I toppen av damgolfen från 1946 tills cancern avslutade karriären 1955."
+			}
+		},
+		"fieldDepth": {
+			"value": 30,
+			"rationale": {
+				"en": "Women's professional golf was in its infancy, with a handful of mostly American players on a tour she helped found.",
+				"sv": "Professionell damgolf var i sin linda, med en handfull mestadels amerikanska spelare på en tour som hon var med och grundade."
+			}
+		},
+		"culturalImpact": {
+			"value": 88,
+			"rationale": {
+				"en": "A multi-sport pioneer, named the greatest female athlete of the half-century, who helped found the LPGA.",
+				"sv": "En pionjär i flera idrotter, utsedd till halvseklets främsta kvinnliga idrottare, som var med och grundade LPGA."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "10 major championships, including three U.S. Women's Opens (1948, 1950, 1954).",
+				"sv": "10 majortitlar, däribland tre i U.S. Women's Open (1948, 1950, 1954)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Babe_Didrikson_Zaharias"
+		},
+		{
+			"text": {
+				"en": "41 LPGA Tour wins; a founding member and president of the LPGA.",
+				"sv": "41 segrar på LPGA-touren; en av grundarna av LPGA och dess ordförande."
+			},
+			"source": "https://en.wikipedia.org/wiki/Babe_Didrikson_Zaharias"
+		},
+		{
+			"text": {
+				"en": "Two Olympic golds and a silver in athletics at the 1932 Los Angeles Games.",
+				"sv": "Två OS-guld och ett silver i friidrott vid OS i Los Angeles 1932."
+			},
+			"source": "https://en.wikipedia.org/wiki/Babe_Didrikson_Zaharias"
+		}
+	],
+	"wikipedia": {
+		"en": "Babe Didrikson Zaharias",
+		"sv": "Babe Zaharias"
+	},
+	"image": {
+		"file": "Babe Didrikson Zaharias 1938.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Babe_Didrikson_Zaharias_1938.jpg",
+		"author": "ACME",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Babe Didrikson Zaharias 1938.jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

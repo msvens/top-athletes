@@ -70,5 +70,14 @@
 		"en": "Michael Jordan",
 		"sv": "Michael Jordan"
 	},
+	"image": {
+		"file": "Michael Jordan.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Michael_Jordan.jpg",
+		"author": "Joshua Massel . Cropped by en:User:Quadzilla99",
+		"authorUrl": "https://www.flickr.com/photos/stjohnsu/",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Michael Jordan.jpg|auto"
+	},
 	"researched": "2026-12-04"
 }

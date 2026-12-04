@@ -1,0 +1,87 @@
+{
+	"id": "Q9671",
+	"slug": "michael-schumacher",
+	"name": "Michael Schumacher",
+	"summary": {
+		"en": "Seven world titles, five of them in a row with Ferrari, and 91 Grand Prix wins. Motorsport pays very well, but only a small pool of drivers from a few dozen nations can realistically compete.",
+		"sv": "Sju VM-titlar, fem av dem i rad med Ferrari, och 91 Grand Prix-segrar. Motorsporten betalar mycket bra, men bara en liten skara förare från några dussin nationer kan realistiskt sett vara med och tävla."
+	},
+	"sport": "motorsport",
+	"discipline": {
+		"en": "Formula One",
+		"sv": "Formel 1"
+	},
+	"gender": "m",
+	"countries": ["GER"],
+	"career": {
+		"start": 1991,
+		"end": 2012
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Five straight titles (2000–2004), including a 2002 season with a podium in every race.",
+				"sv": "Fem raka titlar (2000–2004), däribland säsongen 2002 med pallplats i varje lopp."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "A title contender from 1994 to 2006, winning races in all but one season of that span.",
+				"sv": "Titelkandidat från 1994 till 2006, med loppsegrar alla säsonger utom en under den perioden."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "A professional global F1 grid, though narrower in nationalities than today.",
+				"sv": "Ett professionellt, globalt F1-startfält, men med färre nationaliteter än i dag."
+			}
+		},
+		"culturalImpact": {
+			"value": 85,
+			"rationale": {
+				"en": "Made F1 a mass sport in Germany and became a global byword for racing dominance.",
+				"sv": "Gjorde F1 till en folksport i Tyskland och blev världen över ett begrepp för dominans på racerbanan."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven Formula One World Championships (1994, 1995, 2000–2004), a joint record.",
+				"sv": "Sju VM-titlar i Formel 1 (1994, 1995, 2000–2004), delat rekord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Michael_Schumacher"
+		},
+		{
+			"text": {
+				"en": "91 Grand Prix wins and 68 pole positions, both records at his retirement.",
+				"sv": "91 Grand Prix-segrar och 68 pole positions, båda rekord när han slutade."
+			},
+			"source": "https://en.wikipedia.org/wiki/Michael_Schumacher"
+		},
+		{
+			"text": {
+				"en": "Won a then-record 11 races in 2002 and finished on the podium in every race that season.",
+				"sv": "Vann dåvarande rekordet 11 lopp 2002 och stod på pallen i varje lopp den säsongen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Michael_Schumacher"
+		}
+	],
+	"wikipedia": {
+		"en": "Michael Schumacher",
+		"sv": "Michael Schumacher"
+	},
+	"image": {
+		"file": "Michael Schumacher, September 2005.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Michael_Schumacher,_September_2005.jpg",
+		"author": "Original: Aécio Neves – Wellington Pedro/Imprensa MG / Derivative work: F1fans , FMSky",
+		"authorUrl": "https://www.flickr.com/people/40723244@N02",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Michael Schumacher, September 2005.jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

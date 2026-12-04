@@ -1,0 +1,83 @@
+{
+	"id": "Q33228",
+	"slug": "nadia-comaneci",
+	"name": "Nadia Comăneci",
+	"summary": {
+		"en": "Scored gymnastics' first Olympic perfect 10 and won three golds at 14, five in all. Gymnastics has a modest pool, limited reach and little money, but her global fame lifts her.",
+		"sv": "Fick den första perfekta tian i olympisk gymnastik och vann tre guld som 14-åring, fem totalt. Gymnastik har få utövare, begränsad spridning och lite pengar, men hennes världsrykte lyfter henne."
+	},
+	"sport": "gymnastics",
+	"gender": "f",
+	"countries": ["ROU"],
+	"career": {
+		"start": 1975,
+		"end": 1981
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "First perfect 10 and three golds at 14, but never a world all-around champion, sharing the top with Kim and Mukhina.",
+				"sv": "Första perfekta tian och tre guld som 14-åring, men aldrig världsmästare i mångkamp; toppen delades med Kim och Mukhina."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "At the top from her first European title in 1975 to the 1980 Olympics, about six years, which counts for more in gymnastics.",
+				"sv": "I toppen från första EM-titeln 1975 till OS 1980, runt sex år, vilket väger tyngre i gymnastik."
+			}
+		},
+		"fieldDepth": {
+			"value": 75,
+			"rationale": {
+				"en": "1970s women's gymnastics was led by a few Eastern Bloc nations, and the 1980 Games were boycotted by the US and others.",
+				"sv": "Damgymnastiken på 1970-talet leddes av ett fåtal östblocksländer, och OS 1980 bojkottades av bland andra USA."
+			}
+		},
+		"culturalImpact": {
+			"value": 85,
+			"rationale": {
+				"en": "Her perfect 10 made her a global icon and changed how the world saw gymnastics.",
+				"sv": "Hennes perfekta tia gjorde henne till en global ikon och förändrade synen på gymnastik."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "First gymnast to score a perfect 10 at the Olympics (Montreal 1976), and seven of them at those Games.",
+				"sv": "Första gymnast att få en perfekt tia i OS (Montréal 1976), och sju sådana under de spelen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci"
+		},
+		{
+			"text": {
+				"en": "Five Olympic golds, including the 1976 all-around title, the youngest ever at 14.",
+				"sv": "Fem OS-guld, däribland mångkampstiteln 1976 som historiens yngsta vinnare, 14 år gammal."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci"
+		},
+		{
+			"text": {
+				"en": "First gymnast to win three straight European all-around titles (1975, 1977, 1979).",
+				"sv": "Första gymnast att vinna tre raka EM-titlar i mångkamp (1975, 1977, 1979)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nadia_Com%C4%83neci"
+		}
+	],
+	"wikipedia": {
+		"en": "Nadia Comăneci",
+		"sv": "Nadia Comăneci"
+	},
+	"image": {
+		"file": "Nadia Comăneci Prague1977.jpeg",
+		"page": "https://commons.wikimedia.org/wiki/File:Nadia_Com%C4%83neci_Prague1977.jpeg",
+		"author": "Unknown (Comitetul Olimpic si Sportiv Roman)",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Nadia Comăneci Prague1977.jpeg|auto"
+	},
+	"researched": "2026-12-04"
+}

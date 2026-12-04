@@ -1,0 +1,87 @@
+{
+	"id": "Q239546",
+	"slug": "ireen-wust",
+	"name": "Ireen Wüst",
+	"summary": {
+		"en": "Thirteen Olympic medals, the most of any speed skater, with gold at five straight Games. Speed skating is a small, regional sport with few nations and little money, which holds her back.",
+		"sv": "Tretton OS-medaljer, flest av alla skridskoåkare, med guld vid fem raka OS. Hastighetsåkning på skridskor är en liten, regional idrott med få nationer och lite pengar, vilket håller henne tillbaka."
+	},
+	"sport": "speed-skating",
+	"discipline": {
+		"en": "Middle distances and allround",
+		"sv": "Medeldistanser och allround"
+	},
+	"gender": "f",
+	"countries": ["NED"],
+	"career": {
+		"start": 2005,
+		"end": 2022
+	},
+	"scores": {
+		"peak": {
+			"value": 90,
+			"rationale": {
+				"en": "Seven world allround titles and fifteen single-distance world titles, though she shared the top with Martina Sáblíková in the long distances.",
+				"sv": "Sju VM-titlar i allround och femton VM-titlar på enskilda distanser, men delade toppen med Martina Sáblíková på långdistanserna."
+			}
+		},
+		"longevity": {
+			"value": 98,
+			"rationale": {
+				"en": "Won Olympic gold at five consecutive Games, from 2006 to 2022, the first to do so in individual events.",
+				"sv": "Tog OS-guld vid fem raka spel, från 2006 till 2022, som första idrottare att göra det i individuella grenar."
+			}
+		},
+		"fieldDepth": {
+			"value": 92,
+			"rationale": {
+				"en": "The modern, fully professional field of the Dutch commercial teams, Japan, Norway, Czechia and North America.",
+				"sv": "Modern, helt professionell konkurrens med de nederländska kommersiella stallen, Japan, Norge, Tjeckien och Nordamerika."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "A household name in the skating-mad Netherlands, but little known beyond the sport's heartlands.",
+				"sv": "Ett välkänt namn i det skridskotokiga Nederländerna, men föga känd utanför idrottens kärnländer."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "13 Olympic medals (6 gold), more than any other speed skater.",
+				"sv": "13 OS-medaljer (6 guld), fler än någon annan skridskoåkare i hastighetsåkning."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ireen_W%C3%BCst"
+		},
+		{
+			"text": {
+				"en": "Olympic gold at five consecutive Winter Games, 2006–2022.",
+				"sv": "OS-guld vid fem raka vinterspel, 2006–2022."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ireen_W%C3%BCst"
+		},
+		{
+			"text": {
+				"en": "Seven World Allround titles and 15 World Single Distance titles.",
+				"sv": "Sju VM-titlar i allround och 15 VM-titlar på enskilda distanser."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ireen_W%C3%BCst"
+		}
+	],
+	"wikipedia": {
+		"en": "Ireen Wüst",
+		"sv": "Ireen Wüst"
+	},
+	"image": {
+		"file": "Ireen Wüst.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Ireen_W%C3%BCst.jpg",
+		"author": "Unknown",
+		"authorUrl": null,
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Ireen Wüst.jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

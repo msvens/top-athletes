@@ -1,0 +1,94 @@
+{
+	"id": "Q52651",
+	"slug": "jesse-owens",
+	"name": "Jesse Owens",
+	"summary": {
+		"en": "Four golds at the 1936 Olympics and a long jump record that stood 25 years, in a sport nearly every nation contests; a thin 1930s field and a short, unpaid career hold him back.",
+		"sv": "Fyra OS-guld 1936 och ett världsrekord i längdhopp som stod sig i 25 år, i en idrott nästan alla nationer utövar; ett tunt 30-talsfält och en kort, obetald karriär håller honom tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Sprint and long jump",
+		"sv": "Sprint och längdhopp"
+	},
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1933,
+		"end": 1936
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Six world records in under an hour in 1935 and four Olympic golds in 1936; best in sprint and long jump at once, but only for two seasons.",
+				"sv": "Sex världsrekord på under en timme 1935 och fyra OS-guld 1936; bäst i både sprint och längdhopp samtidigt, men bara under två säsonger."
+			}
+		},
+		"longevity": {
+			"value": 55,
+			"rationale": {
+				"en": "About four years at the top before an amateur-rules ban ended his career at 22, right after his Olympic triumph.",
+				"sv": "Ungefär fyra år i toppen innan en avstängning enligt amatörreglerna avslutade karriären vid 22 års ålder, direkt efter OS-triumfen."
+			}
+		},
+		"fieldDepth": {
+			"value": 50,
+			"rationale": {
+				"en": "A 1930s field dominated by a few Western nations, with most of the world barely competing and many athletes kept out by segregation and colonial rule.",
+				"sv": "Ett 30-talsfält dominerat av ett fåtal västländer, där större delen av världen knappt deltog och många hölls utanför av segregation och kolonialstyre."
+			}
+		},
+		"culturalImpact": {
+			"value": 98,
+			"rationale": {
+				"en": "His Berlin golds in front of Hitler made him a world-historical symbol against Nazi racial ideology; later awarded the Presidential Medal of Freedom and the Congressional Gold Medal.",
+				"sv": "Hans guld i Berlin inför Hitler gjorde honom till en världshistorisk symbol mot nazismens rasideologi; han fick senare Presidential Medal of Freedom och Congressional Gold Medal."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four gold medals at the 1936 Berlin Olympics: 100 m, 200 m, long jump and 4 × 100 m relay.",
+				"sv": "Fyra guld vid OS i Berlin 1936: 100 m, 200 m, längdhopp och 4 × 100 m stafett."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jesse_Owens"
+		},
+		{
+			"text": {
+				"en": "Set five world records and equaled a sixth in about 45 minutes at the 1935 Big Ten championships in Ann Arbor.",
+				"sv": "Satte fem världsrekord och tangerade ett sjätte på ungefär 45 minuter vid Big Ten-mästerskapen i Ann Arbor 1935."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jesse_Owens"
+		},
+		{
+			"text": {
+				"en": "His 1935 long jump world record of 8.13 m stood for 25 years, until 1960.",
+				"sv": "Hans världsrekord i längdhopp på 8,13 m från 1935 stod sig i 25 år, fram till 1960."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jesse_Owens"
+		},
+		{
+			"text": {
+				"en": "Won eight individual NCAA titles for Ohio State, four in 1935 and four in 1936.",
+				"sv": "Vann åtta individuella NCAA-titlar för Ohio State, fyra 1935 och fyra 1936."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jesse_Owens"
+		}
+	],
+	"wikipedia": {
+		"en": "Jesse Owens",
+		"sv": "Jesse Owens"
+	},
+	"image": {
+		"file": "Jesse Owens 1936.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Jesse_Owens_1936.jpg",
+		"author": "Acme News Photos",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Jesse Owens 1936.jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

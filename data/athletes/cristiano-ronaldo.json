@@ -1,0 +1,83 @@
+{
+	"id": "Q11571",
+	"slug": "cristiano-ronaldo",
+	"name": "Cristiano Ronaldo",
+	"summary": {
+		"en": "Five Ballon d'Or awards, five Champions League titles and the men's international scoring record, in the sport with the most players, the most nations and the most money.",
+		"sv": "Fem Ballon d'Or, fem Champions League-titlar och målrekordet i herrlandskamper, i idrotten med flest utövare, flest nationer och mest pengar."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["POR"],
+	"career": {
+		"start": 2002,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Five Ballon d'Or awards and prolific scoring for a decade, but shared the very top with Messi.",
+				"sv": "Fem Ballon d'Or och ett enormt målskytte under ett decennium, men delade den absoluta toppen med Messi."
+			}
+		},
+		"longevity": {
+			"value": 97,
+			"rationale": {
+				"en": "World-class for nearly two decades, from Manchester United's 2008 title run to Portugal's 2025 Nations League win.",
+				"sv": "I världsklass i nästan två decennier, från Manchester Uniteds titelsäsong 2008 till Portugals seger i Nations League 2025."
+			}
+		},
+		"fieldDepth": {
+			"value": 100,
+			"rationale": {
+				"en": "Modern, fully global and professional field.",
+				"sv": "Modern, helt global och professionell konkurrens."
+			}
+		},
+		"culturalImpact": {
+			"value": 92,
+			"rationale": {
+				"en": "One of the most recognised and most followed people on earth, a global brand beyond football.",
+				"sv": "En av världens mest kända och mest följda personer, ett globalt varumärke även utanför fotbollen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five Ballon d'Or awards and five UEFA Champions League titles.",
+				"sv": "Fem Ballon d'Or och fem Champions League-titlar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
+		},
+		{
+			"text": {
+				"en": "Captained Portugal to the UEFA Euro 2016 title and two Nations League titles (2019, 2025).",
+				"sv": "Lagkapten när Portugal vann EM 2016 och två titlar i Nations League (2019, 2025)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
+		},
+		{
+			"text": {
+				"en": "The most goals in men's international football, and the most caps.",
+				"sv": "Flest mål i herrarnas landslagsfotboll, och flest landskamper."
+			},
+			"source": "https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
+		}
+	],
+	"wikipedia": {
+		"en": "Cristiano Ronaldo",
+		"sv": "Cristiano Ronaldo"
+	},
+	"image": {
+		"file": "Cristiano Ronaldo Croatia v Portugal 2 July 2026-075 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
+		"author": "Bryan Berlin",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Berlination",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Cristiano Ronaldo Croatia v Portugal 2 July 2026-075 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

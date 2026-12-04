@@ -4,6 +4,14 @@ The contract for every number in `data/`. Whoever researches an athlete or a spo
 Claude Code) scores against this file, so that a 90 means the same thing in every sport and
 every batch. When the rubric changes, re-check the anchor athletes first.
 
+## Scope
+
+- Open, able-bodied competition only: no Paralympic or adaptive sports.
+- Competitors only: no coaches or administrators, and no mind sports.
+- **Every athlete must have an English Wikipedia article.** Anyone who could plausibly rank among
+  the all-time top 500 has one, so no article means not a candidate. `pnpm data:check --network`
+  enforces this.
+
 ## Identity and file names
 
 - `id` is the athlete's Wikidata QID.
@@ -14,13 +22,17 @@ every batch. When the rubric changes, re-check the anchor athletes first.
 
 ## Summary
 
-Every athlete has a `summary` `{ en, sv }`, shown under their name in the ranking. It is the
+Every athlete has a `summary`, shown under their name in the ranking. Research writes it in
+English; the translate step adds the Swedish. It is the
 **reason for the ranking**, not a list of achievements. In one or two sentences it says:
 
 1. **What the athlete did, relative to their rivals**: the one or two achievements that best show
    their dominance (titles, records, margins, streaks).
 2. **How the sport and era place them** at default weights: the player pool, global reach and
-   money that lift or hold them back, and the era where relevant (pre-TV money, a thin field).
+   money that lift or hold them back, and the era where relevant (pre-TV money).
+   - **Only credit factors that count by default.** Cultural impact and field depth are off by
+     default. They may appear as context ("a global icon"), never as what lifts or holds the
+     athlete back.
 
 Rules:
 
@@ -35,7 +47,10 @@ Rules:
 The UI adds a computed "lifted by / held back by" line once a visitor changes the weights, so
 the summary only has to be right for the default ranking.
 
-## Athlete scores (0–100, each with an en/sv rationale)
+## Athlete scores (0–100, each with a one-sentence rationale)
+
+Each rationale is **one short sentence (≤25 words)**. Research writes it in English; the translate
+step adds the Swedish.
 
 All athlete scores are **relative to the athlete's own sport and gender**. How big, global or
 rich the sport is belongs to the sport values (P/B/E), never to these scores. A 99 in squash and
@@ -53,6 +68,14 @@ Supremacy at their best, typically over the best 3–5 seasons.
 | 82–88  | World #1 / multiple major titles, but shared the top with rivals                                                     |
 | 70–81  | Elite: major champion, consistently top 5 in the world                                                               |
 | < 70   | Very good but not era-defining (rarely belongs in this dataset)                                                      |
+
+**Sports with many events** (athletics, swimming, gymnastics, wrestling…): judge peak within the
+athlete's event, **but keep the bands scarce across the sport.**
+
+- The best ever in one event is typically 92–96.
+- 97+ is for the handful whose dominance stands out across the whole sport (Bolt, Phelps, Biles,
+  Karelin).
+- A sport with a dozen athletes at 95+ has been scored too generously.
 
 Evidence, in order of weight:
 

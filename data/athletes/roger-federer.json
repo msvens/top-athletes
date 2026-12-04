@@ -63,5 +63,14 @@
 		"en": "Roger Federer",
 		"sv": "Roger Federer"
 	},
+	"image": {
+		"file": "Federer WM16 (37) (28136155830).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Federer_WM16_(37)_(28136155830).jpg",
+		"author": "si.robi",
+		"authorUrl": "https://www.flickr.com/people/16732597@N07",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Federer WM16 (37) (28136155830).jpg|auto"
+	},
 	"researched": "2026-12-04"
 }

@@ -1,0 +1,87 @@
+{
+	"id": "Q131237",
+	"slug": "carl-lewis",
+	"name": "Carl Lewis",
+	"summary": {
+		"en": "Nine Olympic golds across sprint and long jump, with four straight long jump titles, in a sport contested by nearly every nation; boycotts thinned his 1980s field and prize money was modest.",
+		"sv": "Nio OS-guld i sprint och längdhopp, med fyra raka segrar i längdhopp, i en idrott där nästan alla nationer tävlar; bojkotter tunnade ut 80-talets fält och prispengarna var blygsamma."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Sprint and long jump",
+		"sv": "Sprint och längdhopp"
+	},
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1979,
+		"end": 1997
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Four golds at the 1984 Olympics, matching Jesse Owens, and 65 straight long jump wins; the best in the world in two events at once.",
+				"sv": "Fyra guld vid OS 1984, i nivå med Jesse Owens, och 65 raka segrar i längdhopp; bäst i världen i två grenar samtidigt."
+			}
+		},
+		"longevity": {
+			"value": 91,
+			"rationale": {
+				"en": "World-class from 1981 to 1996, winning Olympic long jump gold at four straight Games.",
+				"sv": "I världsklass 1981–1996 och OS-guld i längdhopp vid fyra raka spel."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A strong global field, but the Eastern Bloc boycott of the 1984 Olympics and the Cold War split kept some rivals apart.",
+				"sv": "Ett starkt globalt fält, men östblockets bojkott av OS 1984 och kalla krigets uppdelning höll isär en del rivaler."
+			}
+		},
+		"culturalImpact": {
+			"value": 88,
+			"rationale": {
+				"en": "Named Olympian of the Century by Sports Illustrated and Sportsman of the Century by the IOC; the face of track's move into the professional, televised era.",
+				"sv": "Utsedd till århundradets olympier av Sports Illustrated och århundradets idrottsman av IOK; ansiktet utåt när friidrotten blev professionell och tv-sänd."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Nine Olympic gold medals (1984–1996), including four at Los Angeles 1984 and four straight long jump titles.",
+				"sv": "Nio OS-guld (1984–1996), varav fyra i Los Angeles 1984 och fyra raka segrar i längdhopp."
+			},
+			"source": "https://en.wikipedia.org/wiki/Carl_Lewis"
+		},
+		{
+			"text": {
+				"en": "Eight world championship golds, among them the 100 m in 1983, 1987 and 1991.",
+				"sv": "Åtta VM-guld, bland dem 100 m 1983, 1987 och 1991."
+			},
+			"source": "https://en.wikipedia.org/wiki/Carl_Lewis"
+		},
+		{
+			"text": {
+				"en": "Set the 100 m world record of 9.86 in 1991 and won 65 long jump competitions in a row over about ten years.",
+				"sv": "Satte världsrekord på 100 m med 9,86 år 1991 och vann 65 längdhoppstävlingar i rad under ungefär tio år."
+			},
+			"source": "https://en.wikipedia.org/wiki/Carl_Lewis"
+		}
+	],
+	"wikipedia": {
+		"en": "Carl Lewis",
+		"sv": "Carl Lewis"
+	},
+	"image": {
+		"file": "Save The World Awards 2009 show06 - Carl Lewis.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Save_The_World_Awards_2009_show06_-_Carl_Lewis.jpg",
+		"author": "Manfred Werner - Tsui",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Tsui",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Save The World Awards 2009 show06 - Carl Lewis.jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

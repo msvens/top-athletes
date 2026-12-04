@@ -63,5 +63,14 @@
 		"en": "Tom Brady",
 		"sv": "Tom Brady"
 	},
+	"image": {
+		"file": "Tom Brady 2021.png",
+		"page": "https://commons.wikimedia.org/wiki/File:Tom_Brady_2021.png",
+		"author": "Congressman Charlie Crist",
+		"authorUrl": "https://commons.wikimedia.org/wiki/Charlie_Crist",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Tom Brady 2021.png|auto"
+	},
 	"researched": "2026-12-04"
 }

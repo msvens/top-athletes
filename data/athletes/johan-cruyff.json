@@ -1,0 +1,83 @@
+{
+	"id": "Q17163",
+	"slug": "johan-cruyff",
+	"name": "Johan Cruyff",
+	"summary": {
+		"en": "Three Ballons d'Or and three straight European Cups as the leader of Total Football, in the world's biggest, richest sport. He never won a World Cup, and his peak was shorter than the very greatest.",
+		"sv": "Tre Ballon d'Or och tre raka Europacuptitlar som ledargestalt för totalfotbollen, i världens största och rikaste idrott. Han vann aldrig VM, och hans storhetstid var kortare än de allra störstas."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["NED"],
+	"career": {
+		"start": 1964,
+		"end": 1984
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Won three Ballons d'Or (1971, 1973, 1974), three straight European Cups with Ajax and the 1974 World Cup Golden Ball.",
+				"sv": "Vann tre Ballon d'Or (1971, 1973, 1974), tre raka Europacuptitlar med Ajax och Guldbollen i VM 1974."
+			}
+		},
+		"longevity": {
+			"value": 84,
+			"rationale": {
+				"en": "World-class for about a decade from the late 1960s, then still won league titles in the Netherlands until he retired at 37.",
+				"sv": "I världsklass i omkring ett decennium från slutet av 1960-talet, och vann därefter ligatitlar i Nederländerna tills han slutade vid 37."
+			}
+		},
+		"fieldDepth": {
+			"value": 80,
+			"rationale": {
+				"en": "A strong 1970s field, but less global and less professional than Maradona's 1980s or today's game, centred on Europe and South America.",
+				"sv": "Stark konkurrens på 1970-talet, men mindre global och mindre professionell än under Maradonas 1980-tal eller i dagens fotboll, med tyngdpunkten i Europa och Sydamerika."
+			}
+		},
+		"culturalImpact": {
+			"value": 88,
+			"rationale": {
+				"en": "Embodied Total Football and shaped the modern game's philosophy, though less famous beyond football than Pelé, Maradona or Messi.",
+				"sv": "Förkroppsligade totalfotbollen och formade den moderna fotbollens filosofi, men är mindre känd utanför fotbollen än Pelé, Maradona eller Messi."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Three Ballon d'Or awards (1971, 1973, 1974).",
+				"sv": "Tre Ballon d'Or (1971, 1973, 1974)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Johan_Cruyff"
+		},
+		{
+			"text": {
+				"en": "Three consecutive European Cups with Ajax (1971–1973).",
+				"sv": "Tre raka Europacuptitlar med Ajax (1971–1973)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Johan_Cruyff"
+		},
+		{
+			"text": {
+				"en": "Golden Ball as best player of the 1974 World Cup, where the Netherlands finished runners-up.",
+				"sv": "Guldbollen som bäste spelare i VM 1974, där Nederländerna tog silver."
+			},
+			"source": "https://en.wikipedia.org/wiki/Johan_Cruyff"
+		}
+	],
+	"wikipedia": {
+		"en": "Johan Cruyff",
+		"sv": "Johan Cruijff"
+	},
+	"image": {
+		"file": "Johan Cruijff (1974).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Johan_Cruijff_(1974).jpg",
+		"author": "Rob Mieremet / Anefo",
+		"authorUrl": null,
+		"license": "CC0",
+		"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+		"rendered": "Johan Cruijff (1974).jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

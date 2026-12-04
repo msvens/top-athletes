@@ -63,5 +63,14 @@
 		"en": "Muhammad Ali",
 		"sv": "Muhammad Ali"
 	},
+	"image": {
+		"file": "Muhammad Ali NYWTS.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_NYWTS.jpg",
+		"author": "Ira Rosenberg",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Muhammad Ali NYWTS.jpg|auto"
+	},
 	"researched": "2026-12-04"
 }

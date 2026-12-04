@@ -63,5 +63,14 @@
 		"en": "Babe Ruth",
 		"sv": "Babe Ruth"
 	},
+	"image": {
+		"file": "Babe Ruth, 1933.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Babe_Ruth,_1933.jpg",
+		"author": "Charles M. Conlon",
+		"authorUrl": "https://en.wikipedia.org/wiki/en:Charles_M._Conlon",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Babe Ruth, 1933.jpg|auto"
+	},
 	"researched": "2026-12-04"
 }

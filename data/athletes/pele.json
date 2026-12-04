@@ -63,5 +63,14 @@
 		"en": "Pelé",
 		"sv": "Pelé"
 	},
+	"image": {
+		"file": "Pele con brasil (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Pele_con_brasil_(cropped).jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Pele con brasil (cropped).jpg|auto"
+	},
 	"researched": "2026-12-04"
 }

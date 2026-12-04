@@ -67,5 +67,14 @@
 		"en": "Paavo Nurmi",
 		"sv": "Paavo Nurmi"
 	},
+	"image": {
+		"file": "Paavo Nurmi (Antwerp 1920).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Paavo_Nurmi_(Antwerp_1920).jpg",
+		"author": "Unknown author (Suomen Urheilumuseo)",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Paavo Nurmi (Antwerp 1920).jpg|auto"
+	},
 	"researched": "2026-12-04"
 }

@@ -63,5 +63,14 @@
 		"en": "Don Bradman",
 		"sv": "Donald Bradman"
 	},
+	"image": {
+		"file": "Don Bradman 1930.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Don_Bradman_1930.jpg",
+		"author": "State Library of South Australia from Australia",
+		"authorUrl": "https://www.flickr.com/people/32600408@N06",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Don Bradman 1930.jpg|auto"
+	},
 	"researched": "2026-12-04"
 }

@@ -1,0 +1,94 @@
+{
+	"id": "Q229046",
+	"slug": "fanny-blankers-koen",
+	"name": "Fanny Blankers-Koen",
+	"summary": {
+		"en": "Four golds at the 1948 Olympics as a 30-year-old mother of two, in a sport contested by nearly every nation. A thin, war-hit women's field and modest prize money hold her back.",
+		"sv": "Fyra guld vid OS 1948 som 30-årig tvåbarnsmor, i en idrott där nästan alla nationer tävlar. Ett tunt, krigsdrabbat damfält och blygsamma prispengar håller henne tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Sprints, hurdles and jumps",
+		"sv": "Sprint, häck och hopp"
+	},
+	"gender": "f",
+	"countries": ["NED"],
+	"career": {
+		"start": 1935,
+		"end": 1955
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Won four golds at the 1948 Olympics and held world records in several events, though war cancelled her likely best years.",
+				"sv": "Vann fyra guld vid OS 1948 och höll världsrekord i flera grenar, men kriget tog troligen hennes bästa år."
+			}
+		},
+		"longevity": {
+			"value": 84,
+			"rationale": {
+				"en": "Set world records from 1938 to 1951, but the war erased two Olympics and several championships from her prime.",
+				"sv": "Satte världsrekord från 1938 till 1951, men kriget tog bort två olympiska spel och flera mästerskap ur hennes bästa år."
+			}
+		},
+		"fieldDepth": {
+			"value": 45,
+			"rationale": {
+				"en": "Women's athletics in the 1940s had a small international field, further thinned by the war and the Soviet Union's absence until 1952; thinner than the men's field of the 1930s.",
+				"sv": "Damfriidrotten på 1940-talet hade ett litet internationellt fält, ytterligare uttunnat av kriget och Sovjetunionens frånvaro fram till 1952; tunnare än herrarnas fält på 1930-talet."
+			}
+		},
+		"culturalImpact": {
+			"value": 80,
+			"rationale": {
+				"en": "\"The Flying Housewife\" challenged the idea that mothers could not be elite athletes, and the IAAF named her female athlete of the 20th century.",
+				"sv": "\"Den flygande hemmafrun\" utmanade föreställningen att mammor inte kunde vara elitidrottare, och IAAF utsåg henne till 1900-talets främsta kvinnliga friidrottare."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four Olympic golds at London 1948: 100 m, 200 m, 80 m hurdles and 4 × 100 m relay.",
+				"sv": "Fyra OS-guld i London 1948: 100 m, 200 m, 80 m häck och 4 × 100 m stafett."
+			},
+			"source": "https://en.wikipedia.org/wiki/Fanny_Blankers-Koen"
+		},
+		{
+			"text": {
+				"en": "Five European titles: 80 m hurdles and relay in 1946; 100 m, 200 m and 80 m hurdles in 1950.",
+				"sv": "Fem EM-guld: 80 m häck och stafett 1946; 100 m, 200 m och 80 m häck 1950."
+			},
+			"source": "https://en.wikipedia.org/wiki/Fanny_Blankers-Koen"
+		},
+		{
+			"text": {
+				"en": "Set or tied 12 world records, including the high jump, long jump and pentathlon.",
+				"sv": "Satte eller tangerade 12 världsrekord, bland annat i höjdhopp, längdhopp och femkamp."
+			},
+			"source": "https://en.wikipedia.org/wiki/Fanny_Blankers-Koen"
+		},
+		{
+			"text": {
+				"en": "Named female athlete of the 20th century by the IAAF in 1999.",
+				"sv": "Utsågs av IAAF 1999 till 1900-talets främsta kvinnliga friidrottare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Fanny_Blankers-Koen"
+		}
+	],
+	"wikipedia": {
+		"en": "Fanny Blankers-Koen",
+		"sv": "Fanny Blankers-Koen"
+	},
+	"image": {
+		"file": "Olympische dag in Amsterdam. Fanny Blankers-Koen, Bestanddeelnr 903-4520.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Olympische_dag_in_Amsterdam._Fanny_Blankers-Koen,_Bestanddeelnr_903-4520.jpg",
+		"author": "Daan Noske / Anefo",
+		"authorUrl": null,
+		"license": "CC0",
+		"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+		"rendered": "Olympische dag in Amsterdam. Fanny Blankers-Koen, Bestanddeelnr 903-4520.jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q189408",
+	"slug": "ole-einar-bjorndalen",
+	"name": "Ole Einar Bjørndalen",
+	"summary": {
+		"en": "Eight Olympic golds, 20 world titles and six overall World Cups across two decades. Biathlon is a tiny, mostly European sport with few nations and little money, which holds him well back.",
+		"sv": "Åtta OS-guld, 20 VM-titlar och sex segrar i totala världscupen under två decennier. Skidskytte är en pytteliten, främst europeisk idrott med få nationer och lite pengar, vilket håller honom tillbaka rejält."
+	},
+	"sport": "biathlon",
+	"gender": "m",
+	"countries": ["NOR"],
+	"career": {
+		"start": 1993,
+		"end": 2018
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Won all four biathlon golds at the 2002 Olympics and six overall World Cup titles; the sport's benchmark for a decade.",
+				"sv": "Vann alla fyra skidskytteguld vid OS 2002 och totala världscupen sex gånger; idrottens måttstock i ett decennium."
+			}
+		},
+		"longevity": {
+			"value": 99,
+			"rationale": {
+				"en": "Won Olympic gold from 1998 to 2014 and world titles across almost two decades.",
+				"sv": "Tog OS-guld från 1998 till 2014 och VM-titlar under nästan två decennier."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "Close to the sport's modern field, with Germany, Russia, France and the Nordics all strong.",
+				"sv": "Nära idrottens moderna konkurrens, med starka Tyskland, Ryssland, Frankrike och nordiska länder."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "Known as the 'King of Biathlon'; a household name in Norway and the German-speaking world.",
+				"sv": "Känd som 'skidskyttekungen'; ett välkänt namn i Norge och i den tyskspråkiga världen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight Olympic gold medals (1998–2014), including all four biathlon events at Salt Lake City 2002.",
+				"sv": "Åtta OS-guld (1998–2014), däribland i alla fyra skidskyttegrenarna i Salt Lake City 2002."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ole_Einar_Bj%C3%B8rndalen"
+		},
+		{
+			"text": {
+				"en": "20 world championship golds among 45 world championship medals.",
+				"sv": "20 VM-guld bland 45 VM-medaljer."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ole_Einar_Bj%C3%B8rndalen"
+		},
+		{
+			"text": {
+				"en": "Six overall World Cup titles and 95 individual World Cup race wins.",
+				"sv": "Sex segrar i totala världscupen och 95 individuella världscupsegrar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ole_Einar_Bj%C3%B8rndalen"
+		}
+	],
+	"wikipedia": {
+		"en": "Ole Einar Bjørndalen",
+		"sv": "Ole Einar Bjørndalen"
+	},
+	"image": {
+		"file": "Bjoerndalen cutout.JPG",
+		"page": "https://commons.wikimedia.org/wiki/File:Bjoerndalen_cutout.JPG",
+		"author": "Vow , edited by me Okino",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Vow&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+		"rendered": "Bjoerndalen cutout.JPG|auto"
+	},
+	"researched": "2026-12-04"
+}

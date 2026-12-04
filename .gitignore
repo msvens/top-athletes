@@ -1,0 +1,43 @@
+node_modules
+
+# Output
+/.svelte-kit
+/build
+
+# Downloaded image originals and other local caches (see PLAN.md "Images")
+/.cache
+
+# Local reports (image contact sheet etc.)
+/reports
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Testing
+coverage/
+
+# TypeScript
+*.tsbuildinfo
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# Claude Code local settings
+.claude/settings.local.json
+.claude/project-state.md
+
+# Original LLM-generated source material: local reference only, not published
+/pre-claude/

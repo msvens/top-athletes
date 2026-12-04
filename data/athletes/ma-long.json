@@ -63,5 +63,14 @@
 		"en": "Ma Long",
 		"sv": "Ma Long"
 	},
+	"image": {
+		"file": "Ma Long (2024).png",
+		"page": "https://commons.wikimedia.org/wiki/File:Ma_Long_(2024).png",
+		"author": "China News Service",
+		"authorUrl": "https://en.wikipedia.org/wiki/en:China_News_Service",
+		"license": "CC BY 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+		"rendered": "Ma Long (2024).png|auto"
+	},
 	"researched": "2026-12-04"
 }

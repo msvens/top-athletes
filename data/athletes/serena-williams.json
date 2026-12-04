@@ -63,5 +63,14 @@
 		"en": "Serena Williams",
 		"sv": "Serena Williams"
 	},
+	"image": {
+		"file": "Serena Williams at 2013 US Open.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Serena_Williams_at_2013_US_Open.jpg",
+		"author": "Edwin Martinez",
+		"authorUrl": null,
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Serena Williams at 2013 US Open.jpg|auto"
+	},
 	"researched": "2026-12-04"
 }

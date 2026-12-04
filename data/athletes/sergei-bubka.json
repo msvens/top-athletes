@@ -1,0 +1,87 @@
+{
+	"id": "Q184556",
+	"slug": "sergei-bubka",
+	"name": "Sergey Bubka",
+	"summary": {
+		"en": "Six straight world titles and 35 world records in the pole vault, the first man over six metres. Athletics is contested by nearly every nation, but its modest prize money holds him back.",
+		"sv": "Sex raka VM-titlar och 35 världsrekord i stavhopp, och förste man över sex meter. Friidrott utövas i nästan alla länder, men de blygsamma prispengarna håller honom tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Pole vault",
+		"sv": "Stavhopp"
+	},
+	"gender": "m",
+	"countries": ["URS", "UKR"],
+	"career": {
+		"start": 1981,
+		"end": 2001
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Set 35 world records and was first over six metres; the best ever in his event, though he won only one Olympic gold.",
+				"sv": "Satte 35 världsrekord och var först över sex meter; den bäste någonsin i sin gren, även om han bara tog ett OS-guld."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "World champion from 1983 to 1997, about fourteen years at the top of his event.",
+				"sv": "Världsmästare från 1983 till 1997, omkring fjorton år i toppen av sin gren."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A strong 1980s–90s field split by the Cold War, with the 1984 boycott keeping him out of one Olympics.",
+				"sv": "Stark konkurrens under 1980- och 90-talen, splittrad av kalla kriget, där bojkotten 1984 höll honom borta från ett OS."
+			}
+		},
+		"culturalImpact": {
+			"value": 70,
+			"rationale": {
+				"en": "The defining figure of pole vaulting, later a senior IOC member and head of Ukraine's Olympic committee.",
+				"sv": "Stavhoppets mest tongivande gestalt, senare högt uppsatt IOC-medlem och ordförande för Ukrainas olympiska kommitté."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Six consecutive world championship titles (1983–1997) and Olympic gold in 1988.",
+				"sv": "Sex raka VM-titlar (1983–1997) och OS-guld 1988."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sergey_Bubka"
+		},
+		{
+			"text": {
+				"en": "Set 35 world records (17 outdoor, 18 indoor) and was the first to clear six metres, in 1985.",
+				"sv": "Satte 35 världsrekord (17 utomhus, 18 inomhus) och var den förste att klara sex meter, 1985."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sergey_Bubka"
+		},
+		{
+			"text": {
+				"en": "His outdoor world record of 6.14 m, set in 1994, stood for over 25 years.",
+				"sv": "Hans världsrekord utomhus på 6,14 m från 1994 stod sig i över 25 år."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sergey_Bubka"
+		}
+	],
+	"wikipedia": {
+		"en": "Sergey Bubka",
+		"sv": "Sergej Bubka"
+	},
+	"image": {
+		"file": "Sergej Bubka 2009.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Sergej_Bubka_2009.jpg",
+		"author": "Sportsforpeace ; cropped by Blackcat",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Sportsforpeace&amp;action=edit&amp;redlink=1",
+		"license": "CC BY 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+		"rendered": "Sergej Bubka 2009.jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

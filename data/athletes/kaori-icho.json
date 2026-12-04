@@ -1,0 +1,87 @@
+{
+	"id": "Q233460",
+	"slug": "kaori-icho",
+	"name": "Kaori Icho",
+	"summary": {
+		"en": "The first woman to win individual gold at four straight Olympics, unbeaten for over a decade. Women's wrestling has a small player pool, few nations and almost no money, which holds her back.",
+		"sv": "Första kvinnan att vinna individuellt guld vid fyra raka OS, obesegrad i över ett decennium. Damernas brottning har få utövare, få nationer och nästan inga pengar, vilket håller henne tillbaka."
+	},
+	"sport": "wrestling",
+	"discipline": {
+		"en": "Freestyle",
+		"sv": "Fristil"
+	},
+	"gender": "f",
+	"countries": ["JPN"],
+	"career": {
+		"start": 2002,
+		"end": 2016
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Four Olympic golds and ten world titles, unbeaten in competition from 2003 to 2016.",
+				"sv": "Fyra OS-guld och tio VM-titlar, obesegrad i tävling från 2003 till 2016."
+			}
+		},
+		"longevity": {
+			"value": 94,
+			"rationale": {
+				"en": "World champion from 2002 to 2015 and Olympic champion from 2004 to 2016, fourteen years at the top.",
+				"sv": "Världsmästare från 2002 till 2015 och OS-mästare från 2004 till 2016, fjorton år i toppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 70,
+			"rationale": {
+				"en": "Women's wrestling was young and contested seriously by only a handful of nations.",
+				"sv": "Damernas brottning var ung och bara en handfull nationer satsade seriöst på den."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A star in Japan who received the People's Honour Award; little known outside wrestling elsewhere.",
+				"sv": "En stjärna i Japan som tilldelats utmärkelsen People's Honour Award; på andra håll föga känd utanför brottningen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in 2004, 2008, 2012 and 2016, the first woman to win individual gold at four consecutive Olympics.",
+				"sv": "OS-mästare 2004, 2008, 2012 och 2016, första kvinnan att vinna individuellt guld vid fyra raka OS."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kaori_Icho"
+		},
+		{
+			"text": {
+				"en": "Ten world championship titles between 2002 and 2015.",
+				"sv": "Tio VM-titlar mellan 2002 och 2015."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kaori_Icho"
+		},
+		{
+			"text": {
+				"en": "Went unbeaten in competition from 2003 until January 2016.",
+				"sv": "Var obesegrad i tävling från 2003 till januari 2016."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kaori_Icho"
+		}
+	],
+	"wikipedia": {
+		"en": "Kaori Icho",
+		"sv": "Kaori Icho"
+	},
+	"image": {
+		"file": "Kaori Icho 20161020.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Kaori_Icho_20161020.jpg",
+		"author": "首相官邸",
+		"authorUrl": null,
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Kaori Icho 20161020.jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

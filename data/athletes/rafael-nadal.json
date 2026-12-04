@@ -1,0 +1,83 @@
+{
+	"id": "Q10132",
+	"slug": "rafael-nadal",
+	"name": "Rafael Nadal",
+	"summary": {
+		"en": "22 Grand Slam titles and a record 14 French Opens, in a sport with a large global player base and serious prize money; only the most global sports reach more nations.",
+		"sv": "22 Grand Slam-titlar och rekordartade 14 titlar i Franska öppna, i en idrott med många utövare världen över och stora prispengar; bara de mest globala idrotterna når fler nationer."
+	},
+	"sport": "tennis",
+	"gender": "m",
+	"countries": ["ESP"],
+	"career": {
+		"start": 2001,
+		"end": 2024
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Near-unbeatable on clay, with 14 French Opens, but shared world No. 1 with Federer and Djokovic.",
+				"sv": "Nästan oslagbar på grus, med 14 titlar i Franska öppna, men delade förstaplatsen på världsrankningen med Federer och Djokovic."
+			}
+		},
+		"longevity": {
+			"value": 96,
+			"rationale": {
+				"en": "Won Grand Slams across 18 seasons, from 2005 to 2022.",
+				"sv": "Vann Grand Slam-titlar under 18 säsonger, från 2005 till 2022."
+			}
+		},
+		"fieldDepth": {
+			"value": 100,
+			"rationale": {
+				"en": "Modern, global, fully professional men's tennis, against two of the greatest ever rivals.",
+				"sv": "Modern, global och helt professionell herrtennis, mot två av de största rivalerna genom tiderna."
+			}
+		},
+		"culturalImpact": {
+			"value": 84,
+			"rationale": {
+				"en": "A global icon whose rivalry with Federer drew tennis its biggest audiences.",
+				"sv": "En global ikon vars rivalitet med Federer gav tennisen dess största publik."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "22 Grand Slam singles titles, including a record 14 French Opens.",
+				"sv": "22 Grand Slam-titlar i singel, däribland rekordartade 14 i Franska öppna."
+			},
+			"source": "https://en.wikipedia.org/wiki/Rafael_Nadal"
+		},
+		{
+			"text": {
+				"en": "Olympic gold in singles (2008) and doubles (2016); five Davis Cup titles with Spain.",
+				"sv": "OS-guld i singel (2008) och dubbel (2016); fem Davis Cup-titlar med Spanien."
+			},
+			"source": "https://en.wikipedia.org/wiki/Rafael_Nadal"
+		},
+		{
+			"text": {
+				"en": "209 weeks as world No. 1.",
+				"sv": "209 veckor som världsetta."
+			},
+			"source": "https://en.wikipedia.org/wiki/Rafael_Nadal"
+		}
+	],
+	"wikipedia": {
+		"en": "Rafael Nadal",
+		"sv": "Rafael Nadal"
+	},
+	"image": {
+		"file": "Rafael Nadal en 2024 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Rafael_Nadal_en_2024_(cropped).jpg",
+		"author": "Barcex",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Barcex",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Rafael Nadal en 2024 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

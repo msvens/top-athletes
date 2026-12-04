@@ -1,0 +1,83 @@
+{
+	"id": "Q17515",
+	"slug": "diego-maradona",
+	"name": "Diego Maradona",
+	"summary": {
+		"en": "Won the 1986 World Cup almost single-handedly and made unfashionable Napoli champions of Italy, in the sport with the most players, nations and money. Drug bans cut short his time at the top.",
+		"sv": "Vann VM 1986 nästan på egen hand och gjorde Napoli till italienska mästare, i idrotten med flest utövare, flest nationer och mest pengar. Dopningsavstängningar kortade hans tid på toppen."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["ARG"],
+	"career": {
+		"start": 1976,
+		"end": 1997
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "His 1986 World Cup, with a unanimous Golden Ball, is often called the greatest individual tournament ever, and he carried Napoli to two Serie A titles.",
+				"sv": "Hans VM 1986, med en enhällig Guldboll, kallas ofta den största individuella turneringen någonsin, och han bar Napoli till två ligatitlar i Serie A."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "World-class for about a decade, from Argentinos Juniors around 1979 to the 1990 World Cup final, before bans and decline.",
+				"sv": "I världsklass i ungefär ett decennium, från Argentinos Juniors runt 1979 till VM-finalen 1990, innan avstängningar och nedgång."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A global, professional field in the 1980s, though less international and less wealthy than today's game.",
+				"sv": "En global och professionell konkurrens på 1980-talet, men mindre internationell och mindre penningstark än dagens fotboll."
+			}
+		},
+		"culturalImpact": {
+			"value": 94,
+			"rationale": {
+				"en": "A near-religious icon in Argentina and Naples whose 'Hand of God' and goal of the century against England became world-famous moments.",
+				"sv": "En nästan religiös ikon i Argentina och Neapel vars 'Guds hand' och århundradets mål mot England blev världsberömda ögonblick."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "FIFA World Cup winner as captain (1986) and the tournament's Golden Ball; runner-up in 1990.",
+				"sv": "Världsmästare som lagkapten (1986) och turneringens Guldboll; silver 1990."
+			},
+			"source": "https://en.wikipedia.org/wiki/Diego_Maradona"
+		},
+		{
+			"text": {
+				"en": "Two Serie A titles (1986–87, 1989–90) and the 1988–89 UEFA Cup with Napoli.",
+				"sv": "Två titlar i Serie A (1986–87, 1989–90) och Uefacupen 1988–89 med Napoli."
+			},
+			"source": "https://en.wikipedia.org/wiki/Diego_Maradona"
+		},
+		{
+			"text": {
+				"en": "Twice the world's most expensive footballer (1982 and 1984), and joint FIFA Player of the Century with Pelé.",
+				"sv": "Världens dyraste fotbollsspelare två gånger (1982 och 1984), och delad Fifas århundradets spelare med Pelé."
+			},
+			"source": "https://en.wikipedia.org/wiki/Diego_Maradona"
+		}
+	],
+	"wikipedia": {
+		"en": "Diego Maradona",
+		"sv": "Diego Maradona"
+	},
+	"image": {
+		"file": "Argentina celebrando copa (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Argentina_celebrando_copa_(cropped).jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Argentina celebrando copa (cropped).jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

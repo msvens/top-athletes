@@ -1,5 +1,7 @@
 <script lang="ts">
+	import AthletePhoto from '$lib/components/AthletePhoto.svelte';
 	import { localeOf, type Language } from '$lib/i18n';
+	import { localize } from '$lib/model/text';
 	import type { Dimension } from '$lib/model/score';
 	import type { Settings } from '$lib/model/settings';
 	import { bands, rowDrivers, type Drivers } from '$lib/ranking/explain';
@@ -75,7 +77,7 @@
 					{@const a = row.athlete}
 					{@const why = explainMoves ? whyHere(drivers.get(a.slug)) : ''}
 					<li class="flex gap-4 py-4">
-						<div class="w-8 shrink-0 text-right">
+						<div class="w-7 shrink-0 text-right">
 							<div class="text-lg font-semibold tabular-nums">{row.rank}</div>
 							{#if row.change !== 0}
 								{@const label = format(row.change > 0 ? t.list.up : t.list.down, {
@@ -87,6 +89,7 @@
 								</div>
 							{/if}
 						</div>
+						<AthletePhoto slug={a.slug} name={a.name} photo={a.photo} />
 						<div class="min-w-0 flex-1">
 							<div class="flex items-baseline justify-between gap-4">
 								<h3 class="font-semibold">{a.name}</h3>
@@ -98,7 +101,9 @@
 								{sportName(a.sport)} · {countryNames(a.countries)} · {a.career.start}–{a.career
 									.end ?? ''}
 							</div>
-							<p class="mt-1 text-sm text-neutral-700 dark:text-neutral-300">{a.summary[lang]}</p>
+							<p class="mt-1 text-sm text-neutral-700 dark:text-neutral-300">
+								{localize(a.summary, lang)}
+							</p>
 							{#if why}
 								<p class="mt-1 text-xs text-neutral-500 italic dark:text-neutral-400">{why}</p>
 							{/if}

@@ -1,6 +1,6 @@
 import { render, screen, within } from '@testing-library/svelte';
 import { describe, expect, it } from 'vitest';
-import { athlete } from '$lib/model/fixtures';
+import { rankingAthlete as athlete } from '$lib/model/fixtures';
 import { DEFAULT_SETTINGS } from '$lib/model/settings';
 import type { RankingRow } from '$lib/ranking/ranking';
 import RankingList from './RankingList.svelte';

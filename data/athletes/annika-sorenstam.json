@@ -1,0 +1,83 @@
+{
+	"id": "Q232711",
+	"slug": "annika-sorenstam",
+	"name": "Annika Sörenstam",
+	"summary": {
+		"en": "72 LPGA wins, 10 majors and a record eight Player of the Year awards, plus women's golf's only 59. Women's golf pays modestly and fewer nations take it seriously than the most global sports.",
+		"sv": "72 segrar på LPGA-touren, 10 majors och rekordartade åtta utmärkelser som årets spelare, plus damgolfens enda 59-runda. Damgolfen betalar blygsamt och färre nationer satsar seriöst på den än på de mest globala idrotterna."
+	},
+	"sport": "golf",
+	"gender": "f",
+	"countries": ["SWE"],
+	"career": {
+		"start": 1992,
+		"end": 2008
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Won five straight Player of the Year awards in 2001–05, shot a 59 and won 11 LPGA events in 2002 alone.",
+				"sv": "Utsågs till årets spelare fem år i rad 2001–05, gick en runda på 59 slag och vann 11 LPGA-tävlingar bara under 2002."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "Among the world's best from her 1995 U.S. Women's Open to 2008, with majors spread over eleven years.",
+				"sv": "Bland världens bästa från segern i U.S. Women's Open 1995 till 2008, med majorsegrar utspridda över elva år."
+			}
+		},
+		"fieldDepth": {
+			"value": 84,
+			"rationale": {
+				"en": "A strong professional tour with rising Korean and European talent, but shallower and less global than today's women's game.",
+				"sv": "En stark proffstour med framväxande talanger från Korea och Europa, men tunnare och mindre global än dagens damgolf."
+			}
+		},
+		"culturalImpact": {
+			"value": 68,
+			"rationale": {
+				"en": "A national icon in Sweden whose 2003 PGA Tour start at the Colonial drew worldwide attention to women's golf.",
+				"sv": "En nationalikon i Sverige vars start på PGA-touren i Colonial 2003 gav damgolfen uppmärksamhet över hela världen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "72 LPGA Tour wins, third all-time, and 10 major championships, completing the career Grand Slam in 2003.",
+				"sv": "72 segrar på LPGA-touren, trea genom tiderna, och 10 majortitlar; fullbordade karriärens Grand Slam 2003."
+			},
+			"source": "https://en.wikipedia.org/wiki/Annika_S%C3%B6renstam"
+		},
+		{
+			"text": {
+				"en": "A record eight LPGA Player of the Year awards and eight money list titles, including five in a row in 2001–05.",
+				"sv": "Rekordartade åtta utmärkelser som årets spelare på LPGA-touren och åtta förstaplatser i penningligan, däribland fem i rad 2001–05."
+			},
+			"source": "https://en.wikipedia.org/wiki/Annika_S%C3%B6renstam"
+		},
+		{
+			"text": {
+				"en": "The only woman to shoot a 59 in competition (2001), and the first woman in a PGA Tour event since 1945.",
+				"sv": "Den enda kvinnan som gått en runda på 59 slag i tävling (2001), och den första kvinnan i en tävling på PGA-touren sedan 1945."
+			},
+			"source": "https://en.wikipedia.org/wiki/Annika_S%C3%B6renstam"
+		}
+	],
+	"wikipedia": {
+		"en": "Annika Sörenstam",
+		"sv": "Annika Sörenstam"
+	},
+	"image": {
+		"file": "2008 LPGA Championship - Annika Sorenstam tee shot.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:2008_LPGA_Championship_-_Annika_Sorenstam_tee_shot.jpg",
+		"author": "Keith Allison",
+		"authorUrl": "https://www.flickr.com/photos/27003603@N00",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "2008 LPGA Championship - Annika Sorenstam tee shot.jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

@@ -63,5 +63,14 @@
 		"en": "Wayne Gretzky",
 		"sv": "Wayne Gretzky"
 	},
+	"image": {
+		"file": "Wgretz (cropped3).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Wgretz_(cropped3).jpg",
+		"author": "The original uploader was Hakandahlstrom at English Wikipedia . Later versions were uploaded by IrisKawling at en.wikipedia .",
+		"authorUrl": "https://en.wikipedia.org/wiki/User:Hakandahlstrom",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Wgretz (cropped3).jpg|auto"
+	},
 	"researched": "2026-12-04"
 }

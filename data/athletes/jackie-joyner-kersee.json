@@ -1,0 +1,87 @@
+{
+	"id": "Q209390",
+	"slug": "jackie-joyner-kersee",
+	"name": "Jackie Joyner-Kersee",
+	"summary": {
+		"en": "Two Olympic heptathlon golds and a world record unbeaten since 1988, plus Olympic long jump gold, in a sport contested by nearly every nation, though prize money is modest.",
+		"sv": "Två OS-guld i sjukamp och ett världsrekord som stått sig sedan 1988, plus OS-guld i längdhopp, i en idrott där nästan alla nationer tävlar, även om prispengarna är blygsamma."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Heptathlon and long jump",
+		"sv": "Sjukamp och längdhopp"
+	},
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1983,
+		"end": 1998
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "The first woman over 7,000 points, she set the still-standing heptathlon world record (7,291) and won world and Olympic titles in two events at once.",
+				"sv": "Den första kvinnan över 7 000 poäng; hon satte det fortfarande gällande världsrekordet i sjukamp (7 291) och vann VM- och OS-guld i två grenar samtidigt."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Won Olympic medals at four Games from 1984 to 1996, a long stay at the top for a multi-event athlete.",
+				"sv": "Tog OS-medaljer i fyra spel från 1984 till 1996, en lång tid i toppen för en mångkampare."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A strong but narrower 1980s–90s field, with the Eastern bloc absent in 1984.",
+				"sv": "Ett starkt men smalare fält under 1980- och 90-talen, där östblocket saknades 1984."
+			}
+		},
+		"culturalImpact": {
+			"value": 78,
+			"rationale": {
+				"en": "Voted the greatest female athlete of all time by Sports Illustrated for Women and a household name in the United States.",
+				"sv": "Utsedd till tidernas främsta kvinnliga idrottare av Sports Illustrated for Women och ett känt namn i hela USA."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic heptathlon gold in 1988 and 1992 and long jump gold in 1988; six Olympic medals in all.",
+				"sv": "OS-guld i sjukamp 1988 och 1992 och i längdhopp 1988; sex OS-medaljer totalt."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jackie_Joyner-Kersee"
+		},
+		{
+			"text": {
+				"en": "Heptathlon world record of 7,291 points, set at the 1988 Seoul Olympics.",
+				"sv": "Världsrekord i sjukamp med 7 291 poäng, satt vid OS i Seoul 1988."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jackie_Joyner-Kersee"
+		},
+		{
+			"text": {
+				"en": "Four world titles: long jump and heptathlon in 1987, long jump in 1991 and heptathlon in 1993.",
+				"sv": "Fyra VM-guld: längdhopp och sjukamp 1987, längdhopp 1991 och sjukamp 1993."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jackie_Joyner-Kersee"
+		}
+	],
+	"wikipedia": {
+		"en": "Jackie Joyner-Kersee",
+		"sv": "Jackie Joyner-Kersee"
+	},
+	"image": {
+		"file": "Jackie Joyner-Kersee (2) (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Jackie_Joyner-Kersee_(2)_(cropped).jpg",
+		"author": "Ash Carter",
+		"authorUrl": "https://www.flickr.com/people/68842444@N03",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Jackie Joyner-Kersee (2) (cropped).jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

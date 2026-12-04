@@ -10,6 +10,9 @@ node_modules
 # Local reports (image contact sheet etc.)
 /reports
 
+# Research pipeline state: queue, run logs, rejected candidates (see scripts/update.ts)
+/research
+
 # OS
 .DS_Store
 Thumbs.db

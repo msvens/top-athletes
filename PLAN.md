@@ -14,7 +14,7 @@ This file is the source of truth for decisions and progress. Tick boxes as phase
 | 0     | Repo + scaffold + tooling                                                  | ✅    |
 | 1     | Data foundations: schema, scoring model, rubric, 22 anchors, validate/rank | ✅    |
 | 2     | Thin UI: ranking list with sliders/toggles over the anchors (en/sv)        | ✅    |
-| 3     | Research tooling: Claude Code skills, `enrich` (images), `report`          | ⬜    |
+| 3     | Research tooling: Claude Code skills, `enrich` (images), `report`          | ✅    |
 | 4     | Bulk run to 500 athletes + sourcing the sport values                       | ⬜    |
 | 5     | Athlete pages, credits page, curated default-ranking text, polish, build   | ⬜    |
 
@@ -103,9 +103,9 @@ data/
   athletes/<slug>.json     one file per athlete
   rubric.md                research contract: score bands, measurement definitions, anchors
 docs/methodology.md        the ranking idea, abandoned approaches, current model summary
-scripts/                   tsx: validate, rank (later: enrich, report)
+scripts/                   tsx: validate, rank, check, wikidata, enrich, report, update
 src/lib/model/             schema (zod), sportScores, score, settings, validate (crossCheck)
-.claude/skills/            find-athletes, research-athlete, score-sport (phase 3)
+agent/skills/              the research pipeline's skills (a Claude Code plugin)
 src/                       SvelteKit app
 pre-claude/                original material, gitignored (local only); candidate name list only
 ```
@@ -114,10 +114,13 @@ pre-claude/                original material, gitignored (local only); candidate
 
 The schema is `src/lib/model/schema.ts`. Example: `data/athletes/lionel-messi.json`. Fields:
 
-- `id` (QID), `slug`, `name`, `sport`, optional `discipline` `{en, sv}`
+- `id` (QID), `slug`, `name`, `sport`, optional `discipline` `{en, sv?}`
 - `gender` (`m`/`f`), `countries` (IOC codes), `career` `{start, end | null}`
-- `scores.{peak, longevity, fieldDepth, culturalImpact}` = `{value, rationale: {en, sv}}`
-- `achievements[]` = `{text: {en, sv}, source}`
+- `scores.{peak, longevity, fieldDepth, culturalImpact}` = `{value, rationale: {en, sv?}}`
+- `achievements[]` = `{text: {en, sv?}, source}`
+- `summary` `{en, sv?}`
+- Athlete texts are written in English; `sv` is added by the translate step and the site falls
+  back to English while it is missing. Sport and country names need both languages.
 - `wikipedia` `{en, sv?}`, `researched` (date)
 - Added in phase 3: `image`
 
@@ -155,40 +158,62 @@ The schema is `src/lib/model/schema.ts`. Example: `data/athletes/lionel-messi.js
   - The crops are derivatives and keep the source licence (share-alike).
 - **Licensing in the repo:** code is MIT. `static/athletes/**` is excluded, and each image keeps its
   own licence, as stated in `LICENSE`/README.
-- **Fallback:** an initials badge in the sport's colour.
-- **Size:** ~50–70 KB per athlete (~35 MB at 500), committed. Only the WebP renditions are
+- **Fallback:** a neutral grey initials badge.
+- **Crop:** `image.crop` if set; otherwise the upper third of upright photos (where the face
+  almost always is), and sharp's attention strategy for landscape ones.
+- **Size:** measured ~33 KB per athlete for both renditions (~16 MB at 500), committed. Only the WebP renditions are
   committed. Downloaded originals go to a gitignored cache (`.cache/images/`). `enrich` rewrites a
   rendition only when its source file or crop changes, and its encoder settings are fixed, so
   re-runs don't churn binaries into history. If size ever becomes an issue, move
   `static/athletes/` to Git LFS.
 
-## Research tooling (phase 3)
+## Research pipeline (phase 3)
 
-All offline, run by the owner in Claude Code. Nothing agent-like ships in the app.
+**One command, zero human intervention:** `pnpm update-athletes`. Then the owner pushes and
+deploys. The run never commits.
 
-- **Claude Code skills** (`.claude/skills/`). These are prompts with explicit instructions and
-  checklists, not hard-coded selection logic.
-  - `find-athletes <sport|era|gap>`:
-    - Starts from checkable lists (Wikidata queries for Olympic/world champions, record holders,
-      halls of fame, award lists), with Claude's knowledge filling the gaps.
-    - Removes athletes already in the data, by QID.
-    - Sizes the candidate count per sport by the best score the sport can reach under any slider
-      setting: a regional sport needs its top few, athletics needs dozens.
-  - `research-athlete <name>`: resolves the QID and writes the athlete file. That includes
-    sourced achievements and the four scores with en/sv rationales, judged against the rubric and
-    the anchors.
-  - `score-sport <sport>`: researches the sport × gender raw values with sources, upgrading
-    `estimate` to `sourced`.
-  - Bulk runs: the same skills headless (`claude -p`) in batches, followed by a consistency pass
-    that compares scores within each sport.
-- **Deterministic scripts** (`pnpm data:*`):
-  - `validate` (done): schema plus cross-file checks. Part of `pnpm check`.
-  - `rank` (done): prints the ranking with `--set` overrides, used for calibration.
-  - `enrich`: fetches the Wikidata image, licence and author, downloads and crops the images,
-    and records the sv/en Wikipedia titles (see Images).
-  - `report`: shows coverage by sport, gender and era, the score distribution per sport, the
-    athletes missing images, and the image contact sheet.
-- Publish = commit → push → owner's deploy.
+```
+find → score missing sports → research → verify → calibrate → translate → photos → validate → summary
+```
+
+- **Skills are prompts, not selection code.** They live in `agent/skills/` (a Claude Code
+  plugin): `find-athletes`, `research-athlete`, `verify-athlete`, `score-sport`,
+  `calibrate-sport`, `translate`. All of them treat `data/rubric.md` as the contract.
+- **Fast by design:** research and verify work in English only, from the model's own knowledge
+  with one Wikipedia check, and drop a doubtful athlete rather than dig. Each call handles a batch
+  of 5 athletes, and up to 8 calls run in parallel. A separate `translate` step adds the Swedish
+  (batches of 5, Sonnet by default). Missing sports are scored in parallel, each into its own
+  `research/sports/<id>-<g>.json` fragment that the orchestrator merges into `sports.json`.
+- **Measured:** 20 new athletes in 13 min before the parallel sport and translate fixes. The fill
+  to 500 is estimated at ~1.5 h; a routine update at 10–15 min.
+- **Claude Code on the subscription, never the API.** Each step is one
+  `claude -p "/top-athletes:<skill> …"` run, set up as in msvens/mreviewer:
+  - `--restricted` + a per-run `--settings` file, so no user/project settings or CLAUDE.md apply
+  - `--plugin-dir agent`
+  - `dontAsk`: anything not allowed is denied
+  - `ANTHROPIC_*` stripped from the environment; any run whose init event reports an API key is
+    stopped
+  - allowed: Read/Glob/Grep, WebSearch/WebFetch, `pnpm data:*`, and edits only under `data/` and
+    `research/`
+- **Quality without human review:**
+  - deterministic checks: `pnpm data:check --network` checks identity against Wikidata, that an
+    English Wikipedia article exists, the summary rules, translations, and dead sources
+  - an independent `verify-athlete` pass that fixes or rejects each new file
+  - a per-sport `calibrate-sport` consistency pass that keeps the anchors fixed
+- **Resumable:** the state is in `research/` (gitignored: `queue.json`, `rejected.json`,
+  `log.jsonl`, `runs/`). An interrupted run continues where it stopped. Rejected names are never
+  proposed again.
+- **Options:** `--target 500`, `--limit n`, `--concurrency 8`, `--refresh-active` (re-research
+  active athletes after six months), `--no-find`, `--model`, `--translate-model sonnet`,
+  `--dry-run`.
+- **Scripts:**
+  - `data:wikidata` (lookup with IOC codes and a slug)
+  - `data:check` (per-athlete checks; tolerates other runs' half-written files)
+  - `data:enrich` (photos)
+  - `data:report` (coverage and the contact sheet)
+  - `data:validate`, `data:rank`
+- **Countries:** `data/countries.json` holds every IOC code (en/sv) plus the football home nations.
+  Skills never edit it, because research runs in parallel.
 
 ## Ideas (axes and features not adopted yet)
 
@@ -201,7 +226,7 @@ The owner wants new criteria raised proactively. Add them here with a one-line c
 
 ## Athlete text
 
-- `summary` `{en, sv}` is the **reason for the ranking**, not a list of achievements: what they
+- `summary` `{en, sv?}` is the **reason for the ranking**, not a list of achievements: what they
   did against their rivals, plus how the sport's pool, reach, money and era place them at the
   default weights. Rules are in `data/rubric.md` "Summary".
 - The computed "lifted by / held back by" line appears only once the visitor changes the
@@ -209,6 +234,10 @@ The owner wants new criteria raised proactively. Add them here with a one-line c
 
 ## Open questions
 
+- The era correction works within a sport, so Pelé (#7) lands below Cruyff and football holds 5 of
+  the top 7. Revisit once the 500 exist.
+- Peaks cluster high (6 of 9 athletics athletes at 95+). Watch whether verify/calibrate spread them.
+
 - Target mix for 500 (gender balance, max per sport?). Decide before the bulk run (phase 4).
-- All 81 sport values are still `estimate`. They get sourced in phase 4, and the defaults get
+- Most sport values are still `estimate`. They get sourced in phase 4, and the defaults get
   re-checked afterwards.

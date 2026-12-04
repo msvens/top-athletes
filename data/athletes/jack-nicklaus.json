@@ -1,0 +1,83 @@
+{
+	"id": "Q9424",
+	"slug": "jack-nicklaus",
+	"name": "Jack Nicklaus",
+	"summary": {
+		"en": "A record 18 majors, won from 1962 to 1986, and 73 PGA Tour wins. Golf pays its stars richly and has many players, but fewer nations take it seriously than the most global sports.",
+		"sv": "Rekordartade 18 majors, vunna från 1962 till 1986, och 73 segrar på PGA-touren. Golfen betalar sina stjärnor rikligt och har många utövare, men färre nationer satsar seriöst på den än på de mest globala idrotterna."
+	},
+	"sport": "golf",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1962,
+		"end": 2005
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "Won eight money titles and a stream of majors against Palmer, Player, Trevino and Watson, but never with Woods's margins.",
+				"sv": "Toppade penningligan åtta gånger och vann en lång rad majors mot Palmer, Player, Trevino och Watson, men aldrig med Woods marginaler."
+			}
+		},
+		"longevity": {
+			"value": 98,
+			"rationale": {
+				"en": "Won majors across 24 years, from the 1962 U.S. Open to the 1986 Masters at age 46.",
+				"sv": "Vann majors under 24 års tid, från U.S. Open 1962 till Masters 1986 vid 46 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 76,
+			"rationale": {
+				"en": "A professional but largely American field, with far fewer international contenders than the modern game.",
+				"sv": "Professionell men till stor del amerikansk konkurrens, med betydligt färre internationella utmanare än i dagens golf."
+			}
+		},
+		"culturalImpact": {
+			"value": 84,
+			"rationale": {
+				"en": "The 'Golden Bear' rivalled Palmer in bringing golf to television audiences and became the benchmark every great golfer is measured against.",
+				"sv": "'Golden Bear' tävlade med Palmer om att föra ut golfen till tv-publiken och blev måttstocken som alla stora golfare mäts mot."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "A record 18 major championships: six Masters, five PGA Championships, four U.S. Opens and three Open Championships.",
+				"sv": "Rekordartade 18 majortitlar: sex Masters, fem PGA Championship, fyra U.S. Open och tre The Open Championship."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jack_Nicklaus"
+		},
+		{
+			"text": {
+				"en": "18 runner-up finishes in majors as a professional, alongside his wins.",
+				"sv": "18 andraplatser i majors som proffs, utöver segrarna."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jack_Nicklaus"
+		},
+		{
+			"text": {
+				"en": "73 PGA Tour wins, third all-time, and eight PGA Tour money list titles.",
+				"sv": "73 segrar på PGA-touren, trea genom tiderna, och åtta förstaplatser i PGA-tourens penningliga."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jack_Nicklaus"
+		}
+	],
+	"wikipedia": {
+		"en": "Jack Nicklaus",
+		"sv": "Jack Nicklaus"
+	},
+	"image": {
+		"file": "JackNicklausMedalOfFreedom.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:JackNicklausMedalOfFreedom.jpg",
+		"author": "Shealeah Craighead",
+		"authorUrl": "https://en.wikipedia.org/wiki/en:Shealah_Craighead",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "JackNicklausMedalOfFreedom.jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

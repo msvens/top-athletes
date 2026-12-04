@@ -1,0 +1,83 @@
+{
+	"id": "Q11662",
+	"slug": "steffi-graf",
+	"name": "Steffi Graf",
+	"summary": {
+		"en": "22 Grand Slam singles titles, the 1988 Golden Slam and a women's record 377 weeks at No. 1, in women's tennis, the best-paid women's sport, played seriously in over a hundred countries.",
+		"sv": "22 Grand Slam-titlar i singel, Golden Slam 1988 och damrekordet 377 veckor som etta, i damtennisen, den bäst betalda damidrotten, som spelas seriöst i över hundra länder."
+	},
+	"sport": "tennis",
+	"gender": "f",
+	"countries": ["FRG", "GER"],
+	"career": {
+		"start": 1982,
+		"end": 1999
+	},
+	"scores": {
+		"peak": {
+			"value": 97,
+			"rationale": {
+				"en": "Won the Golden Slam in 1988 and held No. 1 for a record 186 consecutive weeks (later equalled by Serena Williams); among the most dominant peaks in tennis history.",
+				"sv": "Vann Golden Slam 1988 och var etta i rekordlånga 186 veckor i följd (senare tangerat av Serena Williams); en av de mest dominanta topparna i tennisens historia."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "Won Grand Slam titles from 1987 to 1999 and finished a record eight years as year-end No. 1.",
+				"sv": "Vann Grand Slam-titlar från 1987 till 1999 och slutade rekordmånga åtta år som världsetta."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "A professional, international Open Era field facing Navratilova, Seles and Sánchez Vicario, though less global and deep than today's tour.",
+				"sv": "Ett professionellt, internationellt fält under Open Era med Navratilova, Seles och Sánchez Vicario, men mindre globalt och brett än dagens tour."
+			}
+		},
+		"culturalImpact": {
+			"value": 82,
+			"rationale": {
+				"en": "A global star who sparked a tennis boom in Germany and remains a byword for all-round greatness.",
+				"sv": "En global stjärna som utlöste en tennisboom i Tyskland och fortfarande är synonym med allsidig storhet."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "22 Grand Slam singles titles, the only player to win each major at least four times.",
+				"sv": "22 Grand Slam-titlar i singel, den enda som vunnit varje Grand Slam-turnering minst fyra gånger."
+			},
+			"source": "https://en.wikipedia.org/wiki/Steffi_Graf"
+		},
+		{
+			"text": {
+				"en": "The Golden Slam in 1988: all four majors and Olympic gold in the same calendar year.",
+				"sv": "Golden Slam 1988: alla fyra Grand Slam-turneringar och OS-guld under samma kalenderår."
+			},
+			"source": "https://en.wikipedia.org/wiki/Steffi_Graf"
+		},
+		{
+			"text": {
+				"en": "A women's record 377 weeks as world No. 1, including 186 in a row.",
+				"sv": "Damrekordet 377 veckor som världsetta, varav 186 i följd."
+			},
+			"source": "https://en.wikipedia.org/wiki/Steffi_Graf"
+		}
+	],
+	"wikipedia": {
+		"en": "Steffi Graf",
+		"sv": "Steffi Graf"
+	},
+	"image": {
+		"file": "Steffi Graf in Hamburg 2010 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Steffi_Graf_in_Hamburg_2010_(cropped).jpg",
+		"author": "Steffi_Graf_in_Hamburg.jpg : Mark Henckel from Hamburg-Altona, Deutschland ( http://sommer-in-hamburg.de/ ) derivative work: César",
+		"authorUrl": "https://commons.wikimedia.org/wiki/File:Steffi_Graf_in_Hamburg.jpg",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Steffi Graf in Hamburg 2010 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

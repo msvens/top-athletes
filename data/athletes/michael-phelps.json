@@ -63,5 +63,14 @@
 		"en": "Michael Phelps",
 		"sv": "Michael Phelps"
 	},
+	"image": {
+		"file": "Michael Phelps August 2016.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Michael_Phelps_August_2016.jpg",
+		"author": "Agência Brasil Fotografias",
+		"authorUrl": "https://www.flickr.com/people/129729681@N06",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Michael Phelps August 2016.jpg|auto"
+	},
 	"researched": "2026-12-04"
 }

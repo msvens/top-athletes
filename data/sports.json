@@ -706,5 +706,203 @@
 				}
 			}
 		}
+	},
+	{
+		"id": "golf",
+		"name": {
+			"en": "Golf",
+			"sv": "Golf"
+		},
+		"category": "target",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 40000000.0,
+					"basis": "On-course (9/18-hole) golfers: R&A 2025 report 43.9M outside USA/Mexico + NGF 2025 29.1M in the USA ≈ 73M; ~73% male ≈ 53M. Both count anyone playing in the year, so cut to ~40M for regular (monthly) play. Off-course play (ranges, simulators) excluded; R&A all-forms 112M is an upper bound.",
+					"sources": [
+						"https://www.randa.org/articles/the-randa-aims-to-open-golf-to-the-world-as-global-participation-rises-to-more-than-112-million",
+						"https://thegolfbusiness.co.uk/2026/06/global-golf-participation-soars-to-112-million-outside-of-the-usa-and-mexico/",
+						"https://sgbonline.com/exec-golf-participation-achieves-another-record-high-in-2025/",
+						"https://www.ngf.org/the-clubhouse/golf-industry-research/"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 71,
+					"basis": "Eisenhower Trophy (IGF World Amateur Team Championship) 2022, the last open-entry edition: 71 national teams. Since 2023 the field is capped at 36 and filled from the World Amateur Golf Ranking, so later editions understate entry.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2022_Eisenhower_Trophy",
+						"https://en.wikipedia.org/wiki/2025_Eisenhower_Trophy"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 5000000.0,
+					"basis": "Prize money only (LIV signing fees excluded). 2025 PGA Tour #50 earned $3.32M; LIV's median (31st of ~60) earned $3.73M. Merging the two lists puts the ~50th best-paid man around $5M.",
+					"sources": [
+						"https://www.golfmonthly.com/news/how-much-average-pga-tour-player-earned-2025",
+						"https://www.golfmonthly.com/news/how-much-does-average-liv-golfer-earn",
+						"https://www.golfmagic.com/tour/liv-golf/liv-golf-league-money-list-2025-how-much-they-all-earned"
+					],
+					"confidence": "estimate"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 15000000.0,
+					"basis": "On-course golfers ≈ 73M (R&A 2025 43.9M outside USA/Mexico + NGF 2025 29.1M USA). NGF puts women at a record 28% of US on-course golfers (>8M); the share is lower in Asia, so ~27% globally ≈ 20M. Cut by the same ratio as men (~0.75) for regular (monthly) play ≈ 15M.",
+					"sources": [
+						"https://www.randa.org/articles/the-randa-aims-to-open-golf-to-the-world-as-global-participation-rises-to-more-than-112-million",
+						"https://www.ngf.org/golf-industry-research",
+						"https://www.ngf.org/the-record-rise-of-female-golf/"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 56,
+					"basis": "Espirito Santo Trophy (IGF Women's World Amateur Team Championship) 2022, the same edition used for men: 56 national teams entered and completed. Later editions use a capped field.",
+					"sources": ["https://en.wikipedia.org/wiki/2022_Espirito_Santo_Trophy"],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 900000.0,
+					"basis": "Prize money only. 2025 LPGA money list: #43 just over $1M, #54 $718k, so LPGA #50 ≈ $800k. Merging in the top JLPGA/KLPGA/LET earners (a handful above $800k) puts the ~50th best-paid woman around $900k.",
+					"sources": [
+						"https://www.golfmonthly.com/news/how-much-money-average-lpga-tour-player-2025",
+						"https://en.wikipedia.org/wiki/2025_LPGA_Tour"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Professional stroke-play golf (PGA Tour, LIV, DP World Tour, majors)."
+	},
+	{
+		"id": "canoeing",
+		"name": {
+			"en": "Canoeing",
+			"sv": "Kanot"
+		},
+		"category": "other",
+		"regional": false,
+		"values": {
+			"f": {
+				"practitioners": {
+					"value": 300000.0,
+					"basis": "Competitive canoe/kayak racers (sprint, slalom, marathon), female; recreational paddling excluded. No global census: club racing is concentrated in Europe (e.g. Germany ~280 sprint clubs within a ~120k-member, mostly recreational DKV), plus China, Australasia and the Americas. Roughly 1M racers worldwide, ~30% female.",
+					"sources": [
+						"https://www.statista.com/statistics/956200/number-members-german-canoe-association/",
+						"https://sport-iat.de/fileadmin/user_upload/IAT-HUB/Wissen/Factsheet-Sportarten/Kanurennsport/Factsheet-Kanurennsport-2025.pdf"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 50,
+					"basis": "2025 ICF Canoe Sprint World Championships (Milan), the larger of the two Olympic disciplines: union of the women's K-1 200, K-1 500, K-1 1000, K-1 5000 and C-1 200 fields is 49 countries plus Individual Neutral Athletes (the ICF refugee entry excluded). Crew events may add a few more, so this is a floor. The 2025 slalom Worlds had 41 countries in total and 27 in women's K1.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2025_ICF_Canoe_Sprint_World_Championships_%E2%80%93_Women%27s_K-1_200_metres",
+						"https://en.wikipedia.org/wiki/2025_ICF_Canoe_Sprint_World_Championships_%E2%80%93_Women%27s_K-1_500_metres",
+						"https://en.wikipedia.org/wiki/2025_ICF_Canoe_Sprint_World_Championships_%E2%80%93_Women%27s_K-1_1000_metres",
+						"https://en.wikipedia.org/wiki/2025_ICF_Canoe_Sprint_World_Championships_%E2%80%93_Women%27s_K-1_5000_metres",
+						"https://en.wikipedia.org/wiki/2025_ICF_Canoe_Sprint_World_Championships_%E2%80%93_Women%27s_C-1_200_metres",
+						"https://en.wikipedia.org/wiki/2025_ICF_Canoe_Slalom_World_Championships"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 25000.0,
+					"basis": "Prize money is negligible (small World Cup season-ranking prizes only); income is state/army stipends and medal bonuses in Hungary, Germany, China etc. The ~50th best-paid woman about $25k, a little below women's wrestling.",
+					"sources": [
+						"https://www.canoeicf.com/sites/default/files/canoe_sprint_2017_classification-on-points_world-cup-series_27-08-2017.pdf"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Canoe sprint and canoe slalom together (kayak and canoe); the discipline is the athlete's event."
+	},
+	{
+		"id": "biathlon",
+		"name": {
+			"en": "Biathlon",
+			"sv": "Skidskytte"
+		},
+		"category": "winter",
+		"regional": true,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 80000.0,
+					"basis": "No global census. Norway, the deepest biathlon nation per capita, has ~7,900 active members (NIF 2024) and ~1,500 licensed racers (~63% male). Scaling across Russia, Germany, the Nordics, Alpine and Eastern European nations and North America gives roughly 120–150k regular biathletes worldwide, ~60% male ≈ 80k.",
+					"sources": [
+						"https://www.idrettsforbundet.no/contentassets/9f94ba79767846d9a67d1a56f4054dc2/nokkeltallsrapport-2024---norges-idrettsforbund.pdf",
+						"https://skiskyting.no/wp-content/uploads/2020/12/NSSF-A%CC%8Arsrapport-2018-19-endelig-versjon-korrigert-med-riktig-klubboversikt.pdf"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 32,
+					"basis": "IBU World Championships 2025 (Lenzerheide; no Worlds in Olympic years): union of the men's sprint (30 nations starting, plus Mongolia DNS) and men's individual (31 nations, incl. Greenland and Mongolia) = 32. Russia and Belarus were suspended.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/Biathlon_World_Championships_2025_%E2%80%93_Men%27s_sprint",
+						"https://en.wikipedia.org/wiki/Biathlon_World_Championships_2025_%E2%80%93_Men%27s_individual"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 80000.0,
+					"basis": "IBU prize money 2024/25: the 51st man (David Komatz) earned €17,250 (#22 €111k). Most World Cup men also draw army/police/national-team salaries (~$40–60k). Prize plus salary puts the ~50th best-paid man around $80k.",
+					"sources": [
+						"https://salarysport.com/biathlon/athlete/david-komatz/",
+						"https://salarysport.com/biathlon/athlete/vebjorn-sorum/"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Olympic-format biathlon (cross-country skiing and rifle shooting); IBU World Cup and World Championships."
+	},
+	{
+		"id": "speed-skating",
+		"name": {
+			"en": "Speed skating",
+			"sv": "Skridsko"
+		},
+		"category": "winter",
+		"regional": true,
+		"values": {
+			"f": {
+				"practitioners": {
+					"value": 200000.0,
+					"basis": "No global census. The Dutch KNSB, by far the largest skating federation, has ~214k members across all disciplines (long track, marathon, short track, touring, figure). Adding the smaller racing bases in Norway, Japan, South Korea, China, Germany, Poland, North America and Russia gives roughly 450–500k people regularly training and racing on long-track or marathon ice; female share ~40–45% ≈ 200k. Leisure rink and natural-ice touring excluded.",
+					"sources": ["https://knsb.nl/documents/691/KNSB_-_Mulier_onderzoek_infographic.pdf"],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 22,
+					"basis": "2025 World Single Distances Championships (Hamar; no single-distance Worlds in the 2026 Olympic year): the union of the women's 500 m (13 nations), 1000 m (12), 1500 m (12), 3000 m (11), 5000 m (9) and mass start (14) fields is 16 nations. Places are earned through the World Cup, which adds nations that entered but did not qualify (e.g. Austria, Estonia, Hungary, Spain, Great Britain, Chinese Taipei, all present at the 2026 Olympics, 23 nations across both genders). Roughly 22 nations in total.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2025_World_Single_Distances_Speed_Skating_Championships_%E2%80%93_Women%27s_500_metres",
+						"https://en.wikipedia.org/wiki/2025_World_Single_Distances_Speed_Skating_Championships_%E2%80%93_Women%27s_1000_metres",
+						"https://en.wikipedia.org/wiki/2025_World_Single_Distances_Speed_Skating_Championships_%E2%80%93_Women%27s_1500_metres",
+						"https://en.wikipedia.org/wiki/2025_World_Single_Distances_Speed_Skating_Championships_%E2%80%93_Women%27s_3000_metres",
+						"https://en.wikipedia.org/wiki/2025_World_Single_Distances_Speed_Skating_Championships_%E2%80%93_Women%27s_mass_start",
+						"https://en.wikipedia.org/wiki/Speed_skating_at_the_2026_Winter_Olympics"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 35000.0,
+					"basis": "Prize money is small: about £2.5k per World Cup race field, and even the career prize-money leaders have earned only ~£50–170k in total. Income comes from Dutch commercial-team contracts, Japanese corporate and Korean city-team salaries, and Chinese/Norwegian national-team support. The ~50th best-paid woman earns about $35k, between women's canoeing and biathlon.",
+					"sources": [
+						"https://salarysport.com/speed-skating/mens-vs-womens-prize-money/",
+						"https://isu.org/news/isu-congress-approves-doubling-of-prize-money-for-athletes/"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Long-track speed skating (ISU World Cup and World Championships). Short track is a separate sport if added."
 	}
 ]

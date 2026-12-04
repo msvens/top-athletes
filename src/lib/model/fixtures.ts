@@ -60,3 +60,12 @@ export function athlete(
 		...rest
 	};
 }
+
+/** An athlete as the ranking page ships it (no photo unless given). */
+export function rankingAthlete(
+	slug: string,
+	overrides: Parameters<typeof athlete>[1] & { photo?: boolean } = {}
+) {
+	const { photo = false, ...rest } = overrides;
+	return { ...athlete(slug, rest), photo };
+}

@@ -1,0 +1,90 @@
+{
+	"id": "Q54545",
+	"slug": "martina-navratilova",
+	"name": "Martina Navratilova",
+	"summary": {
+		"en": "18 Grand Slam singles titles, a record nine at Wimbledon, and an 86–1 season in 1983, in women's tennis, the best-paid women's sport. Her prime came in a narrower field than today's tour.",
+		"sv": "18 Grand Slam-titlar i singel, rekordmånga nio i Wimbledon, och 86–1 säsongen 1983, i damtennisen, den bäst betalda damidrotten. Hennes storhetstid kom dock i ett smalare fält än dagens tour."
+	},
+	"sport": "tennis",
+	"gender": "f",
+	"countries": ["TCH", "USA"],
+	"career": {
+		"start": 1975,
+		"end": 2006
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "Went 86–1 in 1983, won six majors in a row in 1983–84 and a 74-match winning streak; the best single-season record of the Open Era.",
+				"sv": "Gick 86–1 år 1983, vann sex Grand Slam-turneringar i rad 1983–84 och 74 raka matcher; Open Eras bästa säsongsfacit."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "Won singles majors from 1978 to 1990 and reached the Wimbledon final at 37, a slightly shorter singles span than Serena Williams; also won a mixed doubles major at 49.",
+				"sv": "Vann Grand Slam-titlar i singel från 1978 till 1990 och nådde Wimbledonfinalen som 37-åring, ett något kortare singelspann än Serena Williams; vann dessutom en mixedtitel som 49-åring."
+			}
+		},
+		"fieldDepth": {
+			"value": 82,
+			"rationale": {
+				"en": "A professional Open Era field with Evert and later Graf, but far fewer serious nations and a thinner tour than today.",
+				"sv": "Ett professionellt fält under Open Era med Evert och senare Graf, men betydligt färre starka nationer och en tunnare tour än i dag."
+			}
+		},
+		"culturalImpact": {
+			"value": 86,
+			"rationale": {
+				"en": "Defected from Czechoslovakia, was one of the first openly gay sports stars, and changed women's tennis with her fitness and serve-and-volley game.",
+				"sv": "Hoppade av från Tjeckoslovakien, var en av de första öppet homosexuella idrottsstjärnorna och förändrade damtennisen med sin fysik och serve-volley."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "59 Grand Slam titles: 18 in singles, a record 31 in women's doubles and 10 in mixed doubles.",
+				"sv": "59 Grand Slam-titlar: 18 i singel, rekordmånga 31 i damdubbel och 10 i mixed dubbel."
+			},
+			"source": "https://en.wikipedia.org/wiki/Martina_Navratilova"
+		},
+		{
+			"text": {
+				"en": "A record nine Wimbledon singles titles, six of them in a row from 1982 to 1987.",
+				"sv": "Rekordmånga nio Wimbledontitlar i singel, varav sex i rad 1982–1987."
+			},
+			"source": "https://en.wikipedia.org/wiki/Martina_Navratilova"
+		},
+		{
+			"text": {
+				"en": "Open Era records of 167 singles titles and 1,442 singles match wins; 332 weeks as world No. 1.",
+				"sv": "Open Era-rekord med 167 singeltitlar och 1 442 vunna singelmatcher; 332 veckor som världsetta."
+			},
+			"source": "https://en.wikipedia.org/wiki/Martina_Navratilova"
+		},
+		{
+			"text": {
+				"en": "An 86–1 record in 1983 and a 74-match winning streak in 1984.",
+				"sv": "86–1 i matcher 1983 och 74 raka segrar 1984."
+			},
+			"source": "https://en.wikipedia.org/wiki/Martina_Navratilova"
+		}
+	],
+	"wikipedia": {
+		"en": "Martina Navratilova",
+		"sv": "Martina Navratilova"
+	},
+	"image": {
+		"file": "Tennis Nederland tegen Verenigde Staten in Den Haag Navratilova in aktie, Bestanddeelnr 930-9118 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Tennis_Nederland_tegen_Verenigde_Staten_in_Den_Haag_Navratilova_in_aktie,_Bestanddeelnr_930-9118_(cropped).jpg",
+		"author": "Hans van Dijk for Anefo",
+		"authorUrl": "https://commons.wikimedia.org/wiki/Category:Hans_van_Dijk",
+		"license": "CC0",
+		"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+		"rendered": "Tennis Nederland tegen Verenigde Staten in Den Haag Navratilova in aktie, Bestanddeelnr 930-9118 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

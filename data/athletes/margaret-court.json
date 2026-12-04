@@ -1,0 +1,83 @@
+{
+	"id": "Q202342",
+	"slug": "margaret-court",
+	"name": "Margaret Court",
+	"summary": {
+		"en": "A record 24 Grand Slam singles titles and the 1970 calendar Grand Slam, though 13 came before the Open Era. Women's tennis is the best-paid women's sport, played seriously in over a hundred countries.",
+		"sv": "Rekordartade 24 Grand Slam-titlar i singel och en äkta Grand Slam 1970, även om 13 titlar kom före den öppna eran. Damtennisen är den bäst betalda damidrotten och spelas seriöst i över hundra länder."
+	},
+	"sport": "tennis",
+	"gender": "f",
+	"countries": ["AUS"],
+	"career": {
+		"start": 1959,
+		"end": 1977
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Won all four majors in 1970 and was year-end No. 1 seven times, though many titles came against thin amateur-era fields.",
+				"sv": "Vann alla fyra majors 1970 och var världsetta vid årets slut sju gånger, även om många titlar vanns mot tunna startfält under amatöreran."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "Won Grand Slam singles titles from 1960 to 1973, a 14-year span either side of the Open Era.",
+				"sv": "Vann Grand Slam-titlar i singel från 1960 till 1973, ett spann på 14 år på båda sidor om den öppna erans början."
+			}
+		},
+		"fieldDepth": {
+			"value": 62,
+			"rationale": {
+				"en": "Mostly amateur-era tennis with few nations, and many of her eleven Australian titles came against weak travelling fields.",
+				"sv": "Till största delen tennis från amatöreran med få nationer, och många av hennes elva australiska titlar vanns mot svaga fält av tillresta spelare."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "Australia's greatest player and a defining figure of her era, though later remarks made her a divisive name.",
+				"sv": "Australiens främsta spelare och en av sin tids tongivande gestalter, även om senare uttalanden gjort hennes namn omstritt."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "24 Grand Slam singles titles, the all-time record, eleven of them in the Open Era.",
+				"sv": "24 Grand Slam-titlar i singel, rekord genom tiderna, varav elva under den öppna eran."
+			},
+			"source": "https://en.wikipedia.org/wiki/Margaret_Court"
+		},
+		{
+			"text": {
+				"en": "The 1970 calendar-year Grand Slam, the first by a woman in the Open Era.",
+				"sv": "En äkta Grand Slam under kalenderåret 1970, den första av en kvinna under den öppna eran."
+			},
+			"source": "https://en.wikipedia.org/wiki/Margaret_Court"
+		},
+		{
+			"text": {
+				"en": "64 Grand Slam titles across singles, women's doubles and mixed doubles, the most by any player.",
+				"sv": "64 Grand Slam-titlar i singel, damdubbel och mixed dubbel, flest av alla spelare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Margaret_Court"
+		}
+	],
+	"wikipedia": {
+		"en": "Margaret Court",
+		"sv": "Margaret Smith Court"
+	},
+	"image": {
+		"file": "Margaret Court 1964.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Margaret_Court_1964.jpg",
+		"author": "Eric Koch for Anefo",
+		"authorUrl": "https://commons.wikimedia.org/wiki/Category:Eric_Koch",
+		"license": "CC BY-SA 3.0 nl",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+		"rendered": "Margaret Court 1964.jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

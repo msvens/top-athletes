@@ -8,7 +8,7 @@ in `docs/methodology.md`.
 
 It is a fully prerendered static SvelteKit site. All data lives as files in this repo
 (`data/`). There is no database, no backend and no admin UI. **Data is changed only through
-the repo**, by hand, with the Claude Code research skills (`.claude/skills/`) or with the
+the repo**, by hand, with the Claude Code research skills (`agent/skills/`) or with the
 `pnpm data:*` scripts. Hosting is the owner's own nginx, which serves `build/`.
 
 `pre-claude/` holds the original LLM-generated datasets. They are inconsistent (duplicates, and
@@ -23,6 +23,11 @@ data.
 - Test: `pnpm test` (Vitest, `TZ=Europe/Stockholm`) · watch: `pnpm test:watch`
 - Format: `pnpm format`
 - Data: `pnpm data:validate` (part of `pnpm check`) · `pnpm data:rank [--gender m|f] [--set wE=0 ...]`
+  · `pnpm data:check <slug…> [--network]` · `pnpm data:wikidata "<name>"` · `pnpm data:enrich`
+  · `pnpm data:report`
+- **Update the data:** `pnpm update-athletes [--limit n] [--dry-run]` (run overnight with `caffeinate -i`). This is the unattended
+  research pipeline (see PLAN.md "Research pipeline"). It runs Claude Code headless and never
+  commits.
 
 # Conventions
 
@@ -46,7 +51,9 @@ data.
     `navigator.languages`, then `en`.
   - `hooks.server.ts` sets `<html lang>` at prerender time.
   - All UI strings go through `$lib/translations.ts`, with no inline `lang === 'sv' ? …`.
-  - Translatable data fields are `{ en, sv }` objects.
+  - Translatable data fields are `{ en, sv }` objects. Athlete texts may lack `sv` (added by the
+    pipeline's translate step); show them with `localize` from `$lib/model/text.ts`, which falls
+    back to English.
   - Internal links are built as `/{lang}/...`.
 - **Theme:** class-based dark mode. An explicit choice is stored in `localStorage.theme`;
   otherwise the OS preference applies. The pre-paint script in `app.html` and
@@ -67,7 +74,7 @@ data.
   (`practitioners`, `nations`, `earnings`), each with a basis, sources and a `confidence`. They
   become P/B/E scores only through `src/lib/model/sportScores.ts`. Never store P/B/E per athlete.
 - **Athlete scores** are `peak`, `longevity`, `fieldDepth` and `culturalImpact` (0–100, each
-  with an en/sv rationale). They are always relative to the athlete's own sport and gender, and
+  with a rationale in English, Swedish optional). They are always relative to the athlete's own sport and gender, and
   judged against `data/rubric.md` and its anchor athletes.
 - The era correction pulls an old career's E toward the baseline (median E). It must never
   multiply E down. It lowers old athletes from today's rich sports and raises old athletes from
@@ -80,6 +87,21 @@ data.
   stored in the data. Never commit downloaded originals (they go in `.cache/`).
 - After changing model code, defaults or anchors, run `pnpm data:rank` (with `--set`
   variants) and check that the anchors still look sane.
+
+# Research pipeline
+
+- **The skills in `agent/skills/` are the research instructions.** They form a plugin loaded with
+  `--plugin-dir agent`, not project skills, so headless runs can use `--restricted`. Run one by
+  hand with `claude --plugin-dir agent` → `/top-athletes:research-athlete <name>`.
+- **Headless runs must use the Claude subscription, never an API key.** `scripts/lib/claude.ts`
+  strips `ANTHROPIC_*` and stops a run whose init event reports an API key. Keep it that way.
+- **The pipeline's permissions are in `buildSettings` (`scripts/lib/claude.ts`).** Fetched web
+  pages are untrusted, so keep edits limited to `data/` and `research/` and shell commands to
+  `pnpm data:*`.
+- `research/` is the pipeline's state (gitignored). Deleting it forgets the queue and the
+  rejected names.
+- Skills return their result as **one JSON line at the end**, which `parseResult` in
+  `scripts/lib/pipeline.ts` reads. Change both together.
 
 # Behavior Rules
 

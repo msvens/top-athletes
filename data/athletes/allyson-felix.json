@@ -1,0 +1,87 @@
+{
+	"id": "Q5799",
+	"slug": "allyson-felix",
+	"name": "Allyson Felix",
+	"summary": {
+		"en": "Eleven Olympic medals and 14 world titles over 17 years, many of them in relays, with individual golds at 200 and 400 m. Athletics is contested by nearly every nation, though prize money is modest.",
+		"sv": "Elva OS-medaljer och 14 VM-guld under 17 år, många av dem i stafett, med individuella guld på 200 och 400 m. Friidrott utövas i nästan alla länder, men prispengarna är blygsamma."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Sprints (200 m and 400 m)",
+		"sv": "Sprint (200 m och 400 m)"
+	},
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 2003,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "Three straight world 200 m titles, Olympic 200 m gold in 2012 and the 2015 world 400 m title, but shared the top with Campbell-Brown.",
+				"sv": "Tre raka VM-guld på 200 m, OS-guld på 200 m 2012 och VM-guld på 400 m 2015, men delade toppen med Campbell-Brown."
+			}
+		},
+		"longevity": {
+			"value": 96,
+			"rationale": {
+				"en": "Won Olympic medals at five Games from 2004 to 2021, an exceptional span for a sprinter.",
+				"sv": "Tog OS-medaljer vid fem olympiska spel från 2004 till 2021, ett exceptionellt spann för en sprinter."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "A modern, global women's sprint field with strong Jamaican, American and European rivals.",
+				"sv": "Modern, global sprintkonkurrens på damsidan med starka rivaler från Jamaica, USA och Europa."
+			}
+		},
+		"culturalImpact": {
+			"value": 70,
+			"rationale": {
+				"en": "A US track star whose 2019 stand against Nike changed maternity protections for sponsored athletes.",
+				"sv": "En amerikansk friidrottsstjärna vars uppgörelse med Nike 2019 förändrade skyddet för sponsrade idrottare vid graviditet."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eleven Olympic medals (seven gold), including the 2012 200 m title and six relay golds.",
+				"sv": "Elva OS-medaljer (sju guld), däribland guldet på 200 m 2012 och sex stafettguld."
+			},
+			"source": "https://en.wikipedia.org/wiki/Allyson_Felix"
+		},
+		{
+			"text": {
+				"en": "20 World Championship medals, 14 of them gold, including the 200 m in 2005, 2007 and 2009 and the 400 m in 2015.",
+				"sv": "20 VM-medaljer, varav 14 guld, däribland på 200 m 2005, 2007 och 2009 och på 400 m 2015."
+			},
+			"source": "https://en.wikipedia.org/wiki/Allyson_Felix"
+		},
+		{
+			"text": {
+				"en": "Her 2019 public criticism of Nike's maternity terms led the company to guarantee pay for pregnant athletes.",
+				"sv": "Hennes offentliga kritik 2019 mot Nikes villkor vid graviditet fick företaget att garantera ersättningen till gravida idrottare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Allyson_Felix"
+		}
+	],
+	"wikipedia": {
+		"en": "Allyson Felix",
+		"sv": "Allyson Felix"
+	},
+	"image": {
+		"file": "Allyson Felix Doha 2015.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Allyson_Felix_Doha_2015.jpg",
+		"author": "Doha Stadium Plus Qatar from Doha, Qatar",
+		"authorUrl": "https://www.flickr.com/people/66463488@N06",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Allyson Felix Doha 2015.jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

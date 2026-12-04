@@ -1,0 +1,83 @@
+{
+	"id": "Q10993",
+	"slug": "tiger-woods",
+	"name": "Tiger Woods",
+	"summary": {
+		"en": "15 majors, a record 15-stroke U.S. Open win and a record 683 weeks at No. 1. Golf pays its stars richly and has many players, but fewer nations take it seriously than the most global sports.",
+		"sv": "15 majors, rekordsegern med 15 slag i US Open och rekordmånga 683 veckor som etta. Golf betalar sina stjärnor rikligt och har många utövare, men färre nationer satsar på den än på de mest globala idrotterna."
+	},
+	"sport": "golf",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1996,
+		"end": 2024
+	},
+	"scores": {
+		"peak": {
+			"value": 99,
+			"rationale": {
+				"en": "Held all four major titles at once in 2000–01 and won the 2000 U.S. Open by a record 15 strokes, a margin no rival came close to.",
+				"sv": "Innehade alla fyra majortitlar samtidigt 2000–01 och vann US Open 2000 med rekordmånga 15 slag, en marginal som ingen rival kom i närheten av."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "Won majors from 1997 to 2019 and was world No. 1 for most of 1999–2010, though injuries cut deep gaps into his later career.",
+				"sv": "Vann majors från 1997 till 2019 och var världsetta större delen av 1999–2010, men skador slog stora hål i hans senare karriär."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "A modern, global and fully professional men's tour, deepened by the international stars his own fame drew in.",
+				"sv": "En modern, global och helt professionell herrtour, som blev ännu djupare av de internationella stjärnor hans egen berömmelse lockade dit."
+			}
+		},
+		"culturalImpact": {
+			"value": 92,
+			"rationale": {
+				"en": "Made golf a global mass-audience sport, broke its racial barriers and drove a huge rise in prize money.",
+				"sv": "Gjorde golfen till en global publiksport, bröt dess rasbarriärer och låg bakom en kraftig ökning av prispengarna."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "15 major championships, second only to Jack Nicklaus, including the 'Tiger Slam' of four consecutive majors in 2000–01.",
+				"sv": "15 majortitlar, näst flest efter Jack Nicklaus, bland annat ”Tiger Slam” med fyra raka majorsegrar 2000–01."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tiger_Woods"
+		},
+		{
+			"text": {
+				"en": "82 PGA Tour wins, tied with Sam Snead for the most ever.",
+				"sv": "82 segrar på PGA-touren, delat rekord med Sam Snead."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tiger_Woods"
+		},
+		{
+			"text": {
+				"en": "A record 683 weeks as world No. 1, including 281 consecutive weeks.",
+				"sv": "Rekordmånga 683 veckor som världsetta, varav 281 i rad."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tiger_Woods"
+		}
+	],
+	"wikipedia": {
+		"en": "Tiger Woods",
+		"sv": "Tiger Woods"
+	},
+	"image": {
+		"file": "Tiger Woods in May 2019.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Tiger_Woods_in_May_2019.jpg",
+		"author": "The White House from Washington, DC",
+		"authorUrl": "https://www.flickr.com/people/148748355@N05",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Tiger Woods in May 2019.jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

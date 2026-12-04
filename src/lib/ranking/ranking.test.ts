@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { athlete, sport, sportValues } from '$lib/model/fixtures';
+import { rankingAthlete as athlete, sport, sportValues } from '$lib/model/fixtures';
 import { buildContext } from '$lib/model/score';
 import { DEFAULT_SETTINGS } from '$lib/model/settings';
 import { buildRows } from './ranking';

@@ -48,6 +48,17 @@ export interface Translations {
 		bandWeak: string;
 		bandSports: string;
 	};
+	credits: {
+		heading: string;
+		intro: string;
+		photo: string;
+		via: string;
+	};
+	footer: {
+		photos: string;
+		credits: string;
+		source: string;
+	};
 	list: {
 		up: string;
 		down: string;
@@ -145,6 +156,18 @@ const en: Translations = {
 		bandStrong: 'Strongest on {list}.',
 		bandWeak: 'Weakest on {list}.',
 		bandSports: 'Mostly {list}.'
+	},
+	credits: {
+		heading: 'Photo credits',
+		intro:
+			'All photos come from Wikimedia Commons and are used under their free licences. Cropped versions keep the original licence.',
+		photo: 'Photo',
+		via: 'via Wikimedia Commons'
+	},
+	footer: {
+		photos: 'Photos: Wikimedia Commons',
+		credits: 'credits',
+		source: 'Source code and data on GitHub'
 	},
 	list: {
 		up: 'Up {n} from the default ranking',
@@ -244,6 +267,18 @@ const sv: Translations = {
 		bandStrong: 'Starkast på {list}.',
 		bandWeak: 'Svagast på {list}.',
 		bandSports: 'Mest {list}.'
+	},
+	credits: {
+		heading: 'Bildkällor',
+		intro:
+			'Alla foton kommer från Wikimedia Commons och används enligt sina fria licenser. Beskurna versioner behåller originalets licens.',
+		photo: 'Foto',
+		via: 'via Wikimedia Commons'
+	},
+	footer: {
+		photos: 'Foton: Wikimedia Commons',
+		credits: 'bildkällor',
+		source: 'Källkod och data på GitHub'
 	},
 	list: {
 		up: 'Upp {n} jämfört med standardrankningen',

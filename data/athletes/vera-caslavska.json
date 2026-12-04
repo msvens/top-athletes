@@ -1,0 +1,83 @@
+{
+	"id": "Q229503",
+	"slug": "vera-caslavska",
+	"name": "Věra Čáslavská",
+	"summary": {
+		"en": "Seven individual Olympic golds and every Olympic, world and European all-around title from 1964 to 1968. Gymnastics has a modest pool, limited reach and little money, which holds her back.",
+		"sv": "Sju individuella OS-guld och varje mångkampstitel i OS, VM och EM från 1964 till 1968. Gymnastik har relativt få utövare, begränsad spridning och lite pengar, vilket håller henne tillbaka."
+	},
+	"sport": "gymnastics",
+	"gender": "f",
+	"countries": ["TCH"],
+	"career": {
+		"start": 1958,
+		"end": 1968
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Unbeaten in major all-around finals from 1964 to 1968, with two Olympic all-around titles; level with Latynina, who won more major titles.",
+				"sv": "Obesegrad i de stora mångkampsfinalerna från 1964 till 1968, med två OS-guld i mångkamp; i nivå med Latynina, som vann fler stora titlar."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "World-class from her 1959 European title to the 1968 Olympics, about a decade, which counts for more in gymnastics.",
+				"sv": "I världsklass från EM-titeln 1959 till OS 1968, omkring ett decennium, vilket väger tyngre i gymnastik."
+			}
+		},
+		"fieldDepth": {
+			"value": 70,
+			"rationale": {
+				"en": "1960s women's gymnastics was a narrow field led by the Soviet Union and a few Eastern European nations, as in Latynina's era.",
+				"sv": "1960-talets damgymnastik hade en smal konkurrens, ledd av Sovjetunionen och några få östeuropeiska nationer, liksom under Latyninas tid."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "Her silent protest against the Soviet anthem in 1968 made her a lasting symbol of Czechoslovak resistance.",
+				"sv": "Hennes tysta protest mot den sovjetiska nationalsången 1968 gjorde henne till en bestående symbol för det tjeckoslovakiska motståndet."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven Olympic gold medals, all individual: all-around, vault and beam in 1964; all-around, vault, bars and floor in 1968.",
+				"sv": "Sju OS-guld, alla individuella: mångkamp, hopp och bom 1964; mångkamp, hopp, barr och fristående 1968."
+			},
+			"source": "https://en.wikipedia.org/wiki/V%C4%9Bra_%C4%8C%C3%A1slavsk%C3%A1"
+		},
+		{
+			"text": {
+				"en": "Four world titles, including the 1966 all-around, and eleven European titles, sweeping all five individual golds in 1965 and 1967.",
+				"sv": "Fyra VM-titlar, däribland i mångkamp 1966, och elva EM-titlar, med alla fem individuella guld både 1965 och 1967."
+			},
+			"source": "https://en.wikipedia.org/wiki/V%C4%9Bra_%C4%8C%C3%A1slavsk%C3%A1"
+		},
+		{
+			"text": {
+				"en": "Signed the 1968 'Two Thousand Words' manifesto and protested the Soviet anthem on the Mexico City podium, then was barred from public life.",
+				"sv": "Skrev under manifestet ”Tvåtusen ord” 1968 och protesterade mot den sovjetiska nationalsången på prispallen i Mexico City, och stängdes därefter ute från det offentliga livet."
+			},
+			"source": "https://en.wikipedia.org/wiki/V%C4%9Bra_%C4%8C%C3%A1slavsk%C3%A1"
+		}
+	],
+	"wikipedia": {
+		"en": "Věra Čáslavská",
+		"sv": "Věra Čáslavská"
+	},
+	"image": {
+		"file": "Vera Caslavska.JPG",
+		"page": "https://commons.wikimedia.org/wiki/File:Vera_Caslavska.JPG",
+		"author": "Nizozemský archiv",
+		"authorUrl": null,
+		"license": "CC BY-SA 3.0 nl",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+		"rendered": "Vera Caslavska.JPG|auto"
+	},
+	"researched": "2026-12-04"
+}

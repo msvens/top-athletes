@@ -23,9 +23,43 @@ export function loadDataset(dir = DATA_DIR): Dataset {
 	return {
 		sports: parseFile(join(dir, 'sports.json'), Sports),
 		countries: parseFile(join(dir, 'countries.json'), Countries),
-		athletes: readdirSync(athleteDir)
-			.filter((f) => f.endsWith('.json'))
-			.sort()
-			.map((file) => ({ file, athlete: parseFile(join(athleteDir, file), Athlete) }))
+		athletes: athleteFiles(dir).map((file) => ({
+			file,
+			athlete: parseFile(join(athleteDir, file), Athlete)
+		}))
+	};
+}
+
+export function athleteFiles(dir = DATA_DIR): string[] {
+	return readdirSync(join(dir, 'athletes'))
+		.filter((f) => f.endsWith('.json'))
+		.sort();
+}
+
+/**
+ * Like loadDataset, but an invalid athlete file is skipped and reported instead of thrown.
+ * For per-athlete checks while other research runs are writing their own files in parallel.
+ */
+export function loadDatasetLenient(dir = DATA_DIR): {
+	data: Dataset;
+	invalid: Map<string, string>;
+} {
+	const athleteDir = join(dir, 'athletes');
+	const invalid = new Map<string, string>();
+	const athletes: Dataset['athletes'] = [];
+	for (const file of athleteFiles(dir)) {
+		try {
+			athletes.push({ file, athlete: parseFile(join(athleteDir, file), Athlete) });
+		} catch (e) {
+			invalid.set(file, (e as Error).message);
+		}
+	}
+	return {
+		data: {
+			sports: parseFile(join(dir, 'sports.json'), Sports),
+			countries: parseFile(join(dir, 'countries.json'), Countries),
+			athletes
+		},
+		invalid
 	};
 }

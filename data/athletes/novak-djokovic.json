@@ -1,0 +1,83 @@
+{
+	"id": "Q5812",
+	"slug": "novak-djokovic",
+	"name": "Novak Djokovic",
+	"summary": {
+		"en": "A record 24 Grand Slam titles and 428 weeks at No. 1, in a sport with a large global player base and serious prize money; only the most global sports reach more nations.",
+		"sv": "Rekordartade 24 Grand Slam-titlar och 428 veckor som världsetta, i en idrott med många utövare världen över och stora prispengar; bara de mest globala idrotterna når fler nationer."
+	},
+	"sport": "tennis",
+	"gender": "m",
+	"countries": ["SCG", "SRB"],
+	"career": {
+		"start": 2003,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "Held all four majors at once in 2015–16 and dominated Federer and Nadal head-to-head at his best.",
+				"sv": "Innehade alla fyra majortitlarna samtidigt 2015–16 och dominerade de inbördes mötena med Federer och Nadal när han var som bäst."
+			}
+		},
+		"longevity": {
+			"value": 98,
+			"rationale": {
+				"en": "Won Grand Slams from 2008 to 2023 and reached major finals into his late thirties.",
+				"sv": "Vann Grand Slam-titlar från 2008 till 2023 och nådde majorfinaler långt upp i trettioårsåldern."
+			}
+		},
+		"fieldDepth": {
+			"value": 100,
+			"rationale": {
+				"en": "Modern, global, fully professional men's tennis, against two of the greatest ever rivals.",
+				"sv": "Modern, global och helt professionell herrtennis, mot två av de största rivalerna genom tiderna."
+			}
+		},
+		"culturalImpact": {
+			"value": 78,
+			"rationale": {
+				"en": "A national hero in Serbia and a global star, though less universally embraced than his great rivals.",
+				"sv": "Nationalhjälte i Serbien och global stjärna, men inte lika allmänt omfamnad som sina stora rivaler."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "24 Grand Slam singles titles, the men's record, including a record ten Australian Opens.",
+				"sv": "24 Grand Slam-titlar i singel, herrarnas rekord, däribland rekordartade tio i Australian Open."
+			},
+			"source": "https://en.wikipedia.org/wiki/Novak_Djokovic"
+		},
+		{
+			"text": {
+				"en": "A record 428 weeks as world No. 1 and a record eight year-end No. 1 finishes.",
+				"sv": "Rekordartade 428 veckor som världsetta och rekordartade åtta år som etta vid årets slut."
+			},
+			"source": "https://en.wikipedia.org/wiki/Novak_Djokovic"
+		},
+		{
+			"text": {
+				"en": "Record 40 Masters titles and seven ATP Finals titles; Olympic singles gold in 2024.",
+				"sv": "Rekordartade 40 Masters-titlar och sju titlar i ATP-slutspelet; OS-guld i singel 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Novak_Djokovic"
+		}
+	],
+	"wikipedia": {
+		"en": "Novak Djokovic",
+		"sv": "Novak Đoković"
+	},
+	"image": {
+		"file": "Novak Djokovic Paris 2024 Olympic Games (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Novak_Djokovic_Paris_2024_Olympic_Games_(cropped).jpg",
+		"author": "Andymiah",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Andymiah",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Novak Djokovic Paris 2024 Olympic Games (cropped).jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

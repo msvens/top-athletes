@@ -74,5 +74,14 @@
 		"en": "Eliud Kipchoge",
 		"sv": "Eliud Kipchoge"
 	},
+	"image": {
+		"file": "Berlin-Marathon 2015 Runners 1.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Berlin-Marathon_2015_Runners_1.jpg",
+		"author": "Denis Barthel",
+		"authorUrl": null,
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Berlin-Marathon 2015 Runners 1.jpg|auto"
+	},
 	"researched": "2026-12-04"
 }

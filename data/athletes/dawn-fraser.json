@@ -1,0 +1,87 @@
+{
+	"id": "Q229040",
+	"slug": "dawn-fraser",
+	"name": "Dawn Fraser",
+	"summary": {
+		"en": "Won the Olympic 100 m freestyle three times in a row and was the first woman under a minute. Swimming is contested by almost every nation, but it pays its stars little, which holds her back.",
+		"sv": "Vann OS-guld på 100 m frisim tre gånger i rad och var första kvinnan under minuten. Simning utövas i nästan alla länder, men betalar sina stjärnor lite, och det håller henne tillbaka."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Freestyle",
+		"sv": "Frisim"
+	},
+	"gender": "f",
+	"countries": ["AUS"],
+	"career": {
+		"start": 1955,
+		"end": 1964
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Three straight Olympic 100 m freestyle titles and the world record from 1956 until 1972; the best sprinter of her era by far.",
+				"sv": "Tre raka OS-guld på 100 m frisim och världsrekordet från 1956 till 1972; sin tids överlägset bästa sprinter."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "On top from 1956 to 1964, about eight years and three Olympics, long for a swimmer; cut short by a ten-year ban.",
+				"sv": "I toppen från 1956 till 1964, omkring åtta år och tre OS, länge för en simmare; karriären kortades av en tioårig avstängning."
+			}
+		},
+		"fieldDepth": {
+			"value": 60,
+			"rationale": {
+				"en": "Women's swimming in the 1950s and 60s was strong in only a few nations.",
+				"sv": "Damsimningen under 1950- och 60-talen var stark i bara ett fåtal länder."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "An Australian national icon whose rebellious streak made her famous well beyond the pool.",
+				"sv": "En australisk nationalikon vars rebelliska drag gjorde henne berömd långt utanför bassängen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic 100 m freestyle champion in 1956, 1960 and 1964, plus relay gold in 1956.",
+				"sv": "OS-mästare på 100 m frisim 1956, 1960 och 1964, plus stafettguld 1956."
+			},
+			"source": "https://en.wikipedia.org/wiki/Dawn_Fraser"
+		},
+		{
+			"text": {
+				"en": "First woman to swim the 100 m freestyle in under a minute, in 1962.",
+				"sv": "Första kvinnan att simma 100 m frisim under en minut, 1962."
+			},
+			"source": "https://en.wikipedia.org/wiki/Dawn_Fraser"
+		},
+		{
+			"text": {
+				"en": "Held the 100 m freestyle world record from 1956 to 1972.",
+				"sv": "Innehade världsrekordet på 100 m frisim från 1956 till 1972."
+			},
+			"source": "https://en.wikipedia.org/wiki/Dawn_Fraser"
+		}
+	],
+	"wikipedia": {
+		"en": "Dawn Fraser",
+		"sv": "Dawn Fraser"
+	},
+	"image": {
+		"file": "Dawn Fraser 1960b.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Dawn_Fraser_1960b.jpg",
+		"author": "Ansa",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Dawn Fraser 1960b.jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

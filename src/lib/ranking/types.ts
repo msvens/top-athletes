@@ -2,14 +2,16 @@
  * What the ranking page ships to the browser: just enough to score, filter and display each
  * athlete. Rationales, achievements and sources stay out of the list page's payload.
  */
-import type { CATEGORIES, Countries, Localized } from '$lib/model/schema';
+import type { CATEGORIES, Countries, Localized, Text } from '$lib/model/schema';
 import type { ScoringInput } from '$lib/model/score';
 
 export type RankingAthlete = ScoringInput & {
 	slug: string;
 	name: string;
-	summary: Localized;
+	summary: Text;
 	countries: string[];
+	/** Has renditions in static/athletes/<slug>/ (see `pnpm data:enrich`). */
+	photo: boolean;
 };
 
 export interface SportInfo {

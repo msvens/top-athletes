@@ -1,0 +1,83 @@
+{
+	"id": "Q36159",
+	"slug": "lebron-james",
+	"name": "LeBron James",
+	"summary": {
+		"en": "Four titles, four MVPs and the NBA's all-time scoring record, in a sport with a huge player pool and the best-paid league in the world; basketball's narrower international reach holds him back.",
+		"sv": "Fyra mästartitlar, fyra MVP-utmärkelser och poängrekordet i NBA genom tiderna, i en idrott med enormt många utövare och världens bäst betalande liga; basketens snävare internationella räckvidd håller honom tillbaka."
+	},
+	"sport": "basketball",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 2003,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Four MVPs and four Finals MVPs; the league's best player for roughly a decade, with eight straight Finals.",
+				"sv": "Fyra MVP-utmärkelser och fyra som mest värdefulla spelare i finalserien; ligans bästa spelare i ungefär ett decennium, med åtta raka finalserier."
+			}
+		},
+		"longevity": {
+			"value": 100,
+			"rationale": {
+				"en": "All-NBA level for about twenty seasons, with a record 21 All-NBA selections.",
+				"sv": "På All-NBA-nivå i omkring tjugo säsonger, med rekordartade 21 uttagningar till All-NBA."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "The world's best league, fully professional and far more international than in earlier eras.",
+				"sv": "Världens bästa liga, helt professionell och betydligt mer internationell än under tidigare epoker."
+			}
+		},
+		"culturalImpact": {
+			"value": 90,
+			"rationale": {
+				"en": "A global superstar and businessman, and an outspoken voice on social issues.",
+				"sv": "En global superstjärna och affärsman, och en frispråkig röst i samhällsfrågor."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four NBA championships and four Finals MVP awards (2012, 2013, 2016, 2020).",
+				"sv": "Fyra NBA-titlar och fyra utmärkelser som mest värdefulla spelare i finalserien (2012, 2013, 2016, 2020)."
+			},
+			"source": "https://en.wikipedia.org/wiki/LeBron_James"
+		},
+		{
+			"text": {
+				"en": "Four NBA MVP awards and the NBA's all-time leading scorer.",
+				"sv": "Fyra MVP-utmärkelser i NBA och ligans främste poänggörare genom tiderna."
+			},
+			"source": "https://en.wikipedia.org/wiki/LeBron_James"
+		},
+		{
+			"text": {
+				"en": "A record 21 All-NBA selections and Olympic gold in 2008, 2012 and 2024.",
+				"sv": "Rekordartade 21 uttagningar till All-NBA och OS-guld 2008, 2012 och 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/LeBron_James"
+		}
+	],
+	"wikipedia": {
+		"en": "LeBron James",
+		"sv": "LeBron James"
+	},
+	"image": {
+		"file": "LeBron James (51959977144) (cropped2).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:LeBron_James_(51959977144)_(cropped2).jpg",
+		"author": "Erik Drost",
+		"authorUrl": null,
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "LeBron James (51959977144) (cropped2).jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

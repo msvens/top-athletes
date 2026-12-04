@@ -1,0 +1,87 @@
+{
+	"id": "Q180748",
+	"slug": "mark-spitz",
+	"name": "Mark Spitz",
+	"summary": {
+		"en": "Seven golds at the 1972 Olympics, each in a world record, in a sport contested by almost every nation. Swimming pays little, and his time at the top was short.",
+		"sv": "Sju guld vid OS 1972, alla med världsrekord, i en idrott som utövas i nästan alla länder. Simning betalar lite, och hans tid i toppen var kort."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Freestyle and butterfly",
+		"sv": "Frisim och fjärilsim"
+	},
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1965,
+		"end": 1972
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "Seven golds in seven events at Munich 1972, all in world records, a single-Games record that stood for 36 years.",
+				"sv": "Sju guld i sju grenar i München 1972, alla med världsrekord, ett rekord för ett enskilt OS som stod sig i 36 år."
+			}
+		},
+		"longevity": {
+			"value": 70,
+			"rationale": {
+				"en": "World-class for about six years, setting world records from 1967 and retiring at 22 after Munich.",
+				"sv": "I världsklass i omkring sex år, med världsrekord från 1967 och karriärslut vid 22 efter München."
+			}
+		},
+		"fieldDepth": {
+			"value": 75,
+			"rationale": {
+				"en": "An amateur, Cold War-era field dominated by a few nations, narrower than modern global swimming.",
+				"sv": "Konkurrens från amatöreran under kalla kriget, dominerad av ett fåtal nationer och smalare än dagens globala simning."
+			}
+		},
+		"culturalImpact": {
+			"value": 78,
+			"rationale": {
+				"en": "A global star of the 1972 Games and swimming's benchmark until Phelps.",
+				"sv": "En global stjärna vid OS 1972 och simningens måttstock fram till Phelps."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven gold medals at the 1972 Munich Olympics, each in a world record.",
+				"sv": "Sju guld vid OS i München 1972, alla med världsrekord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Mark_Spitz"
+		},
+		{
+			"text": {
+				"en": "Nine Olympic gold medals in total (1968 and 1972).",
+				"sv": "Nio OS-guld totalt (1968 och 1972)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Mark_Spitz"
+		},
+		{
+			"text": {
+				"en": "Set 33 official world records between 1967 and 1972.",
+				"sv": "Satte 33 officiella världsrekord mellan 1967 och 1972."
+			},
+			"source": "https://en.wikipedia.org/wiki/Mark_Spitz"
+		}
+	],
+	"wikipedia": {
+		"en": "Mark Spitz",
+		"sv": "Mark Spitz"
+	},
+	"image": {
+		"file": "Mark Spitz.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Mark_Spitz.jpg",
+		"author": "Doha Stadium Plus Qatar Photograph: Vinod Divakaran ( www.dohastadiumplusqatar.com )",
+		"authorUrl": "https://www.flickr.com/people/66463488@N06",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Mark Spitz.jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

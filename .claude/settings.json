@@ -1,0 +1,12 @@
+{
+	"permissions": {
+		"allow": [
+			"Bash(pnpm data:wikidata *)",
+			"Bash(pnpm data:check *)",
+			"Bash(pnpm data:validate)",
+			"Bash(pnpm data:validate *)",
+			"Bash(pnpm data:rank *)",
+			"Bash(pnpm data:report *)"
+		]
+	}
+}

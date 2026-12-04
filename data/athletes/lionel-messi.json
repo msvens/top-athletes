@@ -70,5 +70,14 @@
 		"en": "Lionel Messi",
 		"sv": "Lionel Messi"
 	},
+	"image": {
+		"file": "Leo Messi Argentina v Egypt 7 July 2026-1.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+		"author": "Bryan Berlin",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Berlination",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Leo Messi Argentina v Egypt 7 July 2026-1.jpg|auto"
+	},
 	"researched": "2026-12-04"
 }

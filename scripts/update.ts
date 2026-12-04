@@ -1,0 +1,387 @@
+/**
+ * `pnpm update-athletes`: the unattended research pipeline. One command, no human review:
+ *
+ *   find → score missing sports → research → verify → calibrate → translate → photos →
+ *   validate → summary
+ *
+ * Research and verify work in English, five athletes per run; translate adds the Swedish,
+ * twenty per run.
+ *
+ * Each step runs a skill from agent/ headless on the Claude subscription (scripts/lib/claude.ts).
+ * All state lives in research/ (gitignored), saved after every result, so an interrupted run
+ * continues where it stopped. The run never commits: the changes are left in the working tree.
+ *
+ * Options:
+ *   --target <n>        dataset size to aim for (default 500)
+ *   --limit <n>         at most n new athletes this run (default: all that are needed)
+ *   --concurrency <n>   parallel skill runs (default 8)
+ *   --refresh-active    also re-research active athletes not researched for six months
+ *   --no-find           only work through what is already queued
+ *   --model <m>         model for the skill runs (default: Claude Code's default)
+ *   --translate-model <m>  model for the translate step (default: sonnet)
+ *   --dry-run           print what would happen, run nothing
+ */
+import { spawnSync } from 'node:child_process';
+import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { parseArgs } from 'node:util';
+import { runSkill, type RunResult } from './lib/claude';
+import { mergeSport } from './lib/sports';
+import { Sport, Sports } from '../src/lib/model/schema';
+import { coverage, coverageText } from './lib/coverage';
+import { loadDataset } from './lib/data';
+import { slugify } from '../src/lib/model/slug';
+import { untranslated } from './lib/lint';
+import {
+	afterResearch,
+	batchResults,
+	chunk,
+	afterVerify,
+	mergeCandidates,
+	parseResult,
+	refreshItems,
+	sportsToScore,
+	type Candidate,
+	type QueueItem,
+	type Rejection
+} from './lib/pipeline';
+
+const ROOT = join(import.meta.dirname, '..');
+const DIR = join(ROOT, 'research');
+const QUEUE = join(DIR, 'queue.json');
+const REJECTED = join(DIR, 'rejected.json');
+const CANDIDATES = join(DIR, 'candidates.json');
+const LOG = join(DIR, 'log.jsonl');
+const SPORT_FRAGMENTS = join(DIR, 'sports');
+
+/** Turn limits per skill: research and verify browse a lot; calibration only reads files. */
+const MAX_TURNS: Record<string, number> = {
+	'find-athletes': 60,
+	'score-sport': 60,
+	'research-athlete': 120,
+	'verify-athlete': 80,
+	'calibrate-sport': 60,
+	translate: 60
+};
+
+/** Athletes per research/verify run: the rubric and anchors are read once per batch. */
+const BATCH = 5;
+/** Athletes per translate run: small enough that runs go in parallel (one batch of 20 took 4.5 min). */
+const TRANSLATE_BATCH = 5;
+
+const { values: opt } = parseArgs({
+	options: {
+		target: { type: 'string', default: '500' },
+		limit: { type: 'string' },
+		concurrency: { type: 'string', default: '8' },
+		'refresh-active': { type: 'boolean', default: false },
+		'no-find': { type: 'boolean', default: false },
+		model: { type: 'string' },
+		'translate-model': { type: 'string', default: 'sonnet' },
+		'dry-run': { type: 'boolean', default: false }
+	}
+});
+const target = Number(opt.target);
+const concurrency = Math.max(1, Number(opt.concurrency));
+const dryRun = opt['dry-run'];
+
+// ---- state ------------------------------------------------------------------------------
+
+function readJson<T>(path: string, fallback: T): T {
+	return existsSync(path) ? (JSON.parse(readFileSync(path, 'utf8')) as T) : fallback;
+}
+
+/** Write via a temp file and rename, so an interrupt never leaves half a file. */
+function writeJson(path: string, value: unknown) {
+	writeFileSync(`${path}.tmp`, `${JSON.stringify(value, null, '\t')}\n`);
+	renameSync(`${path}.tmp`, path);
+}
+
+mkdirSync(DIR, { recursive: true });
+let queue = readJson<QueueItem[]>(QUEUE, []);
+const rejected = readJson<Rejection[]>(REJECTED, []);
+const saveQueue = () => writeJson(QUEUE, queue);
+const today = new Date().toISOString().slice(0, 10);
+
+const run = { started: new Date(), calls: 0, costUsd: 0, failures: [] as string[] };
+
+function log(entry: Record<string, unknown>) {
+	writeFileSync(LOG, `${JSON.stringify({ at: new Date().toISOString(), ...entry })}\n`, {
+		flag: 'a'
+	});
+}
+
+async function skill(name: string, args: string, model = opt.model): Promise<RunResult> {
+	const started = Date.now();
+	const res = await runSkill(name, args, {
+		root: ROOT,
+		maxTurns: MAX_TURNS[name],
+		...(model && { model })
+	});
+	run.calls++;
+	run.costUsd += res.costUsd;
+	const seconds = Math.round((Date.now() - started) / 1000);
+	log({
+		skill: name,
+		args,
+		seconds,
+		ok: res.ok,
+		error: res.error,
+		costUsd: res.costUsd,
+		turns: res.turns,
+		denials: res.permissionDenials,
+		denied: res.denied,
+		result: parseResult(res.text)
+	});
+	console.log(
+		`  ${res.ok ? '✓' : '✗'} ${name} ${args} (${seconds}s${res.error ? `: ${res.error}` : ''})`
+	);
+	if (res.error?.startsWith('stopped:')) {
+		// Never fall back to API billing: stop the whole run.
+		console.error(res.error);
+		process.exit(1);
+	}
+	return res;
+}
+
+/** Run `fn` over items with at most `concurrency` in flight. */
+async function pool<T>(items: T[], fn: (item: T) => Promise<void>) {
+	let next = 0;
+	const worker = async () => {
+		while (next < items.length) await fn(items[next++]);
+	};
+	await Promise.all(Array.from({ length: Math.min(concurrency, items.length) }, worker));
+}
+
+function update(item: QueueItem, next: QueueItem) {
+	queue = queue.map((q) => (q === item ? next : q));
+	saveQueue();
+	return next;
+}
+
+const pnpm = (...args: string[]) =>
+	spawnSync('pnpm', ['-s', ...args], { cwd: ROOT, stdio: 'inherit' }).status === 0;
+
+// ---- steps ------------------------------------------------------------------------------
+
+function hasSportValues(): (sport: string, gender: 'm' | 'f') => boolean {
+	const { sports } = loadDataset();
+	return (sport, gender) => !!sports.find((s) => s.id === sport)?.values[gender];
+}
+
+/** Candidates per find-athletes run; bigger requests get vague and repetitive. */
+const FIND_ROUND = 50;
+
+async function find() {
+	const limit = opt.limit ? Number(opt.limit) : Infinity;
+	const pendingCount = () =>
+		queue.filter((q) => ['queued', 'blocked', 'researched'].includes(q.status)).length;
+	const startPending = pendingCount();
+	// Rounds of at most FIND_ROUND; each round sees the queue the previous one filled.
+	for (let round = 1; round <= 20; round++) {
+		const data = loadDataset();
+		const missing = target - data.athletes.length - pendingCount();
+		const wanted = Math.min(missing, limit - (pendingCount() - startPending));
+		if (wanted <= 0) {
+			if (round === 1)
+				console.log(
+					`find: nothing to do (${data.athletes.length} athletes + ${pendingCount()} pending, target ${target})`
+				);
+			return;
+		}
+		const count = Math.min(wanted, FIND_ROUND);
+		const gaps = coverageText(
+			coverage(
+				data.athletes.map((a) => a.athlete),
+				data.sports,
+				new Date().getFullYear()
+			),
+			target
+		);
+		console.log(`find: round ${round}, ${count} candidates`);
+		if (dryRun) return;
+		rmSync(CANDIDATES, { force: true });
+		const res = await skill('find-athletes', `${count} ${gaps}`);
+		const candidates = readJson<Candidate[]>(CANDIDATES, []);
+		if (!res.ok || candidates.length === 0) {
+			run.failures.push(`find-athletes round ${round} produced no candidates`);
+			return;
+		}
+		const existing = new Set(data.athletes.map((a) => a.athlete.slug));
+		const before = queue.length;
+		queue = mergeCandidates(queue, candidates, existing, rejected);
+		saveQueue();
+		const added = queue.length - before;
+		console.log(`find: queued ${added} new of ${candidates.length} proposed`);
+		if (added === 0) return; // only repeats: the finder has run dry for now
+	}
+}
+
+async function scoreSports() {
+	const todo = sportsToScore(queue, hasSportValues());
+	if (todo.length === 0) return;
+	console.log(`sports: ${todo.map((t) => `${t.sport}:${t.gender}`).join(', ')}`);
+	if (dryRun) return;
+	// In parallel: each run writes its own fragment; they are merged below, one writer.
+	mkdirSync(SPORT_FRAGMENTS, { recursive: true });
+	await pool(todo, async (t) => {
+		await skill('score-sport', [t.sport, t.gender, t.name ?? ''].join(' ').trim());
+	});
+	const path = join(ROOT, 'data', 'sports.json');
+	let sports = Sports.parse(JSON.parse(readFileSync(path, 'utf8')));
+	for (const t of todo) {
+		const file = join(SPORT_FRAGMENTS, `${t.sport}-${t.gender}.json`);
+		const fragment = Sport.safeParse(readJson<unknown>(file, null));
+		if (!fragment.success || !fragment.data.values[t.gender]) {
+			run.failures.push(`score-sport ${t.sport}:${t.gender} wrote no valid fragment`);
+			continue;
+		}
+		sports = mergeSport(sports, fragment.data, t.gender);
+		rmSync(file);
+	}
+	writeJson(path, sports);
+	const ok = hasSportValues();
+	queue = queue.map((q) =>
+		q.status === 'blocked' && ok(q.sport, q.gender) ? { ...q, status: 'queued' } : q
+	);
+	saveQueue();
+}
+
+async function research() {
+	const limit = opt.limit ? Number(opt.limit) : Infinity;
+	const todo = queue.filter((q) => q.status === 'queued').slice(0, limit);
+	if (todo.length === 0) return;
+	console.log(`research: ${todo.length} athletes in batches of ${BATCH}`);
+	if (dryRun) return;
+	await pool(chunk(todo, BATCH), async (batch) => {
+		const args = batch
+			.map((item) =>
+				[item.name, item.sport, item.gender, ...(item.refresh ? ['refresh'] : [])].join(' | ')
+			)
+			.join(' ;; ');
+		const res = await skill('research-athlete', args);
+		const byName = batchResults(parseResult(res.text), (e) => slugify(String(e.name ?? '')));
+		for (const item of batch) {
+			const next = update(item, afterResearch(item, byName.get(slugify(item.name)) ?? null));
+			if (next.status === 'rejected')
+				rejected.push({ name: next.name, reason: next.reason ?? '', date: today });
+		}
+		writeJson(REJECTED, rejected);
+	});
+}
+
+async function verify() {
+	const todo = queue.filter((q) => q.status === 'researched');
+	if (todo.length === 0) return;
+	console.log(`verify: ${todo.length} athletes in batches of ${BATCH}`);
+	if (dryRun) return;
+	await pool(chunk(todo, BATCH), async (batch) => {
+		const res = await skill('verify-athlete', batch.map((item) => item.slug).join(' '));
+		const bySlug = batchResults(parseResult(res.text), (e) => String(e.slug ?? ''));
+		for (const item of batch) {
+			const next = update(item, afterVerify(item, bySlug.get(item.slug!) ?? null));
+			if (next.status === 'rejected') {
+				rmSync(join(ROOT, 'data', 'athletes', `${item.slug}.json`), { force: true });
+				rejected.push({ name: next.name, slug: next.slug, reason: next.reason ?? '', date: today });
+			}
+		}
+		writeJson(REJECTED, rejected);
+	});
+}
+
+/** Add Swedish to every athlete text that lacks it (new, verified or calibrated). */
+async function translate() {
+	const todo = loadDataset()
+		.athletes.map((a) => a.athlete)
+		.filter((a) => untranslated(a).length > 0)
+		.map((a) => a.slug);
+	if (todo.length === 0) return;
+	console.log(`translate: ${todo.length} athletes in batches of ${TRANSLATE_BATCH}`);
+	if (dryRun) return;
+	await pool(chunk(todo, TRANSLATE_BATCH), async (slugs) => {
+		const res = await skill('translate', slugs.join(' '), opt['translate-model']);
+		if (parseResult(res.text)?.status !== 'translated')
+			run.failures.push(`translate ${slugs.join(' ')}`);
+	});
+}
+
+async function calibrate(sports: string[]) {
+	if (sports.length === 0) return;
+	console.log(`calibrate: ${sports.join(', ')}`);
+	if (dryRun) return;
+	// Parallel across sports: each run edits only its own sport's files.
+	await pool(sports, async (sport) => {
+		const res = await skill('calibrate-sport', sport);
+		if (parseResult(res.text)?.status !== 'calibrated')
+			run.failures.push(`calibrate-sport ${sport}`);
+	});
+}
+
+// ---- main -------------------------------------------------------------------------------
+
+const before = new Set(loadDataset().athletes.map((a) => a.athlete.slug));
+console.log(
+	`update-athletes: ${before.size} athletes, target ${target}${dryRun ? ' (dry run)' : ''}`
+);
+
+if (opt['refresh-active']) {
+	const data = loadDataset();
+	const items = refreshItems(
+		data.athletes.map((a) => a.athlete),
+		queue,
+		new Date()
+	);
+	queue = [...queue, ...items];
+	if (!dryRun) saveQueue();
+	console.log(`refresh: ${items.length} active athletes re-queued`);
+}
+
+const verifiedBefore = new Set(queue.filter((q) => q.status === 'verified').map((q) => q.slug));
+if (!opt['no-find']) await find();
+await scoreSports();
+await research();
+// Candidates whose sport turned out to be missing: score it, then research them too.
+if (queue.some((q) => q.status === 'blocked')) {
+	await scoreSports();
+	await research();
+}
+await verify();
+
+const newlyVerified = queue.filter((q) => q.status === 'verified' && !verifiedBefore.has(q.slug));
+await calibrate([...new Set(newlyVerified.filter((q) => !q.refresh).map((q) => q.sport))]);
+
+await translate();
+
+if (!dryRun) {
+	const slugs = newlyVerified.map((q) => q.slug!);
+	if (slugs.length && !pnpm('data:enrich', ...slugs)) run.failures.push('data:enrich');
+	if (!pnpm('data:validate')) run.failures.push('data:validate');
+}
+
+// ---- summary ----------------------------------------------------------------------------
+
+const after = loadDataset().athletes.map((a) => a.athlete.slug);
+const added = after.filter((s) => !before.has(s));
+const minutes = Math.round((Date.now() - run.started.getTime()) / 60_000);
+const counts = (status: string) => queue.filter((q) => q.status === status).length;
+const summary = [
+	`# Update run ${run.started.toISOString()}`,
+	'',
+	`- Athletes: ${before.size} → ${after.length} (+${added.length})`,
+	`- Queue: ${counts('queued')} queued, ${counts('blocked')} blocked, ${counts('verified')} verified, ${counts('rejected')} rejected, ${counts('duplicate')} duplicates, ${counts('failed')} failed`,
+	`- ${run.calls} Claude runs in ${minutes} min (notional API cost $${run.costUsd.toFixed(2)}; billed to the subscription)`,
+	...(run.failures.length ? ['', '## Problems', ...run.failures.map((f) => `- ${f}`)] : []),
+	...(added.length ? ['', '## Added', ...added.map((s) => `- ${s}`)] : []),
+	'',
+	'Nothing is committed. Review with `git status` / `pnpm data:rank`, then commit and push.'
+].join('\n');
+
+console.log(`\n${summary}`);
+if (!dryRun) {
+	mkdirSync(join(DIR, 'runs'), { recursive: true });
+	writeFileSync(
+		join(DIR, 'runs', `${run.started.toISOString().replace(/[:.]/g, '-')}.md`),
+		`${summary}\n`
+	);
+}
+process.exit(run.failures.length ? 1 : 0);

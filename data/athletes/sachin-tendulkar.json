@@ -1,0 +1,87 @@
+{
+	"id": "Q9488",
+	"slug": "sachin-tendulkar",
+	"name": "Sachin Tendulkar",
+	"summary": {
+		"en": "The most runs and the only 100 international centuries in cricket history, over 24 years. Cricket has a large player pool and good pay, but is played seriously in few nations.",
+		"sv": "Flest runs och de enda 100 internationella centuries i cricketens historia, under 24 år. Cricket har många utövare och bra betalt, men spelas seriöst i få länder."
+	},
+	"sport": "cricket",
+	"discipline": {
+		"en": "Batting",
+		"sv": "Slagspel"
+	},
+	"gender": "m",
+	"countries": ["IND"],
+	"career": {
+		"start": 1989,
+		"end": 2013
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "The world's leading batsman through the late 1990s, though he shared that status with Brian Lara.",
+				"sv": "Världens främste slagman under slutet av 1990-talet, även om han delade den statusen med Brian Lara."
+			}
+		},
+		"longevity": {
+			"value": 99,
+			"rationale": {
+				"en": "Played international cricket at the top for 24 years, from age 16 in 1989 to 2013.",
+				"sv": "Spelade internationell cricket i toppen i 24 år, från 16 års ålder 1989 till 2013."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "A professional, televised era, but Test cricket was still contested by about ten nations.",
+				"sv": "En professionell, tv-sänd epok, men testcricket spelades fortfarande av bara omkring tio nationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 90,
+			"rationale": {
+				"en": "Revered across a billion-strong cricket nation and the first sportsperson awarded India's Bharat Ratna.",
+				"sv": "Dyrkad i en cricketnation med en miljard människor och den första idrottaren som tilldelats Indiens Bharat Ratna."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Record 15,921 Test runs in 200 Tests and 18,426 ODI runs.",
+				"sv": "Rekordet 15 921 runs i testcricket på 200 testmatcher och 18 426 runs i ODI-matcher."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+		},
+		{
+			"text": {
+				"en": "The only player with 100 international centuries (51 in Tests, 49 in ODIs).",
+				"sv": "Den enda spelaren med 100 internationella centuries (51 i testmatcher, 49 i ODI-matcher)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+		},
+		{
+			"text": {
+				"en": "Won the 2011 Cricket World Cup with India in his sixth World Cup.",
+				"sv": "Vann VM i cricket 2011 med Indien i sitt sjätte VM."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+		}
+	],
+	"wikipedia": {
+		"en": "Sachin Tendulkar",
+		"sv": "Sachin Tendulkar"
+	},
+	"image": {
+		"file": "Sachin at Castrol Golden Spanner Awards (crop).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Sachin_at_Castrol_Golden_Spanner_Awards_(crop).jpg",
+		"author": "Bollywood Hungama",
+		"authorUrl": "https://en.wikipedia.org/wiki/en:Bollywood_Hungama",
+		"license": "CC BY 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+		"rendered": "Sachin at Castrol Golden Spanner Awards (crop).jpg|auto"
+	},
+	"researched": "2026-12-04"
+}

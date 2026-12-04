@@ -2,6 +2,10 @@
 	"id": "Q1189",
 	"slug": "usain-bolt",
 	"name": "Usain Bolt",
+	"summary": {
+		"en": "Holds the 100 m and 200 m world records by a margin no modern sprinter has approached, in a sport contested by nearly every nation, despite modest prize money.",
+		"sv": "Innehar världsrekorden på 100 och 200 m med en marginal ingen modern sprinter kommit nära, i en idrott där nästan alla nationer tävlar, trots blygsamma prispengar."
+	},
 	"sport": "athletics",
 	"discipline": {
 		"en": "Sprint",

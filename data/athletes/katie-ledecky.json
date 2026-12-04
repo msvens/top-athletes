@@ -2,6 +2,10 @@
 	"id": "Q137374",
 	"slug": "katie-ledecky",
 	"name": "Katie Ledecky",
+	"summary": {
+		"en": "Has won distance freestyle by unheard-of margins for over a decade, in a globally contested sport where even the best earn little.",
+		"sv": "Har vunnit distansfrisim med ofattbara marginaler i över ett decennium, i en globalt utövad idrott där även de bästa tjänar lite."
+	},
 	"sport": "swimming",
 	"discipline": {
 		"en": "Freestyle",

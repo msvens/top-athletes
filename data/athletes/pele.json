@@ -2,6 +2,10 @@
 	"id": "Q12897",
 	"slug": "pele",
 	"name": "Pelé",
+	"summary": {
+		"en": "Three World Cups in the world's biggest and most global sport. His career predates TV money, so the era correction judges him by the money of his time, not today's.",
+		"sv": "Tre VM-guld i världens största och mest globala idrott. Karriären låg före tv-pengarna, så epokjusteringen bedömer honom efter sin tids pengar, inte dagens."
+	},
 	"sport": "football",
 	"gender": "m",
 	"countries": ["BRA"],

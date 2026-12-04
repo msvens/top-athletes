@@ -2,6 +2,10 @@
 	"id": "Q22102",
 	"slug": "larisa-latynina",
 	"name": "Larisa Latynina",
+	"summary": {
+		"en": "18 Olympic medals, nine of them gold, in 1950s–60s gymnastics: a sport led by a few nations and paying almost nothing, which the era correction partly offsets.",
+		"sv": "18 OS-medaljer, varav nio guld, i 1950- och 60-talets gymnastik: en idrott ledd av ett fåtal nationer och nästan utan pengar, vilket epokjusteringen delvis väger upp."
+	},
 	"sport": "gymnastics",
 	"gender": "f",
 	"countries": ["URS"],

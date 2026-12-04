@@ -43,6 +43,7 @@ export function athlete(
 		id: `Q${slug.length}${slug.charCodeAt(0)}`,
 		slug,
 		name: slug,
+		summary: { en: `${slug} won`, sv: `${slug} vann` },
 		sport: 'test',
 		gender: 'm',
 		countries: ['SWE'],

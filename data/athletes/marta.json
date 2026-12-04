@@ -2,6 +2,10 @@
 	"id": "Q228616",
 	"slug": "marta",
 	"name": "Marta",
+	"summary": {
+		"en": "Six-time World Player of the Year and the World Cup's all-time top scorer, in women's football: a huge, global field, but with far less money than the men's game.",
+		"sv": "Sexfaldig världens bästa spelare och VM:s främsta målskytt genom tiderna, i damfotbollen: ett stort, globalt fält, men med långt mindre pengar än herrarnas."
+	},
 	"sport": "football",
 	"gender": "f",
 	"countries": ["BRA"],

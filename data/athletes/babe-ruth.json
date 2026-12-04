@@ -2,6 +2,10 @@
 	"id": "Q213812",
 	"slug": "babe-ruth",
 	"name": "Babe Ruth",
+	"summary": {
+		"en": "714 home runs and seven World Series. Baseball is played seriously in few countries, and since his career predates TV money, MLB's later riches count for less.",
+		"sv": "714 homeruns och sju World Series. Baseboll spelas seriöst i få länder, och eftersom karriären låg före tv-pengarna räknas MLB:s senare rikedomar mindre."
+	},
 	"sport": "baseball",
 	"gender": "m",
 	"countries": ["USA"],

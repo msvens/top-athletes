@@ -9,8 +9,13 @@ import { sportScores, type SportScores } from './sportScores';
 
 export type Dimension = 'D' | 'P' | 'B' | 'E' | 'C';
 
-export interface AthleteScore {
-	athlete: Athlete;
+/** The parts of an athlete the model reads. The app ships only this (plus display fields). */
+export type ScoringInput = Pick<Athlete, 'sport' | 'gender' | 'career'> & {
+	scores: Record<keyof Athlete['scores'], { value: number }>;
+};
+
+export interface AthleteScore<T extends ScoringInput = Athlete> {
+	athlete: T;
 	total: number;
 	/** The effective 0–100 value of each dimension, after era/field-depth adjustments. */
 	values: Record<Dimension, number>;
@@ -19,15 +24,15 @@ export interface AthleteScore {
 }
 
 export interface ScoringContext {
-	/** Sport scores by `sportId:gender`. */
-	sportScores: Map<string, SportScores>;
+	/** Sport scores by `sportId:gender` (a plain object so it serialises into page data). */
+	sportScores: Record<string, SportScores>;
 	/** Median E over all sport × gender rows: what money "would have been" without TV-era gaps. */
 	eBaseline: number;
 	/** Year used as the end of active careers. */
 	currentYear: number;
 }
 
-const key = (sport: string, gender: Gender) => `${sport}:${gender}`;
+export const sportKey = (sport: string, gender: Gender) => `${sport}:${gender}`;
 
 function median(xs: number[]): number {
 	const s = [...xs].sort((a, b) => a - b);
@@ -36,16 +41,17 @@ function median(xs: number[]): number {
 }
 
 export function buildContext(sports: Sport[], currentYear: number): ScoringContext {
-	const scores = new Map<string, SportScores>();
+	const scores: Record<string, SportScores> = {};
 	for (const sport of sports) {
 		for (const gender of ['m', 'f'] as const) {
 			const values = sport.values[gender];
-			if (values) scores.set(key(sport.id, gender), sportScores(values));
+			if (values) scores[sportKey(sport.id, gender)] = sportScores(values);
 		}
 	}
+	const all = Object.values(scores);
 	return {
 		sportScores: scores,
-		eBaseline: scores.size ? median([...scores.values()].map((s) => s.E)) : 0,
+		eBaseline: all.length ? median(all.map((s) => s.E)) : 0,
 		currentYear
 	};
 }
@@ -57,12 +63,12 @@ export function eraModernity(career: Athlete['career'], currentYear: number): nu
 	return Math.min(1, Math.max(0, h));
 }
 
-export function scoreAthlete(
-	athlete: Athlete,
+export function scoreAthlete<T extends ScoringInput>(
+	athlete: T,
 	settings: Settings,
 	ctx: ScoringContext
-): AthleteScore {
-	const sport = ctx.sportScores.get(key(athlete.sport, athlete.gender));
+): AthleteScore<T> {
+	const sport = ctx.sportScores[sportKey(athlete.sport, athlete.gender)];
 	if (!sport) throw new Error(`No ${athlete.gender} values for sport ${athlete.sport}`);
 	const { peak, longevity, fieldDepth, culturalImpact } = athlete.scores;
 
@@ -90,10 +96,10 @@ export function scoreAthlete(
 }
 
 /** Score and sort, best first. Ties keep input order. */
-export function rankAthletes(
-	athletes: Athlete[],
+export function rankAthletes<T extends ScoringInput>(
+	athletes: T[],
 	settings: Settings,
 	ctx: ScoringContext
-): AthleteScore[] {
+): AthleteScore<T>[] {
 	return athletes.map((a) => scoreAthlete(a, settings, ctx)).sort((a, b) => b.total - a.total);
 }

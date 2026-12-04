@@ -2,6 +2,10 @@
 	"id": "Q313591",
 	"slug": "don-bradman",
 	"name": "Don Bradman",
+	"summary": {
+		"en": "A Test average of 99.94, the greatest statistical outlier in any sport. Cricket has a large player pool but is played seriously in few nations, and his 1930s field was thin.",
+		"sv": "Ett testgenomsnitt på 99,94, den största statistiska avvikelsen i någon idrott. Cricket har många utövare men spelas seriöst i få länder, och fältet på 1930-talet var tunt."
+	},
 	"sport": "cricket",
 	"gender": "m",
 	"countries": ["AUS"],

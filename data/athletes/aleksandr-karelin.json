@@ -2,6 +2,10 @@
 	"id": "Q187247",
 	"slug": "aleksandr-karelin",
 	"name": "Aleksandr Karelin",
+	"summary": {
+		"en": "Unbeaten for 13 years in international Greco-Roman wrestling. Wrestling reaches many nations but offers almost no money to draw talent, which is what holds him back.",
+		"sv": "Obesegrad i 13 år i internationell grekisk-romersk brottning. Brottning når många nationer men erbjuder nästan inga pengar som lockar talang, och det är det som håller honom tillbaka."
+	},
 	"sport": "wrestling",
 	"discipline": {
 		"en": "Greco-Roman",

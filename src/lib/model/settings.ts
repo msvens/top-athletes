@@ -1,6 +1,6 @@
 /**
  * Everything a visitor can tune. Weights are relative (only their ratios matter); 0 removes
- * a dimension. The defaults are the published ranking.
+ * a dimension. The UI sliders run 0–100, so the defaults are on that scale. The defaults are the published ranking.
  */
 export interface Settings {
 	weights: {
@@ -24,7 +24,7 @@ export interface Settings {
 }
 
 export const DEFAULT_SETTINGS: Settings = {
-	weights: { D: 0.45, P: 0.2, B: 0.15, E: 0.2, C: 0 },
+	weights: { D: 45, P: 20, B: 15, E: 20, C: 0 },
 	peakBalance: 0.6,
 	eraCorrection: 1,
 	fieldDepth: 0

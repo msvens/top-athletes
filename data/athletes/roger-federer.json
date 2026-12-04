@@ -2,6 +2,10 @@
 	"id": "Q1426",
 	"slug": "roger-federer",
 	"name": "Roger Federer",
+	"summary": {
+		"en": "20 Grand Slams and 237 straight weeks at No. 1, in a sport with a large global player base and serious prize money; only the most global sports reach more nations.",
+		"sv": "20 Grand Slam-titlar och 237 veckor i rad som etta, i en idrott med många utövare världen över och rejäla prispengar; bara de mest globala idrotterna når fler nationer."
+	},
 	"sport": "tennis",
 	"gender": "m",
 	"countries": ["SUI"],

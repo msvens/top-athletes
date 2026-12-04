@@ -12,6 +12,29 @@ every batch. When the rubric changes, re-check the anchor athletes first.
   `marit-bjrgen`.
 - Mononyms keep their single name (`pele`, `marta`).
 
+## Summary
+
+Every athlete has a `summary` `{ en, sv }`, shown under their name in the ranking. It is the
+**reason for the ranking**, not a list of achievements. In one or two sentences it says:
+
+1. **What the athlete did, relative to their rivals**: the one or two achievements that best show
+   their dominance (titles, records, margins, streaks).
+2. **How the sport and era place them** at default weights: the player pool, global reach and
+   money that lift or hold them back, and the era where relevant (pre-TV money, a thin field).
+
+Rules:
+
+- Sport descriptions must agree with `data/sports.json` and use qualitative words ("the most
+  money", "modest prize money", "few nations"). No invented statistics about the sport, and no
+  rank positions ("rises to #3"), because the ranking moves.
+- Name what holds them back as plainly as what lifts them.
+- Plain language for a general reader, at most ~35 words per language.
+- Example: "23 Olympic golds, the most of any athlete, in a sport contested by almost every
+  nation. Swimming pays its stars little, which is what keeps him from the very top."
+
+The UI adds a computed "lifted by / held back by" line once a visitor changes the weights, so
+the summary only has to be right for the default ranking.
+
 ## Athlete scores (0–100, each with an en/sv rationale)
 
 All athlete scores are **relative to the athlete's own sport and gender**. How big, global or

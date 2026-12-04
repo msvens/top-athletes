@@ -21,7 +21,7 @@
 </script>
 
 <header class="border-b border-neutral-200 dark:border-neutral-800">
-	<div class="mx-auto flex max-w-4xl items-center justify-between px-4 py-3">
+	<div class="mx-auto flex max-w-3xl items-center justify-between px-4 py-3">
 		<a href="/{lang}/" class="font-semibold">{t.meta.title}</a>
 		<div class="flex items-center gap-4 text-sm">
 			<a

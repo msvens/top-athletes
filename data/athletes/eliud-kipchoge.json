@@ -2,6 +2,10 @@
 	"id": "Q9124",
 	"slug": "eliud-kipchoge",
 	"name": "Eliud Kipchoge",
+	"summary": {
+		"en": "Two Olympic marathon golds and the first sub-two-hour marathon, in one of the deepest global fields in sport, though distance running pays far less than the big pro leagues.",
+		"sv": "Två OS-guld i maraton och det första loppet under två timmar, i ett av idrottens djupaste globala fält, även om långdistanslöpning betalar långt mindre än de stora proffsligorna."
+	},
 	"sport": "athletics",
 	"discipline": {
 		"en": "Marathon",

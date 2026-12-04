@@ -2,6 +2,10 @@
 	"id": "Q11459",
 	"slug": "serena-williams",
 	"name": "Serena Williams",
+	"summary": {
+		"en": "23 Grand Slam singles titles across 18 years in women's tennis, the best-paid women's sport, played seriously in over a hundred countries.",
+		"sv": "23 Grand Slam-titlar i singel under 18 år i damtennisen, den bäst betalda damidrotten, som spelas seriöst i över hundra länder."
+	},
 	"sport": "tennis",
 	"gender": "f",
 	"countries": ["USA"],

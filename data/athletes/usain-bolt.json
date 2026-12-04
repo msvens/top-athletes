@@ -1,0 +1,67 @@
+{
+	"id": "Q1189",
+	"slug": "usain-bolt",
+	"name": "Usain Bolt",
+	"sport": "athletics",
+	"discipline": {
+		"en": "Sprint",
+		"sv": "Sprint"
+	},
+	"gender": "m",
+	"countries": ["JAM"],
+	"career": {
+		"start": 2002,
+		"end": 2017
+	},
+	"scores": {
+		"peak": {
+			"value": 99,
+			"rationale": {
+				"en": "Still holds the 100 m (9.58) and 200 m (19.19) world records; a margin over rivals unmatched in modern sprinting.",
+				"sv": "Innehar fortfarande världsrekorden på 100 m (9,58) och 200 m (19,19); en marginal till rivalerna utan motstycke i modern sprint."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "Dominant from 2008 to 2016 across three Olympic Games; long for a sprinter, whose careers at the top are usually short.",
+				"sv": "Dominant 2008–2016 under tre olympiska spel; länge för en sprinter, vars karriärer i toppen brukar vara korta."
+			}
+		},
+		"fieldDepth": {
+			"value": 98,
+			"rationale": {
+				"en": "Sprinting is a fully global modern event.",
+				"sv": "Sprint är en helt global, modern gren."
+			}
+		},
+		"culturalImpact": {
+			"value": 92,
+			"rationale": {
+				"en": "The most famous track athlete of the modern era and a global icon beyond the sport.",
+				"sv": "Den mest kända friidrottaren i modern tid och en global ikon även utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight Olympic gold medals, including the 100 m and 200 m at three straight Games (2008–2016).",
+				"sv": "Åtta OS-guld, bland annat 100 och 200 m i tre raka spel (2008–2016)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Usain_Bolt"
+		},
+		{
+			"text": {
+				"en": "World records in the 100 m (9.58) and 200 m (19.19), both set in 2009.",
+				"sv": "Världsrekord på 100 m (9,58) och 200 m (19,19), båda satta 2009."
+			},
+			"source": "https://en.wikipedia.org/wiki/Usain_Bolt"
+		}
+	],
+	"wikipedia": {
+		"en": "Usain Bolt",
+		"sv": "Usain Bolt"
+	},
+	"researched": "2026-12-04"
+}

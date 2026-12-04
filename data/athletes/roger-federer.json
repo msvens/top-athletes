@@ -1,0 +1,63 @@
+{
+	"id": "Q1426",
+	"slug": "roger-federer",
+	"name": "Roger Federer",
+	"sport": "tennis",
+	"gender": "m",
+	"countries": ["SUI"],
+	"career": {
+		"start": 1998,
+		"end": 2022
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "237 consecutive weeks at world No. 1; won 11 of 16 Grand Slams from 2004 to 2007.",
+				"sv": "237 veckor i rad som världsetta; vann 11 av 16 Grand Slam-turneringar 2004–2007."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "Won Grand Slams from 2003 to 2018.",
+				"sv": "Vann Grand Slam-titlar från 2003 till 2018."
+			}
+		},
+		"fieldDepth": {
+			"value": 100,
+			"rationale": {
+				"en": "Modern, global, fully professional men's tennis.",
+				"sv": "Modern, global och helt professionell herrtennis."
+			}
+		},
+		"culturalImpact": {
+			"value": 90,
+			"rationale": {
+				"en": "A global sports icon, admired far beyond tennis fans.",
+				"sv": "En global idrottsikon, beundrad långt utanför tennisvärlden."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "20 Grand Slam singles titles, including a record eight Wimbledon titles.",
+				"sv": "20 Grand Slam-titlar i singel, bland annat rekordmånga åtta Wimbledontitlar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Roger_Federer"
+		},
+		{
+			"text": {
+				"en": "310 weeks as world No. 1, including a record 237 consecutive weeks.",
+				"sv": "310 veckor som världsetta, varav rekordmånga 237 i rad."
+			},
+			"source": "https://en.wikipedia.org/wiki/Roger_Federer"
+		}
+	],
+	"wikipedia": {
+		"en": "Roger Federer",
+		"sv": "Roger Federer"
+	},
+	"researched": "2026-12-04"
+}

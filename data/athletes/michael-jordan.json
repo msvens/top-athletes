@@ -1,0 +1,70 @@
+{
+	"id": "Q41421",
+	"slug": "michael-jordan",
+	"name": "Michael Jordan",
+	"sport": "basketball",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1984,
+		"end": 2003
+	},
+	"scores": {
+		"peak": {
+			"value": 98,
+			"rationale": {
+				"en": "Six titles and six Finals MVPs in six Finals; ten scoring titles.",
+				"sv": "Sex mästerskap och sex finals-MVP på sex finaler; tio poängligatitlar."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "Dominant from about 1987 to 1998, with two retirements cutting into his prime.",
+				"sv": "Dominant cirka 1987–1998, med två avbrott i karriären under sina bästa år."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "The NBA was the world's best league, though far less international than today.",
+				"sv": "NBA var världens bästa liga, men långt mindre internationell än i dag."
+			}
+		},
+		"culturalImpact": {
+			"value": 98,
+			"rationale": {
+				"en": "A global cultural icon who turned basketball and sports marketing worldwide.",
+				"sv": "En global kulturikon som förändrade basketen och idrottsmarknadsföringen världen över."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Six NBA championships and six NBA Finals MVP awards (1991–93, 1996–98).",
+				"sv": "Sex NBA-mästerskap och sex finals-MVP (1991–93, 1996–98)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Michael_Jordan"
+		},
+		{
+			"text": {
+				"en": "Five NBA MVP awards and ten scoring titles.",
+				"sv": "Fem MVP-utmärkelser och tio poängligatitlar i NBA."
+			},
+			"source": "https://en.wikipedia.org/wiki/Michael_Jordan"
+		},
+		{
+			"text": {
+				"en": "Olympic gold medals in 1984 and 1992.",
+				"sv": "OS-guld 1984 och 1992."
+			},
+			"source": "https://en.wikipedia.org/wiki/Michael_Jordan"
+		}
+	],
+	"wikipedia": {
+		"en": "Michael Jordan",
+		"sv": "Michael Jordan"
+	},
+	"researched": "2026-12-04"
+}

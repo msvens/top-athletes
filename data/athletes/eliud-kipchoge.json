@@ -1,0 +1,74 @@
+{
+	"id": "Q9124",
+	"slug": "eliud-kipchoge",
+	"name": "Eliud Kipchoge",
+	"sport": "athletics",
+	"discipline": {
+		"en": "Marathon",
+		"sv": "Maraton"
+	},
+	"gender": "m",
+	"countries": ["KEN"],
+	"career": {
+		"start": 2002,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "Two Olympic marathon golds, two marathon world records and the first sub-two-hour marathon (unofficial).",
+				"sv": "Två OS-guld i maraton, två världsrekord och det första maratonloppet under två timmar (inofficiellt)."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "World-class on the track from 2003 and on the road until the early 2020s.",
+				"sv": "I världsklass på bana från 2003 och på landsväg in på 2020-talet."
+			}
+		},
+		"fieldDepth": {
+			"value": 98,
+			"rationale": {
+				"en": "Distance running has one of the deepest global fields in sport.",
+				"sv": "Långdistanslöpning har en av idrottens djupaste globala konkurrenser."
+			}
+		},
+		"culturalImpact": {
+			"value": 75,
+			"rationale": {
+				"en": "His sub-two-hour run made him globally known far beyond running.",
+				"sv": "Hans lopp under två timmar gjorde honom känd långt utanför löparvärlden."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic marathon champion in 2016 and 2020.",
+				"sv": "Olympisk mästare i maraton 2016 och 2020."
+			},
+			"source": "https://en.wikipedia.org/wiki/Eliud_Kipchoge"
+		},
+		{
+			"text": {
+				"en": "Ran the first sub-two-hour marathon (1:59:40, Vienna 2019, not record-eligible).",
+				"sv": "Sprang det första maratonloppet under två timmar (1:59:40, Wien 2019, ej godkänt som rekord)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Eliud_Kipchoge"
+		},
+		{
+			"text": {
+				"en": "5000 m world champion in 2003.",
+				"sv": "Världsmästare på 5000 m 2003."
+			},
+			"source": "https://en.wikipedia.org/wiki/Eliud_Kipchoge"
+		}
+	],
+	"wikipedia": {
+		"en": "Eliud Kipchoge",
+		"sv": "Eliud Kipchoge"
+	},
+	"researched": "2026-12-04"
+}

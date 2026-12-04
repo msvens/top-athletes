@@ -1,0 +1,67 @@
+{
+	"id": "Q101942",
+	"slug": "paavo-nurmi",
+	"name": "Paavo Nurmi",
+	"sport": "athletics",
+	"discipline": {
+		"en": "Middle and long distance",
+		"sv": "Medel- och långdistans"
+	},
+	"gender": "m",
+	"countries": ["FIN"],
+	"career": {
+		"start": 1920,
+		"end": 1932
+	},
+	"scores": {
+		"peak": {
+			"value": 97,
+			"rationale": {
+				"en": "Nine Olympic golds and 22 official world records across distances from 1500 m to 20 km.",
+				"sv": "Nio OS-guld och 22 officiella världsrekord på distanser från 1500 m till 20 km."
+			}
+		},
+		"longevity": {
+			"value": 85,
+			"rationale": {
+				"en": "Dominant from 1920 until he was banned for professionalism in 1932.",
+				"sv": "Dominant från 1920 tills han stängdes av för professionalism 1932."
+			}
+		},
+		"fieldDepth": {
+			"value": 45,
+			"rationale": {
+				"en": "Early-era field: a small group of mostly European and North American nations, with strict amateur rules.",
+				"sv": "Tidig era: få, mest europeiska och nordamerikanska, nationer och strikta amatörregler."
+			}
+		},
+		"culturalImpact": {
+			"value": 70,
+			"rationale": {
+				"en": "The original 'Flying Finn', an international celebrity of the 1920s.",
+				"sv": "Den ursprunglige 'flygande finnen', en internationell kändis på 1920-talet."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Nine Olympic gold medals (1920, 1924, 1928), including five at the 1924 Games.",
+				"sv": "Nio OS-guld (1920, 1924, 1928), varav fem vid spelen 1924."
+			},
+			"source": "https://en.wikipedia.org/wiki/Paavo_Nurmi"
+		},
+		{
+			"text": {
+				"en": "Set 22 official world records between 1500 m and 20 km.",
+				"sv": "Satte 22 officiella världsrekord mellan 1500 m och 20 km."
+			},
+			"source": "https://en.wikipedia.org/wiki/Paavo_Nurmi"
+		}
+	],
+	"wikipedia": {
+		"en": "Paavo Nurmi",
+		"sv": "Paavo Nurmi"
+	},
+	"researched": "2026-12-04"
+}

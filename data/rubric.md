@@ -1,0 +1,130 @@
+# Research rubric
+
+The contract for every number in `data/`. Whoever researches an athlete or a sport (a person or
+Claude Code) scores against this file, so that a 90 means the same thing in every sport and
+every batch. When the rubric changes, re-check the anchor athletes first.
+
+## Athlete scores (0–100, each with an en/sv rationale)
+
+All athlete scores are **relative to the athlete's own sport and gender**. How big, global or
+rich the sport is belongs to the sport values (P/B/E), never to these scores. A 99 in squash and
+a 99 in football both mean "nobody in this sport's history was more dominant".
+
+### Peak
+
+Supremacy at their best, typically over the best 3–5 seasons.
+
+| Band   | Meaning                                                                                                              |
+| ------ | -------------------------------------------------------------------------------------------------------------------- |
+| 98–100 | Statistical outlier, the undisputed peak in the sport's history. The gap to the next-best peak is itself remarkable. |
+| 94–97  | In any serious "best peak ever" conversation for the sport                                                           |
+| 89–93  | Clearly dominant era-defining peak: the best in the world by a margin for several years                              |
+| 82–88  | World #1 / multiple major titles, but shared the top with rivals                                                     |
+| 70–81  | Elite: major champion, consistently top 5 in the world                                                               |
+| < 70   | Very good but not era-defining (rarely belongs in this dataset)                                                      |
+
+Evidence, in order of weight:
+
+1. Titles relative to the sport's opportunities (majors, world titles, Olympic golds).
+2. Margin over contemporaries (records, unbeaten streaks, statistical gaps).
+3. Head-to-head against the best of the era.
+
+### Longevity
+
+How long they stayed at or near the top. This is not career length.
+
+| Band   | Meaning                                                                                  |
+| ------ | ---------------------------------------------------------------------------------------- |
+| 95–100 | World-class for 15+ years, or elite across what is normally two careers' worth of cycles |
+| 85–94  | 10–15 years at or near the top                                                           |
+| 70–84  | 6–10 years                                                                               |
+| 50–69  | 3–5 years (short peak, e.g. injury, early retirement, or a sport with short careers)     |
+| < 50   | A brief flash                                                                            |
+
+Adjust for the sport's normal career length. Ten years at the top in gymnastics is worth more
+than ten years in golf, so score gymnastics one band higher.
+
+### Field depth
+
+How deep the competition was in their era, compared with the sport's modern field (100 = a fully
+global, fully professional/open modern field).
+
+Lower it for:
+
+- few nations competing seriously at the time
+- excluded populations (racial segregation, amateur-only rules shutting out professionals)
+- split fields (pre-Open-era tennis, rival boxing bodies with no unification)
+- boycotts that removed the main rivals
+- a sport that was in its infancy
+
+| Band   | Meaning                                                                              |
+| ------ | ------------------------------------------------------------------------------------ |
+| 90–100 | Modern global field                                                                  |
+| 75–89  | Strong but somewhat narrower (e.g. the 1970s–80s Cold War blocs, some boycott years) |
+| 55–74  | Clearly thinner: mid-century, a few dominant nations, partial exclusion              |
+| 35–54  | Early era: small international field, significant exclusion (e.g. pre-1947 MLB)      |
+| < 35   | Pioneer era, very small field                                                        |
+
+### Cultural impact
+
+How far beyond the sport the athlete's significance reached: social change, global recognition,
+changing how the sport is played or seen.
+
+| Band   | Meaning                                                                     |
+| ------ | --------------------------------------------------------------------------- |
+| 95–100 | A world-historical figure beyond sport (Ali, Owens, Pelé)                   |
+| 80–94  | Globally famous far outside the sport; changed the sport's reach or culture |
+| 60–79  | A household name in their region/era; defining figure within the sport      |
+| 40–59  | Famous within the sport's audience                                          |
+| < 40   | Respected mainly by specialists                                             |
+
+## Sport values (per sport × gender, raw numbers)
+
+Each value is `{ value, basis, sources, confidence }`. `basis` says what was counted and how the
+number was reached. `confidence` is `sourced` only if `sources` actually support the number;
+otherwise it is `estimate`.
+
+- **practitioners**: people who regularly (at least monthly) play or train **the sport itself**,
+  organized or informal.
+  - Counts: pick-up football and recreational road races.
+  - Doesn't count: casual jogging, leisure swimming, cycling for transport.
+  - Source preference: federation census → national participation surveys extrapolated → credible
+    estimates. Federation marketing claims (often inflated) only as an upper bound.
+- **nations**: the number of nations whose athletes or teams **entered** the latest world
+  championship (or the sport's equivalent top global event), **including qualifying**.
+- **earnings**: annual competition income (prize money and salary, not endorsements) of roughly
+  the **50th-best-paid athlete** in the sport × gender, in current USD. This is the "talent
+  magnet": what an elite athlete can realistically earn, not the size of the market.
+
+The formulas that turn these into 0–100 scores are in `src/lib/model/sportScores.ts`.
+
+## Anchors
+
+Fixed reference points. A new athlete's scores should be explainable relative to the nearest
+anchor in their sport, or in a sport with a similar structure. Change an anchor only on purpose,
+and re-check that sport when you do.
+
+| Athlete           | Sport                        | Peak | Longevity | Field depth | Cultural impact |
+| ----------------- | ---------------------------- | ---- | --------- | ----------- | --------------- |
+| Lionel Messi      | Football                     | 97   | 97        | 100         | 90              |
+| Pelé              | Football                     | 97   | 85        | 70          | 98              |
+| Marta             | Football (women)             | 93   | 90        | 80          | 72              |
+| Usain Bolt        | Athletics                    | 99   | 86        | 98          | 92              |
+| Eliud Kipchoge    | Athletics                    | 96   | 92        | 98          | 75              |
+| Paavo Nurmi       | Athletics                    | 97   | 85        | 45          | 70              |
+| Michael Phelps    | Swimming                     | 99   | 88        | 95          | 85              |
+| Katie Ledecky     | Swimming (women)             | 98   | 95        | 92          | 60              |
+| Michael Jordan    | Basketball                   | 98   | 82        | 90          | 98              |
+| Serena Williams   | Tennis (women)               | 96   | 96        | 95          | 92              |
+| Roger Federer     | Tennis                       | 95   | 95        | 100         | 90              |
+| Muhammad Ali      | Boxing                       | 95   | 85        | 85          | 100             |
+| Don Bradman       | Cricket                      | 100  | 90        | 60          | 80              |
+| Wayne Gretzky     | Ice hockey                   | 99   | 90        | 85          | 75              |
+| Larisa Latynina   | Gymnastics (women)           | 94   | 88        | 70          | 55              |
+| Simone Biles      | Gymnastics (women)           | 99   | 92        | 95          | 85              |
+| Aleksandr Karelin | Wrestling                    | 99   | 88        | 85          | 55              |
+| Marit Bjørgen     | Cross-country skiing (women) | 95   | 97        | 95          | 50              |
+| Babe Ruth         | Baseball                     | 99   | 88        | 45          | 92              |
+| Tom Brady         | American football            | 92   | 100       | 95          | 80              |
+| Lewis Hamilton    | Motorsport                   | 94   | 94        | 98          | 82              |
+| Ma Long           | Table tennis                 | 98   | 92        | 92          | 55              |

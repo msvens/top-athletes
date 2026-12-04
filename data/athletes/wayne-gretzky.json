@@ -1,0 +1,63 @@
+{
+	"id": "Q209518",
+	"slug": "wayne-gretzky",
+	"name": "Wayne Gretzky",
+	"sport": "ice-hockey",
+	"gender": "m",
+	"countries": ["CAN"],
+	"career": {
+		"start": 1979,
+		"end": 1999
+	},
+	"scores": {
+		"peak": {
+			"value": 99,
+			"rationale": {
+				"en": "Held 61 NHL records at retirement; more career assists than any other player has total points.",
+				"sv": "Innehade 61 NHL-rekord när han slutade; fler assist under karriären än någon annan spelare har totala poäng."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "Elite from 1979 into the mid-1990s.",
+				"sv": "I eliten från 1979 in på mitten av 1990-talet."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "The NHL was then mainly Canadian and American; Soviet-bloc players came later.",
+				"sv": "NHL var då främst kanadensisk och amerikansk; spelare från östblocket kom senare."
+			}
+		},
+		"culturalImpact": {
+			"value": 75,
+			"rationale": {
+				"en": "'The Great One', an icon in North America who expanded hockey's US reach.",
+				"sv": "'The Great One', en ikon i Nordamerika som breddade hockeyn i USA."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four Stanley Cup titles and nine Hart Trophies as NHL MVP.",
+				"sv": "Fyra Stanley Cup-titlar och nio Hart Trophy som NHL:s mest värdefulle spelare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wayne_Gretzky"
+		},
+		{
+			"text": {
+				"en": "NHL career leader in goals (894 when he retired), assists and points.",
+				"sv": "Bäst i NHL-historien på mål (894 när han slutade), assist och poäng."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wayne_Gretzky"
+		}
+	],
+	"wikipedia": {
+		"en": "Wayne Gretzky",
+		"sv": "Wayne Gretzky"
+	},
+	"researched": "2026-12-04"
+}

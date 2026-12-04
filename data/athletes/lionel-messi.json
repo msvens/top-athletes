@@ -1,0 +1,70 @@
+{
+	"id": "Q615",
+	"slug": "lionel-messi",
+	"name": "Lionel Messi",
+	"sport": "football",
+	"gender": "m",
+	"countries": ["ARG"],
+	"career": {
+		"start": 2004,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 97,
+			"rationale": {
+				"en": "Eight Ballon d'Or awards, a record; scoring and creative output far above any contemporary for a decade.",
+				"sv": "Åtta Ballon d'Or, rekord; mål- och spelskapande produktion långt över alla samtida under ett decennium."
+			}
+		},
+		"longevity": {
+			"value": 97,
+			"rationale": {
+				"en": "World-class for two decades, from Barcelona's debut in 2004 to the 2022 World Cup title.",
+				"sv": "I världsklass i två decennier, från Barcelonadebuten 2004 till VM-guldet 2022."
+			}
+		},
+		"fieldDepth": {
+			"value": 100,
+			"rationale": {
+				"en": "Modern, fully global and professional field.",
+				"sv": "Modern, helt global och professionell konkurrens."
+			}
+		},
+		"culturalImpact": {
+			"value": 90,
+			"rationale": {
+				"en": "One of the most recognised people on earth; defined the 2000s–2020s for football fans everywhere.",
+				"sv": "En av världens mest kända personer; definierade 2000- och 2010-talets fotboll för fans överallt."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "FIFA World Cup winner (2022) and twice Golden Ball winner.",
+				"sv": "Världsmästare (2022) och tvåfaldig vinnare av Guldbollen i VM."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lionel_Messi"
+		},
+		{
+			"text": {
+				"en": "Eight Ballon d'Or awards, the most in history.",
+				"sv": "Åtta Ballon d'Or, flest i historien."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lionel_Messi"
+		},
+		{
+			"text": {
+				"en": "Four UEFA Champions League titles with Barcelona.",
+				"sv": "Fyra Champions League-titlar med Barcelona."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lionel_Messi"
+		}
+	],
+	"wikipedia": {
+		"en": "Lionel Messi",
+		"sv": "Lionel Messi"
+	},
+	"researched": "2026-12-04"
+}

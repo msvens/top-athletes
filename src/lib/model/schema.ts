@@ -1,0 +1,120 @@
+/**
+ * The shape of everything in `data/`. Shared by the data scripts (which validate the files)
+ * and the app (which reads them at build time).
+ */
+import { z } from 'zod';
+
+export const GENDERS = ['m', 'f'] as const;
+export type Gender = (typeof GENDERS)[number];
+
+export const CATEGORIES = [
+	'team',
+	'racket',
+	'combat',
+	'athletics',
+	'aquatics',
+	'winter',
+	'motor',
+	'cycling',
+	'gymnastics',
+	'target',
+	'other'
+] as const;
+
+const Localized = z.object({ en: z.string().min(1), sv: z.string().min(1) }).strict();
+export type Localized = z.infer<typeof Localized>;
+
+const slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'lowercase-kebab-case');
+
+/**
+ * One raw, sourced measurement for a sport × gender. `estimate` values are placeholders until
+ * researched; `sourced` values must cite at least one source (checked in crossCheck).
+ */
+export const SportValue = z
+	.object({
+		value: z.number().positive(),
+		basis: z.string().min(1),
+		sources: z.array(z.url()),
+		confidence: z.enum(['sourced', 'estimate'])
+	})
+	.strict();
+export type SportValue = z.infer<typeof SportValue>;
+
+export const SportValues = z
+	.object({
+		/** Regular participants worldwide (people). */
+		practitioners: SportValue,
+		/** National federations that entered the latest world championship (or equivalent). */
+		nations: SportValue,
+		/** Annual competition earnings (prize + salary) of about the 50th-best-paid athlete, USD. */
+		earnings: SportValue
+	})
+	.strict();
+export type SportValues = z.infer<typeof SportValues>;
+
+export const Sport = z
+	.object({
+		id: slug,
+		name: Localized,
+		category: z.enum(CATEGORIES),
+		/** Played seriously in only a few countries (NFL, MLB, NHL, cricket...): filterable. */
+		regional: z.boolean(),
+		values: z
+			.object({ m: SportValues.optional(), f: SportValues.optional() })
+			.strict()
+			.refine((v) => v.m || v.f, 'at least one of m/f'),
+		notes: z.string().optional()
+	})
+	.strict();
+export type Sport = z.infer<typeof Sport>;
+
+export const Sports = z.array(Sport);
+
+const Score = z
+	.object({
+		value: z.number().int().min(0).max(100),
+		rationale: Localized
+	})
+	.strict();
+
+export const Athlete = z
+	.object({
+		/** Wikidata QID: the athlete's identity. */
+		id: z.string().regex(/^Q\d+$/),
+		slug,
+		name: z.string().min(1),
+		sport: slug,
+		discipline: Localized.optional(),
+		gender: z.enum(GENDERS),
+		countries: z.array(z.string().regex(/^[A-Z]{3}$/)).min(1),
+		career: z
+			.object({
+				start: z.number().int().min(1850),
+				/** null = still active */
+				end: z.number().int().min(1850).nullable()
+			})
+			.strict(),
+		scores: z
+			.object({
+				peak: Score,
+				longevity: Score,
+				fieldDepth: Score,
+				culturalImpact: Score
+			})
+			.strict(),
+		achievements: z.array(z.object({ text: Localized, source: z.url() }).strict()).min(1),
+		wikipedia: z.object({ en: z.string().min(1), sv: z.string().min(1).optional() }).strict(),
+		researched: z.iso.date()
+	})
+	.strict();
+export type Athlete = z.infer<typeof Athlete>;
+
+export const Countries = z.record(z.string().regex(/^[A-Z]{3}$/), Localized);
+export type Countries = z.infer<typeof Countries>;
+
+export interface Dataset {
+	sports: Sport[];
+	countries: Countries;
+	/** With the file name each athlete was read from, so checks can report it. */
+	athletes: { file: string; athlete: Athlete }[];
+}

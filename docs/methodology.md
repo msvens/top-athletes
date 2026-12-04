@@ -68,3 +68,27 @@ To let users explore how rankings shift, expose the following parameters in the 
 - **Toggles:**
   - `Include/Exclude Regional Leagues (NFL, NHL, MLB, Cricket)`
   - `Filter by Era / Active vs. Retired / Sport Category`
+
+---
+
+## 6. Current implementation (2026-12)
+
+The original spec above has been turned into a concrete model. Summary (full details in
+`PLAN.md` → "Scoring model"; research rules in `data/rubric.md`):
+
+- **Dominance is split** into **Peak** and **Longevity** (per athlete). A balance slider blends
+  them.
+- **P, B and E are sport × gender values**, stored as raw, sourced numbers and turned into 0–100
+  by fixed formulas:
+  - practitioners → P (log scale)
+  - nations entering the world championship → B
+  - competition earnings of the ~50th-best-paid athlete → E (log scale)
+- The **era correction** (§3A) pulls a pre-TV-era career's E toward the median E of all
+  sports. It moves today's rich sports down and poor sports up for old careers, and never
+  multiplies E down.
+- **Field depth** (new, per athlete, default off) discounts P and B when the field of the
+  athlete's era was thin: few nations, segregation, amateur rules, boycotts.
+- **Cultural impact** (new, per athlete, default weight 0) is an opt-in axis for "transcended
+  the sport".
+- The 25-athlete thematic tiers (§3C) are not hard-coded. They are expected to emerge from the
+  default weights.

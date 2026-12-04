@@ -1,0 +1,63 @@
+{
+	"id": "Q36107",
+	"slug": "muhammad-ali",
+	"name": "Muhammad Ali",
+	"sport": "boxing",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1960,
+		"end": 1981
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Beat Liston, Frazier and Foreman in the deepest heavyweight era; three-time lineal champion.",
+				"sv": "Besegrade Liston, Frazier och Foreman i tungviktens starkaste era; trefaldig obestridd mästare."
+			}
+		},
+		"longevity": {
+			"value": 85,
+			"rationale": {
+				"en": "Champion from 1964 to 1978, despite losing three and a half prime years to his ban.",
+				"sv": "Mästare från 1964 till 1978, trots att avstängningen tog tre och ett halvt av hans bästa år."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A strong heavyweight era, but a narrower international field than today.",
+				"sv": "En stark tungviktsera, men smalare internationell konkurrens än i dag."
+			}
+		},
+		"culturalImpact": {
+			"value": 100,
+			"rationale": {
+				"en": "A world-historical figure for civil rights, religious freedom and opposition to the Vietnam War.",
+				"sv": "En världshistorisk gestalt inom medborgarrätt, religionsfrihet och motståndet mot Vietnamkriget."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "First three-time lineal world heavyweight champion.",
+				"sv": "Den förste att tre gånger bli obestridd världsmästare i tungvikt."
+			},
+			"source": "https://en.wikipedia.org/wiki/Muhammad_Ali"
+		},
+		{
+			"text": {
+				"en": "Olympic light heavyweight gold medallist (1960).",
+				"sv": "Olympisk mästare i lätt tungvikt (1960)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Muhammad_Ali"
+		}
+	],
+	"wikipedia": {
+		"en": "Muhammad Ali",
+		"sv": "Muhammad Ali"
+	},
+	"researched": "2026-12-04"
+}

@@ -1,0 +1,63 @@
+{
+	"id": "Q313381",
+	"slug": "tom-brady",
+	"name": "Tom Brady",
+	"sport": "american-football",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 2000,
+		"end": 2022
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Seven Super Bowl titles, more than any franchise; five Super Bowl MVPs.",
+				"sv": "Sju Super Bowl-titlar, fler än någon klubb; fem gånger Super Bowl-MVP."
+			}
+		},
+		"longevity": {
+			"value": 100,
+			"rationale": {
+				"en": "Elite quarterback for about 20 seasons, winning a Super Bowl at 43.",
+				"sv": "Elitquarterback i cirka 20 säsonger, vann Super Bowl som 43-åring."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "The modern NFL; the American player pool is deep.",
+				"sv": "Modern NFL; den amerikanska spelarbasen är djup."
+			}
+		},
+		"culturalImpact": {
+			"value": 80,
+			"rationale": {
+				"en": "A household name in the US and a symbol of longevity in sport.",
+				"sv": "Ett välkänt namn i USA och en symbol för uthållighet inom idrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven Super Bowl titles and five Super Bowl MVP awards.",
+				"sv": "Sju Super Bowl-titlar och fem Super Bowl-MVP."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tom_Brady"
+		},
+		{
+			"text": {
+				"en": "NFL career leader in passing yards and touchdown passes at retirement.",
+				"sv": "Etta i NFL-historien på passningsyards och touchdownpassningar när han slutade."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tom_Brady"
+		}
+	],
+	"wikipedia": {
+		"en": "Tom Brady",
+		"sv": "Tom Brady"
+	},
+	"researched": "2026-12-04"
+}

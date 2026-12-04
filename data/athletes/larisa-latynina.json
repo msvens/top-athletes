@@ -1,0 +1,63 @@
+{
+	"id": "Q22102",
+	"slug": "larisa-latynina",
+	"name": "Larisa Latynina",
+	"sport": "gymnastics",
+	"gender": "f",
+	"countries": ["URS"],
+	"career": {
+		"start": 1954,
+		"end": 1966
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Nine Olympic golds and all-around titles at two Olympic Games.",
+				"sv": "Nio OS-guld och mångkampstitlar vid två olympiska spel."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Olympic medals at three Games (1956–1964), an exceptional span for a gymnast.",
+				"sv": "OS-medaljer vid tre spel (1956–1964), ett exceptionellt spann för en gymnast."
+			}
+		},
+		"fieldDepth": {
+			"value": 70,
+			"rationale": {
+				"en": "Women's gymnastics was dominated by a few Eastern Bloc nations.",
+				"sv": "Damgymnastiken dominerades av ett fåtal östblocksländer."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "Famous in the Soviet Union and among gymnastics fans; little known beyond them.",
+				"sv": "Känd i Sovjetunionen och bland gymnastikintresserade; mindre känd utanför."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "18 Olympic medals (nine gold), a record that stood for 48 years.",
+				"sv": "18 OS-medaljer (nio guld), ett rekord som stod sig i 48 år."
+			},
+			"source": "https://en.wikipedia.org/wiki/Larisa_Latynina"
+		},
+		{
+			"text": {
+				"en": "Olympic all-around champion in 1956 and 1960.",
+				"sv": "Olympisk mästare i mångkamp 1956 och 1960."
+			},
+			"source": "https://en.wikipedia.org/wiki/Larisa_Latynina"
+		}
+	],
+	"wikipedia": {
+		"en": "Larisa Latynina",
+		"sv": "Larisa Latynina"
+	},
+	"researched": "2026-12-04"
+}

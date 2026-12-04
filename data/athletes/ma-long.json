@@ -1,0 +1,63 @@
+{
+	"id": "Q459114",
+	"slug": "ma-long",
+	"name": "Ma Long",
+	"sport": "table-tennis",
+	"gender": "m",
+	"countries": ["CHN"],
+	"career": {
+		"start": 2003,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 98,
+			"rationale": {
+				"en": "Career Grand Slam twice, beating the deepest field in the sport, China's own.",
+				"sv": "Karriär-Grand Slam två gånger, mot sportens djupaste konkurrens, Kinas egen."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "World No. 1 for a record 64 months, and Olympic champion in 2016, 2020 and 2024 (team).",
+				"sv": "Världsetta i rekordlånga 64 månader och olympisk mästare 2016, 2020 och 2024 (lag)."
+			}
+		},
+		"fieldDepth": {
+			"value": 92,
+			"rationale": {
+				"en": "Modern table tennis is global, though Chinese players dominate the top.",
+				"sv": "Modern bordtennis är global, även om kinesiska spelare dominerar toppen."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A huge star in China; much less known elsewhere.",
+				"sv": "En stor stjärna i Kina; betydligt mindre känd i övriga världen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic singles champion in 2016 and 2020.",
+				"sv": "Olympisk mästare i singel 2016 och 2020."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ma_Long"
+		},
+		{
+			"text": {
+				"en": "Three-time world singles champion (2015, 2017, 2019).",
+				"sv": "Trefaldig världsmästare i singel (2015, 2017, 2019)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ma_Long"
+		}
+	],
+	"wikipedia": {
+		"en": "Ma Long",
+		"sv": "Ma Long"
+	},
+	"researched": "2026-12-04"
+}

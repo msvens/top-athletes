@@ -1,0 +1,63 @@
+{
+	"id": "Q313591",
+	"slug": "don-bradman",
+	"name": "Don Bradman",
+	"sport": "cricket",
+	"gender": "m",
+	"countries": ["AUS"],
+	"career": {
+		"start": 1928,
+		"end": 1948
+	},
+	"scores": {
+		"peak": {
+			"value": 100,
+			"rationale": {
+				"en": "Test batting average of 99.94, about 60% above anyone else with a long career; the greatest statistical outlier in major sport.",
+				"sv": "Testgenomsnitt på 99,94, ungefär 60 % över alla andra med lång karriär; den största statistiska avvikelsen i stor idrott."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "At the top for 20 years, from 1928 to 1948, with the Second World War in between.",
+				"sv": "I toppen i 20 år, från 1928 till 1948, med andra världskriget emellan."
+			}
+		},
+		"fieldDepth": {
+			"value": 60,
+			"rationale": {
+				"en": "Test cricket was played by only a handful of nations, mostly England and Australia.",
+				"sv": "Testcricket spelades av ett fåtal nationer, främst England och Australien."
+			}
+		},
+		"culturalImpact": {
+			"value": 80,
+			"rationale": {
+				"en": "A national icon in Australia and the most famous name in cricket history.",
+				"sv": "En nationalikon i Australien och det mest kända namnet i crickethistorien."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Test batting average of 99.94, the highest in history by far.",
+				"sv": "Testgenomsnitt på 99,94, det klart högsta i historien."
+			},
+			"source": "https://en.wikipedia.org/wiki/Don_Bradman"
+		},
+		{
+			"text": {
+				"en": "Scored 6,996 runs in 52 Tests with 29 centuries.",
+				"sv": "Gjorde 6 996 runs på 52 testmatcher med 29 centuries."
+			},
+			"source": "https://en.wikipedia.org/wiki/Don_Bradman"
+		}
+	],
+	"wikipedia": {
+		"en": "Don Bradman",
+		"sv": "Donald Bradman"
+	},
+	"researched": "2026-12-04"
+}

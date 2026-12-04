@@ -1,0 +1,63 @@
+{
+	"id": "Q228616",
+	"slug": "marta",
+	"name": "Marta",
+	"sport": "football",
+	"gender": "f",
+	"countries": ["BRA"],
+	"career": {
+		"start": 2002,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Six-time FIFA World Player of the Year, five of them in a row (2006–2010).",
+				"sv": "Sexfaldig världens bästa spelare enligt FIFA, varav fem år i rad (2006–2010)."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "At or near the top of the women's game for well over a decade, scoring at six World Cups.",
+				"sv": "I eller nära toppen av damfotbollen i över ett decennium, målskytt i sex VM."
+			}
+		},
+		"fieldDepth": {
+			"value": 80,
+			"rationale": {
+				"en": "Women's football was much thinner and less professional during her peak than it is today.",
+				"sv": "Damfotbollen var betydligt tunnare och mindre professionell under hennes toppår än i dag."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "The defining figure of the women's game for a generation, and a symbol of women's football in Brazil.",
+				"sv": "Damfotbollens stora profil under en generation och en symbol för damfotbollen i Brasilien."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Six-time FIFA World Player of the Year.",
+				"sv": "Sexfaldig världens bästa spelare enligt FIFA."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marta_(footballer)"
+		},
+		{
+			"text": {
+				"en": "All-time top scorer in Women's and Men's World Cup history (17 goals).",
+				"sv": "Flest mål i VM-historien för damer och herrar (17 mål)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marta_(footballer)"
+		}
+	],
+	"wikipedia": {
+		"en": "Marta (footballer)",
+		"sv": "Marta (fotbollsspelare)"
+	},
+	"researched": "2026-12-04"
+}

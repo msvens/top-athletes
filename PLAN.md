@@ -2,102 +2,134 @@
 
 A public, bilingual (en/sv) web app that ranks the greatest athletes of all time with a
 multi-factor model, where visitors can re-weight (or switch off) each factor and watch the ranking
-change. Source material: `pre-claude/` (methodology spec + three LLM-generated datasets).
+change. Source material: `pre-claude/` (local only; methodology spec + three LLM-generated
+datasets).
 
 This file is the source of truth for decisions and progress. Tick boxes as phases complete.
 
 ## Status
 
-| Phase | Scope                                                   | State |
-| ----- | ------------------------------------------------------- | ----- |
-| 0     | Repo + scaffold + tooling                               | ✅    |
-| 1     | Data foundations: schema, sports table, rubric          | ⬜    |
-| 2     | Research tooling (Claude Code skills + scripts)         | ⬜    |
-| 3     | Calibration run (~20 anchor athletes), then grow to 500 | ⬜    |
-| 4     | Public app: scoring engine, ranking UI, athlete pages   | ⬜    |
-| 5     | Polish + production build handed over for hosting       | ⬜    |
+| Phase | Scope                                                                      | State |
+| ----- | -------------------------------------------------------------------------- | ----- |
+| 0     | Repo + scaffold + tooling                                                  | ✅    |
+| 1     | Data foundations: schema, scoring model, rubric, 22 anchors, validate/rank | ✅    |
+| 2     | Thin UI: ranking list with sliders/toggles over the anchors (en/sv)        | ⬜    |
+| 3     | Research tooling: Claude Code skills, `enrich` (images), `report`          | ⬜    |
+| 4     | Bulk run to 500 athletes + sourcing the sport values                       | ⬜    |
+| 5     | Athlete pages, credits page, polish, production build                      | ⬜    |
 
 ## Decisions
 
-| Concern        | Decision                                                                                            | Why                                                                                                                                                                                                                                                        |
-| -------------- | --------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Stack          | SvelteKit 2, Svelte 5 (runes forced), Tailwind v4, Vitest, pnpm, TS 6                               | Same as `chess` / `mphotos-svelte` / `cv`.                                                                                                                                                                                                                 |
-| Data store     | **Files in git** (`data/`), no database                                                             | The site never writes at runtime. Git gives diffable, reviewable history of every scoring change, which matters for a contested ranking in a public repo. Claude Code works natively on files.                                                             |
-| Editing        | **Only via the repo** (Claude Code skills, scripts, hand edits, PRs). No admin UI                   | An editor would be a second write path to keep in sync. Repo-only means one source of truth.                                                                                                                                                               |
-| Rendering      | `adapter-static`, **prerendered** pages (not a client-only SPA like `chess`)                        | Data is known at build time; prerendering gives real HTML per athlete for search engines. Ranking with custom weights is recomputed client-side (500 rows is instant).                                                                                     |
-| Hosting        | Owner's own servers (static files behind nginx)                                                     | Out of scope for this repo beyond producing `build/`.                                                                                                                                                                                                      |
-| Languages      | en + sv from day one; **URL-prefixed** (`/en/...`, `/sv/...`), `/` redirects                        | Each language is prerendered as its own pages so both are indexable and there's no language flash. UI strings in `$lib/translations.ts`; data has `{ en, sv }` text fields.                                                                                |
-| Identity       | Wikidata QID is the athlete's unique key                                                            | Kills duplicates (the pre-claude data had 56 exact + fuzzy dupes) and links to structured facts.                                                                                                                                                           |
-| Images         | Wikimedia Commons only (Wikidata P18 or a manual override), **downloaded, cropped and self-hosted** | Commons images are freely licensed; Wikipedia lead images are often non-free. Self-hosting avoids leaking visitor IPs to a third party (GDPR), avoids depending on Wikimedia's URLs and thumbnail rules, and allows square face crops. See "Images" below. |
-| Weight sliders | Weights are relative (0 disables a factor); score = weighted mean                                   | Simple, explainable, and "turn off money" is just weight 0.                                                                                                                                                                                                |
-| State in URL   | Slider/toggle state is encoded in query params                                                      | Shareable custom rankings without any backend.                                                                                                                                                                                                             |
+| Concern           | Decision                                                                                            | Why                                                                                                                                                                                                                                                        |
+| ----------------- | --------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Stack             | SvelteKit 2, Svelte 5 (runes forced), Tailwind v4, Vitest, pnpm, TS 6                               | Same as `chess` / `mphotos-svelte` / `cv`.                                                                                                                                                                                                                 |
+| Data store        | **Files in git** (`data/`), no database                                                             | The site never writes at runtime. Git gives diffable, reviewable history of every scoring change, which matters for a contested ranking in a public repo. Claude Code works natively on files.                                                             |
+| Editing           | **Only via the repo** (Claude Code skills, scripts, hand edits, PRs). No admin UI                   | An editor would be a second write path to keep in sync. Repo-only means one source of truth.                                                                                                                                                               |
+| Rendering         | `adapter-static`, **prerendered** pages (not a client-only SPA like `chess`)                        | Data is known at build time; prerendering gives real HTML per athlete for search engines. Ranking with custom weights is recomputed client-side (500 rows is instant).                                                                                     |
+| Hosting           | Owner's own servers (static files behind nginx)                                                     | Out of scope for this repo beyond producing `build/`.                                                                                                                                                                                                      |
+| Languages         | en + sv from day one; **URL-prefixed** (`/en/...`, `/sv/...`), `/` redirects                        | Each language is prerendered as its own pages so both are indexable and there's no language flash. UI strings in `$lib/translations.ts`; data has `{ en, sv }` text fields.                                                                                |
+| Identity          | Wikidata QID is the athlete's unique key                                                            | Kills duplicates (the pre-claude data had 56 exact + fuzzy dupes) and links to structured facts.                                                                                                                                                           |
+| Sport values      | **Per sport × gender**, stored as **raw sourced numbers** (people, nations, USD) → 0–100 by formula | Women's football has its own pool and money. Arguments become about a sourced number, not a gut score.                                                                                                                                                     |
+| Sport granularity | Sport level only; the discipline is a display label                                                 | Talent flows to an event (sprint, pole vault) from the same athletics pool. The within-discipline comparison is what the athlete scores capture.                                                                                                           |
+| Countries         | IOC codes (`data/countries.json`), plus football home nations if needed                             | Cover historical states (URS, GDR, TCH, YUG) that ISO 3166-1 lacks.                                                                                                                                                                                        |
+| Images            | Wikimedia Commons only (Wikidata P18 or a manual override), **downloaded, cropped and self-hosted** | Commons images are freely licensed; Wikipedia lead images are often non-free. Self-hosting avoids leaking visitor IPs to a third party (GDPR), avoids depending on Wikimedia's URLs and thumbnail rules, and allows square face crops. See "Images" below. |
+| Weight sliders    | Weights are relative (0 disables a factor); score = weighted mean                                   | Simple, explainable, and "turn off money" is just weight 0.                                                                                                                                                                                                |
+| State in URL      | Slider/toggle state is encoded in query params                                                      | Shareable custom rankings without any backend.                                                                                                                                                                                                             |
+| Finding athletes  | **Prompt-driven skills**, not hard-coded selection logic                                            | Claude does candidate discovery and research from specific prompts plus checkable lists (Wikidata, award lists). Scripts only fetch, validate and report.                                                                                                  |
+| Target size       | **500 athletes**                                                                                    | Research a wider candidate pool (≈600–800) where needed; the model decides who makes the top 500.                                                                                                                                                          |
 
 ## Scoring model
 
-Per-athlete: **D** (dominance, 0–100) from research against `data/rubric.md`.
-Per-sport (in `data/sports.json`, never per athlete): **P** (practitioner pool), **B** (country
-breadth), **E** (economic pull), each 0–100 with sources.
+Implemented in `src/lib/model/` (pure functions, unit-tested). Research rules for every input:
+`data/rubric.md`.
+
+**Per sport × gender** (`data/sports.json`), raw values → scores (`sportScores.ts`):
+
+| Raw value       | What                                                              | Score                                  |
+| --------------- | ----------------------------------------------------------------- | -------------------------------------- |
+| `practitioners` | Regular participants worldwide                                    | **P**: log scale, 100k → 0, 250M → 100 |
+| `nations`       | Nations entering the latest world championship (incl. qualifying) | **B**: linear, 200 → 100               |
+| `earnings`      | Competition income of about the 50th-best-paid athlete, USD/yr    | **E**: log scale, $20k → 0, $20M → 100 |
+
+**Per athlete** (0–100, each with an en/sv rationale): `peak`, `longevity`, `fieldDepth`,
+`culturalImpact`.
+
+**Score** (`score.ts`):
 
 ```
-score = (wD·D + wP·P + wB·B + wE·E_eff) / (wD + wP + wB + wE)
-E_eff = h·E + (1 − h)·E_baseline
-h     = eraFactor(careerMidpoint) scaled by the era slider   // 0 ≈ pre-1960, 1 ≈ post-1985
+D      = b·peak + (1−b)·longevity                      // b = peak/longevity balance
+depth  = 1 − s_f·(1 − fieldDepth/100)                  // s_f = field-depth adjustment
+P_eff  = P·depth,  B_eff = B·depth
+h      = clamp((careerMid − 1960)/(1990 − 1960), 0, 1) // careerMid uses current year if active
+h'     = 1 − s_e·(1 − h)                               // s_e = era correction
+E_eff  = E_base + h'·(E − E_base)                      // E_base = median E over sport×gender rows
+score  = Σ wᵢ·xᵢ / Σ wᵢ  over {D, P_eff, B_eff, E_eff, C}
 ```
 
-The era correction pulls old-era E toward a baseline instead of multiplying it down. The
-pre-claude data's multiplier would have _lowered_ Pelé's score, the opposite of the intent. The
-exact curve and baseline get settled during calibration (phase 3).
+- **Era correction** (not "protection"): before TV money, money didn't concentrate talent, so a
+  career's E is pulled toward the baseline. That lowers old athletes from today's rich sports
+  (Babe Ruth, Pelé) and raises old athletes from poor ones (Nurmi). It never multiplies E down.
+- **Field depth:** a thin historical field (segregation, few nations, amateur rules) discounts
+  P and B. Default off, because it pushes against the era correction; visitors can switch it on.
+- **Defaults** (`settings.ts`, calibrated on the 22 anchors): wD .45, wP .2, wB .15, wE .2,
+  wC 0, b .6, era correction 1, field depth 0.
 
-UI controls (from the methodology): sliders for D, P+B (or separate), E, era protection; toggles
-for regional leagues (sport-level `regional` flag), era, active/retired, gender, sport category.
+UI controls: weight sliders (D, P, B, E, C), peak/longevity balance, era correction, field depth.
+Toggles: regional sports (the sport-level `regional` flag), gender, era, active/retired, sport
+category.
 
 Out of scope by rule: Paralympic/adaptive sports. Do not reintroduce the abandoned approaches in
-`docs/methodology.md` (individual earnings, raw or era-adjusted; zero money component as the
-_only_ model). Weight 0 on E is still allowed as a user choice.
+`docs/methodology.md` (individual earnings, raw or era-adjusted). Weight 0 on E is still allowed
+as a user choice.
 
-## Repo layout (target)
+### Calibration notes (phase 1, 22 anchors)
+
+- Default top 5: Messi, Jordan, Pelé, Federer, Kipchoge. The last five are low-E, small-pool
+  specialists (Karelin, Latynina, Biles, Bjørgen), as the methodology's tiers intend.
+- `wE=0` lifts the Olympic sports (Phelps, Ledecky, Biles) and drops Brady, Gretzky and
+  Hamilton to the bottom.
+- `era=0` lifts Babe Ruth from #18 to #6, which confirms the correction works as intended.
+- With only 22 elite anchors, D varies little (≈90–97), so the sport values dominate. Re-check
+  the weights once the 500 spread D across 70–100.
+
+## Repo layout
 
 ```
 data/
-  sports.json              one row per sport: P, B, E, category, regional, names {en, sv}, sources
-  athletes/<slug>.json     one file per athlete (schema below)
-  rubric.md                dominance rubric + calibration anchors
-docs/methodology.md        from pre-claude, kept current
-scripts/                   tsx: validate, enrich (Wikidata), report
-.claude/skills/            find-athletes, research-athlete, score-sport
+  sports.json              sport × gender raw values (P/B/E inputs), names {en, sv}, category, regional
+  countries.json           IOC code → {en, sv}
+  athletes/<slug>.json     one file per athlete
+  rubric.md                research contract: score bands, measurement definitions, anchors
+docs/methodology.md        the ranking idea, abandoned approaches, current model summary
+scripts/                   tsx: validate, rank (later: enrich, report)
+src/lib/model/             schema (zod), sportScores, score, settings, validate (crossCheck)
+.claude/skills/            find-athletes, research-athlete, score-sport (phase 3)
 src/                       SvelteKit app
 pre-claude/                original material, gitignored (local only); candidate name list only
 ```
 
-### Athlete file (draft)
+### Athlete file
+
+The schema is `src/lib/model/schema.ts`. Example: `data/athletes/lionel-messi.json`. Fields:
+
+- `id` (QID), `slug`, `name`, `sport`, optional `discipline` `{en, sv}`
+- `gender` (`m`/`f`), `countries` (IOC codes), `career` `{start, end | null}`
+- `scores.{peak, longevity, fieldDepth, culturalImpact}` = `{value, rationale: {en, sv}}`
+- `achievements[]` = `{text: {en, sv}, source}`
+- `wikipedia` `{en, sv?}`, `researched` (date)
+- Added in phase 3: `image`
 
 ```jsonc
-{
-	"id": "Q615", // Wikidata QID
-	"slug": "lionel-messi",
-	"name": "Lionel Messi",
-	"sport": "football", // key into sports.json
-	"gender": "m",
-	"countries": ["AR"],
-	"career": { "start": 2004, "end": null }, // null = active
-	"dominance": 98,
-	"dominanceRationale": { "en": "...", "sv": "..." },
-	"achievements": [{ "text": { "en": "...", "sv": "..." }, "source": "https://..." }],
-	"image": {
-		"file": "Lionel_Messi_20180626.jpg", // Commons filename (canonical); set by hand to override P18
-		"override": false, // true = enrich must not replace `file`
-		"author": "...", // plain text (Commons returns HTML)
-		"authorUrl": "https://...",
-		"license": "CC BY-SA 3.0",
-		"licenseUrl": "https://...",
-		"crop": { "x": 0.5, "y": 0.3 } // optional focal point (0–1); default = sharp attention crop
-	},
-	"wikipedia": { "en": "Lionel_Messi", "sv": "Lionel_Messi" },
-	"researched": "2026-12-04"
+"image": {
+	"file": "Lionel_Messi_20180626.jpg",   // Commons filename (canonical); set by hand to override P18
+	"override": false,                     // true = enrich must not replace `file`
+	"author": "...",                       // plain text (Commons returns HTML)
+	"authorUrl": "https://...",
+	"license": "CC BY-SA 3.0",
+	"licenseUrl": "https://...",
+	"crop": { "x": 0.5, "y": 0.3 }         // optional focal point (0–1); default = sharp attention crop
 }
 ```
-
-Validated with zod in `scripts/validate.ts`. The same schema types the app.
 
 ## Images
 
@@ -122,32 +154,52 @@ Validated with zod in `scripts/validate.ts`. The same schema types the app.
 - **Licensing in the repo:** code is MIT. `static/athletes/**` is excluded, and each image keeps its
   own licence, as stated in `LICENSE`/README.
 - **Fallback:** an initials badge in the sport's colour.
-- **Size:** ~50–70 KB per athlete (~35 MB at 500, ~70 MB at 1000), committed. Only the WebP
-  renditions are committed. Downloaded originals go to a gitignored cache (`.cache/images/`).
-  `enrich` rewrites a rendition only when its source file or crop changes, and its encoder settings
-  are fixed, so re-runs don't churn binaries into history. If size ever becomes an issue, move
+- **Size:** ~50–70 KB per athlete (~35 MB at 500), committed. Only the WebP renditions are
+  committed. Downloaded originals go to a gitignored cache (`.cache/images/`). `enrich` rewrites a
+  rendition only when its source file or crop changes, and its encoder settings are fixed, so
+  re-runs don't churn binaries into history. If size ever becomes an issue, move
   `static/athletes/` to Git LFS.
 
-## Research tooling (phase 2)
+## Research tooling (phase 3)
 
-All offline, run by the owner. Nothing agent-like ships in the app.
+All offline, run by the owner in Claude Code. Nothing agent-like ships in the app.
 
-- **Claude Code skills** (`.claude/skills/`):
-  - `find-athletes <sport|era|gap>`: proposes candidates not already in `data/athletes/`.
-  - `research-athlete <name>`: resolves the QID and writes the athlete file. Includes achievements
-    with sources and a dominance score with rationale per the rubric, in both languages.
-  - `score-sport <sport>`: sets P/B/E with sources.
-  - Bulk runs: the same skills headless (`claude -p`) in batches.
+- **Claude Code skills** (`.claude/skills/`). These are prompts with explicit instructions and
+  checklists, not hard-coded selection logic.
+  - `find-athletes <sport|era|gap>`:
+    - Starts from checkable lists (Wikidata queries for Olympic/world champions, record holders,
+      halls of fame, award lists), with Claude's knowledge filling the gaps.
+    - Removes athletes already in the data, by QID.
+    - Sizes the candidate count per sport by the best score the sport can reach under any slider
+      setting: a regional sport needs its top few, athletics needs dozens.
+  - `research-athlete <name>`: resolves the QID and writes the athlete file. That includes
+    sourced achievements and the four scores with en/sv rationales, judged against the rubric and
+    the anchors.
+  - `score-sport <sport>`: researches the sport × gender raw values with sources, upgrading
+    `estimate` to `sourced`.
+  - Bulk runs: the same skills headless (`claude -p`) in batches, followed by a consistency pass
+    that compares scores within each sport.
 - **Deterministic scripts** (`pnpm data:*`):
-  - `validate`: checks the schema, duplicate QIDs/slugs and unknown sports.
+  - `validate` (done): schema plus cross-file checks. Part of `pnpm check`.
+  - `rank` (done): prints the ranking with `--set` overrides, used for calibration.
   - `enrich`: fetches the Wikidata image, licence and author, downloads and crops the images,
     and records the sv/en Wikipedia titles (see Images).
   - `report`: shows coverage by sport, gender and era, the score distribution per sport, the
     athletes missing images, and the image contact sheet.
 - Publish = commit → push → owner's deploy.
 
+## Ideas (axes and features not adopted yet)
+
+The owner wants new criteria raised proactively. Add them here with a one-line case.
+
+- **Physical demand** (sport-level, optional slider): decathlon high, shooting/golf/F1 lower.
+  Turns the "is it a sport" argument into a user choice.
+- **Multi-sport versatility**: a bonus for athletes elite in more than one sport (Jim Thorpe,
+  Babe Didrikson Zaharias, Bo Jackson).
+
 ## Open questions
 
-- Do P and B get one combined slider or two? Decide when building the UI.
-- Era curve breakpoints and E baseline. Decide in calibration.
-- Target mix for 500 (gender balance, max per sport?). Decide before the bulk run.
+- Do P and B get one combined slider or two? Decide when building the UI (phase 2).
+- Target mix for 500 (gender balance, max per sport?). Decide before the bulk run (phase 4).
+- All 81 sport values are still `estimate`. They get sourced in phase 4, and the defaults get
+  re-checked afterwards.

@@ -21,8 +21,17 @@ export const CATEGORIES = [
 	'other'
 ] as const;
 
+/** Hand-maintained names (sports, countries): always both languages. */
 const Localized = z.object({ en: z.string().min(1), sv: z.string().min(1) }).strict();
 export type Localized = z.infer<typeof Localized>;
+
+/**
+ * Researched athlete text. Written in English by research; Swedish is added by the separate
+ * translate step, so it may be missing for a while. The site falls back to English
+ * (`localize`), and `pnpm data:report` lists what is untranslated.
+ */
+const Text = z.object({ en: z.string().min(1), sv: z.string().min(1).optional() }).strict();
+export type Text = z.infer<typeof Text>;
 
 const slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'lowercase-kebab-case');
 
@@ -73,7 +82,7 @@ export const Sports = z.array(Sport);
 const Score = z
 	.object({
 		value: z.number().int().min(0).max(100),
-		rationale: Localized
+		rationale: Text
 	})
 	.strict();
 
@@ -85,9 +94,9 @@ export const Athlete = z
 		name: z.string().min(1),
 		/** Why this athlete ranks where they do: what they did, and how the sport's pool, reach,
 		 * money and era place them (see data/rubric.md "Summary"). Shown in the ranking list. */
-		summary: Localized,
+		summary: Text,
 		sport: slug,
-		discipline: Localized.optional(),
+		discipline: Text.optional(),
 		gender: z.enum(GENDERS),
 		countries: z.array(z.string().regex(/^[A-Z]{3}$/)).min(1),
 		career: z
@@ -105,8 +114,29 @@ export const Athlete = z
 				culturalImpact: Score
 			})
 			.strict(),
-		achievements: z.array(z.object({ text: Localized, source: z.url() }).strict()).min(1),
+		achievements: z.array(z.object({ text: Text, source: z.url() }).strict()).min(1),
 		wikipedia: z.object({ en: z.string().min(1), sv: z.string().min(1).optional() }).strict(),
+		/** Photo from Wikimedia Commons, written by `pnpm data:enrich`. */
+		image: z
+			.object({
+				/** Commons file name. Set by hand with `override: true` to replace the Wikidata image. */
+				file: z.string().min(1),
+				override: z.boolean().optional(),
+				page: z.url(),
+				author: z.string().min(1),
+				authorUrl: z.url().nullable(),
+				license: z.string().min(1),
+				licenseUrl: z.url().nullable(),
+				/** Focal point for the crops (fractions of width and height); default: attention crop. */
+				crop: z
+					.object({ x: z.number().min(0).max(1), y: z.number().min(0).max(1) })
+					.strict()
+					.optional(),
+				/** What the renditions in static/athletes/<slug>/ were made from (file + crop). */
+				rendered: z.string()
+			})
+			.strict()
+			.optional(),
 		researched: z.iso.date()
 	})
 	.strict();

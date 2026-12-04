@@ -21,7 +21,12 @@
 		"test": "TZ=Europe/Stockholm vitest run",
 		"test:watch": "TZ=Europe/Stockholm vitest",
 		"data:validate": "tsx scripts/validate.ts",
-		"data:rank": "tsx scripts/rank.ts"
+		"data:rank": "tsx scripts/rank.ts",
+		"data:check": "tsx scripts/check.ts",
+		"data:wikidata": "tsx scripts/wikidata.ts",
+		"update-athletes": "tsx scripts/update.ts",
+		"data:enrich": "tsx scripts/enrich.ts",
+		"data:report": "tsx scripts/report.ts"
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
@@ -41,6 +46,7 @@
 		"prettier": "^3.9.9",
 		"prettier-plugin-svelte": "^4.1.1",
 		"prettier-plugin-tailwindcss": "^0.8.1",
+		"sharp": "^0.35.6",
 		"svelte": "^5.57.1",
 		"svelte-check": "^4.7.6",
 		"svelte-hero-icons": "^5.2.0",

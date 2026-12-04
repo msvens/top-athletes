@@ -13,6 +13,7 @@ export const load: PageServerLoad = () => {
 		slug: a.slug,
 		name: a.name,
 		summary: a.summary,
+		photo: !!a.image,
 		sport: a.sport,
 		gender: a.gender,
 		countries: a.countries,

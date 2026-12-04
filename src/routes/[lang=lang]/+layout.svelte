@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { page } from '$app/state';
+	import Footer from '$lib/components/layout/Footer.svelte';
 	import TopBar from '$lib/components/layout/TopBar.svelte';
 	import { LANGUAGES, switchLanguagePath } from '$lib/i18n';
 	import { getTranslation } from '$lib/translations';
@@ -22,4 +23,5 @@
 	<div class="flex-1">
 		{@render children()}
 	</div>
+	<Footer lang={data.lang} />
 </div>

@@ -1,0 +1,97 @@
+/**
+ * Content checks for one athlete file beyond what the schema can express. These encode the
+ * rubric's mechanical rules, so an unattended research run gets the same feedback a reviewer
+ * would give. Pure: network-backed checks live in scripts/check.ts.
+ */
+import type { Athlete } from '../../src/lib/model/schema';
+import type { PersonSummary } from './wikidataParse';
+import { nameMatches } from './wikidataParse';
+
+export const SUMMARY_WORDS = { min: 10, max: 45 };
+/** One short sentence per score (rubric). */
+export const RATIONALE_MAX_WORDS = 30;
+
+const words = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
+
+type Text = { en: string; sv?: string };
+
+/** Every researched text in a file, with where it lives. */
+export function athleteTexts(a: Athlete): [string, Text][] {
+	return [
+		['summary', a.summary],
+		...(a.discipline ? [['discipline', a.discipline] as [string, Text]] : []),
+		...Object.entries(a.scores).map(
+			([k, s]) => [`scores.${k}.rationale`, s.rationale] as [string, Text]
+		),
+		...a.achievements.map((x, i) => [`achievements[${i}]`, x.text] as [string, Text])
+	];
+}
+
+/** Texts still waiting for the translate step. */
+export function untranslated(a: Athlete): string[] {
+	return athleteTexts(a)
+		.filter(([, t]) => !t.sv)
+		.map(([where]) => where);
+}
+
+export function lintAthlete(a: Athlete): string[] {
+	const problems: string[] = [];
+	for (const lang of ['en', 'sv'] as const) {
+		const text = a.summary[lang];
+		if (text === undefined) continue;
+		const n = words(text);
+		if (n < SUMMARY_WORDS.min || n > SUMMARY_WORDS.max) {
+			problems.push(
+				`summary.${lang} has ${n} words; keep it ${SUMMARY_WORDS.min}–${SUMMARY_WORDS.max} (rubric: ~35)`
+			);
+		}
+		if (/#\s?\d|\brank(ed|s)?\s+(no\.?\s*)?\d/i.test(text)) {
+			problems.push(
+				`summary.${lang} mentions a rank position; the ranking moves (rubric "Summary")`
+			);
+		}
+	}
+	for (const [k, s] of Object.entries(a.scores)) {
+		const n = words(s.rationale.en);
+		if (n > RATIONALE_MAX_WORDS) {
+			problems.push(
+				`scores.${k}.rationale.en has ${n} words; one short sentence (≤${RATIONALE_MAX_WORDS})`
+			);
+		}
+	}
+	for (const [where, t] of athleteTexts(a)) {
+		// Short labels such as "Sprint" are often the same in Swedish.
+		if (t.sv !== undefined && t.en.trim() === t.sv.trim() && words(t.en) > 3) {
+			problems.push(`${where}: sv is identical to en (not translated)`);
+		}
+	}
+	if (a.achievements.length < 2)
+		problems.push('achievements: list at least two, each with a source');
+	return problems;
+}
+
+/** Cross-check a file against its Wikidata entity (from `lookupPeople`). */
+export function lintAgainstWikidata(a: Athlete, p: PersonSummary): string[] {
+	const problems: string[] = [];
+	if (!p.isHuman) problems.push(`${a.id} is not a human on Wikidata`);
+	if (!nameMatches(a.name, p)) {
+		problems.push(`name "${a.name}" does not match Wikidata label "${p.label}" of ${a.id}`);
+	}
+	if (p.gender && p.gender !== a.gender) {
+		problems.push(`gender "${a.gender}" differs from Wikidata (${p.gender}) for ${a.id}`);
+	}
+	if (p.born && a.career.start < p.born + 12) {
+		problems.push(`career starts ${a.career.start}, but Wikidata has them born ${p.born}`);
+	}
+	if (p.died && a.career.end === null) {
+		problems.push(`career.end is null (active) but Wikidata has them dying in ${p.died}`);
+	}
+	if (!p.wikipedia.en) {
+		problems.push(
+			`${a.id} has no English Wikipedia article: not a plausible all-time top-500 athlete (rubric "Scope")`
+		);
+	} else if (p.wikipedia.en !== a.wikipedia.en) {
+		problems.push(`wikipedia.en "${a.wikipedia.en}" should be "${p.wikipedia.en}"`);
+	}
+	return problems;
+}

@@ -14,8 +14,8 @@ Status: early development. See [PLAN.md](PLAN.md) for the roadmap and
 - **Framework:** SvelteKit 2 + Svelte 5 (runes), TypeScript, fully prerendered with
   `adapter-static`
 - **Styling:** Tailwind CSS v4
-- **Data:** JSON files in this repo, with no database. Researched offline with Claude Code and
-  validated by scripts.
+- **Data:** JSON files in this repo, with no database. Researched by an unattended Claude Code
+  pipeline and validated by scripts.
 - **Images:** Wikimedia Commons, self-hosted with attribution
 - **Testing:** Vitest + Testing Library
 - **CI:** GitHub Actions (type check, lint, test, build)
@@ -30,6 +30,21 @@ pnpm dev        # http://localhost:3005
 pnpm check      # type check + lint + test + build
 pnpm build      # static site in build/
 ```
+
+## Updating the data
+
+Athletes are researched by Claude Code, unattended, with the skills in `agent/skills/`:
+
+```sh
+pnpm update-athletes --dry-run     # what would happen
+pnpm update-athletes --limit 10    # research up to 10 new athletes
+pnpm update-athletes               # fill up to 500 (~1.5 h the first time)
+pnpm data:report                   # coverage, missing photos, contact sheet
+```
+
+The run uses your Claude subscription through the `claude` CLI (an API key in the environment is
+ignored on purpose). It leaves its changes in the working tree; review them with `git diff` and
+`pnpm data:rank`, then commit, push and deploy.
 
 ## Licence
 

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { athlete } from '$lib/model/fixtures';
+import { rankingAthlete as athlete } from '$lib/model/fixtures';
 import type { Dimension } from '$lib/model/score';
 import { DEFAULT_SETTINGS } from '$lib/model/settings';
 import { bands, bandStarts, rowDrivers } from './explain';

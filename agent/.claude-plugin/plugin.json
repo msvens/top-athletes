@@ -1,0 +1,5 @@
+{
+	"name": "top-athletes",
+	"version": "0.0.0",
+	"description": "top-athletes research agent: skills for finding, researching, verifying and calibrating athletes. Loaded with --plugin-dir by scripts/update.ts; run by hand with `claude --plugin-dir agent`."
+}

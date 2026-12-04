@@ -4,6 +4,14 @@ The contract for every number in `data/`. Whoever researches an athlete or a spo
 Claude Code) scores against this file, so that a 90 means the same thing in every sport and
 every batch. When the rubric changes, re-check the anchor athletes first.
 
+## Identity and file names
+
+- `id` is the athlete's Wikidata QID.
+- `slug` (= the file name) is the common English name in lowercase kebab-case, transliterated to
+  ASCII: é→e, ö/ø→o, å→a, æ→ae, ß→ss. Never just drop a letter: `marit-bjorgen`, not
+  `marit-bjrgen`.
+- Mononyms keep their single name (`pele`, `marta`).
+
 ## Athlete scores (0–100, each with an en/sv rationale)
 
 All athlete scores are **relative to the athlete's own sport and gender**. How big, global or

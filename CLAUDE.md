@@ -28,10 +28,17 @@ data.
 
 - **Svelte 5 runes only.** Runes mode is forced in `vite.config.ts`.
 - **Rendering:** `adapter-static`, `prerender = true` and `trailingSlash = 'always'` in the root
-  `+layout.ts`. Every page is built to `<path>/index.html`. Data is loaded in universal
-  `+page.ts` / `+layout.ts` `load` functions, which run at build time. Dynamic routes list their
-  pages with `entries` (only valid in `+page.ts`, not layouts). No `+page.server.ts` actions or
-  `+server.ts` endpoints that need a runtime: there is no server in production.
+  `+layout.ts`. Every page is built to `<path>/index.html`.
+- **Data loading:** pages read `data/` in `+page.server.ts` `load` functions via
+  `$lib/server/data.ts`. These run at build time only and are serialised into the page, so zod
+  and the full athlete files never reach the browser. Ship slim shapes (see
+  `$lib/ranking/types.ts`).
+- Dynamic routes list their pages with `entries` (only valid in page files, not layouts).
+- No form actions or `+server.ts` endpoints that need a runtime: there is no server in
+  production.
+- **URL state:** shareable settings live in the query string (`$lib/ranking/urlState.ts`).
+  Prerendered HTML can't read the query, so pages apply it in `afterNavigate`. Not `onMount`:
+  `replaceState` throws until the router has hydrated.
 - **Languages:**
   - Every user-facing page lives under `src/routes/[lang=lang]/`, so URLs are `/en/...` and
     `/sv/...`.

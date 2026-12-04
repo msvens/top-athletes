@@ -2,6 +2,10 @@
 	"id": "Q313381",
 	"slug": "tom-brady",
 	"name": "Tom Brady",
+	"summary": {
+		"en": "Seven Super Bowls, more than any franchise, in the best-paid league in sport. American football is played seriously in barely one country, which caps how high he can rank.",
+		"sv": "Sju Super Bowl, fler än någon klubb, i idrottens bäst betalda liga. Amerikansk fotboll spelas seriöst i knappt ett land, vilket begränsar hur högt han kan rankas."
+	},
 	"sport": "american-football",
 	"gender": "m",
 	"countries": ["USA"],

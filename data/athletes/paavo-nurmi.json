@@ -2,6 +2,10 @@
 	"id": "Q101942",
 	"slug": "paavo-nurmi",
 	"name": "Paavo Nurmi",
+	"summary": {
+		"en": "Nine Olympic golds and 22 world records in athletics, a global sport. He ran in the 1920s, so today's money gap doesn't count against him, though the field he beat was far thinner than today's.",
+		"sv": "Nio OS-guld och 22 världsrekord i friidrott, en global idrott. Han sprang på 1920-talet, så dagens pengaklyfta räknas inte emot honom, även om fältet han slog var långt tunnare än i dag."
+	},
 	"sport": "athletics",
 	"discipline": {
 		"en": "Middle and long distance",

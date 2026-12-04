@@ -2,6 +2,10 @@
 	"id": "Q41421",
 	"slug": "michael-jordan",
 	"name": "Michael Jordan",
+	"summary": {
+		"en": "Six titles and six Finals MVPs in six Finals, in a sport with a huge player pool and the best-paid league in the world; only basketball's narrower international reach holds him back.",
+		"sv": "Sex titlar och sex finals-MVP på sex finaler, i en idrott med enormt många utövare och världens bäst betalda liga; bara basketens smalare internationella spridning håller honom tillbaka."
+	},
 	"sport": "basketball",
 	"gender": "m",
 	"countries": ["USA"],

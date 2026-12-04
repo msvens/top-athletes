@@ -2,6 +2,10 @@
 	"id": "Q39562",
 	"slug": "michael-phelps",
 	"name": "Michael Phelps",
+	"summary": {
+		"en": "23 Olympic golds, the most of any athlete, in a sport contested by almost every nation. Swimming pays its stars little, which is what keeps him from the very top.",
+		"sv": "23 OS-guld, flest av alla idrottare, i en idrott där nästan alla nationer tävlar. Simning betalar sina stjärnor lite, och det är det som håller honom från den absoluta toppen."
+	},
 	"sport": "swimming",
 	"gender": "m",
 	"countries": ["USA"],

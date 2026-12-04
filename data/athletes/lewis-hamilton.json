@@ -2,6 +2,10 @@
 	"id": "Q9673",
 	"slug": "lewis-hamilton",
 	"name": "Lewis Hamilton",
+	"summary": {
+		"en": "Seven world titles and the most Grand Prix wins ever. Motorsport pays very well, but only a small pool of drivers from a few dozen nations can realistically compete.",
+		"sv": "Sju VM-titlar och flest Grand Prix-segrar genom tiderna. Motorsporten betalar mycket bra, men bara en liten krets förare från ett par dussin nationer kan realistiskt konkurrera."
+	},
 	"sport": "motorsport",
 	"discipline": {
 		"en": "Formula One",

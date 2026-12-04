@@ -2,6 +2,10 @@
 	"id": "Q7520267",
 	"slug": "simone-biles",
 	"name": "Simone Biles",
+	"summary": {
+		"en": "The most decorated gymnast in history. Gymnastics has a modest player pool, limited reach and very little money, so her extraordinary dominance carries most of her score.",
+		"sv": "Historiens mest meriterade gymnast. Gymnastik har relativt få utövare, begränsad spridning och mycket lite pengar, så hennes extraordinära dominans bär det mesta av poängen."
+	},
 	"sport": "gymnastics",
 	"gender": "f",
 	"countries": ["USA"],

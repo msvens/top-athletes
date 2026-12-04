@@ -2,6 +2,10 @@
 	"id": "Q209518",
 	"slug": "wayne-gretzky",
 	"name": "Wayne Gretzky",
+	"summary": {
+		"en": "Retired with 61 NHL records, in one of the best-paid leagues in sport; but ice hockey is played seriously in few countries and by relatively few people.",
+		"sv": "Slutade med 61 NHL-rekord, i en av idrottens bäst betalda ligor; men ishockey spelas seriöst i få länder och av relativt få."
+	},
 	"sport": "ice-hockey",
 	"gender": "m",
 	"countries": ["CAN"],

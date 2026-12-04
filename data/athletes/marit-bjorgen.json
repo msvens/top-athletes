@@ -2,6 +2,10 @@
 	"id": "Q216256",
 	"slug": "marit-bjorgen",
 	"name": "Marit Bjørgen",
+	"summary": {
+		"en": "15 Olympic medals, the most by any woman at the Winter Games, in a sport concentrated in a handful of snowy countries and with modest money.",
+		"sv": "15 OS-medaljer, flest av alla kvinnor i vinter-OS, i en idrott koncentrerad till en handfull snörika länder och med blygsamma pengar."
+	},
 	"sport": "cross-country-skiing",
 	"gender": "f",
 	"countries": ["NOR"],

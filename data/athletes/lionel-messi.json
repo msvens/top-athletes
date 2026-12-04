@@ -2,6 +2,10 @@
 	"id": "Q615",
 	"slug": "lionel-messi",
 	"name": "Lionel Messi",
+	"summary": {
+		"en": "Eight Ballon d'Or awards and the 2022 World Cup, in the sport with the most players, the most nations and the most money: the hardest field in sport to rise above.",
+		"sv": "Åtta Ballon d'Or och VM-guldet 2022, i idrotten med flest utövare, flest nationer och mest pengar: det svåraste fältet i idrotten att höja sig över."
+	},
 	"sport": "football",
 	"gender": "m",
 	"countries": ["ARG"],

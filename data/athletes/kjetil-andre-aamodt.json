@@ -1,0 +1,87 @@
+{
+	"id": "Q2097",
+	"slug": "kjetil-andre-aamodt",
+	"name": "Kjetil André Aamodt",
+	"summary": {
+		"en": "Eight Olympic medals, an alpine skiing record, including four golds from 1992 to 2006, plus five world titles. Alpine skiing is raced by few nations and pays modest money, which holds him back.",
+		"sv": "Åtta OS-medaljer, rekord i alpin skidåkning, varav fyra guld från 1992 till 2006, plus fem VM-guld. Alpint utövas av få nationer och ger blygsamma pengar, vilket håller honom tillbaka."
+	},
+	"sport": "alpine-skiing",
+	"discipline": {
+		"en": "All-round (super-G, combined, giant slalom)",
+		"sv": "Allround (super-G, kombination, storslalom)"
+	},
+	"gender": "m",
+	"countries": ["NOR"],
+	"career": {
+		"start": 1988,
+		"end": 2006
+	},
+	"scores": {
+		"peak": {
+			"value": 85,
+			"rationale": {
+				"en": "1994 overall World Cup winner and a medal threat in every discipline, but rarely dominant over a full season.",
+				"sv": "Vann den totala världscupen 1994 och var ett medaljhot i alla discipliner, men sällan dominant över en hel säsong."
+			}
+		},
+		"longevity": {
+			"value": 94,
+			"rationale": {
+				"en": "Olympic champion in 1992 and again in 2006, with medals at four Games across 14 years, though rarely the man to beat.",
+				"sv": "Olympisk mästare 1992 och på nytt 2006, med medaljer vid fyra olympiska spel under 14 år, om än sällan den som alla måste slå."
+			}
+		},
+		"fieldDepth": {
+			"value": 87,
+			"rationale": {
+				"en": "A professional field with strong rivals such as Maier and Girardelli, concentrated in Alpine nations.",
+				"sv": "Professionell konkurrens med starka rivaler som Maier och Girardelli, koncentrerad till alpländerna."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A household name in Norway and among ski fans; little known beyond them.",
+				"sv": "Ett välkänt namn i Norge och bland skidfantaster; föga känd utanför dessa kretsar."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight Olympic medals, an alpine skiing record, including four golds (super-G 1992, 2002, 2006; combined 2002).",
+				"sv": "Åtta OS-medaljer, rekord i alpin skidåkning, varav fyra guld (super-G 1992, 2002, 2006; kombination 2002)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kjetil_Andr%C3%A9_Aamodt"
+		},
+		{
+			"text": {
+				"en": "Five world titles, in giant slalom, slalom and three times combined.",
+				"sv": "Fem VM-guld, i storslalom, slalom och tre gånger i kombination."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kjetil_Andr%C3%A9_Aamodt"
+		},
+		{
+			"text": {
+				"en": "1994 overall World Cup champion with 21 World Cup wins in all five disciplines.",
+				"sv": "Totalsegrare i världscupen 1994, med 21 världscupsegrar i alla fem discipliner."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kjetil_Andr%C3%A9_Aamodt"
+		}
+	],
+	"wikipedia": {
+		"en": "Kjetil André Aamodt",
+		"sv": "Kjetil André Aamodt"
+	},
+	"image": {
+		"file": "Kjetil André Aamodt (bilde 01).JPG",
+		"page": "https://commons.wikimedia.org/wiki/File:Kjetil_Andr%C3%A9_Aamodt_(bilde_01).JPG",
+		"author": "Kjetil Ree",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Kjetil_r",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Kjetil André Aamodt (bilde 01).JPG|auto"
+	},
+	"researched": "2026-12-05"
+}

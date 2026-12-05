@@ -1,0 +1,82 @@
+{
+	"id": "Q435974",
+	"slug": "stephanie-gilmore",
+	"name": "Stephanie Gilmore",
+	"summary": {
+		"en": "Eight world titles, the women's record, spanning fifteen years from her 2007 rookie season to 2022. Women's surfing has a small player pool and very little prize money, which holds her back.",
+		"sv": "Åtta VM-titlar, rekord på damsidan, över femton år från debutsäsongen 2007 till 2022. Damernas surfing har en liten utövarskara och mycket små prispengar, vilket håller henne tillbaka."
+	},
+	"sport": "surfing",
+	"gender": "f",
+	"countries": ["AUS"],
+	"career": {
+		"start": 2007,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Won the world title in each of her first four seasons (2007–2010), a feat no surfer had managed.",
+				"sv": "Vann VM-titeln under var och en av sina fyra första säsonger (2007–2010), en bedrift som ingen surfare tidigare hade klarat."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "World champion from 2007 to 2022, fifteen years apart, and still winning tour events in 2026.",
+				"sv": "Världsmästare från 2007 till 2022, med femton års mellanrum, och vann fortfarande tourtävlingar 2026."
+			}
+		},
+		"fieldDepth": {
+			"value": 80,
+			"rationale": {
+				"en": "A professional tour throughout, though thinner in her early years before equal prize money and Olympic inclusion deepened it.",
+				"sv": "En professionell tour hela vägen, om än med tunnare konkurrens under hennes tidiga år, innan lika prispengar och OS-status breddade den."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "The defining women's surfer of her era and a Laureus winner, well known in Australia.",
+				"sv": "Sin eras tongivande kvinnliga surfare och Laureusvinnare, välkänd i Australien."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight world titles (2007–2010, 2012, 2014, 2018, 2022), the most by any woman.",
+				"sv": "Åtta VM-titlar (2007–2010, 2012, 2014, 2018, 2022), flest av alla kvinnor."
+			},
+			"source": "https://en.wikipedia.org/wiki/Stephanie_Gilmore"
+		},
+		{
+			"text": {
+				"en": "World champion as a rookie in 2007, the first on the women's tour to do so.",
+				"sv": "Världsmästare som nykomling 2007, först på damtouren med den bedriften."
+			},
+			"source": "https://en.wikipedia.org/wiki/Stephanie_Gilmore"
+		},
+		{
+			"text": {
+				"en": "35 Championship Tour event wins.",
+				"sv": "35 tävlingssegrar på Championship Tour."
+			},
+			"source": "https://en.wikipedia.org/wiki/Stephanie_Gilmore"
+		}
+	],
+	"wikipedia": {
+		"en": "Stephanie Gilmore"
+	},
+	"image": {
+		"file": "Stephanie Gilmore.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Stephanie_Gilmore.jpg",
+		"author": "thomasrdotorg",
+		"authorUrl": "https://www.flickr.com/people/28135215@N00",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Stephanie Gilmore.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q445344",
+	"slug": "carli-lloyd",
+	"name": "Carli Lloyd",
+	"summary": {
+		"en": "Two World Cups and two Olympic golds, with winners in both Olympic finals and a 2015 final hat-trick. Women's football has a huge, global player pool but far less money than the men's game.",
+		"sv": "Två VM-guld och två OS-guld, med segermål i båda OS-finalerna och ett hattrick i VM-finalen 2015. Damfotbollen har en enorm, global spelarbas men betydligt mindre pengar än herrfotbollen."
+	},
+	"sport": "football",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 2005,
+		"end": 2021
+	},
+	"scores": {
+		"peak": {
+			"value": 84,
+			"rationale": {
+				"en": "FIFA World Player of the Year in 2015 and 2016, and decisive in the biggest finals of her era.",
+				"sv": "Utsedd till världens bästa spelare av Fifa 2015 och 2016, och avgörande i sin tids största finaler."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "A US regular from 2005 to 2021, winning major titles from 2008 to 2019.",
+				"sv": "Given i USA:s landslag från 2005 till 2021, med stora titlar från 2008 till 2019."
+			}
+		},
+		"fieldDepth": {
+			"value": 82,
+			"rationale": {
+				"en": "An increasingly professional, global women's game, though still thinner than today's field.",
+				"sv": "En alltmer professionell och global damfotboll, men fortfarande med tunnare konkurrens än i dag."
+			}
+		},
+		"culturalImpact": {
+			"value": 64,
+			"rationale": {
+				"en": "A household name in the US after her 2015 World Cup final hat-trick.",
+				"sv": "Ett namn som alla kände till i USA efter hattricket i VM-finalen 2015."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "FIFA Women's World Cup winner in 2015 and 2019, with a hat-trick in the 2015 final.",
+				"sv": "Världsmästare 2015 och 2019, med ett hattrick i finalen 2015."
+			},
+			"source": "https://en.wikipedia.org/wiki/Carli_Lloyd"
+		},
+		{
+			"text": {
+				"en": "Olympic gold medals in 2008 and 2012, scoring the winning goals in both finals.",
+				"sv": "OS-guld 2008 och 2012, med segermålen i båda finalerna."
+			},
+			"source": "https://en.wikipedia.org/wiki/Carli_Lloyd"
+		},
+		{
+			"text": {
+				"en": "FIFA Women's World Player of the Year 2015 and The Best FIFA Women's Player 2016.",
+				"sv": "FIFA Women's World Player of the Year 2015 och The Best FIFA Women's Player 2016."
+			},
+			"source": "https://en.wikipedia.org/wiki/Carli_Lloyd"
+		}
+	],
+	"wikipedia": {
+		"en": "Carli Lloyd",
+		"sv": "Carli Lloyd"
+	},
+	"image": {
+		"file": "Carli Lloyd Paley Center Fox Sports Soccer-16.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Carli_Lloyd_Paley_Center_Fox_Sports_Soccer-16.jpg",
+		"author": "Bryan Berlin",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Berlination",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Carli Lloyd Paley Center Fox Sports Soccer-16.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

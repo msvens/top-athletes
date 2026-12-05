@@ -1,0 +1,87 @@
+{
+	"id": "Q49286",
+	"slug": "janet-evans",
+	"name": "Janet Evans",
+	"summary": {
+		"en": "Four Olympic golds and distance world records that stood for nearly two decades, in a sport contested by almost every nation. Swimming pays its stars little, which holds her back.",
+		"sv": "Fyra OS-guld och världsrekord på distanserna som stod sig i nästan två decennier, i en idrott där nästan alla nationer tävlar. Simningen betalar sina stjärnor lite, vilket håller henne tillbaka."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Freestyle",
+		"sv": "Frisim"
+	},
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1987,
+		"end": 1996
+	},
+	"scores": {
+		"peak": {
+			"value": 91,
+			"rationale": {
+				"en": "Set 400, 800 and 1500 m world records at 15 and 16 that lasted 18 to 20 years.",
+				"sv": "Satte som 15- och 16-åring världsrekord på 400, 800 och 1 500 m som stod sig i 18 till 20 år."
+			}
+		},
+		"longevity": {
+			"value": 74,
+			"rationale": {
+				"en": "World-leading distance swimmer from 1987 to 1994, fading before her 1996 farewell.",
+				"sv": "Världsledande distanssimmare från 1987 till 1994, men på nedgång före avskedet 1996."
+			}
+		},
+		"fieldDepth": {
+			"value": 80,
+			"rationale": {
+				"en": "A Cold War era field, strong but narrower, with state-doped East German rivals.",
+				"sv": "Konkurrens från kalla krigets tid, stark men smalare, med statsdopade östtyska rivaler."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "An American Olympic darling of 1988, known mainly within swimming internationally.",
+				"sv": "En amerikansk OS-älskling 1988, internationellt känd främst inom simningen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Three Olympic golds at Seoul 1988 (400 m and 800 m freestyle, 400 m medley) and the 800 m freestyle in 1992.",
+				"sv": "Tre OS-guld i Seoul 1988 (400 m och 800 m frisim, 400 m medley) och guld på 800 m frisim 1992."
+			},
+			"source": "https://en.wikipedia.org/wiki/Janet_Evans"
+		},
+		{
+			"text": {
+				"en": "World records in the 400, 800 and 1500 m freestyle that stood until 2006, 2008 and 2007.",
+				"sv": "Världsrekord på 400, 800 och 1 500 m frisim som stod sig till 2006, 2008 respektive 2007."
+			},
+			"source": "https://en.wikipedia.org/wiki/Janet_Evans"
+		},
+		{
+			"text": {
+				"en": "Three long-course world titles: 400 m and 800 m freestyle in 1991, and 800 m freestyle in 1994.",
+				"sv": "Tre VM-guld i långbana: 400 m och 800 m frisim 1991 samt 800 m frisim 1994."
+			},
+			"source": "https://en.wikipedia.org/wiki/Janet_Evans"
+		}
+	],
+	"wikipedia": {
+		"en": "Janet Evans",
+		"sv": "Janet Evans"
+	},
+	"image": {
+		"file": "Janet Evans takes the Pool Safely Pledge.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Janet_Evans_takes_the_Pool_Safely_Pledge.jpg",
+		"author": "PoolSafely",
+		"authorUrl": "https://www.flickr.com/people/50036088@N05",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Janet Evans takes the Pool Safely Pledge.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

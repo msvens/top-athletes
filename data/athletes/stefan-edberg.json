@@ -1,0 +1,83 @@
+{
+	"id": "Q189542",
+	"slug": "stefan-edberg",
+	"name": "Stefan Edberg",
+	"summary": {
+		"en": "Six Grand Slam titles and 72 weeks at world No. 1 with a classic serve-and-volley game. Tennis pays well and reaches many nations, but he shared his era with Becker, Lendl and Wilander.",
+		"sv": "Sex Grand Slam-titlar och 72 veckor som världsetta med ett klassiskt serve–volley-spel. Tennisen betalar bra och når många nationer, men han delade sin era med Becker, Lendl och Wilander."
+	},
+	"sport": "tennis",
+	"gender": "m",
+	"countries": ["SWE"],
+	"career": {
+		"start": 1983,
+		"end": 1996
+	},
+	"scores": {
+		"peak": {
+			"value": 84,
+			"rationale": {
+				"en": "Six majors and year-end No. 1 in 1990 and 1991, but shared the top with Becker and Lendl.",
+				"sv": "Sex majortitlar och världsetta vid årets slut 1990 och 1991, men delade toppen med Becker och Lendl."
+			}
+		},
+		"longevity": {
+			"value": 84,
+			"rationale": {
+				"en": "A major winner from 1985 to 1992 and a top-ten fixture for about a decade.",
+				"sv": "Vann majortitlar från 1985 till 1992 och var ett stående inslag på topp tio i omkring ett decennium."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "A fully professional Open-era field, slightly less global than today's.",
+				"sv": "Ett helt professionellt startfält under den öppna eran, något mindre globalt än dagens."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "A Swedish icon of the Borg-inspired golden era, celebrated for sportsmanship and graceful serve-and-volley.",
+				"sv": "En svensk ikon från den Borginspirerade guldåldern, hyllad för sin sportsmannaanda och sitt eleganta serve–volley-spel."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Six Grand Slam singles titles: the Australian Open in 1985 and 1987, Wimbledon in 1988 and 1990, and the US Open in 1991 and 1992.",
+				"sv": "Sex Grand Slam-titlar i singel: Australian Open 1985 och 1987, Wimbledon 1988 och 1990 samt US Open 1991 och 1992."
+			},
+			"source": "https://en.wikipedia.org/wiki/Stefan_Edberg"
+		},
+		{
+			"text": {
+				"en": "72 weeks as world No. 1 in singles, plus three Grand Slam doubles titles.",
+				"sv": "72 veckor som världsetta i singel, plus tre Grand Slam-titlar i dubbel."
+			},
+			"source": "https://en.wikipedia.org/wiki/Stefan_Edberg"
+		},
+		{
+			"text": {
+				"en": "Four Davis Cup titles with Sweden (1984, 1985, 1987, 1994).",
+				"sv": "Fyra Davis Cup-titlar med Sverige (1984, 1985, 1987, 1994)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Stefan_Edberg"
+		}
+	],
+	"wikipedia": {
+		"en": "Stefan Edberg",
+		"sv": "Stefan Edberg"
+	},
+	"image": {
+		"file": "Stefan Edberg 2012-04-25 001.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Stefan_Edberg_2012-04-25_001.jpg",
+		"author": "Robin Fritzson",
+		"authorUrl": null,
+		"license": "CC BY 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+		"rendered": "Stefan Edberg 2012-04-25 001.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

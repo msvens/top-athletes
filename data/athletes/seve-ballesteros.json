@@ -1,0 +1,83 @@
+{
+	"id": "Q272190",
+	"slug": "seve-ballesteros",
+	"name": "Seve Ballesteros",
+	"summary": {
+		"en": "Five majors and a record 50 European Tour wins, the leading golfer of the early 1980s. Golf pays its stars richly and has many players, but fewer nations take it seriously than the most global sports.",
+		"sv": "Fem majorsegrar och rekordet 50 segrar på Europatouren, det tidiga 1980-talets främsta golfspelare. Golfen belönar sina stjärnor rikligt och har många utövare, men färre nationer satsar seriöst på den än på de mest globala idrotterna."
+	},
+	"sport": "golf",
+	"gender": "m",
+	"countries": ["ESP"],
+	"career": {
+		"start": 1974,
+		"end": 2007
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "Five majors from 1979 to 1988 and 61 weeks as world number one, but shared the era with Watson and others.",
+				"sv": "Fem majorsegrar 1979–1988 och 61 veckor som världsetta, men delade eran med Watson och andra."
+			}
+		},
+		"longevity": {
+			"value": 85,
+			"rationale": {
+				"en": "Won majors across ten years and stayed a top player from 1976 into the early 1990s.",
+				"sv": "Vann majortävlingar under ett spann på tio år och var en toppspelare från 1976 till början av 1990-talet."
+			}
+		},
+		"fieldDepth": {
+			"value": 80,
+			"rationale": {
+				"en": "A professional field broadening beyond America, with Europe's challenge rising around him.",
+				"sv": "Ett proffsfält som breddades bortom USA, med en växande europeisk utmaning runt honom."
+			}
+		},
+		"culturalImpact": {
+			"value": 80,
+			"rationale": {
+				"en": "Made golf popular in continental Europe and turned the Ryder Cup into a true contest.",
+				"sv": "Gjorde golfen populär på den europeiska kontinenten och förvandlade Ryder Cup till en verklig kamp."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five major championships: the Open in 1979, 1984 and 1988, and the Masters in 1980 and 1983.",
+				"sv": "Fem majortitlar: The Open 1979, 1984 och 1988 samt The Masters 1980 och 1983."
+			},
+			"source": "https://en.wikipedia.org/wiki/Seve_Ballesteros"
+		},
+		{
+			"text": {
+				"en": "50 European Tour wins, a record, and 89 professional wins in total.",
+				"sv": "50 segrar på Europatouren, rekord, och totalt 89 segrar som proffs."
+			},
+			"source": "https://en.wikipedia.org/wiki/Seve_Ballesteros"
+		},
+		{
+			"text": {
+				"en": "Won four Ryder Cups as a player and captained Europe to victory in 1997.",
+				"sv": "Vann Ryder Cup fyra gånger som spelare och ledde Europa till seger som kapten 1997."
+			},
+			"source": "https://en.wikipedia.org/wiki/Seve_Ballesteros"
+		}
+	],
+	"wikipedia": {
+		"en": "Seve Ballesteros",
+		"sv": "Seve Ballesteros"
+	},
+	"image": {
+		"file": "Seve Ballesteros 2006-07-19.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Seve_Ballesteros_2006-07-19.jpg",
+		"author": "Peter from Liverpool, UK",
+		"authorUrl": "https://www.flickr.com/people/34427465361@N01",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Seve Ballesteros 2006-07-19.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,87 @@
+{
+	"id": "Q230985",
+	"slug": "saori-yoshida",
+	"name": "Saori Yoshida",
+	"summary": {
+		"en": "Three Olympic and 13 world titles, losing only three senior international bouts in 14 years. Women's wrestling has few nations and almost no money, which holds her back.",
+		"sv": "Tre OS-guld och 13 VM-guld, med bara tre förlorade internationella seniormatcher på 14 år. Damernas brottning har få nationer och nästan inga pengar, vilket håller henne tillbaka."
+	},
+	"sport": "wrestling",
+	"discipline": {
+		"en": "Freestyle",
+		"sv": "Fristil"
+	},
+	"gender": "f",
+	"countries": ["JPN"],
+	"career": {
+		"start": 2002,
+		"end": 2016
+	},
+	"scores": {
+		"peak": {
+			"value": 97,
+			"rationale": {
+				"en": "Won every Olympic and world title from 2002 to 2015, losing just two senior international bouts in that span.",
+				"sv": "Vann varje OS- och VM-guld från 2002 till 2015 och förlorade bara två internationella seniormatcher under den perioden."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "World champion 13 times in 14 years, then Olympic silver in 2016.",
+				"sv": "Världsmästare 13 gånger på 14 år, därefter OS-silver 2016."
+			}
+		},
+		"fieldDepth": {
+			"value": 72,
+			"rationale": {
+				"en": "Women's Olympic wrestling only began in 2004 and few nations ran serious programmes.",
+				"sv": "Damernas brottning kom in på OS-programmet först 2004 och få nationer hade seriösa satsningar."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "A national star in Japan and the face of women's wrestling worldwide.",
+				"sv": "Nationell stjärna i Japan och damernas brottnings ansikte utåt i hela världen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion at 55 kg in 2004, 2008 and 2012, and Olympic silver medallist in 2016.",
+				"sv": "Olympisk mästare i 55 kg 2004, 2008 och 2012 samt OS-silvermedaljör 2016."
+			},
+			"source": "https://en.wikipedia.org/wiki/Saori_Yoshida"
+		},
+		{
+			"text": {
+				"en": "Won 13 world titles (2002–2003 and 2005–2015), a record in wrestling.",
+				"sv": "Vann 13 VM-guld (2002–2003 och 2005–2015), rekord inom brottningen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Saori_Yoshida"
+		},
+		{
+			"text": {
+				"en": "Lost only three senior international matches in her career.",
+				"sv": "Förlorade bara tre internationella seniormatcher under karriären."
+			},
+			"source": "https://en.wikipedia.org/wiki/Saori_Yoshida"
+		}
+	],
+	"wikipedia": {
+		"en": "Saori Yoshida",
+		"sv": "Saori Yoshida"
+	},
+	"image": {
+		"file": "Saori Yoshida (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Saori_Yoshida_(cropped).jpg",
+		"author": "Marcello Farina",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Marcello.far&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Saori Yoshida (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q938027",
+	"slug": "oleksandr-usyk",
+	"name": "Oleksandr Usyk",
+	"summary": {
+		"en": "Unbeaten undisputed champion at cruiserweight and twice at heavyweight, with two wins each over Joshua and Fury, after Olympic gold. Boxing reaches many nations and pays its stars well, though its player pool is modest.",
+		"sv": "Obesegrad obestridd mästare i cruiservikt och två gånger i tungvikt, med två segrar vardera över Joshua och Fury, efter ett OS-guld. Boxningen når många nationer och betalar sina stjärnor bra, även om antalet utövare är blygsamt."
+	},
+	"sport": "boxing",
+	"gender": "m",
+	"countries": ["UKR"],
+	"career": {
+		"start": 2008,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Undisputed in two divisions and unbeaten as a pro, beating Joshua and Fury twice each; just below the all-time peak elite.",
+				"sv": "Obestridd mästare i två viktklasser och obesegrad som proffs, med två segrar vardera över Joshua och Fury; strax under den främsta eliten genom tiderna sett till toppnivå."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "World-class from his 2008 European amateur title to his 2025 heavyweight unification, without a professional loss.",
+				"sv": "I världsklass från EM-guldet som amatör 2008 till enandet av tungviktstitlarna 2025, utan en enda förlust som proffs."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "A global professional field, with the four-belt fragmentation overcome by his unification fights.",
+				"sv": "Global proffskonkurrens, där han genom sina titelenande matcher övervann splittringen mellan fyra bälten."
+			}
+		},
+		"culturalImpact": {
+			"value": 75,
+			"rationale": {
+				"en": "A national symbol for Ukraine during the Russian invasion and a global pay-per-view star.",
+				"sv": "En nationalsymbol för Ukraina under den ryska invasionen och en global pay-per-view-stjärna."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic heavyweight champion in 2012 and amateur world champion in 2011.",
+				"sv": "Olympisk mästare i tungvikt 2012 och världsmästare som amatör 2011."
+			},
+			"source": "https://en.wikipedia.org/wiki/Oleksandr_Usyk"
+		},
+		{
+			"text": {
+				"en": "Undisputed cruiserweight champion in 2018 after winning the World Boxing Super Series.",
+				"sv": "Obestridd mästare i cruiservikt 2018 efter att ha vunnit World Boxing Super Series."
+			},
+			"source": "https://en.wikipedia.org/wiki/Oleksandr_Usyk"
+		},
+		{
+			"text": {
+				"en": "Undisputed heavyweight champion after beating Tyson Fury in 2024, and again after knocking out Daniel Dubois in 2025.",
+				"sv": "Obestridd mästare i tungvikt efter segern över Tyson Fury 2024, och på nytt efter att ha knockat Daniel Dubois 2025."
+			},
+			"source": "https://en.wikipedia.org/wiki/Oleksandr_Usyk"
+		}
+	],
+	"wikipedia": {
+		"en": "Oleksandr Usyk",
+		"sv": "Oleksandr Usyk"
+	},
+	"image": {
+		"file": "Oleksandr Usyk at TIFF 2025.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Oleksandr_Usyk_at_TIFF_2025.jpg",
+		"author": "Gabriel Hutchinson",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Gabriel_Hutchinson",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Oleksandr Usyk at TIFF 2025.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

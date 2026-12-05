@@ -1,0 +1,83 @@
+{
+	"id": "Q325138",
+	"slug": "maurice-richard",
+	"name": "Maurice Richard",
+	"summary": {
+		"en": "The first to score 50 goals in a season and 500 in a career, with eight Stanley Cups. Ice hockey pays well but is played seriously in few countries and by relatively few people.",
+		"sv": "Först att göra 50 mål på en säsong och 500 under en karriär, med åtta Stanley Cup-titlar. Ishockeyn betalar bra men spelas på allvar i få länder och av relativt få människor."
+	},
+	"sport": "ice-hockey",
+	"gender": "m",
+	"countries": ["CAN"],
+	"career": {
+		"start": 1942,
+		"end": 1960
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "The era's dominant goal scorer: 50 goals in 50 games in 1944–45 and five league goal-scoring titles.",
+				"sv": "Epokens dominerande målskytt: 50 mål på 50 matcher 1944–45 och fem segrar i ligans skytteliga."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "An elite scorer from the mid-1940s until the late 1950s, retiring as the NHL's all-time goal leader.",
+				"sv": "Målskytt i eliten från mitten av 1940-talet till slutet av 1950-talet, och NHL:s främste målskytt genom tiderna när han slutade."
+			}
+		},
+		"fieldDepth": {
+			"value": 55,
+			"rationale": {
+				"en": "A six-team, almost entirely Canadian league with no European players, thinned further by wartime absences early on.",
+				"sv": "En liga med sex lag, nästan helt kanadensisk och utan europeiska spelare, i början dessutom uttunnad av frånvaro på grund av kriget."
+			}
+		},
+		"culturalImpact": {
+			"value": 74,
+			"rationale": {
+				"en": "A French-Canadian icon whose 1955 Richard Riot is seen as a precursor to Quebec's Quiet Revolution, though fame stayed mostly regional.",
+				"sv": "En fransk-kanadensisk ikon. Richardkravallerna 1955, uppkallade efter honom, ses som en föregångare till den tysta revolutionen i Québec, även om berömmelsen främst förblev regional."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight Stanley Cups with Montreal, including a record five in a row (1956–1960).",
+				"sv": "Åtta Stanley Cup-titlar med Montreal, varav rekordartade fem i rad (1956–1960)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Maurice_Richard"
+		},
+		{
+			"text": {
+				"en": "First player to score 50 goals in a season (in 50 games, 1944–45) and first to 500 career goals.",
+				"sv": "Första spelaren att göra 50 mål på en säsong (på 50 matcher, 1944–45) och först att nå 500 mål under karriären."
+			},
+			"source": "https://en.wikipedia.org/wiki/Maurice_Richard"
+		},
+		{
+			"text": {
+				"en": "Retired as the NHL's all-time leading goal scorer with 544; Hart Trophy winner in 1947.",
+				"sv": "Slutade som NHL:s främste målskytt genom tiderna med 544 mål; vann Hart Trophy 1947."
+			},
+			"source": "https://en.wikipedia.org/wiki/Maurice_Richard"
+		}
+	],
+	"wikipedia": {
+		"en": "Maurice Richard",
+		"sv": "Maurice Richard"
+	},
+	"image": {
+		"file": "Maurice richard profile.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Maurice_richard_profile.jpg",
+		"author": "National Archives of Canada, Thomas Patrick Gorman fonds",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Maurice richard profile.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

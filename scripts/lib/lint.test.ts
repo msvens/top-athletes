@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { athlete } from '../../src/lib/model/fixtures';
-import { lintAgainstWikidata, lintAthlete } from './lint';
+import { lintAgainstWikidata, lintAthlete, lintPeakScarcity, peakCaps } from './lint';
 import type { PersonSummary } from './wikidataParse';
 
 const good = athlete('anna', {
@@ -92,5 +92,28 @@ describe('lintAgainstWikidata', () => {
 			expect.stringContaining('born 1995'),
 			expect.stringContaining('dying in 2020')
 		]);
+	});
+});
+
+describe('lintPeakScarcity', () => {
+	const many = (peaks: number[], sport = 'football') =>
+		peaks.map((peak, i) => athlete(`a${i}`, { sport, peak }));
+
+	it('allows two at 97+ and flags a third', () => {
+		expect(lintPeakScarcity(many([99, 97, 80, 80, 80]))).toEqual([]);
+		const problems = lintPeakScarcity(many([99, 98, 97, 80, 80]));
+		expect(problems).toHaveLength(1);
+		expect(problems[0]).toMatch(/3 athletes have peak ≥ 97, at most 2/);
+	});
+
+	it('scales the 94+ and 90+ caps with the number of athletes', () => {
+		expect(peakCaps(10).map((c) => c.max)).toEqual([2, 3, 5]);
+		expect(peakCaps(40).map((c) => c.max)).toEqual([2, 6, 12]);
+	});
+
+	it('judges each sport and gender separately', () => {
+		const a = many([97, 97], 'football');
+		const b = many([97, 97], 'tennis');
+		expect(lintPeakScarcity([...a, ...b])).toEqual([]);
 	});
 });

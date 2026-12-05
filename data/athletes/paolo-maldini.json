@@ -1,0 +1,83 @@
+{
+	"id": "Q483027",
+	"slug": "paolo-maldini",
+	"name": "Paolo Maldini",
+	"summary": {
+		"en": "Five European Cups and seven Serie A titles over 25 seasons with Milan, in the sport with the most players, nations and money. A defender without an international trophy, he dominated less visibly than great forwards.",
+		"sv": "Fem Europacuptitlar och sju Serie A-titlar under 25 säsonger i Milan, i idrotten med flest utövare, nationer och mest pengar. Som försvarare utan någon landslagstitel dominerade han mindre synligt än de stora anfallarna."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["ITA"],
+	"career": {
+		"start": 1985,
+		"end": 2009
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "The world's best defender in the early 1990s and twice third in the Ballon d'Or, but never won it.",
+				"sv": "Världens bästa försvarare i början av 1990-talet och två gånger trea i Ballon d'Or, men vann aldrig priset."
+			}
+		},
+		"longevity": {
+			"value": 99,
+			"rationale": {
+				"en": "Won European Cups 18 years apart, from 1989 to 2007, in a 25-season career at the top.",
+				"sv": "Vann Europacupen med 18 års mellanrum, från 1989 till 2007, under en karriär på 25 säsonger i toppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 92,
+			"rationale": {
+				"en": "Serie A and the Champions League of the 1990s and 2000s drew the world's best players.",
+				"sv": "1990- och 2000-talets Serie A och Champions League lockade världens bästa spelare."
+			}
+		},
+		"culturalImpact": {
+			"value": 68,
+			"rationale": {
+				"en": "A symbol of Milan and of Italian defending, famous wherever football is followed.",
+				"sv": "En symbol för Milan och italienskt försvarsspel, berömd överallt där man följer fotboll."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five European Cup/Champions League titles with AC Milan (1989, 1990, 1994, 2003, 2007).",
+				"sv": "Fem titlar i Europacupen/Champions League med AC Milan (1989, 1990, 1994, 2003, 2007)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Paolo_Maldini"
+		},
+		{
+			"text": {
+				"en": "Seven Serie A titles in 25 seasons with Milan.",
+				"sv": "Sju Serie A-titlar under 25 säsonger i Milan."
+			},
+			"source": "https://en.wikipedia.org/wiki/Paolo_Maldini"
+		},
+		{
+			"text": {
+				"en": "126 caps for Italy, reaching the 1994 World Cup final.",
+				"sv": "126 landskamper för Italien, med VM-final 1994."
+			},
+			"source": "https://en.wikipedia.org/wiki/Paolo_Maldini"
+		}
+	],
+	"wikipedia": {
+		"en": "Paolo Maldini",
+		"sv": "Paolo Maldini"
+	},
+	"image": {
+		"file": "Paolo Maldini press conference in Tehran (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Paolo_Maldini_press_conference_in_Tehran_(cropped).jpg",
+		"author": "Foad Ashtari",
+		"authorUrl": null,
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Paolo Maldini press conference in Tehran (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

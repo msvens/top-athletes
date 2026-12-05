@@ -1,0 +1,83 @@
+{
+	"id": "Q180642",
+	"slug": "garrincha",
+	"name": "Garrincha",
+	"summary": {
+		"en": "Two World Cups and the 1962 tournament's best player and joint top scorer, in the sport with the most players, nations and money. His elite years were brief and before TV money.",
+		"sv": "Två VM-guld, och i 1962 års turnering både bäste spelare och delad skyttekung, i idrotten med flest utövare, nationer och mest pengar. Hans år i eliten var få och kom före tv-pengarna."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["BRA"],
+	"career": {
+		"start": 1953,
+		"end": 1972
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Carried Brazil to the 1962 World Cup with Pelé injured, winning the Golden Ball and Golden Boot, but his top spell was brief.",
+				"sv": "Bar Brasilien till VM-guldet 1962 när Pelé var skadad och vann både Guldbollen och Guldskon, men hans tid på topp var kort."
+			}
+		},
+		"longevity": {
+			"value": 68,
+			"rationale": {
+				"en": "World-class from about 1957 to 1963 before knee injuries and alcohol cut his career short.",
+				"sv": "I världsklass från omkring 1957 till 1963, innan knäskador och alkohol förkortade karriären."
+			}
+		},
+		"fieldDepth": {
+			"value": 68,
+			"rationale": {
+				"en": "A mid-century field centred on Europe and South America, with no free player movement.",
+				"sv": "Konkurrens kring mitten av 1900-talet, koncentrerad till Europa och Sydamerika och utan fri rörlighet för spelarna."
+			}
+		},
+		"culturalImpact": {
+			"value": 82,
+			"rationale": {
+				"en": "Brazil's 'Joy of the People', a dribbling legend whose tragic life made him a national icon.",
+				"sv": "Brasiliens ”folkets glädje”, en dribblingslegend vars tragiska liv gjorde honom till en nationalikon."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "FIFA World Cup winner in 1958 and 1962.",
+				"sv": "Världsmästare 1958 och 1962."
+			},
+			"source": "https://en.wikipedia.org/wiki/Garrincha"
+		},
+		{
+			"text": {
+				"en": "Golden Ball and joint Golden Boot at the 1962 World Cup.",
+				"sv": "Guldbollen och delad Guldsko i VM 1962."
+			},
+			"source": "https://en.wikipedia.org/wiki/Garrincha"
+		},
+		{
+			"text": {
+				"en": "Brazil never lost a match in which he and Pelé both played.",
+				"sv": "Brasilien förlorade aldrig en match där både han och Pelé spelade."
+			},
+			"source": "https://en.wikipedia.org/wiki/Garrincha"
+		}
+	],
+	"wikipedia": {
+		"en": "Garrincha",
+		"sv": "Garrincha"
+	},
+	"image": {
+		"file": "Manoel Francisco dos Santos-Garrincha.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Manoel_Francisco_dos_Santos-Garrincha.jpg",
+		"author": "El Gráfico, n° 2233",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Manoel Francisco dos Santos-Garrincha.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

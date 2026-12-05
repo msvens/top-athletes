@@ -1,0 +1,83 @@
+{
+	"id": "Q10068",
+	"slug": "lindsey-vonn",
+	"name": "Lindsey Vonn",
+	"summary": {
+		"en": "Four overall World Cup titles and 84 race wins, and a record eight downhill titles. Alpine skiing is raced seriously by few nations and pays modest money, which holds her back.",
+		"sv": "Fyra totalsegrar i världscupen, 84 världscupsegrar och rekordet på åtta störtloppscuper. Alpin skidåkning utövas på allvar i få länder och ger blygsamt med pengar, vilket håller henne tillbaka."
+	},
+	"sport": "alpine-skiing",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 2000,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Four overall titles in five seasons from 2008 to 2012 and the dominant downhiller of her era.",
+				"sv": "Fyra totalsegrar på fem säsonger 2008–2012 och sin tids dominerande störtloppsåkare."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "Won World Cup races from 2004 to 2019, then again in 2025–26 at 41 after a knee replacement.",
+				"sv": "Vann världscuptävlingar från 2004 till 2019 och sedan igen 2025–26, vid 41 års ålder och efter en knäprotesoperation."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "A modern professional field, though medals are concentrated in a handful of Alpine and Nordic nations.",
+				"sv": "Modern, professionell konkurrens, även om medaljerna är samlade hos en handfull alpländer och nordiska länder."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "A household name in America and ski racing's biggest celebrity, though little followed outside winter sports.",
+				"sv": "Ett känt namn i alla amerikanska hem och alpinsportens största kändis, men med liten uppmärksamhet utanför vintersporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "84 World Cup race wins, including a record eight downhill season titles among 16 discipline titles.",
+				"sv": "84 världscupsegrar och 16 grencuper, varav rekordet åtta i störtlopp."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lindsey_Vonn"
+		},
+		{
+			"text": {
+				"en": "Four overall World Cup titles (2008, 2009, 2010, 2012).",
+				"sv": "Fyra totalsegrar i världscupen (2008, 2009, 2010, 2012)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lindsey_Vonn"
+		},
+		{
+			"text": {
+				"en": "Olympic downhill gold in 2010 and two world titles in 2009, among eight world championship medals.",
+				"sv": "OS-guld i störtlopp 2010 och två VM-guld 2009, bland totalt åtta VM-medaljer."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lindsey_Vonn"
+		}
+	],
+	"wikipedia": {
+		"en": "Lindsey Vonn",
+		"sv": "Lindsey Vonn"
+	},
+	"image": {
+		"file": "2017 Audi FIS Ski Weltcup Garmisch-Partenkirchen Damen - Lindsey Vonn - by 2eight - 8SC8048.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:2017_Audi_FIS_Ski_Weltcup_Garmisch-Partenkirchen_Damen_-_Lindsey_Vonn_-_by_2eight_-_8SC8048.jpg",
+		"author": "Stefan Brending ( 2eight )",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:2eight",
+		"license": "CC BY-SA 3.0 de",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+		"rendered": "2017 Audi FIS Ski Weltcup Garmisch-Partenkirchen Damen - Lindsey Vonn - by 2eight - 8SC8048.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

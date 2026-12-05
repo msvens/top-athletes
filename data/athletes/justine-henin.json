@@ -1,0 +1,74 @@
+{
+	"id": "Q11682",
+	"slug": "justine-henin",
+	"name": "Justine Henin",
+	"summary": {
+		"en": "Seven Grand Slam singles titles, four at Roland Garros, and Olympic gold, in women's tennis, which pays its stars well and is played seriously in over a hundred countries. A short career limits her tally.",
+		"sv": "Sju Grand Slam-titlar i singel, varav fyra på Roland Garros, och OS-guld, i damtennisen som betalar sina stjärnor väl och spelas på allvar i över hundra länder. En kort karriär begränsar hennes titelskörd."
+	},
+	"sport": "tennis",
+	"gender": "f",
+	"countries": ["BEL"],
+	"career": {
+		"start": 1999,
+		"end": 2011
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Year-end No. 1 three times and dominant on clay, but shared the top with the Williams sisters and Clijsters.",
+				"sv": "Världsetta vid årets slut tre gånger och dominant på grus, men delade toppen med systrarna Williams och Clijsters."
+			}
+		},
+		"longevity": {
+			"value": 72,
+			"rationale": {
+				"en": "Elite from 2001 to 2008, then a brief comeback; she retired early twice.",
+				"sv": "I världseliten 2001–2008, därefter en kort comeback; hon slutade i förtid två gånger."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "A fully global, professional women's tour with deep competition from the Williams sisters, Clijsters and Russians.",
+				"sv": "En helt global, professionell damtour med bred konkurrens från systrarna Williams, Clijsters och ryskorna."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A national hero in Belgium, admired for her one-handed backhand, but less known outside tennis.",
+				"sv": "Nationalhjälte i Belgien, beundrad för sin enhandsbackhand, men mindre känd utanför tennisen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven Grand Slam singles titles, including four French Opens.",
+				"sv": "Sju Grand Slam-titlar i singel, varav fyra i Franska öppna."
+			},
+			"source": "https://en.wikipedia.org/wiki/Justine_Henin"
+		},
+		{
+			"text": {
+				"en": "Olympic singles gold medal at Athens 2004.",
+				"sv": "OS-guld i singel i Aten 2004."
+			},
+			"source": "https://en.wikipedia.org/wiki/Justine_Henin"
+		},
+		{
+			"text": {
+				"en": "Year-end world No. 1 in 2003, 2006 and 2007, with 117 weeks at No. 1.",
+				"sv": "Världsetta vid årets slut 2003, 2006 och 2007, med totalt 117 veckor som etta."
+			},
+			"source": "https://en.wikipedia.org/wiki/Justine_Henin"
+		}
+	],
+	"wikipedia": {
+		"en": "Justine Henin",
+		"sv": "Justine Henin"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q233510",
+	"slug": "alex-morgan",
+	"name": "Alex Morgan",
+	"summary": {
+		"en": "Two World Cups, Olympic gold and 123 international goals as the spearhead of the US team. Women's football has a huge, global player pool but far less money than the men's game.",
+		"sv": "Två VM-guld, ett OS-guld och 123 landslagsmål som spjutspets i USA:s lag. Damfotbollen har en enorm, global spelarbas men långt mindre pengar än herrfotbollen."
+	},
+	"sport": "football",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 2010,
+		"end": 2024
+	},
+	"scores": {
+		"peak": {
+			"value": 78,
+			"rationale": {
+				"en": "Among the world's best strikers from 2012 to 2019, but never named the world's best player.",
+				"sv": "Bland världens bästa anfallare från 2012 till 2019, men aldrig utsedd till världens bästa spelare."
+			}
+		},
+		"longevity": {
+			"value": 84,
+			"rationale": {
+				"en": "A US national team regular from 2011 to 2023, playing at four World Cups.",
+				"sv": "Ordinarie i USA:s landslag från 2011 till 2023 och spelade fyra VM."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A fast-professionalising global field, deeper than earlier eras but short of today's game.",
+				"sv": "Global konkurrens under snabb professionalisering, djupare än under tidigare epoker men inte i nivå med dagens."
+			}
+		},
+		"culturalImpact": {
+			"value": 75,
+			"rationale": {
+				"en": "One of the most recognisable women footballers and a leading voice in the US equal-pay fight.",
+				"sv": "En av de mest välkända kvinnliga fotbollsspelarna och en ledande röst i kampen för lika lön i USA."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "FIFA Women's World Cup winner in 2015 and 2019, and Olympic gold medallist in 2012.",
+				"sv": "Världsmästare 2015 och 2019 och OS-guldmedaljör 2012."
+			},
+			"source": "https://en.wikipedia.org/wiki/Alex_Morgan"
+		},
+		{
+			"text": {
+				"en": "123 goals in 224 internationals for the United States from 2010 to 2024.",
+				"sv": "123 mål på 224 landskamper för USA från 2010 till 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Alex_Morgan"
+		},
+		{
+			"text": {
+				"en": "Joint top scorer at the 2019 World Cup, winning the Silver Boot.",
+				"sv": "Delad skyttedrottning i VM 2019 och vinnare av Silverskon."
+			},
+			"source": "https://en.wikipedia.org/wiki/Alex_Morgan"
+		}
+	],
+	"wikipedia": {
+		"en": "Alex Morgan",
+		"sv": "Alex Morgan"
+	},
+	"image": {
+		"file": "NC Courage v San Diego Wave (Oct 2023) 014 (Morgan).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:NC_Courage_v_San_Diego_Wave_(Oct_2023)_014_(Morgan).jpg",
+		"author": "Hameltion",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Hameltion",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "NC Courage v San Diego Wave (Oct 2023) 014 (Morgan).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

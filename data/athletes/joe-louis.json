@@ -1,0 +1,83 @@
+{
+	"id": "Q273206",
+	"slug": "joe-louis",
+	"name": "Joe Louis",
+	"summary": {
+		"en": "Heavyweight champion for nearly twelve years with a record 25 title defences. Boxing reaches many nations and pays well, but has a modest player pool, and his era predates big purses.",
+		"sv": "Världsmästare i tungvikt i nästan tolv år med rekordet 25 titelförsvar. Boxningen når många nationer och betalar bra, men har en blygsam skara utövare, och hans epok kom före de stora prissummorna."
+	},
+	"sport": "boxing",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1934,
+		"end": 1951
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Knocked out a long line of contenders, including Schmeling in one round in 1938; the most dominant heavyweight reign ever.",
+				"sv": "Knockade en lång rad utmanare, däribland Schmeling i första ronden 1938; det mest dominanta mästarväldet i tungvikt någonsin."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Heavyweight champion from 1937 to 1949, the longest reign in the division's history, despite wartime service.",
+				"sv": "Världsmästare i tungvikt från 1937 till 1949, det längsta mästarväldet i viktklassens historia, trots militärtjänst under kriget."
+			}
+		},
+		"fieldDepth": {
+			"value": 60,
+			"rationale": {
+				"en": "A mostly American 1930s–40s heavyweight field, thinner than the lighter divisions of the same era.",
+				"sv": "En till största delen amerikansk konkurrens i tungvikt på 1930- och 1940-talen, tunnare än i de lättare viktklasserna under samma epok."
+			}
+		},
+		"culturalImpact": {
+			"value": 92,
+			"rationale": {
+				"en": "The first Black American national hero; his 1938 win over Schmeling became a symbol against Nazism.",
+				"sv": "Den första svarta amerikanska nationalhjälten; segern över Schmeling 1938 blev en symbol mot nazismen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "World heavyweight champion from 1937 to 1949, the longest reign in the division.",
+				"sv": "Världsmästare i tungvikt från 1937 till 1949, det längsta mästarväldet i viktklassen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Joe_Louis"
+		},
+		{
+			"text": {
+				"en": "25 consecutive successful title defences, a record for any weight class.",
+				"sv": "25 lyckade titelförsvar i rad, rekord oavsett viktklass."
+			},
+			"source": "https://en.wikipedia.org/wiki/Joe_Louis"
+		},
+		{
+			"text": {
+				"en": "Knocked out Max Schmeling in the first round of their 1938 rematch.",
+				"sv": "Knockade Max Schmeling i första ronden i returmatchen 1938."
+			},
+			"source": "https://en.wikipedia.org/wiki/Joe_Louis"
+		}
+	],
+	"wikipedia": {
+		"en": "Joe Louis",
+		"sv": "Joe Louis"
+	},
+	"image": {
+		"file": "Joe Louis by van Vechten.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Joe_Louis_by_van_Vechten.jpg",
+		"author": "Carl Van Vechten",
+		"authorUrl": "https://en.wikipedia.org/wiki/en:Carl_Van_Vechten",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Joe Louis by van Vechten.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

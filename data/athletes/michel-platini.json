@@ -1,0 +1,83 @@
+{
+	"id": "Q4261",
+	"slug": "michel-platini",
+	"name": "Michel Platini",
+	"summary": {
+		"en": "Three straight Ballons d'Or and nine goals in winning Euro 1984, in the sport with the most players, nations and money. His peak was brief and he never won a World Cup.",
+		"sv": "Tre raka Ballon d'Or och nio mål på vägen till EM-guldet 1984, i idrotten med flest utövare, flest nationer och mest pengar. Toppen var kort och han vann aldrig VM."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["FRA"],
+	"career": {
+		"start": 1972,
+		"end": 1987
+	},
+	"scores": {
+		"peak": {
+			"value": 90,
+			"rationale": {
+				"en": "Three straight Ballons d'Or (1983–85), Euro 1984 with a record nine goals and the 1985 European Cup.",
+				"sv": "Tre raka Ballon d'Or (1983–85), EM 1984 med rekordet nio mål och Europacupen för mästarlag 1985."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "World-class from about 1978 to 1986, retiring at 32.",
+				"sv": "I världsklass från omkring 1978 till 1986, och slutade vid 32 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 82,
+			"rationale": {
+				"en": "A strong 1980s field, less global and professional than today's, centred on Europe and South America.",
+				"sv": "Stark konkurrens på 1980-talet, men mindre global och professionell än dagens, med tyngdpunkten i Europa och Sydamerika."
+			}
+		},
+		"culturalImpact": {
+			"value": 78,
+			"rationale": {
+				"en": "France's defining player before Zidane, later UEFA president until a 2015 FIFA ethics ban.",
+				"sv": "Frankrikes stora spelarprofil före Zidane, senare Uefapresident fram till att Fifas etikkommitté stängde av honom 2015."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Won the Ballon d'Or three years running (1983, 1984, 1985).",
+				"sv": "Vann Ballon d'Or tre år i rad (1983, 1984, 1985)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Michel_Platini"
+		},
+		{
+			"text": {
+				"en": "Captained France to the Euro 1984 title, scoring nine goals in five games.",
+				"sv": "Förde som lagkapten Frankrike till EM-guld 1984 och gjorde nio mål på fem matcher."
+			},
+			"source": "https://en.wikipedia.org/wiki/Michel_Platini"
+		},
+		{
+			"text": {
+				"en": "Won the 1985 European Cup and two Serie A titles with Juventus, Serie A top scorer three times.",
+				"sv": "Vann Europacupen för mästarlag 1985 och två Serie A-titlar med Juventus, och vann skytteligan i Serie A tre gånger."
+			},
+			"source": "https://en.wikipedia.org/wiki/Michel_Platini"
+		}
+	],
+	"wikipedia": {
+		"en": "Michel Platini",
+		"sv": "Michel Platini"
+	},
+	"image": {
+		"file": "Michel Platini 2010 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Michel_Platini_2010_(cropped).jpg",
+		"author": "Chancellery of the President of the Republic of Poland",
+		"authorUrl": null,
+		"license": "GFDL 1.2",
+		"licenseUrl": "https://gnu.org/licenses/old-licenses/fdl-1.2.html",
+		"rendered": "Michel Platini 2010 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

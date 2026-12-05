@@ -1,0 +1,83 @@
+{
+	"id": "Q21621995",
+	"slug": "kylian-mbappe",
+	"name": "Kylian Mbappé",
+	"summary": {
+		"en": "A World Cup winner at 19 and France's record goalscorer, with a hat-trick in the 2022 final. He plays the sport with the most players, nations and money; only his still-young career holds him back.",
+		"sv": "Världsmästare vid 19 års ålder och Frankrikes främsta målskytt genom tiderna, med hattrick i VM-finalen 2022. Han utövar idrotten med flest spelare, nationer och mest pengar; bara den ännu unga karriären håller honom tillbaka."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["FRA"],
+	"career": {
+		"start": 2015,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Scored in two World Cup finals and won Golden Boots in 2022 and 2026, but no Ballon d'Or yet.",
+				"sv": "Har gjort mål i två VM-finaler och vunnit Guldskon i VM 2022 och 2026, men ännu ingen Ballon d'Or."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "World-class since 2017, still at his peak, and already scored in three World Cups.",
+				"sv": "I världsklass sedan 2017, fortfarande på topp och har redan gjort mål i tre VM."
+			}
+		},
+		"fieldDepth": {
+			"value": 100,
+			"rationale": {
+				"en": "Modern, fully global and professional field.",
+				"sv": "Modern, helt global och professionell konkurrens."
+			}
+		},
+		"culturalImpact": {
+			"value": 85,
+			"rationale": {
+				"en": "One of the most famous athletes in the world and the face of French football.",
+				"sv": "En av världens mest berömda idrottare och den franska fotbollens ansikte utåt."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "2018 World Cup winner, scoring in the final, and a hat-trick in the 2022 final.",
+				"sv": "Världsmästare 2018, med mål i finalen, och hattrick i VM-finalen 2022."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9"
+		},
+		{
+			"text": {
+				"en": "France's all-time top scorer and Paris Saint-Germain's record scorer with 256 goals.",
+				"sv": "Frankrikes främsta målskytt genom tiderna och Paris Saint-Germains bästa målskytt någonsin med 256 mål."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9"
+		},
+		{
+			"text": {
+				"en": "Seven Ligue 1 titles, the 2025 European Golden Shoe and the 2026 World Cup Golden Boot.",
+				"sv": "Sju Ligue 1-titlar, Guldskon som Europas bästa målskytt 2025 och Guldskon i VM 2026."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9"
+		}
+	],
+	"wikipedia": {
+		"en": "Kylian Mbappé",
+		"sv": "Kylian Mbappé"
+	},
+	"image": {
+		"file": "Kylian Mbappe France v Senegal 16 June 2026-391 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg",
+		"author": "Bryan Berlin",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Berlination",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Kylian Mbappe France v Senegal 16 June 2026-391 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

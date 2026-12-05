@@ -1,0 +1,80 @@
+{
+	"id": "Q238107",
+	"slug": "debbie-meyer",
+	"name": "Debbie Meyer",
+	"summary": {
+		"en": "Won three individual freestyle golds at the 1968 Olympics and set 15 world records, then retired as a teenager. Swimming is contested by almost every nation but pays little, and her career was short.",
+		"sv": "Vann tre individuella guld i frisim vid OS 1968 och satte 15 världsrekord, för att sedan sluta redan i tonåren. Simning har utövare i nästan alla nationer men ger lite pengar, och hennes karriär var kort."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Middle- and long-distance freestyle",
+		"sv": "Medel- och långdistans i frisim"
+	},
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1967,
+		"end": 1970
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "First woman to win three individual golds at one Olympics, owning the 200 m to 800 m freestyle in a thin 1968 field.",
+				"sv": "Första kvinnan att vinna tre individuella guld vid ett och samma OS, och härskade på 200 till 800 m frisim i en tunn konkurrens 1968."
+			}
+		},
+		"longevity": {
+			"value": 50,
+			"rationale": {
+				"en": "Dominated for about three years before retiring in 1970, still a teenager.",
+				"sv": "Dominerade i omkring tre år innan hon slutade 1970, fortfarande tonåring."
+			}
+		},
+		"fieldDepth": {
+			"value": 58,
+			"rationale": {
+				"en": "Late-1960s women's distance swimming was strong in only a few nations, chiefly the US and Australia.",
+				"sv": "Damernas distanssimning i slutet av 1960-talet var stark i bara ett fåtal länder, främst USA och Australien."
+			}
+		},
+		"culturalImpact": {
+			"value": 48,
+			"rationale": {
+				"en": "AP Athlete of the Year in 1969, but remembered mainly within swimming.",
+				"sv": "Utsedd till AP Athlete of the Year 1969, men ihågkommen främst inom simningen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in the 200 m, 400 m and 800 m freestyle at Mexico City 1968.",
+				"sv": "OS-mästare på 200, 400 och 800 m frisim i Mexico City 1968."
+			},
+			"source": "https://en.wikipedia.org/wiki/Debbie_Meyer"
+		},
+		{
+			"text": {
+				"en": "Set 15 world records and was World Swimmer of the Year three times (1967–1969).",
+				"sv": "Satte 15 världsrekord och utsågs tre gånger till World Swimmer of the Year (1967–1969)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Debbie_Meyer"
+		}
+	],
+	"wikipedia": {
+		"en": "Debbie Meyer",
+		"sv": "Debbie Meyer"
+	},
+	"image": {
+		"file": "Debbie Meyer 1968.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Debbie_Meyer_1968.jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Debbie Meyer 1968.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

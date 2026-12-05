@@ -1,0 +1,80 @@
+{
+	"id": "Q52604",
+	"slug": "bob-beamon",
+	"name": "Bob Beamon",
+	"summary": {
+		"en": "His 8.90 m Olympic long jump in 1968 beat the world record by 55 cm and stood for 23 years. An amateur-era career built on one season, in a sport with modest money.",
+		"sv": "Längdhoppet på 8,90 vid OS 1968 slog världsrekordet med 55 cm och stod sig i 23 år. En karriär under amatörtiden som vilar på en enda säsong, i en idrott med blygsamma pengar."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Long jump",
+		"sv": "Längdhopp"
+	},
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1967,
+		"end": 1972
+	},
+	"scores": {
+		"peak": {
+			"value": 85,
+			"rationale": {
+				"en": "The 1968 jump was the greatest single leap beyond a world record, but his dominance lasted about one season.",
+				"sv": "Hoppet 1968 var det största enskilda klivet förbi ett världsrekord, men dominansen varade bara omkring en säsong."
+			}
+		},
+		"longevity": {
+			"value": 40,
+			"rationale": {
+				"en": "World-class for only a couple of seasons; he never came close to his 1968 form again.",
+				"sv": "I världsklass bara ett par säsonger; han kom aldrig i närheten av formen från 1968 igen."
+			}
+		},
+		"fieldDepth": {
+			"value": 72,
+			"rationale": {
+				"en": "A strong but amateur-only field of the late 1960s, far thinner than the modern professional era.",
+				"sv": "Stark men renodlat amatörmässig konkurrens i slutet av 1960-talet, långt tunnare än under den moderna proffseran."
+			}
+		},
+		"culturalImpact": {
+			"value": 80,
+			"rationale": {
+				"en": "\"Beamonesque\" became a byword for an unmatched feat; the jump is one of the most famous moments in Olympic history.",
+				"sv": "Det engelska uttrycket \"Beamonesque\" blev ett begrepp för en oöverträffad bedrift; hoppet är ett av de mest berömda ögonblicken i OS-historien."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic long jump champion in 1968 with 8.90 m, beating the world record by 55 cm.",
+				"sv": "Olympisk mästare i längdhopp 1968 med 8,90, en förbättring av världsrekordet med 55 cm."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bob_Beamon"
+		},
+		{
+			"text": {
+				"en": "His world record stood for almost 23 years, and it is still the Olympic record.",
+				"sv": "Världsrekordet stod sig i nästan 23 år och är fortfarande olympiskt rekord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bob_Beamon"
+		}
+	],
+	"wikipedia": {
+		"en": "Bob Beamon",
+		"sv": "Bob Beamon"
+	},
+	"image": {
+		"file": "1992 Bob Beamon.JPG",
+		"page": "https://commons.wikimedia.org/wiki/File:1992_Bob_Beamon.JPG",
+		"author": "Chell Hill",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Chell_Hill",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "1992 Bob Beamon.JPG|auto"
+	},
+	"researched": "2026-12-05"
+}

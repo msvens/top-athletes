@@ -1,0 +1,87 @@
+{
+	"id": "Q311332",
+	"slug": "greg-louganis",
+	"name": "Greg Louganis",
+	"summary": {
+		"en": "Won springboard and platform gold at both the 1984 and 1988 Olympics, plus five world titles. Diving has a tiny competitive pool, few nations and little money, which holds him back.",
+		"sv": "OS-guld i både svikt och höga hopp 1984 och 1988, plus fem VM-guld. Simhoppningen har mycket få utövare, få nationer och lite pengar, vilket håller honom tillbaka."
+	},
+	"sport": "diving",
+	"discipline": {
+		"en": "Springboard and platform",
+		"sv": "Svikt och höga hopp"
+	},
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1976,
+		"end": 1988
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Unbeaten in Olympic and world finals on both springboard and platform from 1982 to 1988.",
+				"sv": "Obesegrad i OS- och VM-finaler i både svikt och höga hopp från 1982 till 1988."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Olympic silver in 1976, world champion in 1978 and Olympic champion again in 1988.",
+				"sv": "OS-silver 1976, världsmästare 1978 och olympisk mästare på nytt 1988."
+			}
+		},
+		"fieldDepth": {
+			"value": 75,
+			"rationale": {
+				"en": "A Cold War field with China just emerging; boycotts hit the 1980 and 1984 Games.",
+				"sv": "Konkurrens under kalla kriget med ett Kina på frammarsch; OS 1980 och 1984 drabbades av bojkotter."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "Widely known for his 1988 comeback after hitting the board and later as an HIV and LGBTQ advocate.",
+				"sv": "Allmänt känd för sin comeback 1988 efter att ha slagit i svikten och senare för sitt engagemang i hiv- och hbtq-frågor."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion on the 3 m springboard and 10 m platform at both Los Angeles 1984 and Seoul 1988.",
+				"sv": "Olympisk mästare i 3 m svikt och 10 m höga hopp i både Los Angeles 1984 och Seoul 1988."
+			},
+			"source": "https://en.wikipedia.org/wiki/Greg_Louganis"
+		},
+		{
+			"text": {
+				"en": "Five world titles: platform in 1978 and both events in 1982 and 1986.",
+				"sv": "Fem VM-guld: höga hopp 1978 och båda grenarna 1982 och 1986."
+			},
+			"source": "https://en.wikipedia.org/wiki/Greg_Louganis"
+		},
+		{
+			"text": {
+				"en": "Olympic platform silver medal at Montreal 1976, aged 16.",
+				"sv": "OS-silver i höga hopp i Montréal 1976, vid 16 års ålder."
+			},
+			"source": "https://en.wikipedia.org/wiki/Greg_Louganis"
+		}
+	],
+	"wikipedia": {
+		"en": "Greg Louganis",
+		"sv": "Greg Louganis"
+	},
+	"image": {
+		"file": "Greglouganis.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Greglouganis.jpg",
+		"author": "Alan Light",
+		"authorUrl": "https://www.flickr.com/people/42274165@N00",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Greglouganis.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

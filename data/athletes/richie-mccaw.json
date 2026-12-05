@@ -1,0 +1,83 @@
+{
+	"id": "Q726148",
+	"slug": "richie-mccaw",
+	"name": "Richie McCaw",
+	"summary": {
+		"en": "Captained New Zealand to two Rugby World Cups and won 131 of 148 tests. Rugby union is played seriously in few nations and pays modest salaries, which holds him back.",
+		"sv": "Förde som lagkapten Nya Zeeland till två VM-guld i rugby och vann 131 av 148 testmatcher. Rugby union spelas på allvar i få nationer och ger blygsamma löner, vilket håller honom tillbaka."
+	},
+	"sport": "rugby-union",
+	"gender": "m",
+	"countries": ["NZL"],
+	"career": {
+		"start": 2001,
+		"end": 2015
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Three World Rugby Player of the Year awards and back-to-back World Cups as captain of the dominant team.",
+				"sv": "Utsedd till World Rugby Player of the Year tre gånger och två raka VM-guld som lagkapten för det dominerande laget."
+			}
+		},
+		"longevity": {
+			"value": 94,
+			"rationale": {
+				"en": "World-class openside flanker for all 15 seasons of his test career, retiring after winning the 2015 World Cup.",
+				"sv": "Openside flanker i världsklass under alla 15 säsongerna av sin landslagskarriär, som avslutades efter VM-guldet 2015."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "Fully professional era, though only about ten nations contend seriously for the World Cup.",
+				"sv": "Helt professionell era, även om bara omkring tio nationer på allvar slåss om VM-titeln."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "A national hero in New Zealand and widely called rugby's greatest player, but little known outside rugby nations.",
+				"sv": "Nationalhjälte i Nya Zeeland och ofta kallad rugbyns störste spelare genom tiderna, men föga känd utanför rugbynationerna."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Won the Rugby World Cup in 2011 and 2015, both as captain.",
+				"sv": "Världsmästare i rugby 2011 och 2015, båda gångerna som lagkapten."
+			},
+			"source": "https://en.wikipedia.org/wiki/Richie_McCaw"
+		},
+		{
+			"text": {
+				"en": "148 test caps, 110 as captain, with 131 wins, 15 losses and 2 draws.",
+				"sv": "148 testlandskamper, varav 110 som lagkapten, med 131 segrar, 15 förluster och 2 oavgjorda."
+			},
+			"source": "https://en.wikipedia.org/wiki/Richie_McCaw"
+		},
+		{
+			"text": {
+				"en": "World Rugby Player of the Year in 2006, 2009 and 2010, a joint record.",
+				"sv": "World Rugby Player of the Year 2006, 2009 och 2010, delat rekord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Richie_McCaw"
+		}
+	],
+	"wikipedia": {
+		"en": "Richie McCaw",
+		"sv": "Richie McCaw"
+	},
+	"image": {
+		"file": "Richie McCaw ONZ (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Richie_McCaw_ONZ_(cropped).jpg",
+		"author": "New Zealand Government, Office of the Governor-General",
+		"authorUrl": null,
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Richie McCaw ONZ (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

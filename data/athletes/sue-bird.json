@@ -1,0 +1,83 @@
+{
+	"id": "Q240672",
+	"slug": "sue-bird",
+	"name": "Sue Bird",
+	"summary": {
+		"en": "Five Olympic golds, four WNBA titles from 2004 to 2020 and the WNBA's career assists record. Women's basketball pays modestly and draws fewer nations and players than the most global sports.",
+		"sv": "Fem OS-guld, fyra WNBA-titlar från 2004 till 2020 och WNBA:s karriärrekord i assist. Dambasketen betalar blygsamt och lockar färre nationer och utövare än de mest globala idrotterna."
+	},
+	"sport": "basketball",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 2002,
+		"end": 2022
+	},
+	"scores": {
+		"peak": {
+			"value": 82,
+			"rationale": {
+				"en": "The era's best point guard and a perennial All-Star, but never a league MVP and never clearly the best player.",
+				"sv": "Epokens bästa point guard och ständigt uttagen till All-Star, men aldrig ligans MVP och aldrig den klart bästa spelaren."
+			}
+		},
+		"longevity": {
+			"value": 96,
+			"rationale": {
+				"en": "WNBA titles from 2004 to 2020 and Olympic golds from 2004 to 2020, an All-Star across 21 years.",
+				"sv": "WNBA-titlar från 2004 till 2020 och OS-guld från 2004 till 2020, och All-Star under ett spann av 21 år."
+			}
+		},
+		"fieldDepth": {
+			"value": 82,
+			"rationale": {
+				"en": "A professional WNBA and strong European leagues, though the US dominated and few nations contended.",
+				"sv": "Ett professionellt WNBA och starka europeiska ligor, även om USA dominerade och få nationer utmanade."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A WNBA icon and prominent advocate for equal pay and LGBTQ visibility, modestly known beyond basketball.",
+				"sv": "En WNBA-ikon och framträdande förespråkare för lika lön och hbtq-synlighet, måttligt känd utanför basketen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five Olympic gold medals (2004–2020) and four FIBA World Cup titles.",
+				"sv": "Fem OS-guld (2004–2020) och fyra VM-guld."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sue_Bird"
+		},
+		{
+			"text": {
+				"en": "Four WNBA championships with Seattle (2004, 2010, 2018, 2020) and 13 All-Star selections.",
+				"sv": "Fyra WNBA-titlar med Seattle (2004, 2010, 2018, 2020) och 13 All-Star-uttagningar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sue_Bird"
+		},
+		{
+			"text": {
+				"en": "The WNBA's all-time assists leader with 3,234, plus five EuroLeague titles.",
+				"sv": "Flest assist i WNBA genom tiderna med 3 234, plus fem EuroLeague-titlar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sue_Bird"
+		}
+	],
+	"wikipedia": {
+		"en": "Sue Bird",
+		"sv": "Sue Bird"
+	},
+	"image": {
+		"file": "Bird-20180912 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Bird-20180912_(cropped).jpg",
+		"author": "SusanLesch",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:SusanLesch",
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Bird-20180912 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

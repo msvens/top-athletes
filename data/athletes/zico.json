@@ -1,0 +1,83 @@
+{
+	"id": "Q47526",
+	"slug": "zico",
+	"name": "Zico",
+	"summary": {
+		"en": "Led Flamengo to the 1981 Libertadores and Intercontinental Cup and scored 48 goals for Brazil, in the sport with the most players, nations and money. Never winning a World Cup holds him back.",
+		"sv": "Ledde Flamengo till segrar i Copa Libertadores och Interkontinentalcupen 1981 och gjorde 48 mål för Brasilien, i idrotten med flest utövare, nationer och mest pengar. Att han aldrig vann VM håller honom tillbaka."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["BRA"],
+	"career": {
+		"start": 1971,
+		"end": 1994
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Among the world's best players around 1980–1983, but without a World Cup or a run of global awards.",
+				"sv": "Bland världens bästa spelare omkring 1980–1983, men utan VM-guld eller en svit av globala utmärkelser."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "Elite for roughly a decade from the late 1970s, slowed by a serious knee injury in 1985.",
+				"sv": "I eliten i ungefär ett decennium från slutet av 1970-talet, men bromsad av en allvarlig knäskada 1985."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A strong global field in the 1970s–80s, though narrower and less professional than today.",
+				"sv": "Stark global konkurrens på 1970- och 80-talen, om än smalare och mindre professionell än i dag."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "A Brazilian idol, symbol of the beloved 1982 side, and a founding figure of Japanese professional football.",
+				"sv": "Brasiliansk idol, symbol för det älskade landslaget 1982 och en förgrundsgestalt i uppbyggnaden av japansk proffsfotboll."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Won the 1981 Copa Libertadores as top scorer and the Intercontinental Cup against Liverpool with Flamengo.",
+				"sv": "Vann med Flamengo Copa Libertadores 1981 som skyttekung och Interkontinentalcupen mot Liverpool."
+			},
+			"source": "https://en.wikipedia.org/wiki/Zico_(footballer)"
+		},
+		{
+			"text": {
+				"en": "Flamengo's all-time top scorer, winning Brazilian league titles in 1980, 1982 and 1983.",
+				"sv": "Flamengos bäste målskytt genom tiderna och brasiliansk ligamästare 1980, 1982 och 1983."
+			},
+			"source": "https://en.wikipedia.org/wiki/Zico_(footballer)"
+		},
+		{
+			"text": {
+				"en": "48 goals in 71 official matches for Brazil from 1976 to 1986.",
+				"sv": "48 mål på 71 officiella landskamper för Brasilien från 1976 till 1986."
+			},
+			"source": "https://en.wikipedia.org/wiki/Zico_(footballer)"
+		}
+	],
+	"wikipedia": {
+		"en": "Zico (footballer)",
+		"sv": "Zico"
+	},
+	"image": {
+		"file": "Zico 2012.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Zico_2012.jpg",
+		"author": "Doha Stadium Plus",
+		"authorUrl": null,
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Zico 2012.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

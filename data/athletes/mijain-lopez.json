@@ -1,0 +1,80 @@
+{
+	"id": "Q462790",
+	"slug": "mijain-lopez",
+	"name": "Mijaín López",
+	"summary": {
+		"en": "Five straight Olympic heavyweight golds (2008–2024), the first wrestler to win five in one event. Wrestling reaches many nations but offers almost no money to draw talent, which holds him back.",
+		"sv": "Fem raka OS-guld i tungvikt (2008–2024), den första brottaren med fem guld i en och samma gren. Brottningen når många nationer men erbjuder nästan inga pengar som lockar talanger, vilket håller honom tillbaka."
+	},
+	"sport": "wrestling",
+	"discipline": {
+		"en": "Greco-Roman",
+		"sv": "Grekisk-romersk stil"
+	},
+	"gender": "m",
+	"countries": ["CUB"],
+	"career": {
+		"start": 2001,
+		"end": 2024
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Won five straight Olympic golds and five world titles, rarely threatened in the heavyweight division.",
+				"sv": "Tog fem raka OS-guld och fem VM-guld och var sällan hotad i tungviktsklassen."
+			}
+		},
+		"longevity": {
+			"value": 99,
+			"rationale": {
+				"en": "World champion in 2005 and Olympic champion at 41 in 2024, nearly two decades at the top.",
+				"sv": "Världsmästare 2005 och olympisk mästare vid 41 års ålder 2024, nästan två decennier i toppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A global Greco-Roman field, though heavyweight depth is thinner than in lighter classes.",
+				"sv": "Global konkurrens i grekisk-romersk stil, även om bredden är mindre i tungvikt än i de lättare klasserna."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A national hero in Cuba and a legend within wrestling.",
+				"sv": "Nationalhjälte på Kuba och en legendar inom brottningen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in 2008, 2012, 2016, 2020 and 2024, the first athlete to win the same individual event at five Olympics.",
+				"sv": "Olympisk mästare 2008, 2012, 2016, 2020 och 2024, den första idrottaren att vinna samma individuella gren i fem olympiska spel."
+			},
+			"source": "https://en.wikipedia.org/wiki/Mija%C3%ADn_L%C3%B3pez"
+		},
+		{
+			"text": {
+				"en": "Five world titles (2005, 2007, 2009, 2010, 2014) at 120 and 130 kg.",
+				"sv": "Fem VM-guld (2005, 2007, 2009, 2010, 2014) i 120 och 130 kg."
+			},
+			"source": "https://en.wikipedia.org/wiki/Mija%C3%ADn_L%C3%B3pez"
+		}
+	],
+	"wikipedia": {
+		"en": "Mijaín López",
+		"sv": "Mijaín López"
+	},
+	"image": {
+		"file": "Mijaín López at the 2024 Summer Olympics (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Mija%C3%ADn_L%C3%B3pez_at_the_2024_Summer_Olympics_(cropped).jpg",
+		"author": "Dilaver Najafov",
+		"authorUrl": "https://www.wikidata.org/wiki/Q129978629",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Mijaín López at the 2024 Summer Olympics (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

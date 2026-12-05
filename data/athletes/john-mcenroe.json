@@ -1,0 +1,83 @@
+{
+	"id": "Q16474",
+	"slug": "john-mcenroe",
+	"name": "John McEnroe",
+	"summary": {
+		"en": "Seven Grand Slam singles titles and an 82–3 season in 1984, in a sport played in many countries with rich prize money. He shared his era with Borg and Lendl.",
+		"sv": "Sju Grand Slam-titlar i singel och facit 82–3 säsongen 1984, i en sport som spelas i många länder och har stora prispengar. Han delade sin epok med Borg och Lendl."
+	},
+	"sport": "tennis",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1978,
+		"end": 1992
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Year-end No. 1 four straight years and 82–3 in 1984, but shared the top with Borg and Lendl.",
+				"sv": "Världsetta vid årets slut fyra år i rad och facit 82–3 under 1984, men delade toppen med Borg och Lendl."
+			}
+		},
+		"longevity": {
+			"value": 72,
+			"rationale": {
+				"en": "Won all his singles majors from 1979 to 1984 and faded quickly after 1985.",
+				"sv": "Vann alla sina Grand Slam-titlar i singel mellan 1979 och 1984 och tappade snabbt efter 1985."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "A professional Open Era field, somewhat narrower in nations than today's.",
+				"sv": "Professionell konkurrens under den öppna eran, med något färre nationer än i dag."
+			}
+		},
+		"culturalImpact": {
+			"value": 84,
+			"rationale": {
+				"en": "His temper and rivalry with Borg made him a pop-culture figure far beyond tennis.",
+				"sv": "Humöret och rivaliteten med Borg gjorde honom till en populärkulturell figur långt utanför tennisen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven Grand Slam singles titles: three Wimbledons and four US Opens.",
+				"sv": "Sju Grand Slam-titlar i singel: tre i Wimbledon och fyra i US Open."
+			},
+			"source": "https://en.wikipedia.org/wiki/John_McEnroe"
+		},
+		{
+			"text": {
+				"en": "Went 82–3 in 1984 and was year-end world No. 1 from 1981 to 1984.",
+				"sv": "Facit 82–3 under 1984 och världsetta vid årets slut 1981–1984."
+			},
+			"source": "https://en.wikipedia.org/wiki/John_McEnroe"
+		},
+		{
+			"text": {
+				"en": "Nine men's doubles majors and five Davis Cup titles with the United States.",
+				"sv": "Nio Grand Slam-titlar i herrdubbel och fem Davis Cup-titlar med USA."
+			},
+			"source": "https://en.wikipedia.org/wiki/John_McEnroe"
+		}
+	],
+	"wikipedia": {
+		"en": "John McEnroe",
+		"sv": "John McEnroe"
+	},
+	"image": {
+		"file": "John McEnroe WTT.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:John_McEnroe_WTT.jpg",
+		"author": "Nrbelex",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Nrbelex",
+		"license": "CC BY-SA 2.5",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+		"rendered": "John McEnroe WTT.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

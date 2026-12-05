@@ -1,0 +1,87 @@
+{
+	"id": "Q20680380",
+	"slug": "yulimar-rojas",
+	"name": "Yulimar Rojas",
+	"summary": {
+		"en": "Four straight world titles and the triple jump world record, in a sport contested by nearly every nation. Athletics pays only modest prize money, which holds her back.",
+		"sv": "Fyra raka VM-guld och världsrekordet i tresteg, i en idrott som utövas i nästan alla länder. Friidrotten ger bara måttliga prispengar, vilket håller henne tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Triple jump",
+		"sv": "Tresteg"
+	},
+	"gender": "f",
+	"countries": ["VEN"],
+	"career": {
+		"start": 2015,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 90,
+			"rationale": {
+				"en": "Olympic gold and four straight world titles from 2017 to 2023 with both world records, but only one Olympic title.",
+				"sv": "OS-guld och fyra raka VM-guld från 2017 till 2023 samt båda världsrekorden, men bara en OS-titel."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "Won global medals from 2016 to 2026, though a 2024 Achilles rupture cost her the Paris Olympics.",
+				"sv": "Tog globala medaljer från 2016 till 2026, även om en avsliten hälsena 2024 kostade henne OS i Paris."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "A modern global field, though women's triple jump draws fewer top athletes than the sprints.",
+				"sv": "Modern global konkurrens, även om damernas tresteg lockar färre toppidrottare än sprintgrenarna."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A national hero in Venezuela and the defining figure in her event, little known beyond athletics fans elsewhere.",
+				"sv": "Nationalhjälte i Venezuela och den tongivande gestalten i sin gren, men i övriga världen föga känd utanför friidrottspubliken."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic triple jump gold in Tokyo 2021 and silver in Rio 2016.",
+				"sv": "OS-guld i tresteg i Tokyo 2021 och silver i Rio 2016."
+			},
+			"source": "https://en.wikipedia.org/wiki/Yulimar_Rojas"
+		},
+		{
+			"text": {
+				"en": "Four straight world outdoor titles (2017, 2019, 2022, 2023) and three world indoor titles (2016, 2018, 2022).",
+				"sv": "Fyra raka VM-guld utomhus (2017, 2019, 2022, 2023) och tre VM-guld inomhus (2016, 2018, 2022)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Yulimar_Rojas"
+		},
+		{
+			"text": {
+				"en": "Set the triple jump world records of 15.67 m outdoors (2021) and 15.74 m indoors (2022).",
+				"sv": "Satte världsrekorden i tresteg på 15,67 m utomhus (2021) och 15,74 m inomhus (2022)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Yulimar_Rojas"
+		}
+	],
+	"wikipedia": {
+		"en": "Yulimar Rojas",
+		"sv": "Yulimar Rojas"
+	},
+	"image": {
+		"file": "Yulimar Rojas - Triple saut Femmes (48614911652) (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Yulimar_Rojas_-_Triple_saut_Femmes_(48614911652)_(cropped).jpg",
+		"author": "Yann Caradec from Paris, France",
+		"authorUrl": "https://www.flickr.com/people/10288162@N07",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Yulimar Rojas - Triple saut Femmes (48614911652) (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

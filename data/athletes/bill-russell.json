@@ -1,0 +1,83 @@
+{
+	"id": "Q242185",
+	"slug": "bill-russell",
+	"name": "Bill Russell",
+	"summary": {
+		"en": "Won 11 NBA titles in 13 seasons, the most by any player. Basketball's huge player pool and rich league lift him; its narrower international reach holds him back.",
+		"sv": "Vann 11 NBA-titlar på 13 säsonger, flest av alla spelare. Basketens enorma spelarbas och rika liga lyfter honom, medan sportens smalare internationella räckvidd håller honom tillbaka."
+	},
+	"sport": "basketball",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1956,
+		"end": 1969
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Eleven championships and five MVPs as the defensive anchor of the Celtics dynasty, though his scoring never rivalled Chamberlain's.",
+				"sv": "Elva mästerskapstitlar och fem MVP-utmärkelser som försvarsankaret i Celtics dynasti, även om hans poängproduktion aldrig kunde mäta sig med Chamberlains."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Thirteen seasons at the top, winning titles from his rookie year in 1957 to his last in 1969.",
+				"sv": "Tretton säsonger i toppen, med titlar från debutsäsongen 1957 till den sista 1969."
+			}
+		},
+		"fieldDepth": {
+			"value": 55,
+			"rationale": {
+				"en": "A small, almost entirely American league of eight to fourteen teams in the 1950s and 1960s.",
+				"sv": "En liten, nästan helamerikansk liga med åtta till fjorton lag under 1950- och 1960-talen."
+			}
+		},
+		"culturalImpact": {
+			"value": 85,
+			"rationale": {
+				"en": "A civil rights figure and the NBA's first Black head coach, awarded the Presidential Medal of Freedom.",
+				"sv": "En förgrundsgestalt i medborgarrättsrörelsen och NBA:s första svarta huvudtränare, tilldelad Presidential Medal of Freedom."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "11 NBA championships with the Boston Celtics (1957, 1959–1966, 1968, 1969), the last two as player-coach.",
+				"sv": "11 NBA-titlar med Boston Celtics (1957, 1959–1966, 1968, 1969), de två sista som spelande tränare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bill_Russell"
+		},
+		{
+			"text": {
+				"en": "Five NBA MVP awards (1958, 1961–1963, 1965).",
+				"sv": "Utsedd till NBA:s MVP fem gånger (1958, 1961–1963, 1965)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bill_Russell"
+		},
+		{
+			"text": {
+				"en": "Olympic gold in 1956 as US captain and two NCAA titles with San Francisco (1955, 1956).",
+				"sv": "OS-guld 1956 som kapten för USA och två NCAA-titlar med San Francisco (1955, 1956)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bill_Russell"
+		}
+	],
+	"wikipedia": {
+		"en": "Bill Russell",
+		"sv": "Bill Russell"
+	},
+	"image": {
+		"file": "Bill russell dribbling (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Bill_russell_dribbling_(cropped).jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Bill russell dribbling (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

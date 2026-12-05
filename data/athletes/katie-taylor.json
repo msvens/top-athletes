@@ -1,0 +1,83 @@
+{
+	"id": "Q262699",
+	"slug": "katie-taylor",
+	"name": "Katie Taylor",
+	"summary": {
+		"en": "Five straight amateur world titles, Olympic gold, then undisputed professional champion at two weights. Women's boxing has a small player pool, fewer nations and modest pay below the top names.",
+		"sv": "Fem raka VM-guld som amatör, OS-guld och därefter obestridd proffsmästare i två viktklasser. Damboxningen har få utövare, färre nationer och blygsamma inkomster för alla utom de största namnen."
+	},
+	"sport": "boxing",
+	"gender": "f",
+	"countries": ["IRL"],
+	"career": {
+		"start": 2005,
+		"end": 2026
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Dominated amateur lightweight for a decade, then unified every professional lightweight belt.",
+				"sv": "Dominerade lättvikten som amatör i ett decennium och samlade sedan alla proffsbälten i lättvikt."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "World-class for two decades, from European gold in 2005 to undisputed champion in 2026.",
+				"sv": "I världsklass i två decennier, från EM-guldet 2005 till obestridd mästare 2026."
+			}
+		},
+		"fieldDepth": {
+			"value": 60,
+			"rationale": {
+				"en": "Women's boxing was thin in her early years, joining the Olympics only in 2012.",
+				"sv": "Konkurrensen i damboxningen var tunn under hennes första år, och sporten kom med i OS först 2012."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "A pioneer who helped get women's boxing into the Olympics and headlined Madison Square Garden.",
+				"sv": "En pionjär som bidrog till att damboxningen kom med i OS och som har toppat en gala i Madison Square Garden."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic lightweight gold medallist (London 2012).",
+				"sv": "OS-guld i lättvikt (London 2012)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Katie_Taylor"
+		},
+		{
+			"text": {
+				"en": "Five amateur world titles (2006–2014) and six European titles.",
+				"sv": "Fem VM-guld som amatör (2006–2014) och sex EM-guld."
+			},
+			"source": "https://en.wikipedia.org/wiki/Katie_Taylor"
+		},
+		{
+			"text": {
+				"en": "Undisputed professional champion at lightweight (2019–2024) and super lightweight.",
+				"sv": "Obestridd proffsmästare i lättvikt (2019–2024) och i lätt weltervikt."
+			},
+			"source": "https://en.wikipedia.org/wiki/Katie_Taylor"
+		}
+	],
+	"wikipedia": {
+		"en": "Katie Taylor",
+		"sv": "Katie Taylor"
+	},
+	"image": {
+		"file": "Katie Taylor 2012 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Katie_Taylor_2012_(cropped).jpg",
+		"author": "cormac70 from London",
+		"authorUrl": "https://www.flickr.com/people/71066413@N00",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Katie Taylor 2012 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

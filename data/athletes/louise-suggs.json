@@ -1,0 +1,83 @@
+{
+	"id": "Q2740262",
+	"slug": "louise-suggs",
+	"name": "Louise Suggs",
+	"summary": {
+		"en": "Eleven majors and 61 LPGA wins in the 1940s and 50s, though she shared the top with Berg and Zaharias. Women's golf pays well but reaches fewer nations than the biggest sports.",
+		"sv": "Elva majorsegrar och 61 LPGA-segrar på 1940- och 50-talen, även om hon delade toppen med Berg och Zaharias. Damgolfen betalar bra men når färre nationer än de största idrotterna."
+	},
+	"sport": "golf",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1940,
+		"end": 1962
+	},
+	"scores": {
+		"peak": {
+			"value": 85,
+			"rationale": {
+				"en": "Eleven majors in the early LPGA, a top player of her era, but she shared the top with Berg, Zaharias and later Wright.",
+				"sv": "Elva majorsegrar under LPGA-tourens tidiga år och en av sin tids främsta spelare, men hon delade toppen med Berg, Zaharias och senare Wright."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "Won majors from 1946 to 1959 and tour events until 1962, after a strong amateur career.",
+				"sv": "Vann majors 1946–1959 och tourtävlingar fram till 1962, efter en stark amatörkarriär."
+			}
+		},
+		"fieldDepth": {
+			"value": 35,
+			"rationale": {
+				"en": "Women's professional golf was in its infancy, with a handful of full-time players, almost all American.",
+				"sv": "Proffsgolfen för damer var i sin linda, med en handfull spelare på heltid, nästan alla amerikanskor."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "An LPGA founder and early president, known mainly within golf.",
+				"sv": "En av LPGA:s grundare och tidiga ordförande, känd främst inom golfen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eleven major championships from 1946 to 1959, including two U.S. Women's Opens.",
+				"sv": "Elva majortitlar 1946–1959, däribland två i U.S. Women's Open."
+			},
+			"source": "https://en.wikipedia.org/wiki/Louise_Suggs"
+		},
+		{
+			"text": {
+				"en": "61 LPGA Tour wins, fourth-most all time, with money titles in 1953 and 1960.",
+				"sv": "61 segrar på LPGA-touren, fjärde flest genom tiderna, och etta i penningligan 1953 och 1960."
+			},
+			"source": "https://en.wikipedia.org/wiki/Louise_Suggs"
+		},
+		{
+			"text": {
+				"en": "Won the U.S. Women's Amateur in 1947 and the British Ladies Amateur in 1948; a co-founder of the LPGA in 1950.",
+				"sv": "Vann U.S. Women's Amateur 1947 och British Ladies Amateur 1948; var med och grundade LPGA 1950."
+			},
+			"source": "https://en.wikipedia.org/wiki/Louise_Suggs"
+		}
+	],
+	"wikipedia": {
+		"en": "Louise Suggs",
+		"sv": "Louise Suggs"
+	},
+	"image": {
+		"file": "Louise Suggs 1958.JPG",
+		"page": "https://commons.wikimedia.org/wiki/File:Louise_Suggs_1958.JPG",
+		"author": "LPGA",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Louise Suggs 1958.JPG|auto"
+	},
+	"researched": "2026-12-05"
+}

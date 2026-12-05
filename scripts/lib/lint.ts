@@ -95,3 +95,39 @@ export function lintAgainstWikidata(a: Athlete, p: PersonSummary): string[] {
 	}
 	return problems;
 }
+
+/**
+ * Peak scarcity per sport × gender (rubric "Scarcity"). Peak is the athlete's standing among
+ * the sport's all-time greats, so the top bands must stay rare however many of the sport's
+ * athletes are in the dataset. Without this, independently researched files drift upwards
+ * until dominance no longer separates anyone.
+ */
+export function peakCaps(n: number) {
+	return [
+		{ min: 97, max: 2 },
+		{ min: 94, max: Math.max(3, Math.ceil(n * 0.15)) },
+		{ min: 90, max: Math.max(5, Math.ceil(n * 0.3)) }
+	];
+}
+
+export function lintPeakScarcity(athletes: Athlete[]): string[] {
+	const groups = new Map<string, Athlete[]>();
+	for (const a of athletes) {
+		const key = `${a.sport} (${a.gender})`;
+		groups.set(key, [...(groups.get(key) ?? []), a]);
+	}
+	const problems: string[] = [];
+	for (const [key, group] of groups) {
+		for (const cap of peakCaps(group.length)) {
+			const over = group.filter((a) => a.scores.peak.value >= cap.min);
+			if (over.length > cap.max)
+				problems.push(
+					`${key}: ${over.length} athletes have peak ≥ ${cap.min}, at most ${cap.max} allowed for ${group.length} athletes (${over
+						.sort((a, b) => b.scores.peak.value - a.scores.peak.value)
+						.map((a) => `${a.slug} ${a.scores.peak.value}`)
+						.join(', ')})`
+				);
+		}
+	}
+	return problems;
+}

@@ -1,0 +1,87 @@
+{
+	"id": "Q230105",
+	"slug": "tatyana-kazankina",
+	"name": "Tatyana Kazankina",
+	"summary": {
+		"en": "Three Olympic golds at 800 and 1500 m and the first woman under four minutes for 1500 m. Athletics is a global sport, but her era paid nothing and her time at the top was fairly short.",
+		"sv": "Tre OS-guld på 800 och 1 500 meter och första kvinna under fyra minuter på 1 500 meter. Friidrott är en global idrott, men hennes era gav inga pengar och hennes tid på toppen var ganska kort."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Middle distance",
+		"sv": "Medeldistans"
+	},
+	"gender": "f",
+	"countries": ["URS"],
+	"career": {
+		"start": 1975,
+		"end": 1984
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Won the 800–1500 m double in 1976 and cut the 1500 m world record by over five seconds to 3:56.0.",
+				"sv": "Tog dubbeln på 800 och 1 500 meter 1976 och sänkte världsrekordet på 1 500 meter med över fem sekunder till 3.56,0."
+			}
+		},
+		"longevity": {
+			"value": 72,
+			"rationale": {
+				"en": "World-class from 1976 to 1984, until an 18-month ban for refusing a drug test ended her career.",
+				"sv": "I världsklass från 1976 till 1984, tills en 18 månader lång avstängning för att ha vägrat dopningstest avslutade karriären."
+			}
+		},
+		"fieldDepth": {
+			"value": 70,
+			"rationale": {
+				"en": "A Cold War field dominated by state-backed Eastern bloc runners, with the 1980 Games boycotted.",
+				"sv": "Konkurrens under kalla kriget, dominerad av statsstödda löpare från östblocket, och OS 1980 bojkottades."
+			}
+		},
+		"culturalImpact": {
+			"value": 42,
+			"rationale": {
+				"en": "Famous within athletics for her records, but little known beyond the sport.",
+				"sv": "Berömd inom friidrotten för sina rekord, men föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Three Olympic golds: 800 m and 1500 m in 1976, and 1500 m in 1980.",
+				"sv": "Tre OS-guld: 800 och 1 500 meter 1976 samt 1 500 meter 1980."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tatyana_Kazankina"
+		},
+		{
+			"text": {
+				"en": "First woman under four minutes for 1500 m (3:56.0, 1976); her 3:52.47 from 1980 stood for 13 years.",
+				"sv": "Första kvinna under fyra minuter på 1 500 meter (3.56,0, 1976); hennes 3.52,47 från 1980 stod sig i 13 år."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tatyana_Kazankina"
+		},
+		{
+			"text": {
+				"en": "Seven world records in total, including the 800 m (1976) and 3000 m (1984).",
+				"sv": "Totalt sju världsrekord, bland annat på 800 meter (1976) och 3 000 meter (1984)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tatyana_Kazankina"
+		}
+	],
+	"wikipedia": {
+		"en": "Tatyana Kazankina",
+		"sv": "Tatiana Kazankina"
+	},
+	"image": {
+		"file": "Tatyana Kazankina, November 2019-3.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Tatyana_Kazankina,_November_2019-3.jpg",
+		"author": "Спорт День за Днем",
+		"authorUrl": "https://www.youtube.com/channel/UCM0RdI395HDT2ryevGp7A8w",
+		"license": "CC BY 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+		"rendered": "Tatyana Kazankina, November 2019-3.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

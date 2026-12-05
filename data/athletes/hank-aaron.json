@@ -1,0 +1,83 @@
+{
+	"id": "Q215777",
+	"slug": "hank-aaron",
+	"name": "Hank Aaron",
+	"summary": {
+		"en": "Broke Babe Ruth's home run record and retired with 755, plus MLB records for RBIs and total bases. Baseball pays richly but is played seriously in few countries, which holds him back.",
+		"sv": "Slog Babe Ruths homerunrekord och slutade på 755, med MLB-rekord även i RBI och totala baser. Baseboll betalar frikostigt men spelas på allvar i få länder, vilket håller honom tillbaka."
+	},
+	"sport": "baseball",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1954,
+		"end": 1976
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "Consistently among the league's best hitters, but only one MVP; his greatness lay in sustained excellence.",
+				"sv": "Ständigt bland ligans bästa slagmän, men bara en MVP-utmärkelse; hans storhet låg i den uthålliga toppnivån."
+			}
+		},
+		"longevity": {
+			"value": 97,
+			"rationale": {
+				"en": "A record 25 All-Star selections across 23 seasons, elite from 1955 into the early 1970s.",
+				"sv": "Rekordet på 25 All Star-uttagningar under 23 säsonger, i eliten från 1955 till början av 1970-talet."
+			}
+		},
+		"fieldDepth": {
+			"value": 70,
+			"rationale": {
+				"en": "An integrated MLB, but with few international players and no Asian talent yet.",
+				"sv": "Ett MLB utan rassegregation, men med få internationella spelare och ännu inga asiatiska talanger."
+			}
+		},
+		"culturalImpact": {
+			"value": 85,
+			"rationale": {
+				"en": "Chased Ruth's record through racist hate mail and threats, becoming a civil rights symbol.",
+				"sv": "Jagade Ruths rekord trots rasistiska hatbrev och hot, och blev en symbol för medborgarrättskampen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "755 career home runs; broke Babe Ruth's record on April 8, 1974, and held it until 2007.",
+				"sv": "755 homeruns under karriären; slog Babe Ruths rekord den 8 april 1974 och behöll det till 2007."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hank_Aaron"
+		},
+		{
+			"text": {
+				"en": "MLB career records for RBIs (2,297), total bases (6,856) and All-Star selections (25).",
+				"sv": "MLB-rekord under en karriär i RBI (2 297), totala baser (6 856) och All Star-uttagningar (25)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hank_Aaron"
+		},
+		{
+			"text": {
+				"en": "1957 NL MVP and World Series champion with the Milwaukee Braves.",
+				"sv": "MVP i National League och World Series-mästare med Milwaukee Braves 1957."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hank_Aaron"
+		}
+	],
+	"wikipedia": {
+		"en": "Hank Aaron",
+		"sv": "Hank Aaron"
+	},
+	"image": {
+		"file": "Hank Aaron 1974.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Hank_Aaron_1974.jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Hank Aaron 1974.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

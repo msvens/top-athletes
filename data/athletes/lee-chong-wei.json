@@ -1,0 +1,83 @@
+{
+	"id": "Q319346",
+	"slug": "lee-chong-wei",
+	"name": "Lee Chong Wei",
+	"summary": {
+		"en": "World number one for 349 weeks, but three Olympic and several world finals all ended in silver. A big player pool, but modest prize money holds him back.",
+		"sv": "Världsetta i 349 veckor, men tre OS-finaler och flera VM-finaler slutade alla med silver. Ett stort spelarunderlag, men blygsamma prispengar håller honom tillbaka."
+	},
+	"sport": "badminton",
+	"gender": "m",
+	"countries": ["MAS"],
+	"career": {
+		"start": 2000,
+		"end": 2019
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "Ranked first for 199 straight weeks and won every Super Series event, but never an Olympic or world title.",
+				"sv": "Rankad etta i 199 veckor i rad och vann varje Super Series-turnering, men tog aldrig något OS- eller VM-guld."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "World-class from 2005 to 2017, with All England titles seven years apart.",
+				"sv": "I världsklass från 2005 till 2017, med sju år mellan den första och den sista titeln i All England."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "A deep, professional Asian-European field led by Lin Dan and Chen Long.",
+				"sv": "Ett brett, professionellt asiatiskt och europeiskt startfält anfört av Lin Dan och Chen Long."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A national hero in Malaysia whose rivalry with Lin Dan defined the sport's modern era.",
+				"sv": "Nationalhjälte i Malaysia, vars rivalitet med Lin Dan präglade sportens moderna era."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic singles silver in 2008, 2012 and 2016, Malaysia's most successful Olympian.",
+				"sv": "OS-silver i singel 2008, 2012 och 2016, Malaysias mest framgångsrika olympier."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lee_Chong_Wei"
+		},
+		{
+			"text": {
+				"en": "World number one for 349 weeks, including 199 in a row from 2008 to 2012.",
+				"sv": "Världsetta i 349 veckor, varav 199 i rad från 2008 till 2012."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lee_Chong_Wei"
+		},
+		{
+			"text": {
+				"en": "Four All England titles (2010, 2011, 2014, 2017).",
+				"sv": "Fyra titlar i All England (2010, 2011, 2014, 2017)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lee_Chong_Wei"
+		}
+	],
+	"wikipedia": {
+		"en": "Lee Chong Wei",
+		"sv": "Lee Chong Wei"
+	},
+	"image": {
+		"file": "Badminton-lee chong wei.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Badminton-lee_chong_wei.jpg",
+		"author": "Mayeres",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Mayeres",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Badminton-lee chong wei.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q262802",
+	"slug": "christine-sinclair",
+	"name": "Christine Sinclair",
+	"summary": {
+		"en": "190 international goals, the most of any footballer, and Olympic gold in 2021. Women's football has a huge, global player pool but far less money than the men's game.",
+		"sv": "190 landslagsmål, flest av alla fotbollsspelare, och OS-guld 2021. Damfotbollen har en enorm, global bredd av utövare men betydligt mindre pengar än herrfotbollen."
+	},
+	"sport": "football",
+	"gender": "f",
+	"countries": ["CAN"],
+	"career": {
+		"start": 2000,
+		"end": 2024
+	},
+	"scores": {
+		"peak": {
+			"value": 82,
+			"rationale": {
+				"en": "A world-class forward who carried a mid-ranking Canada, but never the clear best player in the world.",
+				"sv": "En anfallare i världsklass som bar ett medelrankat Kanada, men som aldrig var världens klart bästa spelare."
+			}
+		},
+		"longevity": {
+			"value": 96,
+			"rationale": {
+				"en": "An international for 23 years, scoring at five World Cups and winning medals at three Olympics.",
+				"sv": "Landslagsspelare i 23 år, med mål i fem VM-turneringar och medaljer vid tre OS."
+			}
+		},
+		"fieldDepth": {
+			"value": 82,
+			"rationale": {
+				"en": "Her prime in the 2000s–2010s came as the women's game grew into a broader, increasingly professional field.",
+				"sv": "Hennes storhetstid under 2000- och 2010-talen inföll när damfotbollen växte till en bredare och alltmer professionell konkurrens."
+			}
+		},
+		"culturalImpact": {
+			"value": 68,
+			"rationale": {
+				"en": "A national icon in Canada and the face of the country's rise in women's football.",
+				"sv": "En nationalikon i Kanada och ansiktet utåt för landets uppsving inom damfotbollen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "190 goals in 331 internationals, the all-time record for men or women.",
+				"sv": "190 mål på 331 landskamper, rekord genom tiderna för både herrar och damer."
+			},
+			"source": "https://en.wikipedia.org/wiki/Christine_Sinclair"
+		},
+		{
+			"text": {
+				"en": "Olympic gold at Tokyo 2020 and bronze at London 2012 and Rio 2016.",
+				"sv": "OS-guld i Tokyo 2020 och brons i London 2012 och Rio 2016."
+			},
+			"source": "https://en.wikipedia.org/wiki/Christine_Sinclair"
+		},
+		{
+			"text": {
+				"en": "Three NWSL championships with the Portland Thorns (2013, 2017, 2022).",
+				"sv": "Tre NWSL-mästerskap med Portland Thorns (2013, 2017, 2022)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Christine_Sinclair"
+		}
+	],
+	"wikipedia": {
+		"en": "Christine Sinclair",
+		"sv": "Christine Sinclair"
+	},
+	"image": {
+		"file": "Christine Sinclair 2016 (3x4 cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Christine_Sinclair_2016_(3x4_cropped).jpg",
+		"author": "Robin Glover",
+		"authorUrl": null,
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Christine Sinclair 2016 (3x4 cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

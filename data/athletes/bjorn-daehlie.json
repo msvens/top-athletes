@@ -1,0 +1,83 @@
+{
+	"id": "Q217505",
+	"slug": "bjorn-daehlie",
+	"name": "Bjørn Dæhlie",
+	"summary": {
+		"en": "Eight Olympic golds, nine world titles and six World Cup overall titles in the 1990s. Cross-country skiing is concentrated in a handful of snowy countries with modest money, which holds him back.",
+		"sv": "Åtta OS-guld, nio VM-guld och sex totalsegrar i världscupen på 1990-talet. Längdskidåkningen är koncentrerad till en handfull snörika länder och omsätter blygsamma pengar, vilket håller honom tillbaka."
+	},
+	"sport": "cross-country-skiing",
+	"gender": "m",
+	"countries": ["NOR"],
+	"career": {
+		"start": 1989,
+		"end": 1999
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Won six of eight World Cup overall titles from 1992 to 1999 and gold at three straight Olympics.",
+				"sv": "Vann sex av åtta totaltitlar i världscupen 1992–1999 och tog guld i tre OS i rad."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "At the top from 1991 to 1999 before a roller-skiing accident ended his career.",
+				"sv": "I toppen från 1991 till 1999, innan en olycka på rullskidor satte punkt för karriären."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "Strong Nordic, Russian, Italian and Kazakh rivals, but few nations were truly competitive, a narrower field than today's.",
+				"sv": "Starka rivaler från Norden, Ryssland, Italien och Kazakstan, men få nationer var verkligt konkurrenskraftiga, ett smalare startfält än dagens."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A national hero in Norway whose name became a sportswear brand, but little known outside winter sports.",
+				"sv": "Nationalhjälte i Norge vars namn blev ett varumärke för sportkläder, men föga känd utanför vintersporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight Olympic gold medals and 12 Olympic medals at the 1992, 1994 and 1998 Winter Games.",
+				"sv": "Åtta OS-guld och totalt 12 OS-medaljer vid vinterspelen 1992, 1994 och 1998."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bj%C3%B8rn_D%C3%A6hlie"
+		},
+		{
+			"text": {
+				"en": "Nine world championship gold medals among 17 world championship medals.",
+				"sv": "Nio VM-guld bland totalt 17 VM-medaljer."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bj%C3%B8rn_D%C3%A6hlie"
+		},
+		{
+			"text": {
+				"en": "Six World Cup overall titles (1992, 1993, 1995, 1996, 1997, 1999).",
+				"sv": "Sex totalsegrar i världscupen (1992, 1993, 1995, 1996, 1997, 1999)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bj%C3%B8rn_D%C3%A6hlie"
+		}
+	],
+	"wikipedia": {
+		"en": "Bjørn Dæhlie",
+		"sv": "Bjørn Dæhlie"
+	},
+	"image": {
+		"file": "Bjørn Dæhlie (NOR) 2011.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Bj%C3%B8rn_D%C3%A6hlie_(NOR)_2011.jpg",
+		"author": "http://www.peakinnovation.se",
+		"authorUrl": "http://www.peakinnovation.se",
+		"license": "CC BY 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+		"rendered": "Bjørn Dæhlie (NOR) 2011.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

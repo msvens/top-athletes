@@ -1,0 +1,87 @@
+{
+	"id": "Q294676",
+	"slug": "aleksandr-popov",
+	"name": "Aleksandr Popov",
+	"summary": {
+		"en": "Won the 50 m and 100 m freestyle at both the 1992 and 1996 Olympics and ruled sprinting for a decade. Swimming is contested by almost every nation, but it pays its stars little, which holds him back.",
+		"sv": "Vann 50 och 100 m frisim vid både OS 1992 och 1996 och härskade över sprinten i ett decennium. Nästan alla nationer tävlar i simning, men sporten betalar sina stjärnor lite, vilket håller honom tillbaka."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Freestyle sprint",
+		"sv": "Frisim, sprint"
+	},
+	"gender": "m",
+	"countries": ["RUS"],
+	"career": {
+		"start": 1991,
+		"end": 2004
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Won every Olympic and world 50 m and 100 m freestyle title from 1992 to 1996, but only in the two sprints.",
+				"sv": "Vann alla OS- och VM-titlar på 50 och 100 m frisim 1992–1996, men bara på de två sprintdistanserna."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Won Olympic sprint golds in 1992 and 1996 and world titles as late as 2003.",
+				"sv": "Tog OS-guld i sprint 1992 och 1996 och VM-guld så sent som 2003."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "A strong, broad post-Cold War sprint field, somewhat less deep than today's.",
+				"sv": "Stark och bred sprintkonkurrens efter kalla kriget, men inte riktigt lika djup som dagens."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "A legend in Russia and within swimming, but little known beyond the sport.",
+				"sv": "En legend i Ryssland och inom simningen, men föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in the 50 m and 100 m freestyle at both Barcelona 1992 and Atlanta 1996.",
+				"sv": "Olympisk mästare på 50 och 100 m frisim både i Barcelona 1992 och i Atlanta 1996."
+			},
+			"source": "https://en.wikipedia.org/wiki/Aleksandr_Popov_(swimmer)"
+		},
+		{
+			"text": {
+				"en": "World champion in the 100 m freestyle in 1994, 1998 and 2003, and in the 50 m in 1994 and 2003.",
+				"sv": "Världsmästare på 100 m frisim 1994, 1998 och 2003 samt på 50 m 1994 och 2003."
+			},
+			"source": "https://en.wikipedia.org/wiki/Aleksandr_Popov_(swimmer)"
+		},
+		{
+			"text": {
+				"en": "Set world records in the 100 m freestyle (1994) and 50 m freestyle (2000).",
+				"sv": "Satte världsrekord på 100 m frisim (1994) och 50 m frisim (2000)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Aleksandr_Popov_(swimmer)"
+		}
+	],
+	"wikipedia": {
+		"en": "Aleksandr Popov (swimmer)",
+		"sv": "Aleksandr Popov (simmare)"
+	},
+	"image": {
+		"file": "Alexander Popov 2008.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Alexander_Popov_2008.jpg",
+		"author": "Alexander_Popov_Pékin_2008.jpg : KenChong 一洲 derivative work: Zakke ( talk )",
+		"authorUrl": "https://commons.wikimedia.org/wiki/File:Alexander_Popov_P%C3%A9kin_2008.jpg",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Alexander Popov 2008.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

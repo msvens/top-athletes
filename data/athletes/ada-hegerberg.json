@@ -1,0 +1,83 @@
+{
+	"id": "Q129118",
+	"slug": "ada-hegerberg",
+	"name": "Ada Hegerberg",
+	"summary": {
+		"en": "The first Ballon d'Or Féminin winner and Lyon's spearhead through six Champions League titles. Women's football has a huge global field but far less money than the men's game.",
+		"sv": "Den första vinnaren av Ballon d'Or Féminin och Lyons spjutspets under sex Champions League-titlar. Damfotbollen har en enorm global konkurrens men betydligt mindre pengar än herrfotbollen."
+	},
+	"sport": "football",
+	"gender": "f",
+	"countries": ["NOR"],
+	"career": {
+		"start": 2010,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "The most prolific striker in Europe from 2016 to 2019, but never won a major international title.",
+				"sv": "Europas målfarligaste anfallare 2016–2019, men vann aldrig någon stor mästerskapstitel med landslaget."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "World-class from about 2015, though a cruciate ligament injury cost her nearly two seasons.",
+				"sv": "I världsklass sedan omkring 2015, även om en korsbandsskada kostade henne nästan två säsonger."
+			}
+		},
+		"fieldDepth": {
+			"value": 86,
+			"rationale": {
+				"en": "A largely professional, global women's game, though still thinner than the men's.",
+				"sv": "En till stor del professionell och global damfotboll, om än fortfarande med tunnare konkurrens än på herrsidan."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "Her five-year boycott of Norway over equal treatment made her a prominent voice for women's football.",
+				"sv": "Hennes fem år långa bojkott av norska landslaget för lika villkor gjorde henne till en framträdande röst för damfotbollen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Won the inaugural Ballon d'Or Féminin in 2018.",
+				"sv": "Vann den allra första Ballon d'Or Féminin 2018."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ada_Hegerberg"
+		},
+		{
+			"text": {
+				"en": "Six UEFA Women's Champions League titles with Lyon (2016–2020, 2022).",
+				"sv": "Sex titlar i damernas Champions League med Lyon (2016–2020, 2022)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ada_Hegerberg"
+		},
+		{
+			"text": {
+				"en": "The all-time top scorer in the UEFA Women's Champions League.",
+				"sv": "Den främsta målskytten genom tiderna i damernas Champions League."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ada_Hegerberg"
+		}
+	],
+	"wikipedia": {
+		"en": "Ada Hegerberg",
+		"sv": "Ada Hegerberg"
+	},
+	"image": {
+		"file": "Ada Hegerberg 2017 cropped.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Ada_Hegerberg_2017_cropped.jpg",
+		"author": "DOMINIQUE MALLEN",
+		"authorUrl": "https://www.flickr.com/people/156179071@N05/",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Ada Hegerberg 2017 cropped.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

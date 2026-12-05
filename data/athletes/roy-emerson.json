@@ -1,0 +1,83 @@
+{
+	"id": "Q312545",
+	"slug": "roy-emerson",
+	"name": "Roy Emerson",
+	"summary": {
+		"en": "Twelve Grand Slam singles titles and eight Davis Cups from 1959 to 1967, in a sport played in many countries with rich prize money. He won them as an amateur while the best players were barred as professionals.",
+		"sv": "Tolv Grand Slam-titlar i singel och åtta Davis Cup-segrar från 1959 till 1967, i en idrott som spelas i många länder och har stora prispengar. Han vann dem som amatör medan de bästa spelarna var avstängda som proffs."
+	},
+	"sport": "tennis",
+	"gender": "m",
+	"countries": ["AUS"],
+	"career": {
+		"start": 1951,
+		"end": 1983
+	},
+	"scores": {
+		"peak": {
+			"value": 83,
+			"rationale": {
+				"en": "The leading amateur from 1961 to 1967, but Laver, Rosewall and Gonzales were better professionals in the same years.",
+				"sv": "Den ledande amatören från 1961 till 1967, men proffsen Laver, Rosewall och Gonzales var bättre under samma år."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "Won Grand Slam singles titles across seven seasons and stayed a strong doubles player into the early Open Era.",
+				"sv": "Vann Grand Slam-titlar i singel under sju säsonger och förblev en stark dubbelspelare in i den öppna erans första år."
+			}
+		},
+		"fieldDepth": {
+			"value": 52,
+			"rationale": {
+				"en": "The amateur field he dominated lacked the leading professionals and was concentrated in Australia and the United States.",
+				"sv": "Amatörkonkurrensen han dominerade saknade de ledande proffsen och var koncentrerad till Australien och USA."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "Respected in Australia and tennis history, with little fame beyond the sport.",
+				"sv": "Respekterad i Australien och i tennishistorien, men föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Twelve Grand Slam singles titles from 1961 to 1967, including six Australian titles and two Wimbledons.",
+				"sv": "Tolv Grand Slam-titlar i singel från 1961 till 1967, varav sex i Australiska mästerskapen och två i Wimbledon."
+			},
+			"source": "https://en.wikipedia.org/wiki/Roy_Emerson"
+		},
+		{
+			"text": {
+				"en": "Sixteen Grand Slam men's doubles titles, completing the career Grand Slam in both singles and doubles.",
+				"sv": "Sexton Grand Slam-titlar i herrdubbel, och därmed karriär-Grand Slam i både singel och dubbel."
+			},
+			"source": "https://en.wikipedia.org/wiki/Roy_Emerson"
+		},
+		{
+			"text": {
+				"en": "Won the Davis Cup eight times with Australia, from 1959 to 1967.",
+				"sv": "Vann Davis Cup åtta gånger med Australien, från 1959 till 1967."
+			},
+			"source": "https://en.wikipedia.org/wiki/Roy_Emerson"
+		}
+	],
+	"wikipedia": {
+		"en": "Roy Emerson",
+		"sv": "Roy Emerson"
+	},
+	"image": {
+		"file": "Roy Emerson 2011.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Roy_Emerson_2011.jpg",
+		"author": "Christophe Badoux",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Christophe95",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Roy Emerson 2011.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

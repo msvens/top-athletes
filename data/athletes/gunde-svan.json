@@ -1,0 +1,83 @@
+{
+	"id": "Q357142",
+	"slug": "gunde-svan",
+	"name": "Gunde Svan",
+	"summary": {
+		"en": "Four Olympic golds, seven world titles and five World Cup overall titles in the 1980s. Cross-country skiing is concentrated in a handful of snowy countries with modest money, which holds him back.",
+		"sv": "Fyra OS-guld, sju VM-guld och fem totalsegrar i världscupen på 1980-talet. Längdskidåkningen är koncentrerad till en handfull snörika länder och omsätter blygsamt med pengar, vilket håller honom tillbaka."
+	},
+	"sport": "cross-country-skiing",
+	"gender": "m",
+	"countries": ["SWE"],
+	"career": {
+		"start": 1982,
+		"end": 1991
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Won five of six World Cup overall titles from 1984 to 1989 and gold at two Olympics; the decade's dominant skier.",
+				"sv": "Vann fem av sex totaltitlar i världscupen från 1984 till 1989 och guld i två olympiska spel; decenniets dominerande skidåkare."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "At the top from 1983 to 1991, retiring at 29 right after winning a world title.",
+				"sv": "I toppen från 1983 till 1991, och slutade vid 29 års ålder direkt efter ett VM-guld."
+			}
+		},
+		"fieldDepth": {
+			"value": 82,
+			"rationale": {
+				"en": "Strong Nordic and Soviet rivals, but a narrower field than the modern sport.",
+				"sv": "Starka nordiska och sovjetiska rivaler, men smalare konkurrens än i dagens sport."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A national hero and later TV star in Sweden; helped popularise skating technique, but little known outside winter sports.",
+				"sv": "Nationalhjälte och senare tv-stjärna i Sverige; bidrog till att göra skejtekniken populär, men föga känd utanför vintersporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four Olympic gold medals among six Olympic medals at the 1984 and 1988 Winter Games.",
+				"sv": "Fyra OS-guld bland sex OS-medaljer vid vinterspelen 1984 och 1988."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gunde_Svan"
+		},
+		{
+			"text": {
+				"en": "Seven world championship gold medals among 11 world championship medals (1985–1991).",
+				"sv": "Sju VM-guld bland 11 VM-medaljer (1985–1991)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gunde_Svan"
+		},
+		{
+			"text": {
+				"en": "Five World Cup overall titles (1984, 1985, 1986, 1988, 1989).",
+				"sv": "Fem totalsegrar i världscupen (1984, 1985, 1986, 1988, 1989)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gunde_Svan"
+		}
+	],
+	"wikipedia": {
+		"en": "Gunde Svan",
+		"sv": "Gunde Svan"
+	},
+	"image": {
+		"file": "Gunde Svan.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Gunde_Svan.jpg",
+		"author": "User:Towpilot",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Towpilot&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Gunde Svan.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

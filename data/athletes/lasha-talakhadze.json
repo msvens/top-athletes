@@ -1,0 +1,87 @@
+{
+	"id": "Q3218304",
+	"slug": "lasha-talakhadze",
+	"name": "Lasha Talakhadze",
+	"summary": {
+		"en": "Three straight Olympic golds, seven world titles and the heaviest total ever lifted, 492 kg. Weightlifting is a small sport that pays little, which holds him back.",
+		"sv": "Tre raka OS-guld, sju VM-titlar och det tyngsta sammanlagda resultat som någonsin lyfts, 492 kg. Tyngdlyftning är en liten idrott med dålig betalning, och det håller honom tillbaka."
+	},
+	"sport": "weightlifting",
+	"discipline": {
+		"en": "Super-heavyweight",
+		"sv": "Supertungvikt"
+	},
+	"gender": "m",
+	"countries": ["GEO"],
+	"career": {
+		"start": 2010,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Unbeaten super-heavyweight for nearly a decade, setting world records often by more than 20 kg over the runner-up.",
+				"sv": "Obesegrad i supertungvikt i nästan ett decennium, med världsrekord och ofta mer än 20 kg ner till tvåan."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "Won every major super-heavyweight title from 2015 to 2024 after returning from a 2013 doping ban.",
+				"sv": "Vann varje stor titel i supertungvikt från 2015 till 2024 efter comebacken från en dopningsavstängning 2013."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A global field, though thinned by doping sanctions that sidelined several strong weightlifting nations.",
+				"sv": "Global konkurrens, om än uttunnad av dopningsstraff som ställde flera starka tyngdlyftningsnationer vid sidan."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A national hero and politician in Georgia; known mainly to weightlifting fans elsewhere.",
+				"sv": "Nationalhjälte och politiker i Georgien; på andra håll känd främst bland tyngdlyftningsfans."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic super-heavyweight champion in 2016, 2020 and 2024.",
+				"sv": "Olympisk mästare i supertungvikt 2016, 2020 och 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lasha_Talakhadze"
+		},
+		{
+			"text": {
+				"en": "Seven world titles between 2015 and 2023.",
+				"sv": "Sju VM-titlar mellan 2015 och 2023."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lasha_Talakhadze"
+		},
+		{
+			"text": {
+				"en": "World record total of 492 kg at the 2021 World Championships, the heaviest ever.",
+				"sv": "Världsrekord med 492 kg sammanlagt vid VM 2021, det tyngsta någonsin."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lasha_Talakhadze"
+		}
+	],
+	"wikipedia": {
+		"en": "Lasha Talakhadze",
+		"sv": "Lasja Talachadze"
+	},
+	"image": {
+		"file": "Lasha Talakhadze Rio 2016c.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Lasha_Talakhadze_Rio_2016c.jpg",
+		"author": "Agência Brasil Fotografias",
+		"authorUrl": "https://www.flickr.com/people/129729681@N06",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Lasha Talakhadze Rio 2016c.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

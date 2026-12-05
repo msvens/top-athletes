@@ -1,0 +1,83 @@
+{
+	"id": "Q117930",
+	"slug": "beryl-burton",
+	"name": "Beryl Burton",
+	"summary": {
+		"en": "Seven world titles, 25 straight British all-rounder crowns and a 12-hour record beating the men's. Women's road cycling's small player pool, few nations and modest pay hold her back.",
+		"sv": "Sju VM-guld, 25 raka titlar som British Best All-Rounder och ett 12-timmarsrekord som slog herrarnas. Damernas landsvägscykling har få utövare, få nationer och blygsamma inkomster, vilket håller henne tillbaka."
+	},
+	"sport": "cycling",
+	"gender": "f",
+	"countries": ["GBR"],
+	"career": {
+		"start": 1957,
+		"end": 1986
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Won two road and five pursuit world titles, and in 1967 out-rode the men's 12-hour record.",
+				"sv": "Vann två VM-titlar på landsväg och fem i förföljelselopp, och cyklade 1967 längre än herrarnas 12-timmarsrekord."
+			}
+		},
+		"longevity": {
+			"value": 96,
+			"rationale": {
+				"en": "Best British all-rounder for 25 straight years and winning national titles for almost three decades.",
+				"sv": "British Best All-Rounder 25 år i rad och nationella mästartitlar under nästan tre decennier."
+			}
+		},
+		"fieldDepth": {
+			"value": 38,
+			"rationale": {
+				"en": "Women's world championships began only in 1958, with a tiny amateur field from a few European nations.",
+				"sv": "VM för damer infördes först 1958, med ett mycket litet amatörstartfält från några få europeiska nationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 52,
+			"rationale": {
+				"en": "A cult figure in British cycling, little known outside the sport in her lifetime.",
+				"sv": "En kultfigur inom brittisk cykelsport, föga känd utanför sporten under sin livstid."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Road race world champion in 1960 and 1967, and individual pursuit world champion five times (1959–1966).",
+				"sv": "Världsmästare i linjelopp 1960 och 1967 samt femfaldig världsmästare i individuellt förföljelselopp (1959–1966)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Beryl_Burton"
+		},
+		{
+			"text": {
+				"en": "British Best All-Rounder 25 years in a row (1959–1983), with over 90 national titles.",
+				"sv": "British Best All-Rounder 25 år i rad (1959–1983), med över 90 nationella mästartitlar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Beryl_Burton"
+		},
+		{
+			"text": {
+				"en": "Rode 277.25 miles in a 12-hour time trial in 1967, beating the men's record of the time.",
+				"sv": "Cyklade 277,25 engelska mil på ett 12-timmars tempolopp 1967 och slog därmed dåtidens herrekord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Beryl_Burton"
+		}
+	],
+	"wikipedia": {
+		"en": "Beryl Burton",
+		"sv": "Beryl Burton"
+	},
+	"image": {
+		"file": "Beryl Burton 1967.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Beryl_Burton_1967.jpg",
+		"author": "Jack de Nijs for Anefo",
+		"authorUrl": "https://commons.wikimedia.org/wiki/Category:Jack_de_Nijs",
+		"license": "CC BY-SA 3.0 nl",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+		"rendered": "Beryl Burton 1967.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

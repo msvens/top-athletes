@@ -1,0 +1,83 @@
+{
+	"id": "Q54684",
+	"slug": "bill-tilden",
+	"name": "Bill Tilden",
+	"summary": {
+		"en": "Ten Grand Slam titles and world No. 1 every year from 1920 to 1925, with a 98-match winning streak. Tennis is played in many countries and pays well, though he competed long before the money arrived.",
+		"sv": "Tio Grand Slam-titlar och världsetta varje år från 1920 till 1925, med en segersvit på 98 matcher. Tennis spelas i många länder och ger bra betalt, men han tävlade långt innan pengarna kom."
+	},
+	"sport": "tennis",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1918,
+		"end": 1946
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Six straight years as world No. 1, a 98-match winning streak and six US titles in a row, in a small early field.",
+				"sv": "Sex raka år som världsetta, en segersvit på 98 matcher och sex amerikanska titlar i rad, i en tidig era med litet startfält."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "Won Wimbledon in 1920 and 1930, then ranked No. 1 as a professional into the early 1930s.",
+				"sv": "Vann Wimbledon 1920 och 1930 och rankades därefter som etta bland proffsen in på början av 1930-talet."
+			}
+		},
+		"fieldDepth": {
+			"value": 38,
+			"rationale": {
+				"en": "A small amateur field drawn mostly from the US, Britain, France and Australia.",
+				"sv": "Ett litet amatörfält hämtat främst från USA, Storbritannien, Frankrike och Australien."
+			}
+		},
+		"culturalImpact": {
+			"value": 70,
+			"rationale": {
+				"en": "A Golden Age of Sport celebrity who wrote the game's classic instruction texts and made tennis a spectator sport in America.",
+				"sv": "En kändis under idrottens guldålder som skrev sportens klassiska instruktionsböcker och gjorde tennisen till en publiksport i USA."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Ten Grand Slam singles titles: seven U.S. Championships and three Wimbledons.",
+				"sv": "Tio Grand Slam-titlar i singel: sju i U.S. Championships och tre i Wimbledon."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bill_Tilden"
+		},
+		{
+			"text": {
+				"en": "Ranked world No. 1 as an amateur every year from 1920 to 1925.",
+				"sv": "Rankad som världsetta bland amatörerna varje år från 1920 till 1925."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bill_Tilden"
+		},
+		{
+			"text": {
+				"en": "Led the United States to seven straight Davis Cup titles (1920–1926).",
+				"sv": "Ledde USA till sju raka titlar i Davis Cup (1920–1926)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bill_Tilden"
+		}
+	],
+	"wikipedia": {
+		"en": "Bill Tilden",
+		"sv": "Bill Tilden"
+	},
+	"image": {
+		"file": "Bill Tilden.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Bill_Tilden.jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Bill Tilden.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

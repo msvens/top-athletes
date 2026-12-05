@@ -1,0 +1,83 @@
+{
+	"id": "Q25369",
+	"slug": "kobe-bryant",
+	"name": "Kobe Bryant",
+	"summary": {
+		"en": "Five NBA titles, two Finals MVPs and an 81-point game across 20 seasons, in a sport with a huge player pool and the best-paid league; basketball's narrower international reach holds him back.",
+		"sv": "Fem NBA-titlar, två utmärkelser som mest värdefulla spelare i finalserien och en match med 81 poäng under 20 säsonger, i en idrott med enormt många utövare och den bäst betalande ligan; det som håller honom tillbaka är basketens smalare internationella räckvidd."
+	},
+	"sport": "basketball",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1996,
+		"end": 2016
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Two scoring titles and back-to-back titles with Finals MVPs in 2009–10, but only one league MVP and shared the top with rivals.",
+				"sv": "Två poängligasegrar och två raka titlar 2009–2010 som finalseriens mest värdefulla spelare, men bara en gång utsedd till grundseriens MVP och fick dela toppen med rivaler."
+			}
+		},
+		"longevity": {
+			"value": 93,
+			"rationale": {
+				"en": "Won titles ten years apart (2000 and 2010) with 18 All-Star selections in 20 seasons.",
+				"sv": "Vann titlar med tio års mellanrum (2000 och 2010) och togs ut till All Star-matchen 18 gånger på 20 säsonger."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "A fully professional, increasingly international NBA.",
+				"sv": "Ett helprofessionellt och alltmer internationellt NBA."
+			}
+		},
+		"culturalImpact": {
+			"value": 90,
+			"rationale": {
+				"en": "A global icon, especially in China, whose 'Mamba mentality' and death in 2020 resonated worldwide.",
+				"sv": "En global ikon, inte minst i Kina, vars ”Mamba mentality” och död 2020 väckte genklang över hela världen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five NBA championships (2000, 2001, 2002, 2009, 2010) and two Finals MVP awards.",
+				"sv": "Fem NBA-titlar (2000, 2001, 2002, 2009, 2010) och två gånger utsedd till finalseriens mest värdefulla spelare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kobe_Bryant"
+		},
+		{
+			"text": {
+				"en": "2008 NBA MVP and 18 All-Star selections.",
+				"sv": "NBA:s mest värdefulla spelare 2008 och 18 gånger uttagen till All Star-matchen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kobe_Bryant"
+		},
+		{
+			"text": {
+				"en": "Scored 81 points against Toronto in 2006, the third-highest single-game total in NBA history.",
+				"sv": "Gjorde 81 poäng mot Toronto 2006, den tredje högsta poängnoteringen i en enskild match i NBA:s historia."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kobe_Bryant"
+		}
+	],
+	"wikipedia": {
+		"en": "Kobe Bryant",
+		"sv": "Kobe Bryant"
+	},
+	"image": {
+		"file": "Kobe Bryant 2015.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Kobe_Bryant_2015.jpg",
+		"author": "Keith Allison from Hanover, MD, USA",
+		"authorUrl": "https://www.flickr.com/people/27003603@N00",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Kobe Bryant 2015.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

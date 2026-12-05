@@ -1,0 +1,87 @@
+{
+	"id": "Q299463",
+	"slug": "viktor-saneyev",
+	"name": "Viktor Saneyev",
+	"summary": {
+		"en": "Three straight Olympic triple jump golds, a fourth-Games silver and three world records, in a sport contested by nearly every nation, though prize money is modest and his era was amateur.",
+		"sv": "Tre raka OS-guld i tresteg, silver vid sitt fjärde OS och tre världsrekord, i en idrott där nästan alla nationer tävlar, även om prispengarna är blygsamma och hans epok var amatörernas."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Triple jump",
+		"sv": "Tresteg"
+	},
+	"gender": "m",
+	"countries": ["URS"],
+	"career": {
+		"start": 1968,
+		"end": 1980
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Won Olympic gold in 1968, 1972 and 1976 and set three world records, the defining triple jumper of his era.",
+				"sv": "Tog OS-guld 1968, 1972 och 1976 och satte tre världsrekord, sin epoks tongivande trestegshoppare."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "Olympic medals at four Games from 1968 to 1980, twelve years at the top of his event.",
+				"sv": "OS-medaljer vid fyra olympiska spel från 1968 till 1980, tolv år i toppen av sin gren."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "A strong but narrower Cold War-era field, before professional athletics.",
+				"sv": "Stark men smalare konkurrens under kalla kriget, före friidrottens professionalisering."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A Soviet sporting hero, famous mainly within athletics.",
+				"sv": "En sovjetisk idrottshjälte, känd främst inom friidrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic triple jump champion in 1968, 1972 and 1976, and silver medallist in 1980.",
+				"sv": "OS-mästare i tresteg 1968, 1972 och 1976 och silvermedaljör 1980."
+			},
+			"source": "https://en.wikipedia.org/wiki/Viktor_Saneyev"
+		},
+		{
+			"text": {
+				"en": "Three triple jump world records: 17.23 m and 17.39 m in 1968 and 17.44 m in 1972.",
+				"sv": "Tre världsrekord i tresteg: 17,23 m och 17,39 m 1968 samt 17,44 m 1972."
+			},
+			"source": "https://en.wikipedia.org/wiki/Viktor_Saneyev"
+		},
+		{
+			"text": {
+				"en": "European champion in 1969 and 1974 and six-time European indoor champion.",
+				"sv": "Europamästare 1969 och 1974 och sexfaldig europamästare inomhus."
+			},
+			"source": "https://en.wikipedia.org/wiki/Viktor_Saneyev"
+		}
+	],
+	"wikipedia": {
+		"en": "Viktor Saneyev",
+		"sv": "Viktor Sanejev"
+	},
+	"image": {
+		"file": "Viktor Saneyev 1968.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Viktor_Saneyev_1968.jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Viktor Saneyev 1968.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

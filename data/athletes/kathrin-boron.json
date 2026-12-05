@@ -1,0 +1,80 @@
+{
+	"id": "Q262404",
+	"slug": "kathrin-boron",
+	"name": "Kathrin Boron",
+	"summary": {
+		"en": "Four Olympic sculling golds in a row from 1992 to 2004, plus eight world titles. Rowing is a small sport with few nations and little money, which holds her back.",
+		"sv": "Fyra raka OS-guld i scullerrodd 1992–2004 och dessutom åtta VM-titlar. Rodd är en liten idrott med få nationer och lite pengar, vilket håller henne tillbaka."
+	},
+	"sport": "rowing",
+	"discipline": {
+		"en": "Double and quadruple sculls",
+		"sv": "Dubbelsculler och scullerfyra"
+	},
+	"gender": "f",
+	"countries": ["GDR", "GER"],
+	"career": {
+		"start": 1989,
+		"end": 2008
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Won Olympic and world titles in both double and quad sculls, the leading crew sculler of the 1990s.",
+				"sv": "Vann OS- och VM-titlar i både dubbelsculler och scullerfyra och var 1990-talets främsta scullerroddare i lagbåt."
+			}
+		},
+		"longevity": {
+			"value": 96,
+			"rationale": {
+				"en": "World champion in 1989 and Olympic medallist in 2008, nearly two decades at the top.",
+				"sv": "Världsmästare 1989 och OS-medaljör 2008, nästan två decennier i toppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "A narrow field of European, North American and Australasian crews, typical of women's rowing.",
+				"sv": "Ett smalt startfält med besättningar från Europa, Nordamerika och Oceanien, typiskt för damrodden."
+			}
+		},
+		"culturalImpact": {
+			"value": 35,
+			"rationale": {
+				"en": "Respected in Germany and among rowing fans, little known beyond the sport.",
+				"sv": "Respekterad i Tyskland och bland roddentusiaster, föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic gold in double sculls (1992, 2000) and quad sculls (1996, 2004), and bronze in 2008.",
+				"sv": "OS-guld i dubbelsculler (1992, 2000) och scullerfyra (1996, 2004), samt brons 2008."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kathrin_Boron"
+		},
+		{
+			"text": {
+				"en": "Eight world championship titles in sculling between 1989 and 2001.",
+				"sv": "Åtta VM-titlar i scullerrodd mellan 1989 och 2001."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kathrin_Boron"
+		}
+	],
+	"wikipedia": {
+		"en": "Kathrin Boron",
+		"sv": "Kathrin Boron"
+	},
+	"image": {
+		"file": "Kathrin Boron 2025.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Kathrin_Boron_2025.jpg",
+		"author": "Slashpub",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Slashpub",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Kathrin Boron 2025.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

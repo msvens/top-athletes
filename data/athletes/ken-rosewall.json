@@ -1,0 +1,83 @@
+{
+	"id": "Q312728",
+	"slug": "ken-rosewall",
+	"name": "Ken Rosewall",
+	"summary": {
+		"en": "Eight Grand Slam titles across 19 years and a record 15 pro majors, in a sport played in many countries with rich prize money. Pre-Open-Era bans and split fields cost him majors.",
+		"sv": "Åtta Grand Slam-titlar under 19 år och rekordet 15 majortitlar som proffs, i en idrott som utövas i många länder och har stora prispengar. Avstängningen före den öppna eran och den splittrade konkurrensen kostade honom majortitlar."
+	},
+	"sport": "tennis",
+	"gender": "m",
+	"countries": ["AUS"],
+	"career": {
+		"start": 1950,
+		"end": 1980
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "The best professional from about 1961 to 1964, but shared the top with Gonzales and Laver for much of his career.",
+				"sv": "Det bästa proffset från omkring 1961 till 1964, men delade toppen med Gonzales och Laver under stora delar av karriären."
+			}
+		},
+		"longevity": {
+			"value": 98,
+			"rationale": {
+				"en": "Won majors from 1953 to 1972 and reached two Grand Slam finals at 39, two decades at the top.",
+				"sv": "Vann majortitlar från 1953 till 1972 och nådde två Grand Slam-finaler vid 39 års ålder, två decennier i toppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 60,
+			"rationale": {
+				"en": "Amateur and professional tennis were split for most of his career, with a small field dominated by Australians and Americans.",
+				"sv": "Amatör- och proffstennisen var uppdelade under större delen av karriären, med ett litet startfält dominerat av australier och amerikaner."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "Revered within tennis for his backhand and longevity, but less famous beyond the sport.",
+				"sv": "Vördad inom tennisen för sin backhand och sin långa karriär, men mindre känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight Grand Slam singles titles, from the 1953 Australian Championships to the 1972 Australian Open.",
+				"sv": "Åtta Grand Slam-titlar i singel, från Australian Championships 1953 till Australian Open 1972."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ken_Rosewall"
+		},
+		{
+			"text": {
+				"en": "A record 15 professional major singles titles while barred from the amateur Grand Slams.",
+				"sv": "Rekordet 15 majortitlar i singel som proffs, medan han var avstängd från amatörernas Grand Slam-turneringar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ken_Rosewall"
+		},
+		{
+			"text": {
+				"en": "Oldest man to win a Grand Slam singles title in the Open Era, aged 37 at the 1972 Australian Open.",
+				"sv": "Äldste man att vinna en Grand Slam-titel i singel under den öppna eran, 37 år gammal vid Australian Open 1972."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ken_Rosewall"
+		}
+	],
+	"wikipedia": {
+		"en": "Ken Rosewall",
+		"sv": "Ken Rosewall"
+	},
+	"image": {
+		"file": "Ken Rosewall portrait.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Ken_Rosewall_portrait.jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Ken Rosewall portrait.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

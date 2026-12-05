@@ -1,0 +1,83 @@
+{
+	"id": "Q270661",
+	"slug": "deng-yaping",
+	"name": "Deng Yaping",
+	"summary": {
+		"en": "Four Olympic golds and world No. 1 for eight straight years, the most dominant woman in table tennis history. A big player pool, but moderate reach and little money hold her back.",
+		"sv": "Fyra OS-guld och världsetta åtta år i rad, den mest dominanta kvinnan i bordtennisens historia. Antalet utövare är stort, men måttlig räckvidd och små pengar håller henne tillbaka."
+	},
+	"sport": "table-tennis",
+	"gender": "f",
+	"countries": ["CHN"],
+	"career": {
+		"start": 1988,
+		"end": 1997
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "Swept singles and doubles at two Olympics and won three world singles titles, beating even China's deep women's squad.",
+				"sv": "Tog hem både singel och dubbel i två OS och vann tre VM-titlar i singel, trots konkurrensen från till och med Kinas breda damlandslag."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "World No. 1 from 1990 to 1997, then retired at 24.",
+				"sv": "Världsetta från 1990 till 1997 och slutade sedan vid 24 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A global sport in the 1990s, though Chinese players already dominated the women's top ranks.",
+				"sv": "En global idrott på 1990-talet, även om kinesiskorna redan dominerade den yttersta damtoppen."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "A national icon in China who later served on IOC commissions; less known elsewhere.",
+				"sv": "En nationalikon i Kina som senare satt i IOK-kommissioner; mindre känd på andra håll."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in singles and doubles in 1992 and 1996.",
+				"sv": "Olympisk mästare i singel och dubbel 1992 och 1996."
+			},
+			"source": "https://en.wikipedia.org/wiki/Deng_Yaping"
+		},
+		{
+			"text": {
+				"en": "Three-time world singles champion (1991, 1995, 1997) and nine world titles in all.",
+				"sv": "Trefaldig världsmästare i singel (1991, 1995, 1997) och totalt nio VM-guld."
+			},
+			"source": "https://en.wikipedia.org/wiki/Deng_Yaping"
+		},
+		{
+			"text": {
+				"en": "Ranked world No. 1 for eight consecutive years, 1990 to 1997.",
+				"sv": "Rankad världsetta åtta år i rad, 1990 till 1997."
+			},
+			"source": "https://en.wikipedia.org/wiki/Deng_Yaping"
+		}
+	],
+	"wikipedia": {
+		"en": "Deng Yaping",
+		"sv": "Deng Yaping"
+	},
+	"image": {
+		"file": "邓亚萍女士.png",
+		"page": "https://commons.wikimedia.org/wiki/File:%E9%82%93%E4%BA%9A%E8%90%8D%E5%A5%B3%E5%A3%AB.png",
+		"author": "中国新闻社",
+		"authorUrl": null,
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "邓亚萍女士.png|auto"
+	},
+	"researched": "2026-12-05"
+}

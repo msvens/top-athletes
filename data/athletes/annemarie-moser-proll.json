@@ -1,0 +1,87 @@
+{
+	"id": "Q9586",
+	"slug": "annemarie-moser-proll",
+	"name": "Annemarie Moser-Pröll",
+	"summary": {
+		"en": "Six overall World Cup titles, five in a row, and 62 race wins, long the women's record. Alpine skiing has a small racing pool, few serious nations and modest money, which holds her back.",
+		"sv": "Sex totalsegrar i världscupen, varav fem i rad, och 62 världscupsegrar, länge rekord på damsidan. Alpin skidåkning har få tävlande, få nationer som satsar seriöst och blygsamt med pengar, vilket håller henne tillbaka."
+	},
+	"sport": "alpine-skiing",
+	"discipline": {
+		"en": "Downhill and all-round",
+		"sv": "Störtlopp och allround"
+	},
+	"gender": "f",
+	"countries": ["AUT"],
+	"career": {
+		"start": 1969,
+		"end": 1980
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Five straight overall titles from 1971 to 1975 and eleven consecutive downhill wins, including every downhill of 1972–73.",
+				"sv": "Fem raka totalsegrar 1971–1975 och elva störtloppssegrar i följd, däribland samtliga störtlopp säsongen 1972/73."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Won World Cup races from 1970 to 1980 and returned from a break to take a sixth overall title and Olympic gold.",
+				"sv": "Vann världscuptävlingar 1970–1980 och gjorde comeback efter ett uppehåll med en sjätte totalseger och OS-guld."
+			}
+		},
+		"fieldDepth": {
+			"value": 75,
+			"rationale": {
+				"en": "1970s women's racing was strong but narrower, dominated by a few Alpine nations.",
+				"sv": "1970-talets damåkning höll hög klass men var smalare och dominerades av ett fåtal alpländer."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "A national icon in Austria and a legend of the sport, little known beyond winter sports.",
+				"sv": "En nationalikon i Österrike och en legendar inom sin sport, men föga känd utanför vintersporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Six World Cup overall titles (1971–1975 and 1979).",
+				"sv": "Sex totalsegrar i världscupen (1971–1975 och 1979)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Annemarie_Moser-Pr%C3%B6ll"
+		},
+		{
+			"text": {
+				"en": "62 World Cup race wins, 36 of them in downhill, including a record eleven downhill wins in a row.",
+				"sv": "62 världscupsegrar, varav 36 i störtlopp, däribland rekordartade elva störtloppssegrar i rad."
+			},
+			"source": "https://en.wikipedia.org/wiki/Annemarie_Moser-Pr%C3%B6ll"
+		},
+		{
+			"text": {
+				"en": "Olympic downhill champion in 1980 and five-time world champion.",
+				"sv": "Olympisk mästare i störtlopp 1980 och femfaldig världsmästare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Annemarie_Moser-Pr%C3%B6ll"
+		}
+	],
+	"wikipedia": {
+		"en": "Annemarie Moser-Pröll",
+		"sv": "Annemarie Moser-Pröll"
+	},
+	"image": {
+		"file": "Annemarie Moser-Pröll 2011.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Annemarie_Moser-Pr%C3%B6ll_2011.jpg",
+		"author": "Manfred Werner / Tsui",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Tsui",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Annemarie Moser-Pröll 2011.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

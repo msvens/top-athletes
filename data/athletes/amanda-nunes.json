@@ -1,0 +1,83 @@
+{
+	"id": "Q4739716",
+	"slug": "amanda-nunes",
+	"name": "Amanda Nunes",
+	"summary": {
+		"en": "UFC champion in two weight classes at once, beating Rousey, Cyborg, Shevchenko and Holm. Women's MMA has a small player pool, few nations and modest pay, which holds her back.",
+		"sv": "UFC-mästare i två viktklasser samtidigt, med segrar över Rousey, Cyborg, Shevchenko och Holm. Dam-MMA har få utövare, få nationer och blygsamma ersättningar, vilket håller tillbaka henne."
+	},
+	"sport": "mixed-martial-arts",
+	"gender": "f",
+	"countries": ["BRA"],
+	"career": {
+		"start": 2008,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Held the UFC bantamweight and featherweight titles simultaneously and beat nearly every great of women's MMA.",
+				"sv": "Innehade UFC-titlarna i bantamvikt och fjädervikt samtidigt och besegrade nästan alla de stora inom dam-MMA."
+			}
+		},
+		"longevity": {
+			"value": 84,
+			"rationale": {
+				"en": "A UFC champion from 2016 to 2023 and a contender for years before; her 2026 comeback ended in defeat.",
+				"sv": "UFC-mästare från 2016 till 2023 och titelutmanare i flera år dessförinnan; comebacken 2026 slutade med förlust."
+			}
+		},
+		"fieldDepth": {
+			"value": 60,
+			"rationale": {
+				"en": "Women's MMA is young, with thin divisions and few genuine contenders at bantamweight and featherweight.",
+				"sv": "Dam-MMA är en ung sport, med tunna viktklasser och få verkliga utmanare i bantamvikt och fjädervikt."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A star in Brazil and the first openly gay UFC champion, but less famous outside MMA than Rousey.",
+				"sv": "Stjärna i Brasilien och den första öppet homosexuella UFC-mästaren, men mindre känd utanför MMA än Rousey."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "UFC women's bantamweight champion 2016–2021 and 2022–2023, and featherweight champion 2018–2023.",
+				"sv": "UFC-mästare i bantamvikt för damer 2016–2021 och 2022–2023, samt mästare i fjädervikt 2018–2023."
+			},
+			"source": "https://en.wikipedia.org/wiki/Amanda_Nunes"
+		},
+		{
+			"text": {
+				"en": "Eight successful UFC title defenses across two divisions.",
+				"sv": "Åtta lyckade titelförsvar i UFC fördelade på två viktklasser."
+			},
+			"source": "https://en.wikipedia.org/wiki/Amanda_Nunes"
+		},
+		{
+			"text": {
+				"en": "Wins over Ronda Rousey, Cris Cyborg, Valentina Shevchenko (twice), Holly Holm and Miesha Tate.",
+				"sv": "Segrar över Ronda Rousey, Cris Cyborg, Valentina Shevchenko (två gånger), Holly Holm och Miesha Tate."
+			},
+			"source": "https://en.wikipedia.org/wiki/Amanda_Nunes"
+		}
+	],
+	"wikipedia": {
+		"en": "Amanda Nunes",
+		"sv": "Amanda Nunes"
+	},
+	"image": {
+		"file": "Ceremonial weigh ins - Amanda Nunes vs Julianna Peña UFC 269 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Ceremonial_weigh_ins_-_Amanda_Nunes_vs_Julianna_Pe%C3%B1a_UFC_269_(cropped).jpg",
+		"author": "MMAnytt",
+		"authorUrl": null,
+		"license": "CC BY 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+		"rendered": "Ceremonial weigh ins - Amanda Nunes vs Julianna Peña UFC 269 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

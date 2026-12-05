@@ -1,0 +1,83 @@
+{
+	"id": "Q134720",
+	"slug": "martina-hingis",
+	"name": "Martina Hingis",
+	"summary": {
+		"en": "Youngest world No. 1, five singles majors and 25 Grand Slam titles in all, in the best-paid women's sport, played in over a hundred countries. Her singles peak was short.",
+		"sv": "Yngsta världsettan, fem Grand Slam-titlar i singel och 25 totalt, i den bäst betalda damidrotten, som spelas i över hundra länder. Hennes storhetstid i singel var kort."
+	},
+	"sport": "tennis",
+	"gender": "f",
+	"countries": ["SUI"],
+	"career": {
+		"start": 1994,
+		"end": 2017
+	},
+	"scores": {
+		"peak": {
+			"value": 85,
+			"rationale": {
+				"en": "Won three of four majors in 1997 and held No. 1 for 209 weeks, but Graf, Davenport and the Williamses shared the top.",
+				"sv": "Vann tre av fyra Grand Slam-turneringar 1997 och var världsetta i 209 veckor, men Graf, Davenport och systrarna Williams delade på toppen."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "Singles elite for about six years, then a doubles No. 1 again during a comeback ending in 2017.",
+				"sv": "I singeleliten i omkring sex år, och sedan åter världsetta i dubbel under en comeback som slutade 2017."
+			}
+		},
+		"fieldDepth": {
+			"value": 93,
+			"rationale": {
+				"en": "A fully professional, global women's field in the late 1990s and 2010s.",
+				"sv": "Helt professionell och global konkurrens på damsidan i slutet av 1990-talet och på 2010-talet."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "A teenage star of 1990s tennis, famous for her craft and court sense.",
+				"sv": "En tonårsstjärna i 1990-talets tennis, berömd för sin finess och spelförståelse."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five Grand Slam singles titles, including three of the four majors in 1997.",
+				"sv": "Fem Grand Slam-titlar i singel, däribland tre av de fyra 1997."
+			},
+			"source": "https://en.wikipedia.org/wiki/Martina_Hingis"
+		},
+		{
+			"text": {
+				"en": "Became the youngest world No. 1 in 1997 and held the top singles ranking for 209 weeks.",
+				"sv": "Blev den yngsta världsettan 1997 och toppade singelrankingen i 209 veckor."
+			},
+			"source": "https://en.wikipedia.org/wiki/Martina_Hingis"
+		},
+		{
+			"text": {
+				"en": "25 Grand Slam titles in all: 5 singles, 13 women's doubles and 7 mixed doubles.",
+				"sv": "Totalt 25 Grand Slam-titlar: 5 i singel, 13 i damdubbel och 7 i mixeddubbel."
+			},
+			"source": "https://en.wikipedia.org/wiki/Martina_Hingis"
+		}
+	],
+	"wikipedia": {
+		"en": "Martina Hingis",
+		"sv": "Martina Hingis"
+	},
+	"image": {
+		"file": "Hingis RG16 (10) (27331857371).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Hingis_RG16_(10)_(27331857371).jpg",
+		"author": "si.robi",
+		"authorUrl": "https://www.flickr.com/people/16732597@N07",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Hingis RG16 (10) (27331857371).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

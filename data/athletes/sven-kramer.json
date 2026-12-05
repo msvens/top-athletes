@@ -1,0 +1,83 @@
+{
+	"id": "Q111320",
+	"slug": "sven-kramer",
+	"name": "Sven Kramer",
+	"summary": {
+		"en": "A record nine World Allround titles and three straight Olympic 5000 m golds. Speed skating is raced in few nations for little money, which holds him back.",
+		"sv": "Rekordet nio VM-titlar allround och tre raka OS-guld på 5 000 m. Hastighetsåkning på skridskor utövas i få nationer och ger lite pengar, vilket håller honom tillbaka."
+	},
+	"sport": "speed-skating",
+	"gender": "m",
+	"countries": ["NED"],
+	"career": {
+		"start": 2005,
+		"end": 2022
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Nine World Allround titles and 21 single-distance world titles, the dominant long-distance skater of his generation.",
+				"sv": "Nio VM-titlar allround och 21 VM-guld på enskilda distanser; sin generations dominerande långdistansåkare."
+			}
+		},
+		"longevity": {
+			"value": 94,
+			"rationale": {
+				"en": "Won world or Olympic titles from 2007 to 2020, medalling at four Olympics.",
+				"sv": "Vann VM- eller OS-guld från 2007 till 2020 och tog medalj i fyra olympiska spel."
+			}
+		},
+		"fieldDepth": {
+			"value": 92,
+			"rationale": {
+				"en": "The modern professional field of the Dutch commercial teams, Norway, Korea, Russia and North America.",
+				"sv": "Modern, professionell konkurrens från de nederländska kommersiella stallen, Norge, Korea, Ryssland och Nordamerika."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A household name in the skating-mad Netherlands, but little known beyond the sport's heartlands.",
+				"sv": "Ett namn som alla känner till i det skridskotokiga Nederländerna, men föga känd utanför sportens kärnländer."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Nine Olympic medals (4 gold), including the 5000 m in 2010, 2014 and 2018.",
+				"sv": "Nio OS-medaljer (4 guld), däribland guld på 5 000 m 2010, 2014 och 2018."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sven_Kramer"
+		},
+		{
+			"text": {
+				"en": "A record nine World Allround titles and ten European Allround titles.",
+				"sv": "Rekordet nio VM-titlar allround och tio EM-titlar allround."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sven_Kramer"
+		},
+		{
+			"text": {
+				"en": "21 World Single Distance titles in the 5000 m, 10,000 m and team pursuit.",
+				"sv": "21 VM-guld på enskilda distanser: 5 000 m, 10 000 m och lagtempo."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sven_Kramer"
+		}
+	],
+	"wikipedia": {
+		"en": "Sven Kramer",
+		"sv": "Sven Kramer"
+	},
+	"image": {
+		"file": "Sven Kramer 2007.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Sven_Kramer_2007.jpg",
+		"author": "Bjarte Hetland",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Bjarteh",
+		"license": "CC BY 2.5",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+		"rendered": "Sven Kramer 2007.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

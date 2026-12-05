@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { athlete, sport, sportValues } from './fixtures';
-import { buildContext, eraModernity, scoreAthlete } from './score';
+import { buildContext, combine, eraModernity, scoreAthlete, stretch } from './score';
 import { DEFAULT_SETTINGS, type Settings } from './settings';
 
 // Three sports so the E baseline (median) is the middle one.
@@ -12,25 +12,28 @@ const ctx = buildContext([rich, mid, poor], 2026);
 const with_ = (patch: Partial<Settings>): Settings => ({ ...DEFAULT_SETTINGS, ...patch });
 
 describe('scoreAthlete', () => {
-	it('normalises by the weight sum and contributions add up to the total', () => {
-		const s = scoreAthlete(athlete('a', { sport: 'rich' }), DEFAULT_SETTINGS, ctx);
-		const sum = Object.values(s.contributions).reduce((a, b) => a + b, 0);
-		expect(s.total).toBeCloseTo(sum);
+	it('stays within 0–100', () => {
+		const s = scoreAthlete(
+			athlete('a', { sport: 'rich', peak: 100, longevity: 100 }),
+			DEFAULT_SETTINGS,
+			ctx
+		);
 		expect(s.total).toBeLessThanOrEqual(100);
+		expect(s.total).toBeGreaterThan(0);
 	});
 
-	it('removes a dimension entirely at weight 0', () => {
-		const settings = with_({ weights: { D: 1, P: 0, B: 0, E: 0, C: 0 } });
-		const a = athlete('a', { sport: 'rich', peak: 80, longevity: 80 });
-		const b = athlete('b', { sport: 'poor', peak: 80, longevity: 80 });
-		expect(scoreAthlete(a, settings, ctx).total).toBeCloseTo(80);
-		expect(scoreAthlete(b, settings, ctx).total).toBeCloseTo(80);
+	it('ranks by dominance alone when every sport weight is 0', () => {
+		const settings = with_({ weights: { D: 1, P: 0, B: 0, E: 0, C: 0 }, peakBalance: 1 });
+		const a = athlete('a', { sport: 'rich', peak: 80 });
+		const b = athlete('b', { sport: 'poor', peak: 80 });
+		expect(scoreAthlete(a, settings, ctx).total).toBeCloseTo(stretch(80));
+		expect(scoreAthlete(b, settings, ctx).total).toBeCloseTo(stretch(80));
 	});
 
 	it('blends peak and longevity by the balance', () => {
 		const settings = with_({ weights: { D: 1, P: 0, B: 0, E: 0, C: 0 }, peakBalance: 0.75 });
 		const a = athlete('a', { sport: 'mid', peak: 100, longevity: 60 });
-		expect(scoreAthlete(a, settings, ctx).total).toBeCloseTo(90);
+		expect(scoreAthlete(a, settings, ctx).values.D).toBeCloseTo(90);
 	});
 
 	it('ignores field depth when the slider is 0', () => {
@@ -81,5 +84,31 @@ describe('era correction', () => {
 		expect(eraModernity({ start: 1950, end: 1960 }, 2026)).toBe(0);
 		expect(eraModernity({ start: 1970, end: 1980 }, 2026)).toBeCloseTo(0.5);
 		expect(eraModernity({ start: 2010, end: null }, 2026)).toBe(1);
+	});
+});
+
+describe('combine', () => {
+	const v = (D: number, P: number) => ({ D, P, B: P, E: 0, C: 0 });
+	const w = { D: 50, P: 25, B: 25, E: 0, C: 0 };
+
+	it('scales the athlete score by the sport, so a reachless sport halves it at k = 0.5', () => {
+		expect(combine(v(100, 100), w)).toBeCloseTo(100);
+		expect(combine(v(100, 0), w)).toBeCloseTo(50);
+	});
+
+	it('lets a clear dominance gap beat a big-sport bonus', () => {
+		const bestOfSmallerSport = combine(v(95, 75), w);
+		const goodInBiggestSport = combine(v(89, 100), w);
+		expect(bestOfSmallerSport).toBeGreaterThan(goodInBiggestSport);
+	});
+
+	it('ranks by sport alone when the athlete weights are 0', () => {
+		expect(combine(v(90, 40), { D: 0, P: 1, B: 1, E: 0, C: 0 })).toBeCloseTo(40);
+	});
+
+	it('stretches the top: 90 → 64, 100 → 100, 50 and below → 0', () => {
+		expect(stretch(90)).toBeCloseTo(64);
+		expect(stretch(100)).toBeCloseTo(100);
+		expect(stretch(40)).toBe(0);
 	});
 });

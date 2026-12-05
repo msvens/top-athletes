@@ -1,0 +1,87 @@
+{
+	"id": "Q435761",
+	"slug": "aleksandr-medved",
+	"name": "Aleksandr Medved",
+	"summary": {
+		"en": "Three straight Olympic golds and seven world titles in heavyweight freestyle wrestling. Wrestling reaches many nations but offers almost no money to draw talent, which is what holds him back.",
+		"sv": "Tre raka OS-guld och sju VM-titlar i tungvikt i fristilsbrottning. Brottningen når många nationer men erbjuder nästan inga pengar som lockar talanger, och det är det som håller honom tillbaka."
+	},
+	"sport": "wrestling",
+	"discipline": {
+		"en": "Freestyle",
+		"sv": "Fristil"
+	},
+	"gender": "m",
+	"countries": ["URS"],
+	"career": {
+		"start": 1962,
+		"end": 1972
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Ten world or Olympic titles in eleven years, across three weight classes.",
+				"sv": "Tio VM- eller OS-titlar på elva år, i tre viktklasser."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "World champion in 1962 and Olympic champion in 1972, a decade at the top, slightly shorter than Karelin's run.",
+				"sv": "Världsmästare 1962 och olympisk mästare 1972, ett decennium i toppen, något kortare än Karelins svit."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "A strong Cold War field, led by the Soviet bloc, Turkey, Iran and the United States.",
+				"sv": "Stark konkurrens under kalla kriget, med Sovjetblocket, Turkiet, Iran och USA i spetsen."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A legend within wrestling and in Belarus; named among the sport's greatest by FILA.",
+				"sv": "En legend inom brottningen och i Belarus; utsedd av FILA till en av sportens största."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic gold medals in 1964, 1968 and 1972.",
+				"sv": "OS-guld 1964, 1968 och 1972."
+			},
+			"source": "https://en.wikipedia.org/wiki/Aleksandr_Medved"
+		},
+		{
+			"text": {
+				"en": "Seven World Championship titles between 1962 and 1971.",
+				"sv": "Sju VM-guld mellan 1962 och 1971."
+			},
+			"source": "https://en.wikipedia.org/wiki/Aleksandr_Medved"
+		},
+		{
+			"text": {
+				"en": "Among the first ten inductees to the FILA International Wrestling Hall of Fame in 2003.",
+				"sv": "Bland de tio första som valdes in i FILA International Wrestling Hall of Fame 2003."
+			},
+			"source": "https://en.wikipedia.org/wiki/Aleksandr_Medved"
+		}
+	],
+	"wikipedia": {
+		"en": "Aleksandr Medved",
+		"sv": "Aleksandr Medved"
+	},
+	"image": {
+		"file": "Aleksandr Medved 1972b.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Aleksandr_Medved_1972b.jpg",
+		"author": "Unknown (Mondadori Publishers)",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Aleksandr Medved 1972b.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

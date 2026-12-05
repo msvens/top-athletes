@@ -1,0 +1,87 @@
+{
+	"id": "Q33835139",
+	"slug": "kaylee-mckeown",
+	"name": "Kaylee McKeown",
+	"summary": {
+		"en": "Won the Olympic 100 and 200 m backstroke at both Tokyo and Paris, in a sport contested by almost every nation. Swimming pays its stars little, which holds her back.",
+		"sv": "Vann OS-guld på 100 och 200 m ryggsim i både Tokyo och Paris, i en idrott där nästan alla nationer tävlar. Simningens stjärnor tjänar lite, vilket drar ner henne."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Backstroke",
+		"sv": "Ryggsim"
+	},
+	"gender": "f",
+	"countries": ["AUS"],
+	"career": {
+		"start": 2017,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Swept the backstroke golds at two Olympics and three 2023 world titles, dominant but within one stroke.",
+				"sv": "Tog båda ryggsimsgulden vid två OS och tre VM-guld 2023, dominant men inom ett enda simsätt."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "World-leading backstroker from 2021 to 2025, still active with world titles in 2025.",
+				"sv": "Världsledande ryggsimmare från 2021 till 2025, fortfarande aktiv och med VM-guld 2025."
+			}
+		},
+		"fieldDepth": {
+			"value": 93,
+			"rationale": {
+				"en": "A modern global field, with strong American and Canadian rivals.",
+				"sv": "Modern global konkurrens, med starka rivaler från USA och Kanada."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "A star in Australia and within swimming, little known beyond it.",
+				"sv": "En stjärna i Australien och inom simningen, föga känd utanför dem."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five Olympic gold medals, including the 100 m and 200 m backstroke at both 2020 and 2024.",
+				"sv": "Fem OS-guld, bland annat på 100 m och 200 m ryggsim både 2020 och 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kaylee_McKeown"
+		},
+		{
+			"text": {
+				"en": "Six long-course world titles, including a 50, 100 and 200 m backstroke sweep in 2023.",
+				"sv": "Sex VM-guld i långbana, bland annat alla tre ryggsimsdistanserna (50, 100 och 200 m) 2023."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kaylee_McKeown"
+		},
+		{
+			"text": {
+				"en": "Holds the long-course world record in the 200 m backstroke (2:03.14, 2023).",
+				"sv": "Innehar världsrekordet i långbana på 200 m ryggsim (2.03,14, 2023)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kaylee_McKeown"
+		}
+	],
+	"wikipedia": {
+		"en": "Kaylee McKeown",
+		"sv": "Kaylee McKeown"
+	},
+	"image": {
+		"file": "2018-10-10 Swimming Training at 2018 Summer Youth Olympics by Sandro Halank–009.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:2018-10-10_Swimming_Training_at_2018_Summer_Youth_Olympics_by_Sandro_Halank%E2%80%93009.jpg",
+		"author": "Sandro Halank , Wikimedia Commons",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Sandro_Halank",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "2018-10-10 Swimming Training at 2018 Summer Youth Olympics by Sandro Halank–009.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,87 @@
+{
+	"id": "Q270683",
+	"slug": "sheryl-swoopes",
+	"name": "Sheryl Swoopes",
+	"summary": {
+		"en": "Three WNBA MVPs, four straight titles and three Olympic golds in women's basketball, a sport with a large player pool. Modest pay and fewer competing nations than the men's game hold her back.",
+		"sv": "Tre gånger MVP i WNBA, fyra raka titlar och tre OS-guld i dambasket, en idrott med många utövare. Blygsamma löner och färre tävlande nationer än på herrsidan håller henne tillbaka."
+	},
+	"sport": "basketball",
+	"discipline": {
+		"en": "Small forward",
+		"sv": "Small forward"
+	},
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1994,
+		"end": 2011
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "WNBA MVP in 2000, 2002 and 2005 and Defensive Player of the Year three times, the league's best two-way player.",
+				"sv": "MVP i WNBA 2000, 2002 och 2005 och tre gånger årets försvarsspelare, ligans bästa spelare i både anfall och försvar."
+			}
+		},
+		"longevity": {
+			"value": 84,
+			"rationale": {
+				"en": "Elite from the 1996 Olympics to her 2005 MVP, about a decade at or near the top.",
+				"sv": "I världsklass från OS 1996 till MVP-utmärkelsen 2005, omkring ett decennium i eller nära toppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 75,
+			"rationale": {
+				"en": "A young professional league and an international field led by a few strong nations.",
+				"sv": "En ung proffsliga och en internationell konkurrens dominerad av ett fåtal starka nationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 68,
+			"rationale": {
+				"en": "The WNBA's first signed player and the first woman with a Nike signature shoe, the Air Swoopes.",
+				"sv": "Den första spelaren att skriva kontrakt med WNBA och den första kvinnan med en egen signatursko från Nike, Air Swoopes."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Three WNBA MVP awards (2000, 2002, 2005) and three Defensive Player of the Year awards (2000, 2002, 2003).",
+				"sv": "Tre gånger MVP i WNBA (2000, 2002, 2005) och tre gånger årets försvarsspelare (2000, 2002, 2003)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sheryl_Swoopes"
+		},
+		{
+			"text": {
+				"en": "Four straight WNBA titles with the Houston Comets, 1997–2000.",
+				"sv": "Fyra raka WNBA-titlar med Houston Comets, 1997–2000."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sheryl_Swoopes"
+		},
+		{
+			"text": {
+				"en": "Olympic gold with the United States in 1996, 2000 and 2004, and the 1993 NCAA title with Texas Tech.",
+				"sv": "OS-guld med USA 1996, 2000 och 2004, och NCAA-titeln 1993 med Texas Tech."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sheryl_Swoopes"
+		}
+	],
+	"wikipedia": {
+		"en": "Sheryl Swoopes",
+		"sv": "Sheryl Swoopes"
+	},
+	"image": {
+		"file": "Sheryl Swoopes WNBA.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Sheryl_Swoopes_WNBA.jpg",
+		"author": "© Two Gypsy Hearts (photo taken by Kate)",
+		"authorUrl": null,
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Sheryl Swoopes WNBA.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

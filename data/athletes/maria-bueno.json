@@ -1,0 +1,83 @@
+{
+	"id": "Q233247",
+	"slug": "maria-bueno",
+	"name": "Maria Bueno",
+	"summary": {
+		"en": "Seven Grand Slam singles titles, including three Wimbledons, and world No. 1 in 1959 and 1960. Tennis offers good money today, but she played in the amateur era and injuries shortened her prime.",
+		"sv": "Sju Grand Slam-titlar i singel, varav tre i Wimbledon, och världsetta 1959 och 1960. Tennisen ger i dag bra betalt, men hon spelade under amatörtiden och skador förkortade hennes storhetstid."
+	},
+	"sport": "tennis",
+	"gender": "f",
+	"countries": ["BRA"],
+	"career": {
+		"start": 1958,
+		"end": 1968
+	},
+	"scores": {
+		"peak": {
+			"value": 85,
+			"rationale": {
+				"en": "World No. 1 in 1959 and 1960 with seven major singles titles, but shared the top with Margaret Court.",
+				"sv": "Världsetta 1959 och 1960 med sju Grand Slam-titlar i singel, men delade toppen med Margaret Court."
+			}
+		},
+		"longevity": {
+			"value": 74,
+			"rationale": {
+				"en": "Won majors from 1959 to 1966, though illness and arm injuries cut into several seasons.",
+				"sv": "Vann Grand Slam-titlar från 1959 till 1966, även om sjukdom och armskador gick ut över flera säsonger."
+			}
+		},
+		"fieldDepth": {
+			"value": 55,
+			"rationale": {
+				"en": "Amateur-era women's tennis, dominated by a few nations and closed to professionals.",
+				"sv": "Damtennis under amatörtiden, dominerad av några få nationer och stängd för proffs."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "A national icon in Brazil and South America's first great tennis star, celebrated for her elegant style.",
+				"sv": "Nationalikon i Brasilien och Sydamerikas första stora tennisstjärna, hyllad för sin eleganta spelstil."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven Grand Slam singles titles: Wimbledon 1959, 1960 and 1964, and the U.S. Championships 1959, 1963, 1964 and 1966.",
+				"sv": "Sju Grand Slam-titlar i singel: Wimbledon 1959, 1960 och 1964 samt amerikanska mästerskapen 1959, 1963, 1964 och 1966."
+			},
+			"source": "https://en.wikipedia.org/wiki/Maria_Bueno"
+		},
+		{
+			"text": {
+				"en": "Eleven Grand Slam women's doubles titles.",
+				"sv": "Elva Grand Slam-titlar i damdubbel."
+			},
+			"source": "https://en.wikipedia.org/wiki/Maria_Bueno"
+		},
+		{
+			"text": {
+				"en": "Year-end world No. 1 in 1959 and 1960.",
+				"sv": "Världsetta vid årets slut 1959 och 1960."
+			},
+			"source": "https://en.wikipedia.org/wiki/Maria_Bueno"
+		}
+	],
+	"wikipedia": {
+		"en": "Maria Bueno",
+		"sv": "Maria Bueno"
+	},
+	"image": {
+		"file": "Maria Bueno 2016.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Maria_Bueno_2016.jpg",
+		"author": "Agência Brasil Fotografias",
+		"authorUrl": "https://www.flickr.com/people/129729681@N06",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Maria Bueno 2016.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

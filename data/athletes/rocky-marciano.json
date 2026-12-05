@@ -1,0 +1,83 @@
+{
+	"id": "Q188362",
+	"slug": "rocky-marciano",
+	"name": "Rocky Marciano",
+	"summary": {
+		"en": "The only heavyweight champion to retire unbeaten, 49–0 with 43 knockouts. Boxing reached many nations and paid well, but his reign was short and his 1950s field thinner than today's.",
+		"sv": "Den ende tungviktsmästaren som slutat obesegrad, 49–0 med 43 knockouter. Boxningen nådde många länder och betalade bra, men hans tid som mästare var kort och 1950-talets konkurrens tunnare än dagens."
+	},
+	"sport": "boxing",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1947,
+		"end": 1955
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Never lost, beating Louis, Walcott, Charles and Moore, though several were past their best and he made only six defenses.",
+				"sv": "Förlorade aldrig och besegrade Louis, Walcott, Charles och Moore, även om flera av dem hade sina bästa år bakom sig och han bara gjorde sex titelförsvar."
+			}
+		},
+		"longevity": {
+			"value": 62,
+			"rationale": {
+				"en": "Champion for under four years with six defences before retiring at 32.",
+				"sv": "Mästare i knappt fyra år med sex titelförsvar innan karriären avslutades vid 32 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 58,
+			"rationale": {
+				"en": "A mostly American 1950s heavyweight division with relatively few strong contenders.",
+				"sv": "En i huvudsak amerikansk tungviktsklass på 1950-talet med relativt få starka utmanare."
+			}
+		},
+		"culturalImpact": {
+			"value": 75,
+			"rationale": {
+				"en": "His perfect 49–0 record became boxing shorthand for invincibility, and he was an Italian-American hero.",
+				"sv": "Hans perfekta facit 49–0 blev boxningens sinnebild för oövervinnerlighet, och han var en hjälte bland italienamerikaner."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Retired undefeated at 49–0 with 43 knockouts, the only heavyweight champion to do so.",
+				"sv": "Avslutade karriären obesegrad med 49–0 och 43 knockouter, som ende tungviktsmästare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Rocky_Marciano"
+		},
+		{
+			"text": {
+				"en": "World heavyweight champion from 1952 to 1956 with six successful title defences.",
+				"sv": "Världsmästare i tungvikt 1952–1956 med sex lyckade titelförsvar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Rocky_Marciano"
+		},
+		{
+			"text": {
+				"en": "Won the title by knocking out Jersey Joe Walcott in the 13th round in 1952.",
+				"sv": "Tog titeln genom att knocka Jersey Joe Walcott i trettonde ronden 1952."
+			},
+			"source": "https://en.wikipedia.org/wiki/Rocky_Marciano"
+		}
+	],
+	"wikipedia": {
+		"en": "Rocky Marciano",
+		"sv": "Rocky Marciano"
+	},
+	"image": {
+		"file": "Rocky Marciano by Stanley Weston.png",
+		"page": "https://commons.wikimedia.org/wiki/File:Rocky_Marciano_by_Stanley_Weston.png",
+		"author": "Stanley Weston",
+		"authorUrl": "https://en.wikipedia.org/wiki/en:Stanley_Weston",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Rocky Marciano by Stanley Weston.png|auto"
+	},
+	"researched": "2026-12-05"
+}

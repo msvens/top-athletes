@@ -1,0 +1,83 @@
+{
+	"id": "Q253431",
+	"slug": "evgeniya-kanaeva",
+	"name": "Evgeniya Kanaeva",
+	"summary": {
+		"en": "The only two-time Olympic all-around champion, she swept every world title in 2009 and 2011. The sport is tiny and pays almost nothing, which holds her back.",
+		"sv": "Den enda som blivit olympisk mästare i mångkamp två gånger, och hon tog samtliga VM-titlar 2009 och 2011. Sporten är mycket liten och ger nästan inga pengar, vilket håller henne tillbaka."
+	},
+	"sport": "rhythmic-gymnastics",
+	"gender": "f",
+	"countries": ["RUS"],
+	"career": {
+		"start": 2006,
+		"end": 2012
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "Swept all six world titles in 2009 and 2011 and won Olympic all-around gold twice.",
+				"sv": "Tog alla sex VM-titlar 2009 och 2011 och vann OS-guld i mångkamp två gånger."
+			}
+		},
+		"longevity": {
+			"value": 74,
+			"rationale": {
+				"en": "At the top from 2007 to 2012, a typical span for an elite rhythmic gymnast.",
+				"sv": "I toppen från 2007 till 2012, en typisk period för en elitgymnast i rytmisk gymnastik."
+			}
+		},
+		"fieldDepth": {
+			"value": 70,
+			"rationale": {
+				"en": "A few Eastern European nations contend for medals, led by Russia's own deep squad.",
+				"sv": "Ett fåtal östeuropeiska nationer slåss om medaljerna, med Rysslands egen breda trupp i spetsen."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "Famous in Russia and among gymnastics fans; little known beyond them.",
+				"sv": "Berömd i Ryssland och bland gymnastikfans; föga känd utanför dessa kretsar."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic all-around champion in 2008 and 2012, the only rhythmic gymnast to win it twice.",
+				"sv": "Olympisk mästare i mångkamp 2008 och 2012, den enda i rytmisk gymnastik som vunnit den två gånger."
+			},
+			"source": "https://en.wikipedia.org/wiki/Evgeniya_Kanaeva"
+		},
+		{
+			"text": {
+				"en": "17 world titles, including the all-around in 2009, 2010 and 2011.",
+				"sv": "17 VM-guld, däribland i mångkampen 2009, 2010 och 2011."
+			},
+			"source": "https://en.wikipedia.org/wiki/Evgeniya_Kanaeva"
+		},
+		{
+			"text": {
+				"en": "First to sweep all six titles at a World Championships, in 2009 and again in 2011.",
+				"sv": "Först med att ta alla sex titlar vid ett och samma VM, 2009 och igen 2011."
+			},
+			"source": "https://en.wikipedia.org/wiki/Evgeniya_Kanaeva"
+		}
+	],
+	"wikipedia": {
+		"en": "Evgeniya Kanaeva",
+		"sv": "Jevgenia Kanajeva"
+	},
+	"image": {
+		"file": "Церемония награждения медалью «Герой Труда Российской Федерации» 02 (Канаева).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D0%B8%D1%8F_%D0%BD%D0%B0%D0%B3%D1%80%D0%B0%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F_%D0%BC%D0%B5%D0%B4%D0%B0%D0%BB%D1%8C%D1%8E_%C2%AB%D0%93%D0%B5%D1%80%D0%BE%D0%B9_%D0%A2%D1%80%D1%83%D0%B4%D0%B0_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%A4%D0%B5%D0%B4%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8%C2%BB_02_(%D0%9A%D0%B0%D0%BD%D0%B0%D0%B5%D0%B2%D0%B0).jpg",
+		"author": "Пресс-служба Президента России",
+		"authorUrl": null,
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Церемония награждения медалью «Герой Труда Российской Федерации» 02 (Канаева).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

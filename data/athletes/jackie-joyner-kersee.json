@@ -19,10 +19,10 @@
 	},
 	"scores": {
 		"peak": {
-			"value": 96,
+			"value": 95,
 			"rationale": {
-				"en": "The first woman over 7,000 points, she set the still-standing heptathlon world record (7,291) and won world and Olympic titles in two events at once.",
-				"sv": "Den första kvinnan över 7 000 poäng; hon satte det fortfarande gällande världsrekordet i sjukamp (7 291) och vann VM- och OS-guld i två grenar samtidigt."
+				"en": "First woman over 7,000 points, set the still-standing heptathlon world record and won world and Olympic titles in two events.",
+				"sv": "Första kvinnan över 7 000 poäng, satte det ännu gällande världsrekordet i sjukamp och vann VM- och OS-guld i två grenar."
 			}
 		},
 		"longevity": {

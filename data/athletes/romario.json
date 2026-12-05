@@ -1,0 +1,90 @@
+{
+	"id": "Q178649",
+	"slug": "romario",
+	"name": "Romário",
+	"summary": {
+		"en": "Best player of the 1994 World Cup and FIFA World Player that year, credited by FIFA with 929 goals, in the sport with the most players, nations and money. His spell at the very top was brief.",
+		"sv": "VM:s bäste spelare 1994 och samma år utsedd till FIFA World Player, av FIFA krediterad för 929 mål, i idrotten med flest utövare, flest nationer och mest pengar. Hans tid allra högst upp blev kort."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["BRA"],
+	"career": {
+		"start": 1985,
+		"end": 2008
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "World Cup Golden Ball and FIFA World Player in 1994, but his time as the world's best was brief.",
+				"sv": "Guldbollen i VM och FIFA World Player 1994, men hans tid som världens bäste blev kort."
+			}
+		},
+		"longevity": {
+			"value": 85,
+			"rationale": {
+				"en": "A prolific scorer from 1988 to the mid-2000s, still Brazilian league top scorer at 39.",
+				"sv": "En flitig målskytt från 1988 till mitten av 2000-talet, som ännu vid 39 års ålder vann skytteligan i Brasilien."
+			}
+		},
+		"fieldDepth": {
+			"value": 92,
+			"rationale": {
+				"en": "A global, professional field, his peak around 1988–1994 slightly narrower than today's.",
+				"sv": "Global och professionell konkurrens, under hans toppår omkring 1988–1994 något smalare än i dag."
+			}
+		},
+		"culturalImpact": {
+			"value": 75,
+			"rationale": {
+				"en": "A Brazilian national hero after 1994 who later became a senator.",
+				"sv": "Brasiliansk nationalhjälte efter 1994 som senare blev senator."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Won the 1994 World Cup with Brazil, taking the Golden Ball with five goals.",
+				"sv": "Tog VM-guld med Brasilien 1994, gjorde fem mål och tilldelades Guldbollen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Romário"
+		},
+		{
+			"text": {
+				"en": "1994 FIFA World Player of the Year after finishing runner-up in 1993.",
+				"sv": "FIFA World Player of the Year 1994, efter en andraplats 1993."
+			},
+			"source": "https://en.wikipedia.org/wiki/Romário"
+		},
+		{
+			"text": {
+				"en": "Three Eredivisie titles with PSV and La Liga with Barcelona in 1993–94 as the league's top scorer.",
+				"sv": "Tre Eredivisie-titlar med PSV och seger i La Liga med Barcelona 1993–94, då han också vann skytteligan."
+			},
+			"source": "https://en.wikipedia.org/wiki/Romário"
+		},
+		{
+			"text": {
+				"en": "Credited by FIFA with 929 official goals; he counted his 1,000th in 2007.",
+				"sv": "Av FIFA krediterad för 929 officiella mål; enligt sin egen räkning gjorde han sitt 1 000:e mål 2007."
+			},
+			"source": "https://en.wikipedia.org/wiki/Romário"
+		}
+	],
+	"wikipedia": {
+		"en": "Romário",
+		"sv": "Romário"
+	},
+	"image": {
+		"file": "Senadores da 57ª Legislatura (52689451805).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Senadores_da_57%C2%AA_Legislatura_(52689451805).jpg",
+		"author": "Agência Senado from Brasilia, Brazil",
+		"authorUrl": "https://www.flickr.com/people/49143546@N06",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Senadores da 57ª Legislatura (52689451805).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

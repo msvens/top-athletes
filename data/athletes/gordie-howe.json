@@ -1,0 +1,83 @@
+{
+	"id": "Q358519",
+	"slug": "gordie-howe",
+	"name": "Gordie Howe",
+	"summary": {
+		"en": "Finished top five in NHL scoring 20 straight seasons and played pro hockey across five decades. Ice hockey pays well but is played seriously in few countries, and his peak predates TV money.",
+		"sv": "Topp fem i NHL:s poängliga 20 säsonger i rad och proffsspel under fem decennier. Ishockey betalar bra men spelas på allvar i få länder, och hans storhetstid kom före tv-pengarna."
+	},
+	"sport": "ice-hockey",
+	"gender": "m",
+	"countries": ["CAN"],
+	"career": {
+		"start": 1946,
+		"end": 1980
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Six Hart Trophies and six scoring titles, the NHL's best player through most of the 1950s, just behind the very greatest peaks.",
+				"sv": "Sex Hart Trophy och sex poängligasegrar, NHL:s bästa spelare under större delen av 1950-talet, strax bakom de allra högsta toppnivåerna."
+			}
+		},
+		"longevity": {
+			"value": 100,
+			"rationale": {
+				"en": "Top five in NHL scoring for 20 consecutive seasons, and still a pro at 52.",
+				"sv": "Topp fem i NHL:s poängliga 20 säsonger i följd, och fortfarande proffs vid 52 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 60,
+			"rationale": {
+				"en": "A six-team NHL drawn almost entirely from Canada, with no European players.",
+				"sv": "Ett NHL med sex lag och spelare nästan uteslutande från Kanada, utan några européer."
+			}
+		},
+		"culturalImpact": {
+			"value": 70,
+			"rationale": {
+				"en": "'Mr. Hockey', a defining figure of the sport in Canada and Detroit.",
+				"sv": "'Mr. Hockey', en av sportens mest tongivande gestalter i Kanada och Detroit."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four Stanley Cups with Detroit (1950, 1952, 1954, 1955).",
+				"sv": "Fyra Stanley Cup-titlar med Detroit (1950, 1952, 1954, 1955)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gordie_Howe"
+		},
+		{
+			"text": {
+				"en": "Six Hart Trophies as NHL MVP and six Art Ross Trophies as scoring leader.",
+				"sv": "Sex Hart Trophy som NHL:s mest värdefulla spelare och sex Art Ross Trophy som poängligavinnare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gordie_Howe"
+		},
+		{
+			"text": {
+				"en": "801 NHL goals and 1,850 points over 26 NHL seasons, plus six in the WHA.",
+				"sv": "801 mål och 1 850 poäng under 26 säsonger i NHL, plus sex säsonger i WHA."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gordie_Howe"
+		}
+	],
+	"wikipedia": {
+		"en": "Gordie Howe",
+		"sv": "Gordie Howe"
+	},
+	"image": {
+		"file": "Gordie Howe (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Gordie_Howe_(cropped).jpg",
+		"author": "Arnie Lee",
+		"authorUrl": "https://en.wikipedia.org/wiki/User:Arnielee",
+		"license": "CC BY 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+		"rendered": "Gordie Howe (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

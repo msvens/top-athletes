@@ -1,0 +1,83 @@
+{
+	"id": "Q173633",
+	"slug": "monica-seles",
+	"name": "Monica Seles",
+	"summary": {
+		"en": "Eight Grand Slam titles before turning 20, ending Graf's reign, until a 1993 stabbing cut her career short. Women's tennis pays the best of women's sports and is played seriously in over a hundred countries.",
+		"sv": "Åtta Grand Slam-titlar före 20 års ålder och slutet på Grafs välde, tills en knivattack 1993 bröt av karriären. Damtennisen betalar bäst av all damidrott och utövas på allvar i över hundra länder."
+	},
+	"sport": "tennis",
+	"gender": "f",
+	"countries": ["YUG", "USA"],
+	"career": {
+		"start": 1989,
+		"end": 2003
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Won eight of the eleven majors she entered from 1990 to early 1993 and displaced Graf as No. 1, but only for about three years.",
+				"sv": "Vann åtta av de elva Grand Slam-turneringar hon ställde upp i från 1990 till början av 1993 och petade ner Graf från förstaplatsen på världsrankningen, men bara under omkring tre år."
+			}
+		},
+		"longevity": {
+			"value": 70,
+			"rationale": {
+				"en": "Dominant only from 1990 to 1993; after the stabbing she won one more major and stayed top ten.",
+				"sv": "Dominant endast 1990–1993; efter knivattacken vann hon ytterligare en Grand Slam-titel och höll sig kvar bland de tio bästa."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A strong 1990s tour with Graf, Sánchez Vicario and Sabatini, deeper than earlier Open Era fields.",
+				"sv": "En stark 1990-talstour med Graf, Sánchez Vicario och Sabatini, med större bredd än tidigare under den öppna eran."
+			}
+		},
+		"culturalImpact": {
+			"value": 75,
+			"rationale": {
+				"en": "Her power game and grunting changed women's tennis, and the on-court stabbing shocked the sporting world.",
+				"sv": "Hennes kraftspel och stön förändrade damtennisen, och knivattacken på banan chockade idrottsvärlden."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Nine Grand Slam singles titles: four Australian Opens, three French Opens and two US Opens.",
+				"sv": "Nio Grand Slam-titlar i singel: fyra i Australian Open, tre i Franska öppna och två i US Open."
+			},
+			"source": "https://en.wikipedia.org/wiki/Monica_Seles"
+		},
+		{
+			"text": {
+				"en": "World No. 1 for 178 weeks and year-end No. 1 in 1991 and 1992.",
+				"sv": "Världsetta i 178 veckor och etta vid årets slut 1991 och 1992."
+			},
+			"source": "https://en.wikipedia.org/wiki/Monica_Seles"
+		},
+		{
+			"text": {
+				"en": "Youngest French Open champion at 16 in 1990.",
+				"sv": "Yngsta mästaren någonsin i Franska öppna, vid 16 års ålder 1990."
+			},
+			"source": "https://en.wikipedia.org/wiki/Monica_Seles"
+		}
+	],
+	"wikipedia": {
+		"en": "Monica Seles",
+		"sv": "Monica Seles"
+	},
+	"image": {
+		"file": "Monica Seles 1999.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Monica_Seles_1999.jpg",
+		"author": "Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA",
+		"authorUrl": "https://www.flickr.com/people/36277035@N06",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Monica Seles 1999.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

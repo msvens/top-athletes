@@ -1,0 +1,83 @@
+{
+	"id": "Q83837",
+	"slug": "lisa-carrington",
+	"name": "Lisa Carrington",
+	"summary": {
+		"en": "Eight Olympic golds, including three straight in the K-1 200 m, and 15 world titles, the most dominant kayaker of her era. Canoeing is a small sport with little money, which holds her back.",
+		"sv": "Åtta OS-guld, däribland tre raka i K-1 200 m, och 15 VM-guld: sin tids mest dominerande kajakpaddlare. Kanotsporten är en liten idrott med lite pengar, vilket håller henne tillbaka."
+	},
+	"sport": "canoeing",
+	"gender": "f",
+	"countries": ["NZL"],
+	"career": {
+		"start": 2010,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Owned the K-1 200 m for a decade and won three golds at both the Tokyo and Paris Olympics.",
+				"sv": "Härskade på K-1 200 m i ett decennium och tog tre guld vid både OS i Tokyo och OS i Paris."
+			}
+		},
+		"longevity": {
+			"value": 93,
+			"rationale": {
+				"en": "Won world titles from 2011 and Olympic golds from 2012 to 2024.",
+				"sv": "Tog VM-guld från 2011 och OS-guld från 2012 till 2024."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "A modern but narrow field, led by European nations with few serious contenders elsewhere.",
+				"sv": "Modern men smal konkurrens, ledd av europeiska nationer och med få seriösa utmanare på andra håll."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A national hero and dame in New Zealand, but little known outside canoeing and the Olympics.",
+				"sv": "Nationalhjälte och adlad till Dame i Nya Zeeland, men föga känd utanför kanotsporten och OS."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight Olympic gold medals from 2012 to 2024, the most by any New Zealander.",
+				"sv": "Åtta OS-guld mellan 2012 och 2024, flest av alla nyzeeländare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lisa_Carrington"
+		},
+		{
+			"text": {
+				"en": "Olympic K-1 200 m champion in 2012, 2016 and 2020.",
+				"sv": "Olympisk mästare i K-1 200 m 2012, 2016 och 2020."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lisa_Carrington"
+		},
+		{
+			"text": {
+				"en": "15 world championship gold medals.",
+				"sv": "15 VM-guld."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lisa_Carrington"
+		}
+	],
+	"wikipedia": {
+		"en": "Lisa Carrington",
+		"sv": "Lisa Carrington"
+	},
+	"image": {
+		"file": "Lisa Carrington 2013-09-01 Kanu Renn WM 2013 by Olaf Kosinsky-134 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Lisa_Carrington_2013-09-01_Kanu_Renn_WM_2013_by_Olaf_Kosinsky-134_(cropped).jpg",
+		"author": "Olaf Kosinsky",
+		"authorUrl": null,
+		"license": "CC BY-SA 3.0 de",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+		"rendered": "Lisa Carrington 2013-09-01 Kanu Renn WM 2013 by Olaf Kosinsky-134 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

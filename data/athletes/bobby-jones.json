@@ -1,0 +1,83 @@
+{
+	"id": "Q437526",
+	"slug": "bobby-jones",
+	"name": "Bobby Jones",
+	"summary": {
+		"en": "13 majors in eight years as an amateur, capped by the 1930 Grand Slam of all four. Golf pays richly today, but he played a narrow, mostly American and British field before prize money mattered.",
+		"sv": "13 majortitlar på åtta år som amatör, krönta av Grand Slam 1930 med seger i alla fyra. Golfen betalar rikligt i dag, men han mötte ett smalt, främst amerikanskt och brittiskt startfält innan prispengarna hade någon betydelse."
+	},
+	"sport": "golf",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1920,
+		"end": 1930
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Won 13 of the 21 majors he entered from 1923 to 1930, beating the best professionals while an amateur.",
+				"sv": "Vann 13 av de 21 majortävlingar han ställde upp i 1923–1930 och slog som amatör de bästa proffsen."
+			}
+		},
+		"longevity": {
+			"value": 70,
+			"rationale": {
+				"en": "Dominant for eight seasons, 1923 to 1930, before retiring from competition at 28.",
+				"sv": "Dominerade i åtta säsonger, 1923–1930, innan han slutade tävla vid 28 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 40,
+			"rationale": {
+				"en": "A small 1920s field drawn mainly from the US and Britain, with amateur and professional events split.",
+				"sv": "Ett litet startfält på 1920-talet, främst från USA och Storbritannien, med skilda tävlingar för amatörer och proffs."
+			}
+		},
+		"culturalImpact": {
+			"value": 80,
+			"rationale": {
+				"en": "A celebrity of the 1920s honoured with ticker-tape parades, he co-founded Augusta National and the Masters.",
+				"sv": "En av 1920-talets stora kändisar, hyllad med konfettiparader, och med och grundade Augusta National och Masters."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "13 major championships: four U.S. Opens, three Open Championships, five U.S. Amateurs and one British Amateur.",
+				"sv": "13 majortitlar: fyra i US Open, tre i The Open Championship, fem i U.S. Amateur och en i British Amateur."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bobby_Jones_(golfer)"
+		},
+		{
+			"text": {
+				"en": "Won all four majors of his era in 1930, the only calendar-year Grand Slam in golf history.",
+				"sv": "Vann 1930 alla fyra av sin tids majortävlingar, den enda Grand Slam under ett och samma kalenderår i golfhistorien."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bobby_Jones_(golfer)"
+		},
+		{
+			"text": {
+				"en": "Co-founded Augusta National Golf Club and the Masters Tournament.",
+				"sv": "Var med och grundade Augusta National Golf Club och Masters Tournament."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bobby_Jones_(golfer)"
+		}
+	],
+	"wikipedia": {
+		"en": "Bobby Jones (golfer)",
+		"sv": "Bobby Jones"
+	},
+	"image": {
+		"file": "BobbyJonesAge14.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:BobbyJonesAge14.jpg",
+		"author": "Photo by Kellar & White",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "BobbyJonesAge14.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

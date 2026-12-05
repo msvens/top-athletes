@@ -1,0 +1,87 @@
+{
+	"id": "Q166534",
+	"slug": "betty-cuthbert",
+	"name": "Betty Cuthbert",
+	"summary": {
+		"en": "Four Olympic sprint golds, still the only athlete to win the 100, 200 and 400 m. Athletics is a global sport, but the 1950s women's field was thin and the sport paid nothing.",
+		"sv": "Fyra OS-guld i sprint, och fortfarande den enda som har vunnit både 100, 200 och 400 m. Friidrott är en global sport, men 1950-talets startfält på damsidan var tunt och sporten gav inga pengar."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Sprints",
+		"sv": "Sprint"
+	},
+	"gender": "f",
+	"countries": ["AUS"],
+	"career": {
+		"start": 1956,
+		"end": 1964
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Swept the 100 m, 200 m and sprint relay at the 1956 Olympics at 18 and set world records from 60 m to 440 yards.",
+				"sv": "Tog hem 100 m, 200 m och korta stafetten vid OS 1956 som 18-åring och satte världsrekord på distanser från 60 m till 440 yards."
+			}
+		},
+		"longevity": {
+			"value": 70,
+			"rationale": {
+				"en": "Olympic champion eight years apart, 1956 and 1964, though injury and a brief retirement interrupted the middle years.",
+				"sv": "Olympisk mästare med åtta års mellanrum, 1956 och 1964, även om skador och ett kort uppehåll efter att ha lagt av störde åren däremellan."
+			}
+		},
+		"fieldDepth": {
+			"value": 55,
+			"rationale": {
+				"en": "A small 1950s women's sprint field drawn from a few nations, with strict amateur rules.",
+				"sv": "Ett litet sprintfält på damsidan under 1950-talet, hämtat från ett fåtal nationer och med strikta amatörregler."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "Australia's 'Golden Girl', a national icon who later carried the torch at the Sydney 2000 opening ceremony.",
+				"sv": "Australiens ”Golden Girl”, en nationalikon som senare bar den olympiska facklan vid invigningen av OS i Sydney 2000."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four Olympic gold medals: 100 m, 200 m and 4 × 100 m relay in 1956, and 400 m in 1964.",
+				"sv": "Fyra OS-guld: 100 m, 200 m och 4 × 100 m stafett 1956 samt 400 m 1964."
+			},
+			"source": "https://en.wikipedia.org/wiki/Betty_Cuthbert"
+		},
+		{
+			"text": {
+				"en": "The only athlete, male or female, to win Olympic gold in the 100 m, 200 m and 400 m.",
+				"sv": "Den enda idrottaren, man eller kvinna, som har vunnit OS-guld på 100 m, 200 m och 400 m."
+			},
+			"source": "https://en.wikipedia.org/wiki/Betty_Cuthbert"
+		},
+		{
+			"text": {
+				"en": "Set 14 world records, 10 individual and 4 in relays.",
+				"sv": "Satte 14 världsrekord, 10 individuella och 4 i stafett."
+			},
+			"source": "https://en.wikipedia.org/wiki/Betty_Cuthbert"
+		}
+	],
+	"wikipedia": {
+		"en": "Betty Cuthbert",
+		"sv": "Betty Cuthbert"
+	},
+	"image": {
+		"file": "Betty Cuthbert, c. 1950s, by Ted Hood.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Betty_Cuthbert,_c._1950s,_by_Ted_Hood.jpg",
+		"author": "Ted Hood",
+		"authorUrl": "https://en.wikipedia.org/wiki/en:Ted_Hood_(photographer)",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Betty Cuthbert, c. 1950s, by Ted Hood.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

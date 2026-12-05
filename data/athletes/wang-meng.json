@@ -1,0 +1,83 @@
+{
+	"id": "Q231009",
+	"slug": "wang-meng",
+	"name": "Wang Meng",
+	"summary": {
+		"en": "Four Olympic golds, including a triple at Vancouver 2010, and three overall world titles as the era's dominant sprinter. Short track is a small, regional sport with little money, which holds her back.",
+		"sv": "Fyra OS-guld, varav tre i Vancouver 2010, och tre VM-titlar sammanlagt som epokens dominerande sprinter. Short track är en liten, regional idrott med lite pengar, vilket håller henne tillbaka."
+	},
+	"sport": "short-track-speed-skating",
+	"gender": "f",
+	"countries": ["CHN"],
+	"career": {
+		"start": 2003,
+		"end": 2014
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Dominated the 500 m for years, won two Olympic 500 m titles and swept three golds at the 2010 Games.",
+				"sv": "Dominerade 500 m i flera år, vann två OS-guld på distansen och tog tre guld vid OS 2010."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "At the top from 2006 to 2013, cut short by a 2011 team expulsion and a 2014 broken ankle.",
+				"sv": "I toppen 2006–2013; karriären kortades av en uteslutning ur landslaget 2011 och en bruten fotled 2014."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "A strong field led by Korean, Chinese, Canadian and American programmes, though short track remains regional.",
+				"sv": "Stark konkurrens med koreanska, kinesiska, kanadensiska och amerikanska satsningar i spetsen, även om short track förblir en regional idrott."
+			}
+		},
+		"culturalImpact": {
+			"value": 52,
+			"rationale": {
+				"en": "A star in China and within short track, little known outside the sport elsewhere.",
+				"sv": "En stjärna i Kina och inom short track, men i övrigt föga känd utanför idrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four Olympic golds: 500 m in 2006, and 500 m, 1000 m and 3000 m relay in 2010.",
+				"sv": "Fyra OS-guld: 500 m 2006 samt 500 m, 1 000 m och stafett 3 000 m 2010."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wang_Meng_(speed_skater)"
+		},
+		{
+			"text": {
+				"en": "Three overall World Championship titles (2008, 2009, 2013).",
+				"sv": "Tre VM-titlar sammanlagt (2008, 2009, 2013)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wang_Meng_(speed_skater)"
+		},
+		{
+			"text": {
+				"en": "Six Olympic medals in total, adding 1000 m silver and 1500 m bronze in 2006.",
+				"sv": "Totalt sex OS-medaljer, däribland även silver på 1 000 m och brons på 1 500 m 2006."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wang_Meng_(speed_skater)"
+		}
+	],
+	"wikipedia": {
+		"en": "Wang Meng (speed skater)",
+		"sv": "Wang Meng (skridskoåkare)"
+	},
+	"image": {
+		"file": "2010 Medals 500m short track-WangMeng-Crop.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:2010_Medals_500m_short_track-WangMeng-Crop.jpg",
+		"author": "TofflerAnn",
+		"authorUrl": "https://www.flickr.com/photos/10164786@N00",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "2010 Medals 500m short track-WangMeng-Crop.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

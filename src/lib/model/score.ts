@@ -19,8 +19,57 @@ export interface AthleteScore<T extends ScoringInput = Athlete> {
 	total: number;
 	/** The effective 0–100 value of each dimension, after era/field-depth adjustments. */
 	values: Record<Dimension, number>;
-	/** Each dimension's share of `total` (values sum to total). */
-	contributions: Record<Dimension, number>;
+}
+
+const ATHLETE_DIMS = ['D', 'C'] as const;
+const SPORT_DIMS = ['P', 'B', 'E'] as const;
+
+/** Weighted mean of `dims`; null when all their weights are 0. */
+function weightedMean(
+	values: Record<Dimension, number>,
+	w: Settings['weights'],
+	dims: readonly Dimension[]
+): number | null {
+	const sum = dims.reduce((a, d) => a + w[d], 0);
+	return sum ? dims.reduce((a, d) => a + w[d] * values[d], 0) / sum : null;
+}
+
+/**
+ * The total: the athlete's own score (D, C) scaled by how far their sport reaches (P, B, E).
+ *
+ *   athlete = stretch(weighted mean of D, C)
+ *   sport   = weighted mean of P, B, E
+ *   k       = sport weights / all weights          (the share the sport factors get)
+ *   total   = athlete × (1 − k + k × sport/100)
+ *
+ * Multiplying instead of adding means the sport sets a ceiling rather than handing every
+ * athlete in it the same bonus: the best footballer gains from football's reach, but the 30th
+ * best can't ride it past the best sprinter. All sport weights at 0 gives pure dominance; all
+ * athlete weights at 0 ranks by sport alone.
+ */
+/** Below this the athlete score counts as 0 (no one in the dataset is near it). */
+const STRETCH_FLOOR = 50;
+const STRETCH_POWER = 2;
+
+/**
+ * Greatness is about outliers: the gap between a 90 and a 97 in dominance is far bigger than
+ * between a 70 and a 77. A convex curve on the athlete score makes that gap count, so the
+ * sport's reach can't overturn a clear difference in dominance.
+ */
+export function stretch(score: number): number {
+	const x = Math.max(0, (score - STRETCH_FLOOR) / (100 - STRETCH_FLOOR));
+	return 100 * x ** STRETCH_POWER;
+}
+
+export function combine(values: Record<Dimension, number>, w: Settings['weights']): number {
+	const mean = weightedMean(values, w, ATHLETE_DIMS);
+	const athlete = mean === null ? null : stretch(mean);
+	const sport = weightedMean(values, w, SPORT_DIMS);
+	if (athlete === null) return sport ?? 0;
+	if (sport === null) return athlete;
+	const sportWeight = SPORT_DIMS.reduce((a, d) => a + w[d], 0);
+	const k = sportWeight / (sportWeight + ATHLETE_DIMS.reduce((a, d) => a + w[d], 0));
+	return athlete * (1 - k + (k * sport) / 100);
 }
 
 export interface ScoringContext {
@@ -84,15 +133,7 @@ export function scoreAthlete<T extends ScoringInput>(
 		C: culturalImpact.value
 	};
 
-	const w = settings.weights;
-	const weightSum = w.D + w.P + w.B + w.E + w.C;
-	const contributions = {} as Record<Dimension, number>;
-	let total = 0;
-	for (const dim of Object.keys(values) as Dimension[]) {
-		contributions[dim] = weightSum ? (w[dim] * values[dim]) / weightSum : 0;
-		total += contributions[dim];
-	}
-	return { athlete, total, values, contributions };
+	return { athlete, total: combine(values, settings.weights), values };
 }
 
 /** Score and sort, best first. Ties keep input order. */

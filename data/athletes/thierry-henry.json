@@ -1,0 +1,83 @@
+{
+	"id": "Q45901",
+	"slug": "thierry-henry",
+	"name": "Thierry Henry",
+	"summary": {
+		"en": "Arsenal's record scorer, four-time Premier League Golden Boot winner and a World Cup and Euro champion with France. Football has the biggest player pool, the most nations and the most money.",
+		"sv": "Arsenals främste målskytt genom tiderna, fyrfaldig vinnare av Premier Leagues Golden Boot och både världs- och europamästare med Frankrike. Fotbollen har flest utövare, flest nationer och mest pengar."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["FRA"],
+	"career": {
+		"start": 1994,
+		"end": 2014
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "Europe's most feared striker from 2002 to 2006, leading the unbeaten Invincibles, but never won the Ballon d'Or.",
+				"sv": "Europas mest fruktade anfallare 2002–2006 och ledargestalt i det obesegrade laget ”Invincibles”, men vann aldrig Ballon d'Or."
+			}
+		},
+		"longevity": {
+			"value": 84,
+			"rationale": {
+				"en": "World-class from about 1999 to 2009, adding a Champions League with Barcelona before winding down in MLS.",
+				"sv": "I världsklass från omkring 1999 till 2009, och lade till en Champions League-titel med Barcelona innan karriären trappades ned i MLS."
+			}
+		},
+		"fieldDepth": {
+			"value": 100,
+			"rationale": {
+				"en": "The modern, fully global and fully professional men's game.",
+				"sv": "Den moderna, helt globala och helt professionella herrfotbollen."
+			}
+		},
+		"culturalImpact": {
+			"value": 75,
+			"rationale": {
+				"en": "A Premier League icon and a face of France's multicultural 1998 generation, famous well beyond football.",
+				"sv": "En Premier League-ikon och ett av ansiktena för Frankrikes mångkulturella 1998-generation, berömd långt utanför fotbollen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Won the 1998 World Cup and Euro 2000 with France, retiring as their record goalscorer.",
+				"sv": "Vann VM 1998 och EM 2000 med Frankrike och slutade som landslagets bäste målskytt genom tiderna."
+			},
+			"source": "https://en.wikipedia.org/wiki/Thierry_Henry"
+		},
+		{
+			"text": {
+				"en": "Arsenal's all-time top scorer with 228 goals, including the unbeaten 2003–04 Premier League season.",
+				"sv": "Arsenals bäste målskytt genom tiderna med 228 mål, och med i den obesegrade Premier League-säsongen 2003/04."
+			},
+			"source": "https://en.wikipedia.org/wiki/Thierry_Henry"
+		},
+		{
+			"text": {
+				"en": "Four Premier League Golden Boots and the 2009 Champions League with Barcelona.",
+				"sv": "Fyra Golden Boot-utmärkelser i Premier League och Champions League-titeln 2009 med Barcelona."
+			},
+			"source": "https://en.wikipedia.org/wiki/Thierry_Henry"
+		}
+	],
+	"wikipedia": {
+		"en": "Thierry Henry",
+		"sv": "Thierry Henry"
+	},
+	"image": {
+		"file": "Thierry Henry (51649035951) (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Thierry_Henry_(51649035951)_(cropped).jpg",
+		"author": "Web Summit",
+		"authorUrl": "https://www.flickr.com/people/74711243@N06",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Thierry Henry (51649035951) (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

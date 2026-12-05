@@ -1,0 +1,86 @@
+{
+	"id": "Q467769",
+	"slug": "ingrid-berghmans",
+	"name": "Ingrid Berghmans",
+	"summary": {
+		"en": "Six world titles, four of them in the open class, before women's judo was an Olympic medal sport. Women's judo has a small player pool and little money, which holds her back.",
+		"sv": "Sex VM-guld, fyra av dem i öppen klass, innan damjudon var en medaljsport i OS. Damjudon har få utövare och lite pengar, vilket håller henne tillbaka."
+	},
+	"sport": "judo",
+	"discipline": {
+		"en": "Half-heavyweight (72 kg) and open",
+		"sv": "Halv tungvikt (72 kg) och öppen klass"
+	},
+	"gender": "f",
+	"countries": ["BEL"],
+	"career": {
+		"start": 1980,
+		"end": 1989
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Six world titles in the 1980s, including four open-class titles against heavier opponents.",
+				"sv": "Sex VM-guld på 1980-talet, varav fyra i öppen klass mot tyngre motståndare."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "World championship medals at every edition from 1980 to 1989.",
+				"sv": "VM-medaljer vid varje mästerskap från 1980 till 1989."
+			}
+		},
+		"fieldDepth": {
+			"value": 62,
+			"rationale": {
+				"en": "Early women's judo was not yet an Olympic medal sport and drew a narrow field of nations.",
+				"sv": "Den tidiga damjudon var ännu ingen medaljsport i OS och lockade få nationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "A sporting star in Belgium and a pioneer of women's judo; little known elsewhere.",
+				"sv": "En idrottsstjärna i Belgien och en pionjär inom damjudon; föga känd på andra håll."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Six world titles: open class in 1980, 1982, 1984 and 1986, and 72 kg in 1984 and 1989.",
+				"sv": "Sex VM-guld: i öppen klass 1980, 1982, 1984 och 1986 samt i 72 kg 1984 och 1989."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ingrid_Berghmans"
+		},
+		{
+			"text": {
+				"en": "Gold at 72 kg at the 1988 Seoul Olympics, where women's judo was a demonstration sport.",
+				"sv": "Guld i 72 kg vid OS i Seoul 1988, där damjudo var uppvisningssport."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ingrid_Berghmans"
+		},
+		{
+			"text": {
+				"en": "Seven European titles between 1983 and 1989.",
+				"sv": "Sju EM-guld mellan 1983 och 1989."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ingrid_Berghmans"
+		}
+	],
+	"wikipedia": {
+		"en": "Ingrid Berghmans"
+	},
+	"image": {
+		"file": "Olympische Vlam (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Olympische_Vlam_(cropped).jpg",
+		"author": "Klever at Dutch Wikipedia",
+		"authorUrl": "https://en.wikipedia.org/wiki/nl:User:Klever",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+		"rendered": "Olympische Vlam (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

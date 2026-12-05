@@ -1,0 +1,87 @@
+{
+	"id": "Q5796",
+	"slug": "veronica-campbell-brown",
+	"name": "Veronica Campbell-Brown",
+	"summary": {
+		"en": "Back-to-back Olympic 200 m titles and eight Olympic medals over five Games, in a sport contested by nearly every nation. Modest prize money and rivals who shared the top hold her back.",
+		"sv": "Två raka OS-guld på 200 m och åtta OS-medaljer över fem olympiska spel, i en idrott där nästan alla nationer tävlar. Blygsamma prispengar och rivaler som delade toppen håller henne tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Sprint",
+		"sv": "Sprint"
+	},
+	"gender": "f",
+	"countries": ["JAM"],
+	"career": {
+		"start": 2000,
+		"end": 2016
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "Olympic 200 m champion in 2004 and 2008 and world champion over 100 m and 200 m, but never clearly dominant.",
+				"sv": "Olympisk mästare på 200 m 2004 och 2008 och världsmästare på 100 m och 200 m, men aldrig klart dominant."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Olympic medals at five Games from 2000 to 2016, with individual podiums across eight years.",
+				"sv": "OS-medaljer vid fem olympiska spel 2000–2016, med individuella pallplatser under en period på åtta år."
+			}
+		},
+		"fieldDepth": {
+			"value": 96,
+			"rationale": {
+				"en": "Women's sprinting is a fully global modern event.",
+				"sv": "Damsprinten är en modern och helt global gren."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A national star in Jamaica, but overshadowed globally by later Jamaican sprinters.",
+				"sv": "En nationell stjärna i Jamaica, men internationellt överskuggad av senare jamaicanska sprinter."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic 200 m champion in 2004 and 2008, plus 4×100 m relay gold in 2004; eight Olympic medals in total.",
+				"sv": "Olympisk mästare på 200 m 2004 och 2008, samt guld i stafetten 4×100 m 2004; totalt åtta OS-medaljer."
+			},
+			"source": "https://en.wikipedia.org/wiki/Veronica_Campbell_Brown"
+		},
+		{
+			"text": {
+				"en": "World champion in the 100 m (2007), 200 m (2011) and 4×100 m relay (2015).",
+				"sv": "Världsmästare på 100 m (2007), 200 m (2011) och i stafetten 4×100 m (2015)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Veronica_Campbell_Brown"
+		},
+		{
+			"text": {
+				"en": "World indoor 60 m champion in 2010 and 2012.",
+				"sv": "Inomhusvärldsmästare på 60 m 2010 och 2012."
+			},
+			"source": "https://en.wikipedia.org/wiki/Veronica_Campbell_Brown"
+		}
+	],
+	"wikipedia": {
+		"en": "Veronica Campbell Brown",
+		"sv": "Veronica Campbell-Brown"
+	},
+	"image": {
+		"file": "Veronica Campbell Daegu 2011 cropped.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Veronica_Campbell_Daegu_2011_cropped.jpg",
+		"author": "Veronica_Campbell_Daegu_2011.jpg : Erik van Leeuwen derivative work: MachoCarioca",
+		"authorUrl": "https://commons.wikimedia.org/wiki/File:Veronica_Campbell_Daegu_2011.jpg",
+		"license": "GFDL",
+		"licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+		"rendered": "Veronica Campbell Daegu 2011 cropped.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,87 @@
+{
+	"id": "Q19974493",
+	"slug": "jakob-ingebrigtsen",
+	"name": "Jakob Ingebrigtsen",
+	"summary": {
+		"en": "Olympic champion at 1500 m and 5000 m, two world 5000 m titles and several world records. Athletics is contested by almost every nation but pays its stars modestly, which holds him back.",
+		"sv": "Olympisk mästare på 1 500 m och 5 000 m, två VM-guld på 5 000 m och flera världsrekord. Friidrott utövas i nästan alla länder men ger sina stjärnor blygsamt betalt, vilket håller honom tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Middle- and long-distance running",
+		"sv": "Medel- och långdistanslöpning"
+	},
+	"gender": "m",
+	"countries": ["NOR"],
+	"career": {
+		"start": 2017,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "The leading distance runner of the 2020s, winning Olympic and world golds, though beaten in two world 1500 m finals.",
+				"sv": "2020-talets främsta distanslöpare, med guld i både OS och VM, om än slagen i två VM-finaler på 1 500 m."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "A European champion at 17 in 2018 and still winning major 5000 m titles in 2026.",
+				"sv": "Europamästare som 17-åring 2018 och vann fortfarande stora titlar på 5 000 m 2026."
+			}
+		},
+		"fieldDepth": {
+			"value": 98,
+			"rationale": {
+				"en": "Modern global distance running, with deep East African and international fields.",
+				"sv": "Modern, global distanslöpning med stor bredd bland både östafrikanska och övriga internationella konkurrenter."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A national star in Norway and the best-known distance runner of his generation.",
+				"sv": "En nationell stjärna i Norge och sin generations mest kända distanslöpare."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic gold in the 1500 m (Tokyo 2020) and the 5000 m (Paris 2024).",
+				"sv": "OS-guld på 1 500 m (Tokyo 2020) och 5 000 m (Paris 2024)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jakob_Ingebrigtsen"
+		},
+		{
+			"text": {
+				"en": "World champion at 5000 m in 2022 and 2023, and world indoor champion at 1500 m and 3000 m in 2025.",
+				"sv": "Världsmästare på 5 000 m 2022 och 2023 samt inomhusvärldsmästare på 1 500 m och 3 000 m 2025."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jakob_Ingebrigtsen"
+		},
+		{
+			"text": {
+				"en": "World records at 2000 m, 3000 m, and the short-track 1500 m and mile.",
+				"sv": "Världsrekord på 2 000 m och 3 000 m samt inomhus (short track) på 1 500 m och en engelsk mil."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jakob_Ingebrigtsen"
+		}
+	],
+	"wikipedia": {
+		"en": "Jakob Ingebrigtsen",
+		"sv": "Jakob Ingebrigtsen"
+	},
+	"image": {
+		"file": "2018 European Athletics Championships Day 5 (30) (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:2018_European_Athletics_Championships_Day_5_(30)_(cropped).jpg",
+		"author": "Erik van Leeuwen, attribution: Erik van Leeuwen (bron: Wikipedia).",
+		"authorUrl": null,
+		"license": "GFDL",
+		"licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+		"rendered": "2018 European Athletics Championships Day 5 (30) (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

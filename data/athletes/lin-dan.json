@@ -1,0 +1,83 @@
+{
+	"id": "Q1390341",
+	"slug": "lin-dan",
+	"name": "Lin Dan",
+	"summary": {
+		"en": "Two Olympic and five world singles titles, and the only man to win all nine major badminton titles. A big player pool, but modest prize money holds him back.",
+		"sv": "Två OS-guld och fem VM-guld i singel, och den ende herrspelaren som vunnit alla nio stora titlar i badminton. Många utövare, men blygsamma prispengar håller honom tillbaka."
+	},
+	"sport": "badminton",
+	"gender": "m",
+	"countries": ["CHN"],
+	"career": {
+		"start": 2001,
+		"end": 2020
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "First man to retain the Olympic singles title and the only man to win every major title, the Super Grand Slam.",
+				"sv": "Förste herrspelare att försvara OS-guldet i singel och den ende som vunnit alla stora titlar, den så kallade Super Grand Slam."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "Won major titles from 2004 to 2016, including All England crowns twelve years apart.",
+				"sv": "Vann stora titlar från 2004 till 2016, bland annat All England-titlar med tolv års mellanrum."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "Faced a deep, professional Asian-European field, including long-time rival Lee Chong Wei.",
+				"sv": "Mötte ett brett, professionellt motstånd från Asien och Europa, däribland den mångårige rivalen Lee Chong Wei."
+			}
+		},
+		"culturalImpact": {
+			"value": 70,
+			"rationale": {
+				"en": "A household name in China and across Asia, and the defining badminton player of the modern era.",
+				"sv": "Ett känt namn i alla hem i Kina och övriga Asien, och den moderna erans mest tongivande badmintonspelare."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic men's singles champion in 2008 and 2012.",
+				"sv": "Olympisk mästare i herrsingel 2008 och 2012."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lin_Dan"
+		},
+		{
+			"text": {
+				"en": "Five-time world champion (2006, 2007, 2009, 2011, 2013).",
+				"sv": "Femfaldig världsmästare (2006, 2007, 2009, 2011, 2013)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lin_Dan"
+		},
+		{
+			"text": {
+				"en": "Six All England titles between 2004 and 2016.",
+				"sv": "Sex All England-titlar mellan 2004 och 2016."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lin_Dan"
+		}
+	],
+	"wikipedia": {
+		"en": "Lin Dan",
+		"sv": "Lin Dan"
+	},
+	"image": {
+		"file": "Lin Dan photp (Cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Lin_Dan_photp_(Cropped).jpg",
+		"author": "Idontknowwhatisit",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Idontknowwhatisit&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Lin Dan photp (Cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

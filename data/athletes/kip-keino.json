@@ -1,0 +1,87 @@
+{
+	"id": "Q28947",
+	"slug": "kip-keino",
+	"name": "Kip Keino",
+	"summary": {
+		"en": "Olympic golds in the 1500 m (1968) and steeplechase (1972) plus world records at 3000 m and 5000 m. Athletics has a huge global field but pays modestly; a pioneer of Kenyan distance running.",
+		"sv": "OS-guld på 1 500 m (1968) och i hinderlöpning (1972) samt världsrekord på 3 000 m och 5 000 m. Friidrotten har en enorm global konkurrens men betalar måttligt; en pionjär inom kenyansk långdistanslöpning."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Middle- and long-distance running",
+		"sv": "Medel- och långdistanslöpning"
+	},
+	"gender": "m",
+	"countries": ["KEN"],
+	"career": {
+		"start": 1962,
+		"end": 1973
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Four Olympic medals across three events and two world records, but shared the top with Ryun, Clarke and others.",
+				"sv": "Fyra OS-medaljer i tre grenar och två världsrekord, men delade toppen med Ryun, Clarke och andra."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "World-class from his 1965 world records to his 1972 Olympic medals, about eight years.",
+				"sv": "I världsklass från världsrekorden 1965 till OS-medaljerna 1972, omkring åtta år."
+			}
+		},
+		"fieldDepth": {
+			"value": 70,
+			"rationale": {
+				"en": "A 1960s amateur field before the full rise of East African running and professional track.",
+				"sv": "1960-talets amatörkonkurrens, före den östafrikanska löpningens fulla genombrott och den professionella friidrotten."
+			}
+		},
+		"culturalImpact": {
+			"value": 78,
+			"rationale": {
+				"en": "Launched Kenya's distance-running dynasty and became a celebrated humanitarian and first Olympic Laurel winner.",
+				"sv": "Startade Kenyas dynasti inom distanslöpningen och blev en hyllad humanitär och den förste mottagaren av Olympic Laurel."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic 1500 m champion in 1968 and 3000 m steeplechase champion in 1972, with silvers in the 5000 m and 1500 m.",
+				"sv": "Olympisk mästare på 1 500 m 1968 och på 3 000 m hinder 1972, med silver på 5 000 m och 1 500 m."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kipchoge_Keino"
+		},
+		{
+			"text": {
+				"en": "World records in the 3000 m and 5000 m in 1965.",
+				"sv": "Världsrekord på 3 000 m och 5 000 m 1965."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kipchoge_Keino"
+		},
+		{
+			"text": {
+				"en": "Three Commonwealth Games golds (mile and three miles in 1966, 1500 m in 1970).",
+				"sv": "Tre guld vid Samväldesspelen (en engelsk mil och tre engelska mil 1966, 1 500 m 1970)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kipchoge_Keino"
+		}
+	],
+	"wikipedia": {
+		"en": "Kipchoge Keino",
+		"sv": "Kipchoge Keino"
+	},
+	"image": {
+		"file": "14-01-10-tbh-012-kipchoge-keino.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:14-01-10-tbh-012-kipchoge-keino.jpg",
+		"author": "Ralf Roletschek",
+		"authorUrl": "https://www.wikidata.org/wiki/Q15080600",
+		"license": "CC BY 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+		"rendered": "14-01-10-tbh-012-kipchoge-keino.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

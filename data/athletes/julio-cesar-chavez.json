@@ -1,0 +1,83 @@
+{
+	"id": "Q471461",
+	"slug": "julio-cesar-chavez",
+	"name": "Julio César Chávez",
+	"summary": {
+		"en": "Went 89-0-1 before his first loss and won a record 31 world title fights across three divisions, in a sport fought in many nations with big purses for stars.",
+		"sv": "Gick 89–0–1 före sin första förlust och vann rekordmånga 31 VM-titelmatcher i tre viktklasser, i en sport som utövas i många nationer och ger stjärnorna stora prispengar."
+	},
+	"sport": "boxing",
+	"gender": "m",
+	"countries": ["MEX"],
+	"career": {
+		"start": 1980,
+		"end": 2005
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "The Ring's pound-for-pound No. 1 from 1990 to 1993 and unbeaten in his first 90 fights; just outside the all-time peak elite.",
+				"sv": "Etta på The Rings pound-for-pound-ranking från 1990 till 1993 och obesegrad i sina första 90 matcher; strax utanför den främsta eliten genom tiderna sett till toppnivå."
+			}
+		},
+		"longevity": {
+			"value": 85,
+			"rationale": {
+				"en": "Held world titles from 1984 to 1996, twelve years at or near the top.",
+				"sv": "Innehade VM-titlar från 1984 till 1996, tolv år i eller nära toppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A strong lighter-weight era, though split across rival sanctioning bodies.",
+				"sv": "En stark epok i de lättare viktklasserna, om än splittrad mellan rivaliserande boxningsförbund."
+			}
+		},
+		"culturalImpact": {
+			"value": 76,
+			"rationale": {
+				"en": "Mexico's greatest sporting icon of his era, drawing a record crowd of over 130,000 at Estadio Azteca.",
+				"sv": "Sin tids största mexikanska idrottsikon, som drog en rekordpublik på över 130 000 till Estadio Azteca."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Unbeaten in his first 90 professional fights (89-0-1) until losing to Frankie Randall in 1994.",
+				"sv": "Obesegrad i sina första 90 proffsmatcher (89–0–1) fram till förlusten mot Frankie Randall 1994."
+			},
+			"source": "https://en.wikipedia.org/wiki/Julio_C%C3%A9sar_Ch%C3%A1vez"
+		},
+		{
+			"text": {
+				"en": "World champion at super featherweight, lightweight and light welterweight, with 27 successful title defences.",
+				"sv": "Världsmästare i superfjädervikt, lättvikt och lätt weltervikt, med 27 lyckade titelförsvar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Julio_C%C3%A9sar_Ch%C3%A1vez"
+		},
+		{
+			"text": {
+				"en": "The most world title fights in history (37), including wins over Edwin Rosario, Meldrick Taylor and Héctor Camacho.",
+				"sv": "Flest VM-titelmatcher i historien (37), med segrar över bland andra Edwin Rosario, Meldrick Taylor och Héctor Camacho."
+			},
+			"source": "https://en.wikipedia.org/wiki/Julio_C%C3%A9sar_Ch%C3%A1vez"
+		}
+	],
+	"wikipedia": {
+		"en": "Julio César Chávez",
+		"sv": "Julio César Chávez"
+	},
+	"image": {
+		"file": "Julio César Chávez 2017.png",
+		"page": "https://commons.wikimedia.org/wiki/File:Julio_C%C3%A9sar_Ch%C3%A1vez_2017.png",
+		"author": "Box Azteca",
+		"authorUrl": null,
+		"license": "CC BY 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+		"rendered": "Julio César Chávez 2017.png|auto"
+	},
+	"researched": "2026-12-05"
+}

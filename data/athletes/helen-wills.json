@@ -1,0 +1,83 @@
+{
+	"id": "Q54543",
+	"slug": "helen-wills",
+	"name": "Helen Wills",
+	"summary": {
+		"en": "19 Grand Slam singles titles, eight at Wimbledon, and a 180-match winning streak. Women's tennis is played around the world and pays its stars well, which lifts her.",
+		"sv": "19 singeltitlar i Grand Slam, varav åtta i Wimbledon, och en segersvit på 180 matcher. Damtennisen spelas över hela världen och betalar sina stjärnor väl, vilket lyfter henne."
+	},
+	"sport": "tennis",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1922,
+		"end": 1938
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Did not lose a match from 1927 to 1933 and went years without dropping a set, though against a small amateur field.",
+				"sv": "Förlorade inte en match från 1927 till 1933 och gick flera år utan att tappa ett set, om än mot ett litet startfält av amatörer."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Major champion from 1923 to 1938 and ranked world No. 1 in nine seasons.",
+				"sv": "Vann stora mästerskap från 1923 till 1938 och rankades som världsetta under nio säsonger."
+			}
+		},
+		"fieldDepth": {
+			"value": 33,
+			"rationale": {
+				"en": "An amateur game drawn from a few European countries and the US, with professionals excluded.",
+				"sv": "En amatörsport med spelare från ett fåtal europeiska länder och USA, där proffsen var utestängda."
+			}
+		},
+		"culturalImpact": {
+			"value": 70,
+			"rationale": {
+				"en": "A cool, glamorous celebrity of the interwar era, famous on both sides of the Atlantic.",
+				"sv": "En sval och glamorös kändis under mellankrigstiden, berömd på båda sidor av Atlanten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "19 Grand Slam singles titles: eight Wimbledon, seven U.S. and four French Championships.",
+				"sv": "19 singeltitlar i Grand Slam: åtta i Wimbledon, sju i amerikanska mästerskapen och fyra i franska mästerskapen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Helen_Wills"
+		},
+		{
+			"text": {
+				"en": "A 180-match winning streak from 1927 to 1933.",
+				"sv": "En segersvit på 180 matcher från 1927 till 1933."
+			},
+			"source": "https://en.wikipedia.org/wiki/Helen_Wills"
+		},
+		{
+			"text": {
+				"en": "Olympic gold in singles and doubles at Paris 1924.",
+				"sv": "OS-guld i singel och dubbel i Paris 1924."
+			},
+			"source": "https://en.wikipedia.org/wiki/Helen_Wills"
+		}
+	],
+	"wikipedia": {
+		"en": "Helen Wills",
+		"sv": "Helen Wills Moody"
+	},
+	"image": {
+		"file": "Helen Wills Moody 1932.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Helen_Wills_Moody_1932.jpg",
+		"author": "Agence de presse Meurisse",
+		"authorUrl": "https://www.wikidata.org/wiki/Q13230870",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Helen Wills Moody 1932.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

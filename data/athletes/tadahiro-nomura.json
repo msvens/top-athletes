@@ -1,0 +1,80 @@
+{
+	"id": "Q433754",
+	"slug": "tadahiro-nomura",
+	"name": "Tadahiro Nomura",
+	"summary": {
+		"en": "The only judoka with three straight Olympic golds (1996–2004), but just one world title. Judo is contested by many nations, yet its modest player pool and small prize money hold him back.",
+		"sv": "Den enda judokan med tre raka OS-guld (1996–2004), men bara ett VM-guld. Judo utövas i många länder, men det begränsade antalet utövare och de små prispengarna håller honom tillbaka."
+	},
+	"sport": "judo",
+	"discipline": {
+		"en": "Extra-lightweight (-60 kg)",
+		"sv": "Extra lättvikt (-60 kg)"
+	},
+	"gender": "m",
+	"countries": ["JPN"],
+	"career": {
+		"start": 1996,
+		"end": 2015
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Won three consecutive Olympic titles and the 1997 world title, but rarely dominated the world circuit between Games.",
+				"sv": "Vann tre raka OS-guld och VM-guldet 1997, men dominerade sällan världstouren mellan spelen."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "At the top from 1996 to 2004; his later comeback years brought no further major titles.",
+				"sv": "I toppen från 1996 till 2004; de senare comebackåren gav inga fler stora titlar."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "A global judo field, with the lightest weight class contested by Japan, Korea, Europe and the former Soviet states.",
+				"sv": "Global konkurrens inom judon, där den lättaste viktklassen lockade utövare från Japan, Korea, Europa och de före detta sovjetstaterna."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A celebrated Olympic hero in Japan, known to judo fans worldwide but little beyond.",
+				"sv": "En hyllad OS-hjälte i Japan, känd för judofans världen över men föga därutöver."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic -60 kg champion in 1996, 2000 and 2004, the first judoka to win three Olympic golds.",
+				"sv": "Olympisk mästare i -60 kg 1996, 2000 och 2004, den första judokan att vinna tre OS-guld."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tadahiro_Nomura"
+		},
+		{
+			"text": {
+				"en": "World champion in 1997 and world bronze medallist in 2003.",
+				"sv": "Världsmästare 1997 och VM-bronsmedaljör 2003."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tadahiro_Nomura"
+		}
+	],
+	"wikipedia": {
+		"en": "Tadahiro Nomura",
+		"sv": "Tadahiro Nomura"
+	},
+	"image": {
+		"file": "Tadahiro Nomura IMG 2218r 20151220.JPG",
+		"page": "https://commons.wikimedia.org/wiki/File:Tadahiro_Nomura_IMG_2218r_20151220.JPG",
+		"author": "Ogiyoshisan",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Ogiyoshisan",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Tadahiro Nomura IMG 2218r 20151220.JPG|auto"
+	},
+	"researched": "2026-12-05"
+}

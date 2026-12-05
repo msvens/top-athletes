@@ -1,0 +1,87 @@
+{
+	"id": "Q52589",
+	"slug": "emil-zatopek",
+	"name": "Emil Zátopek",
+	"summary": {
+		"en": "The only runner to win the 5,000 m, 10,000 m and marathon at one Olympics, in athletics, a global sport. He ran before TV money, so the sport's modest pay doesn't count against him.",
+		"sv": "Den ende löparen som vunnit 5 000 meter, 10 000 meter och maraton i ett och samma OS, i friidrott, en global idrott. Han sprang före tv-pengarnas tid, så idrottens blygsamma ersättningar räknas inte emot honom."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Long distance",
+		"sv": "Långdistans"
+	},
+	"gender": "m",
+	"countries": ["TCH"],
+	"career": {
+		"start": 1946,
+		"end": 1957
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Won the 5,000 m, 10,000 m and marathon at the 1952 Olympics and broke many distance records; era-defining, just short of the sport's very best.",
+				"sv": "Vann 5 000 meter, 10 000 meter och maraton vid OS 1952 och slog många rekord på långdistans; epokgörande, strax under idrottens allra största."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "The world's best distance runner from 1948 to 1954, with Olympic and European titles across that span.",
+				"sv": "Världens bästa långdistanslöpare från 1948 till 1954, med OS- och EM-guld under hela den perioden."
+			}
+		},
+		"fieldDepth": {
+			"value": 62,
+			"rationale": {
+				"en": "A post-war, mid-century field dominated by Europeans, before East African runners entered international competition.",
+				"sv": "Ett efterkrigstida startfält vid 1900-talets mitt, dominerat av européer, innan östafrikanska löpare kom in i det internationella tävlandet."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "A beloved figure whose interval training changed distance running; later persecuted for backing the Prague Spring.",
+				"sv": "En folkkär profil vars intervallträning förändrade långdistanslöpningen; senare förföljd för sitt stöd till Pragvåren."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic gold in the 5,000 m, 10,000 m and marathon at Helsinki 1952, a treble no one else has achieved.",
+				"sv": "OS-guld på 5 000 meter, 10 000 meter och maraton i Helsingfors 1952, en trippel som ingen annan har klarat."
+			},
+			"source": "https://en.wikipedia.org/wiki/Emil_Z%C3%A1topek"
+		},
+		{
+			"text": {
+				"en": "Olympic 10,000 m gold and 5,000 m silver at London 1948.",
+				"sv": "OS-guld på 10 000 meter och OS-silver på 5 000 meter i London 1948."
+			},
+			"source": "https://en.wikipedia.org/wiki/Emil_Z%C3%A1topek"
+		},
+		{
+			"text": {
+				"en": "Set world records at distances from 5,000 m to 30,000 m, including five at 10,000 m.",
+				"sv": "Satte världsrekord på distanser från 5 000 till 30 000 meter, varav fem på 10 000 meter."
+			},
+			"source": "https://en.wikipedia.org/wiki/Emil_Z%C3%A1topek"
+		}
+	],
+	"wikipedia": {
+		"en": "Emil Zátopek",
+		"sv": "Emil Zátopek"
+	},
+	"image": {
+		"file": "Fotothek df roe-neg 0006305 003 Emil Zátopek-2.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Fotothek_df_roe-neg_0006305_003_Emil_Z%C3%A1topek-2.jpg",
+		"author": "Fotothek_df_roe-neg_0006305_003_Emil_Zátopek.jpg : Roger Rössing derivative work: MachoCarioca",
+		"authorUrl": "https://commons.wikimedia.org/wiki/File:Fotothek_df_roe-neg_0006305_003_Emil_Z%C3%A1topek.jpg",
+		"license": "CC BY-SA 3.0 de",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+		"rendered": "Fotothek df roe-neg 0006305 003 Emil Zátopek-2.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

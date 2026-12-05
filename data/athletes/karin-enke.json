@@ -1,0 +1,87 @@
+{
+	"id": "Q241826",
+	"slug": "karin-enke",
+	"name": "Karin Enke",
+	"summary": {
+		"en": "Five world allround and six world sprint titles, the rare skater who ruled both, plus three Olympic golds. Speed skating is a small, regional sport with few nations and little money, which holds her back.",
+		"sv": "Fem VM-titlar i allround och sex i sprint, en sällsynt skridskoåkare som härskade i båda, och dessutom tre OS-guld. Hastighetsåkning på skridskor är en liten, regional idrott med få nationer och lite pengar, vilket håller henne tillbaka."
+	},
+	"sport": "speed-skating",
+	"discipline": {
+		"en": "Sprint and allround",
+		"sv": "Sprint och allround"
+	},
+	"gender": "f",
+	"countries": ["GDR"],
+	"career": {
+		"start": 1978,
+		"end": 1988
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Won world sprint and allround titles in the same seasons and set ten world records from 500 to 3000 m.",
+				"sv": "Vann VM i både sprint och allround under samma säsonger och satte tio världsrekord på distanser från 500 till 3 000 m."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "World champion from 1980 to 1988, with Olympic medals at three Games.",
+				"sv": "Världsmästare från 1980 till 1988, med OS-medaljer vid tre olympiska spel."
+			}
+		},
+		"fieldDepth": {
+			"value": 74,
+			"rationale": {
+				"en": "A narrow 1980s field dominated by East German and Soviet skaters, with few other nations competitive.",
+				"sv": "Ett smalt startfält på 1980-talet, dominerat av östtyska och sovjetiska åkare, där få andra nationer kunde konkurrera."
+			}
+		},
+		"culturalImpact": {
+			"value": 40,
+			"rationale": {
+				"en": "A star in East Germany and among skating fans, but little known beyond the sport.",
+				"sv": "En stjärna i Östtyskland och bland skridskoentusiaster, men föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight Olympic medals, including gold in the 500 m (1980) and the 1000 m and 1500 m (1984).",
+				"sv": "Åtta OS-medaljer, däribland guld på 500 m (1980) samt på 1 000 m och 1 500 m (1984)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Karin_Enke"
+		},
+		{
+			"text": {
+				"en": "World allround champion in 1982, 1984, 1986, 1987 and 1988.",
+				"sv": "Världsmästare i allround 1982, 1984, 1986, 1987 och 1988."
+			},
+			"source": "https://en.wikipedia.org/wiki/Karin_Enke"
+		},
+		{
+			"text": {
+				"en": "World sprint champion six times (1980–1987) and setter of ten world records.",
+				"sv": "Världsmästare i sprint sex gånger (1980–1987) och satte tio världsrekord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Karin_Enke"
+		}
+	],
+	"wikipedia": {
+		"en": "Karin Enke",
+		"sv": "Karin Enke"
+	},
+	"image": {
+		"file": "Karin Kania (GDR).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Karin_Kania_(GDR).jpg",
+		"author": "Rob Bogaerts for Anefo",
+		"authorUrl": "https://commons.wikimedia.org/wiki/Category:Rob_Bogaerts",
+		"license": "CC0",
+		"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+		"rendered": "Karin Kania (GDR).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

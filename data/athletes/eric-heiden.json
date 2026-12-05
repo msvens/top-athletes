@@ -1,0 +1,76 @@
+{
+	"id": "Q311289",
+	"slug": "eric-heiden",
+	"name": "Eric Heiden",
+	"summary": {
+		"en": "Won all five individual speed skating golds at the 1980 Olympics, sprint to 10,000 m. Speed skating is raced seriously in few nations for little money, and his peak was brief.",
+		"sv": "Vann alla fem individuella guld i skridsko vid OS 1980, från sprint till 10 000 m. Hastighetsåkning på skridskor utövas seriöst i få länder och för små pengar, och hans storhetstid var kort."
+	},
+	"sport": "speed-skating",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1976,
+		"end": 1980
+	},
+	"scores": {
+		"peak": {
+			"value": 97,
+			"rationale": {
+				"en": "Swept every distance from 500 m to 10,000 m at one Olympics, a range no skater before or since has matched.",
+				"sv": "Tog hem samtliga distanser från 500 m till 10 000 m i ett och samma OS, en bredd som ingen skridskoåkare vare sig före eller efter har matchat."
+			}
+		},
+		"longevity": {
+			"value": 58,
+			"rationale": {
+				"en": "Dominant for four seasons, 1977 to 1980, then retired from skating at 21.",
+				"sv": "Dominerade i fyra säsonger, 1977 till 1980, och slutade sedan med skridskoåkningen vid 21 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 75,
+			"rationale": {
+				"en": "A Cold War field led by the Soviet Union, Norway and the Netherlands, with few other serious nations.",
+				"sv": "Konkurrens under kalla kriget, ledd av Sovjetunionen, Norge och Nederländerna, med få andra seriösa nationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "A US star of the 1980 Lake Placid Games and the defining name in speed skating.",
+				"sv": "En amerikansk stjärna från OS i Lake Placid 1980 och det stora namnet inom hastighetsåkningen på skridskor."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five Olympic gold medals at Lake Placid 1980 (500, 1000, 1500, 5000 and 10,000 m), with a 10,000 m world record.",
+				"sv": "Fem OS-guld i Lake Placid 1980 (500, 1 000, 1 500, 5 000 och 10 000 m), med världsrekord på 10 000 m."
+			},
+			"source": "https://en.wikipedia.org/wiki/Eric_Heiden"
+		},
+		{
+			"text": {
+				"en": "Three World Allround titles (1977–1979) and four World Sprint titles (1977–1980).",
+				"sv": "Tre VM-titlar i allround (1977–1979) och fyra VM-titlar i sprint (1977–1980)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Eric_Heiden"
+		}
+	],
+	"wikipedia": {
+		"en": "Eric Heiden",
+		"sv": "Eric Heiden"
+	},
+	"image": {
+		"file": "Eric Heiden2.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Eric_Heiden2.jpg",
+		"author": "UweFan",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:UweFan&amp;action=edit&amp;redlink=1",
+		"license": "CC BY 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+		"rendered": "Eric Heiden2.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

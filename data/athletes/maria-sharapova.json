@@ -1,0 +1,83 @@
+{
+	"id": "Q11666",
+	"slug": "maria-sharapova",
+	"name": "Maria Sharapova",
+	"summary": {
+		"en": "Five Grand Slam singles titles, a career Grand Slam and world No. 1, in women's tennis, the best-paid women's sport. Serena Williams' dominance over her limits her tally.",
+		"sv": "Fem Grand Slam-titlar i singel, karriär-Grand Slam och världsetta, i damtennisen, den bäst betalda damidrotten. Serena Williams övertag mot henne begränsar hennes poäng."
+	},
+	"sport": "tennis",
+	"gender": "f",
+	"countries": ["RUS"],
+	"career": {
+		"start": 2001,
+		"end": 2020
+	},
+	"scores": {
+		"peak": {
+			"value": 82,
+			"rationale": {
+				"en": "World No. 1 and five majors, but never dominant and won only twice in 22 meetings with Serena Williams.",
+				"sv": "Världsetta med fem Grand Slam-titlar, men aldrig dominant och vann bara två av 22 möten med Serena Williams."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "A major winner from 2004 to 2014, with shoulder injuries and a 2016 doping ban cutting into it.",
+				"sv": "Grand Slam-vinnare från 2004 till 2014, men axelskador och en dopningsavstängning 2016 tog en del av karriären."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "A fully global, professional women's tour with deep competition.",
+				"sv": "En helt global, professionell damtour med bred konkurrens."
+			}
+		},
+		"culturalImpact": {
+			"value": 82,
+			"rationale": {
+				"en": "For over a decade the world's highest-paid female athlete and a global brand far beyond tennis.",
+				"sv": "I över ett decennium världens bäst betalda kvinnliga idrottare och ett globalt varumärke långt utanför tennisen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five Grand Slam singles titles, completing the career Grand Slam with the 2012 French Open.",
+				"sv": "Fem Grand Slam-titlar i singel; fullbordade karriär-Grand Slam i Franska öppna 2012."
+			},
+			"source": "https://en.wikipedia.org/wiki/Maria_Sharapova"
+		},
+		{
+			"text": {
+				"en": "Won Wimbledon in 2004 aged 17, beating Serena Williams in the final.",
+				"sv": "Vann Wimbledon 2004 som 17-åring efter finalseger mot Serena Williams."
+			},
+			"source": "https://en.wikipedia.org/wiki/Maria_Sharapova"
+		},
+		{
+			"text": {
+				"en": "World No. 1 for 21 weeks and Olympic silver medallist in 2012.",
+				"sv": "Världsetta i 21 veckor och OS-silvermedaljör 2012."
+			},
+			"source": "https://en.wikipedia.org/wiki/Maria_Sharapova"
+		}
+	],
+	"wikipedia": {
+		"en": "Maria Sharapova",
+		"sv": "Marija Sjarapova"
+	},
+	"image": {
+		"file": "Sharapova2016.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Sharapova2016.jpg",
+		"author": "Tourism Victoria",
+		"authorUrl": null,
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Sharapova2016.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

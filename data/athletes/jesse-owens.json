@@ -19,10 +19,10 @@
 	},
 	"scores": {
 		"peak": {
-			"value": 94,
+			"value": 89,
 			"rationale": {
-				"en": "Six world records in under an hour in 1935 and four Olympic golds in 1936; best in sprint and long jump at once, but only for two seasons.",
-				"sv": "Sex världsrekord på under en timme 1935 och fyra OS-guld 1936; bäst i både sprint och längdhopp samtidigt, men bara under två säsonger."
+				"en": "Six world records in under an hour in 1935 and four Olympic golds in 1936, but his peak lasted only two seasons.",
+				"sv": "Sex världsrekord på under en timme 1935 och fyra OS-guld 1936, men hans storhetstid varade bara i två säsonger."
 			}
 		},
 		"longevity": {

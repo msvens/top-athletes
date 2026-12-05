@@ -1,0 +1,87 @@
+{
+	"id": "Q190924",
+	"slug": "michael-johnson",
+	"name": "Michael Johnson",
+	"summary": {
+		"en": "The only man to win Olympic gold in both the 200 m and 400 m, with world records in both. Athletics reaches nearly every nation, but its modest prize money holds him back.",
+		"sv": "Den ende mannen med OS-guld på både 200 m och 400 m, och med världsrekord på båda. Friidrotten når nästan alla nationer, men de blygsamma prispengarna håller honom tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "200 m and 400 m",
+		"sv": "200 m och 400 m"
+	},
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1990,
+		"end": 2000
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Won the unprecedented 200–400 m double at the 1996 Olympics and dominated the 400 m for a decade; era-defining, a step below the very best.",
+				"sv": "Tog den tidigare aldrig skådade dubbeln på 200 och 400 m vid OS 1996 och dominerade 400 m i ett decennium; epokgörande, ett steg under de allra främsta."
+			}
+		},
+		"longevity": {
+			"value": 84,
+			"rationale": {
+				"en": "World-class from 1990 to 2000, taking global titles in 1991 and still winning Olympic gold in 2000.",
+				"sv": "I världsklass från 1990 till 2000, med globala titlar redan 1991 och fortfarande OS-guld 2000."
+			}
+		},
+		"fieldDepth": {
+			"value": 92,
+			"rationale": {
+				"en": "A fully professional, global sprint field in the 1990s.",
+				"sv": "En helt professionell och global sprintkonkurrens på 1990-talet."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "His golden shoes and upright style made him an Atlanta 1996 icon and later a leading broadcaster.",
+				"sv": "De gyllene skorna och den upprätta löpstilen gjorde honom till en ikon vid OS i Atlanta 1996, och senare blev han en framträdande tv-expert."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in the 200 m and 400 m in 1996, the 400 m in 2000 and the 4 × 400 m relay in 1992.",
+				"sv": "OS-guld på 200 m och 400 m 1996, på 400 m 2000 och i stafetten 4 × 400 m 1992."
+			},
+			"source": "https://en.wikipedia.org/wiki/Michael_Johnson_(sprinter)"
+		},
+		{
+			"text": {
+				"en": "Eight world championship gold medals from 1991 to 1999.",
+				"sv": "Åtta VM-guld från 1991 till 1999."
+			},
+			"source": "https://en.wikipedia.org/wiki/Michael_Johnson_(sprinter)"
+		},
+		{
+			"text": {
+				"en": "Set world records of 19.32 s in the 200 m (1996) and 43.18 s in the 400 m (1999).",
+				"sv": "Satte världsrekord med 19,32 s på 200 m (1996) och 43,18 s på 400 m (1999)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Michael_Johnson_(sprinter)"
+		}
+	],
+	"wikipedia": {
+		"en": "Michael Johnson (sprinter)",
+		"sv": "Michael Johnson (friidrottare)"
+	},
+	"image": {
+		"file": "Johnson, Michael D.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Johnson,_Michael_D.jpg",
+		"author": "Kb1367",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Kb1367&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Johnson, Michael D.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q26209646",
+	"slug": "janja-garnbret",
+	"name": "Janja Garnbret",
+	"summary": {
+		"en": "Two Olympic golds, ten world titles and over 50 World Cup wins, including a perfect bouldering season. Climbing has many practitioners but few competing nations and tiny prize money, which holds her back.",
+		"sv": "Två OS-guld, tio VM-guld och över 50 världscupsegrar, däribland en perfekt säsong i bouldering. Klättring har många utövare men få tävlande nationer och mycket små prispengar, vilket håller henne tillbaka."
+	},
+	"sport": "sport-climbing",
+	"gender": "f",
+	"countries": ["SLO"],
+	"career": {
+		"start": 2015,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 97,
+			"rationale": {
+				"en": "Won every bouldering World Cup in 2019 and both Olympic combined titles, the clearest dominance competition climbing has seen.",
+				"sv": "Vann varje världscuptävling i bouldering 2019 och båda OS-gulden i kombination, den tydligaste dominans som tävlingsklättringen har sett."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "World champion from 2016 to 2025 and still winning World Cups in 2026.",
+				"sv": "Världsmästare från 2016 till 2025 och vann fortfarande världscuptävlingar 2026."
+			}
+		},
+		"fieldDepth": {
+			"value": 82,
+			"rationale": {
+				"en": "A professionalising young sport with strong Japanese, Korean and US rivals, but few nations and thin funding.",
+				"sv": "En ung idrott under professionalisering med starka rivaler från Japan, Sydkorea och USA, men få nationer och knapp finansiering."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "Climbing's first global competition star and a national icon in Slovenia.",
+				"sv": "Tävlingsklättringens första globala stjärna och en nationalikon i Slovenien."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in the combined event at Tokyo 2020 and Paris 2024.",
+				"sv": "OS-guld i kombination i Tokyo 2020 och Paris 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Janja_Garnbret"
+		},
+		{
+			"text": {
+				"en": "World champion in lead, bouldering and combined, with golds from 2016 to 2025.",
+				"sv": "Världsmästare i lead, bouldering och kombination, med guld från 2016 till 2025."
+			},
+			"source": "https://en.wikipedia.org/wiki/Janja_Garnbret"
+		},
+		{
+			"text": {
+				"en": "More than 50 World Cup wins, including all six bouldering events in 2019.",
+				"sv": "Fler än 50 världscupsegrar, däribland alla sex tävlingarna i bouldering 2019."
+			},
+			"source": "https://en.wikipedia.org/wiki/Janja_Garnbret"
+		}
+	],
+	"wikipedia": {
+		"en": "Janja Garnbret",
+		"sv": "Janja Garnbret"
+	},
+	"image": {
+		"file": "Janja Garnbret SLO 2017-08-19 2267 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Janja_Garnbret_SLO_2017-08-19_2267_(cropped).jpg",
+		"author": "Henning Schlottmann, User:H-stt",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:H-stt",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Janja Garnbret SLO 2017-08-19 2267 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

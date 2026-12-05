@@ -1,0 +1,87 @@
+{
+	"id": "Q52642",
+	"slug": "al-oerter",
+	"name": "Al Oerter",
+	"summary": {
+		"en": "Four straight Olympic discus titles, 1956 to 1968, each in an Olympic record. Athletics reaches nearly every nation, but its modest prize money and an amateur-era field hold him back.",
+		"sv": "Fyra raka OS-guld i diskus, 1956 till 1968, alla med olympiskt rekord. Friidrotten når nästan alla nationer, men de blygsamma prispengarna och amatörtidens konkurrens håller honom tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Discus throw",
+		"sv": "Diskuskastning"
+	},
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1956,
+		"end": 1968
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Beat world-record holders at four Olympics running, though others often led between Games.",
+				"sv": "Besegrade världsrekordhållare vid fyra OS i rad, även om andra ofta var ledande mellan spelen."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Olympic champion across 12 years, and threw a personal best at 43 in a 1980 comeback.",
+				"sv": "Olympisk mästare under 12 års tid, och satte personligt rekord vid 43 års ålder under en comeback 1980."
+			}
+		},
+		"fieldDepth": {
+			"value": 62,
+			"rationale": {
+				"en": "An amateur-era field dominated by the United States and Eastern Europe.",
+				"sv": "Amatörtidens konkurrens, dominerad av USA och Östeuropa."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A byword for Olympic big-occasion toughness, but little known beyond track and field.",
+				"sv": "Ett begrepp för att vara stenhård när det gäller som mest i OS, men föga känd utanför friidrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic discus champion in 1956, 1960, 1964 and 1968, each time in an Olympic record.",
+				"sv": "Olympisk mästare i diskus 1956, 1960, 1964 och 1968, varje gång med olympiskt rekord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Al_Oerter"
+		},
+		{
+			"text": {
+				"en": "First athlete to win the same individual athletics event at four consecutive Olympics.",
+				"sv": "Den första friidrottaren att vinna samma individuella gren vid fyra OS i rad."
+			},
+			"source": "https://en.wikipedia.org/wiki/Al_Oerter"
+		},
+		{
+			"text": {
+				"en": "First to throw the discus beyond 200 feet, setting world records in 1962 and 1964.",
+				"sv": "Först att kasta diskus över 200 fot, med världsrekord 1962 och 1964."
+			},
+			"source": "https://en.wikipedia.org/wiki/Al_Oerter"
+		}
+	],
+	"wikipedia": {
+		"en": "Al Oerter",
+		"sv": "Al Oerter"
+	},
+	"image": {
+		"file": "Al oerter roma 1960.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Al_oerter_roma_1960.jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Al oerter roma 1960.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

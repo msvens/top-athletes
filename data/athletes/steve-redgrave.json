@@ -1,0 +1,80 @@
+{
+	"id": "Q52679",
+	"slug": "steve-redgrave",
+	"name": "Steve Redgrave",
+	"summary": {
+		"en": "Olympic gold at five straight Games from 1984 to 2000, plus nine world titles. Rowing is a small sport with few nations and little money, which holds him back.",
+		"sv": "OS-guld vid fem raka olympiska spel från 1984 till 2000, plus nio VM-titlar. Rodd är en liten idrott med få nationer och lite pengar, vilket håller honom tillbaka."
+	},
+	"sport": "rowing",
+	"discipline": {
+		"en": "Sweep rowing",
+		"sv": "Rodd med en åra"
+	},
+	"gender": "m",
+	"countries": ["GBR"],
+	"career": {
+		"start": 1981,
+		"end": 2000
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Unbeaten at Olympics and Worlds in the coxless pair with Pinsent from 1991 to 1996.",
+				"sv": "Obesegrad vid OS och VM i tvåa utan styrman med Pinsent från 1991 till 1996."
+			}
+		},
+		"longevity": {
+			"value": 98,
+			"rationale": {
+				"en": "Olympic champion across 16 years, winning his fifth gold at 38 despite diabetes.",
+				"sv": "Olympisk mästare under 16 års tid, med sitt femte guld vid 38 års ålder trots diabetes."
+			}
+		},
+		"fieldDepth": {
+			"value": 75,
+			"rationale": {
+				"en": "A strong but narrow field of European, North American and Australasian crews, thinned by the 1984 boycott.",
+				"sv": "Stark men smal konkurrens av besättningar från Europa, Nordamerika och Australasien, uttunnad av bojkotten 1984."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "A British national hero and knight, but little known outside rowing and the Olympics elsewhere.",
+				"sv": "Brittisk nationalhjälte och adlad, men i övriga världen föga känd utanför rodden och OS."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic gold at five consecutive Games: 1984, 1988, 1992, 1996 and 2000.",
+				"sv": "OS-guld vid fem olympiska spel i rad: 1984, 1988, 1992, 1996 och 2000."
+			},
+			"source": "https://en.wikipedia.org/wiki/Steve_Redgrave"
+		},
+		{
+			"text": {
+				"en": "Nine world championship gold medals.",
+				"sv": "Nio VM-guld."
+			},
+			"source": "https://en.wikipedia.org/wiki/Steve_Redgrave"
+		}
+	],
+	"wikipedia": {
+		"en": "Steve Redgrave",
+		"sv": "Steven Redgrave"
+	},
+	"image": {
+		"file": "Steve Redgrave 20110525 cropped.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Steve_Redgrave_20110525_cropped.jpg",
+		"author": "Steve_Redgrave_20110525.jpg : Phil Guest derivative work: MachoCarioca",
+		"authorUrl": "https://commons.wikimedia.org/wiki/File:Steve_Redgrave_20110525.jpg",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Steve Redgrave 20110525 cropped.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

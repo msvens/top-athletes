@@ -1,0 +1,83 @@
+{
+	"id": "Q316689",
+	"slug": "jack-johnson",
+	"name": "Jack Johnson",
+	"summary": {
+		"en": "The first Black world heavyweight champion, holding the title from 1908 to 1915. Boxing reaches many nations and pays well, but has a modest player pool and his era predates big purses; a lasting icon of defiance.",
+		"sv": "Den förste svarte världsmästaren i tungvikt, med titeln från 1908 till 1915. Boxningen når många länder och betalar bra, men har ett måttligt antal utövare och hans epok föregick de stora prissummorna; en bestående symbol för trots."
+	},
+	"sport": "boxing",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1898,
+		"end": 1938
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "A defensive master who beat Burns and Jeffries with ease, though the title came late after champions dodged him.",
+				"sv": "En försvarsmästare som lätt besegrade Burns och Jeffries, även om titeln kom sent efter att mästarna undvikit honom."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "A leading contender from about 1902 and champion for nearly seven years until losing at 37.",
+				"sv": "En ledande utmanare från omkring 1902 och mästare i nästan sju år, tills han förlorade vid 37 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 35,
+			"rationale": {
+				"en": "A small, early field split by the colour line, which kept him from a title shot for years.",
+				"sv": "Ett litet, tidigt startfält delat av rasbarriären, som i åratal höll honom borta från en titelmatch."
+			}
+		},
+		"culturalImpact": {
+			"value": 93,
+			"rationale": {
+				"en": "His win over Jeffries sparked race riots, and his defiance made him a lasting symbol of Black resistance.",
+				"sv": "Hans seger över Jeffries utlöste raskravaller, och hans trots gjorde honom till en bestående symbol för svart motstånd."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Won the world heavyweight title from Tommy Burns in 1908, the first Black champion.",
+				"sv": "Erövrade världsmästartiteln i tungvikt från Tommy Burns 1908 och blev den förste svarte mästaren."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jack_Johnson_(boxer)"
+		},
+		{
+			"text": {
+				"en": "Stopped former champion James J. Jeffries in the 1910 'Fight of the Century'.",
+				"sv": "Stoppade den förre mästaren James J. Jeffries i ”Fight of the Century” 1910."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jack_Johnson_(boxer)"
+		},
+		{
+			"text": {
+				"en": "Held the heavyweight title until losing to Jess Willard in 26 rounds in 1915.",
+				"sv": "Behöll tungviktstiteln tills han förlorade mot Jess Willard efter 26 ronder 1915."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jack_Johnson_(boxer)"
+		}
+	],
+	"wikipedia": {
+		"en": "Jack Johnson",
+		"sv": "Jack Johnson (tungviktsboxare)"
+	},
+	"image": {
+		"file": "Jack Johnson boxer.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Jack_Johnson_boxer.jpg",
+		"author": "Bain News Service",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Jack Johnson boxer.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

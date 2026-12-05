@@ -1,0 +1,83 @@
+{
+	"id": "Q9324228",
+	"slug": "ryan-crouser",
+	"name": "Ryan Crouser",
+	"summary": {
+		"en": "Three straight Olympic shot put golds, three world titles and a 23.56 m world record, the best ever in his event. Athletics is truly global, but its modest prize money holds him back.",
+		"sv": "Tre raka OS-guld i kulstötning, tre VM-guld och världsrekordet 23,56, det bästa någonsin i hans gren. Friidrotten är verkligt global, men de blygsamma prispengarna håller honom tillbaka."
+	},
+	"sport": "athletics",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 2016,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Pushed the shot put world record to 23.56 m and won every Olympic and outdoor world title from 2021 to 2025; the best in his event.",
+				"sv": "Förbättrade världsrekordet i kulstötning till 23,56 och vann varje OS-guld och VM-guld utomhus från 2021 till 2025; bäst i sin gren."
+			}
+		},
+		"longevity": {
+			"value": 84,
+			"rationale": {
+				"en": "Olympic champion in 2016 and still world champion in 2025, a decade at the top.",
+				"sv": "Olympisk mästare 2016 och fortfarande världsmästare 2025, ett decennium i toppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "A modern global field, with strong rivals such as Joe Kovacs and Tom Walsh.",
+				"sv": "Modern, global konkurrens med starka rivaler som Joe Kovacs och Tom Walsh."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "Famous among athletics fans, but shot putters rarely reach a wider audience.",
+				"sv": "Känd bland friidrottsfans, men kulstötare når sällan en bredare publik."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic shot put champion in 2016, 2020 and 2024.",
+				"sv": "Olympisk mästare i kulstötning 2016, 2020 och 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ryan_Crouser"
+		},
+		{
+			"text": {
+				"en": "World champion in 2022, 2023 and 2025.",
+				"sv": "Världsmästare 2022, 2023 och 2025."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ryan_Crouser"
+		},
+		{
+			"text": {
+				"en": "Outdoor world record of 23.56 m (2023) and indoor world record of 22.82 m (2021).",
+				"sv": "Världsrekord utomhus på 23,56 (2023) och inomhus på 22,82 (2021)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ryan_Crouser"
+		}
+	],
+	"wikipedia": {
+		"en": "Ryan Crouser",
+		"sv": "Ryan Crouser"
+	},
+	"image": {
+		"file": "Ryan Crouser 2019 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Ryan_Crouser_2019_(cropped).jpg",
+		"author": "jenaragon94 on Flickr (Original version) UCinternational (Crop)",
+		"authorUrl": "https://www.flickr.com/people/37695693@N05/",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Ryan Crouser 2019 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

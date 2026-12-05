@@ -1,0 +1,83 @@
+{
+	"id": "Q359348",
+	"slug": "martin-fourcade",
+	"name": "Martin Fourcade",
+	"summary": {
+		"en": "Seven straight World Cup overall titles, six Olympic golds and 13 world titles. Biathlon is raced seriously in few nations, mostly in Europe, for modest money, which holds him back.",
+		"sv": "Sju raka totalsegrar i världscupen, sex OS-guld och 13 VM-guld. Skidskytte utövas på allvar i få nationer, främst i Europa, och för blygsamma pengar, vilket håller honom tillbaka."
+	},
+	"sport": "biathlon",
+	"gender": "m",
+	"countries": ["FRA"],
+	"career": {
+		"start": 2008,
+		"end": 2020
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Seven consecutive World Cup overall titles from 2012 to 2018, usually by wide margins; in any best-peak-ever biathlon debate.",
+				"sv": "Sju raka totalsegrar i världscupen 2012–2018, oftast med bred marginal; självklar i varje diskussion om den högsta toppnivån någonsin i skidskytte."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "World-class from 2010 until his retirement in 2020.",
+				"sv": "I världsklass från 2010 tills han lade av 2020."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "A modern professional field with strong Norwegian, German and Russian rivals.",
+				"sv": "Modern, professionell konkurrens med starka norska, tyska och ryska rivaler."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "A national star in France and a biathlon great, little known outside winter sports.",
+				"sv": "Nationell stjärna i Frankrike och en av de stora i skidskytte, föga känd utanför vintersporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven consecutive World Cup overall titles, 2011–12 to 2017–18.",
+				"sv": "Sju raka totalsegrar i världscupen, 2011–12 till 2017–18."
+			},
+			"source": "https://en.wikipedia.org/wiki/Martin_Fourcade"
+		},
+		{
+			"text": {
+				"en": "Six Olympic gold medals across 2010, 2014 and 2018, including the 2010 mass start gold reallocated after a doping case.",
+				"sv": "Sex OS-guld 2010, 2014 och 2018, inklusive guldet i masstarten 2010 som tilldelades honom i efterhand efter ett dopningsfall."
+			},
+			"source": "https://en.wikipedia.org/wiki/Martin_Fourcade"
+		},
+		{
+			"text": {
+				"en": "13 world championship gold medals among 28 world championship medals.",
+				"sv": "13 VM-guld bland totalt 28 VM-medaljer."
+			},
+			"source": "https://en.wikipedia.org/wiki/Martin_Fourcade"
+		}
+	],
+	"wikipedia": {
+		"en": "Martin Fourcade",
+		"sv": "Martin Fourcade"
+	},
+	"image": {
+		"file": "Martin Fourcade octobre 2017.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Martin_Fourcade_octobre_2017.jpg",
+		"author": "Jmex",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Jmex",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Martin Fourcade octobre 2017.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q364406",
+	"slug": "kelly-slater",
+	"name": "Kelly Slater",
+	"summary": {
+		"en": "Eleven world titles, more than twice any rival, and 56 tour wins across four decades. Surfing has a fair player pool but little prize money, which holds him back.",
+		"sv": "Elva VM-titlar, mer än dubbelt så många som någon rival, och 56 tourvinster under fyra decennier. Surfingen har ganska många utövare men små prispengar, vilket drar ner honom."
+	},
+	"sport": "surfing",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1990,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "Five straight world titles (1994–1998) and 11 overall, far more than any other surfer.",
+				"sv": "Fem raka VM-titlar (1994–1998) och totalt elva, långt fler än någon annan surfare."
+			}
+		},
+		"longevity": {
+			"value": 100,
+			"rationale": {
+				"en": "World champion from age 20 to 39, and won the Pipe Masters at 49 in 2022.",
+				"sv": "Världsmästare från 20 till 39 års ålder, och vann Pipe Masters 2022 vid 49 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A professional tour, though narrower in the 1990s before Brazil and others deepened the field.",
+				"sv": "En professionell tour, om än smalare på 1990-talet innan Brasilien och andra länder breddade konkurrensen."
+			}
+		},
+		"culturalImpact": {
+			"value": 78,
+			"rationale": {
+				"en": "The world's best-known surfer, and he pioneered wave-pool surfing with his Surf Ranch.",
+				"sv": "Världens mest kända surfare, och en pionjär för surfing i vågbassäng med sin Surf Ranch."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eleven world titles (1992, 1994–1998, 2005, 2006, 2008, 2010, 2011).",
+				"sv": "Elva VM-titlar (1992, 1994–1998, 2005, 2006, 2008, 2010, 2011)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kelly_Slater"
+		},
+		{
+			"text": {
+				"en": "Both the youngest (20) and the oldest (39) men's world champion.",
+				"sv": "Både den yngste (20) och den äldste (39) världsmästaren på herrsidan."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kelly_Slater"
+		},
+		{
+			"text": {
+				"en": "56 Championship Tour wins, including eight Pipeline Masters titles (1992–2022).",
+				"sv": "56 segrar på Championship Tour, varav åtta i Pipeline Masters (1992–2022)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kelly_Slater"
+		}
+	],
+	"wikipedia": {
+		"en": "Kelly Slater",
+		"sv": "Kelly Slater"
+	},
+	"image": {
+		"file": "Kelly Slater 2017.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Kelly_Slater_2017.jpg",
+		"author": "US Embassy in Fiji",
+		"authorUrl": "https://web.facebook.com/usembassysuva",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Kelly Slater 2017.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

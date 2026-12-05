@@ -1,0 +1,87 @@
+{
+	"id": "Q3064656",
+	"slug": "faith-kipyegon",
+	"name": "Faith Kipyegon",
+	"summary": {
+		"en": "The only three-time Olympic 1500 m champion, with four world titles and the 1500 m and mile world records, in a deep global field, though athletics offers modest prize money.",
+		"sv": "Den enda trefaldiga olympiska mästaren på 1 500 m, med fyra VM-guld och världsrekorden på 1 500 m och en engelsk mil, i ett brett globalt startfält, även om friidrotten ger blygsamma prispengar."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Middle-distance running",
+		"sv": "Medeldistanslöpning"
+	},
+	"gender": "f",
+	"countries": ["KEN"],
+	"career": {
+		"start": 2013,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Three Olympic 1500 m golds, several world records and near-unbeaten at 1500 m since 2021.",
+				"sv": "Tre OS-guld på 1 500 m, flera världsrekord och nästintill obesegrad på 1 500 m sedan 2021."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Winning global 1500 m titles from 2016 to 2025, around a maternity break.",
+				"sv": "Vann globala mästerskapstitlar på 1 500 m från 2016 till 2025, med ett uppehåll för barnafödande."
+			}
+		},
+		"fieldDepth": {
+			"value": 94,
+			"rationale": {
+				"en": "A modern global, professional women's middle-distance field.",
+				"sv": "Modern, global och professionell konkurrens på damernas medeldistans."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A star in Kenya and a defining figure in women's distance running.",
+				"sv": "En stjärna i Kenya och en förgrundsgestalt inom damernas distanslöpning."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic 1500 m champion in 2016, 2020 and 2024.",
+				"sv": "Olympisk mästare på 1 500 m 2016, 2020 och 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Faith_Kipyegon"
+		},
+		{
+			"text": {
+				"en": "World 1500 m champion in 2017, 2022, 2023 and 2025, plus the 2023 world 5000 m title.",
+				"sv": "Världsmästare på 1 500 m 2017, 2022, 2023 och 2025, samt VM-guld på 5 000 m 2023."
+			},
+			"source": "https://en.wikipedia.org/wiki/Faith_Kipyegon"
+		},
+		{
+			"text": {
+				"en": "Holds the 1500 m (3:48.68, 2025) and mile (4:07.64, 2023) world records.",
+				"sv": "Innehar världsrekorden på 1 500 m (3.48,68, 2025) och en engelsk mil (4.07,64, 2023)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Faith_Kipyegon"
+		}
+	],
+	"wikipedia": {
+		"en": "Faith Kipyegon",
+		"sv": "Faith Kipyegon"
+	},
+	"image": {
+		"file": "Faith Kipyegon London 2017 (cropped2).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Faith_Kipyegon_London_2017_(cropped2).jpg",
+		"author": "Erik van Leeuwen, attribution: Erik van Leeuwen (bron: Wikipedia).",
+		"authorUrl": null,
+		"license": "GFDL",
+		"licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+		"rendered": "Faith Kipyegon London 2017 (cropped2).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

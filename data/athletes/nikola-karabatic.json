@@ -1,0 +1,87 @@
+{
+	"id": "Q157809",
+	"slug": "nikola-karabatic",
+	"name": "Nikola Karabatić",
+	"summary": {
+		"en": "Won three Olympic golds, four world and four European titles, and three IHF World Player awards. Handball has a mostly European player pool and modest pay, which holds him back.",
+		"sv": "Vann tre OS-guld, fyra VM-guld och fyra EM-guld och utsågs tre gånger av IHF till världens bästa spelare. Handbollen har främst europeiska utövare och blygsamma löner, vilket håller honom tillbaka."
+	},
+	"sport": "handball",
+	"discipline": {
+		"en": "Centre back",
+		"sv": "Mittnia"
+	},
+	"gender": "m",
+	"countries": ["FRA"],
+	"career": {
+		"start": 2000,
+		"end": 2024
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "The world's best player for a decade, leading France's golden era and winning three IHF World Player awards.",
+				"sv": "Världens bästa spelare under ett decennium, ledare under Frankrikes guldera och tre gånger utsedd till världens bästa av IHF."
+			}
+		},
+		"longevity": {
+			"value": 97,
+			"rationale": {
+				"en": "Won major titles from 2003 to 2024, ending with European gold at 39.",
+				"sv": "Vann stora titlar från 2003 till 2024 och avslutade med EM-guld vid 39 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "A fully professional, though mostly European, modern field with strong rivals in Denmark, Spain and Croatia.",
+				"sv": "Modern och helt professionell, om än främst europeisk, konkurrens med starka rivaler i Danmark, Spanien och Kroatien."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "A household name in France and handball's defining star of his era.",
+				"sv": "Ett välkänt namn i varje franskt hem och handbollens tongivande stjärna under sin era."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in 2008, 2012 and 2020.",
+				"sv": "Olympisk mästare 2008, 2012 och 2020."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nikola_Karabatić"
+		},
+		{
+			"text": {
+				"en": "World champion in 2009, 2011, 2015 and 2017, and European champion in 2006, 2010, 2014 and 2024.",
+				"sv": "Världsmästare 2009, 2011, 2015 och 2017 samt europamästare 2006, 2010, 2014 och 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nikola_Karabatić"
+		},
+		{
+			"text": {
+				"en": "IHF World Player of the Year in 2007, 2014 and 2016, a men's record.",
+				"sv": "Utsedd till årets bästa spelare i världen av IHF 2007, 2014 och 2016, rekord på herrsidan."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nikola_Karabatić"
+		}
+	],
+	"wikipedia": {
+		"en": "Nikola Karabatić",
+		"sv": "Nikola Karabatić"
+	},
+	"image": {
+		"file": "NikolaKarabatic.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:NikolaKarabatic.jpg",
+		"author": "dohastadiumplusqatar",
+		"authorUrl": null,
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "NikolaKarabatic.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

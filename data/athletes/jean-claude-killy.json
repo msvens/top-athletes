@@ -1,0 +1,87 @@
+{
+	"id": "Q11485",
+	"slug": "jean-claude-killy",
+	"name": "Jean-Claude Killy",
+	"summary": {
+		"en": "Swept all three alpine golds at the 1968 Olympics and won the first two World Cup overall titles. Alpine skiing has a small racing pool, few serious nations and modest money, and his peak was brief.",
+		"sv": "Tog alla tre alpina guld vid OS 1968 och vann den totala världscupen de två första säsongerna. Alpin skidåkning har få tävlingsåkare, få seriösa nationer och blygsamma pengar, och hans toppperiod var kort."
+	},
+	"sport": "alpine-skiing",
+	"discipline": {
+		"en": "All-round",
+		"sv": "Allround"
+	},
+	"gender": "m",
+	"countries": ["FRA"],
+	"career": {
+		"start": 1964,
+		"end": 1968
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Won 12 of 17 World Cup races in 1967 and every alpine gold at Grenoble 1968, dominant over a short three-season peak.",
+				"sv": "Vann 12 av 17 världscuptävlingar 1967 och alla alpina guld i Grenoble 1968, dominant under en kort toppperiod på tre säsonger."
+			}
+		},
+		"longevity": {
+			"value": 58,
+			"rationale": {
+				"en": "Dominant only from 1966 to 1968 before retiring at 24.",
+				"sv": "Dominant enbart 1966–1968 innan karriären avslutades vid 24 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 65,
+			"rationale": {
+				"en": "A small amateur-era field drawn from a few Alpine nations and North America.",
+				"sv": "Ett litet startfält under amatörtiden, med åkare från ett fåtal alpländer och Nordamerika."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "A French icon and early ski-business celebrity who later co-led the 1992 Albertville Olympics.",
+				"sv": "Fransk ikon och tidig kändis inom skidbranschen som senare var med och ledde OS i Albertville 1992."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in downhill, giant slalom and slalom at Grenoble 1968.",
+				"sv": "Olympisk mästare i störtlopp, storslalom och slalom i Grenoble 1968."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jean-Claude_Killy"
+		},
+		{
+			"text": {
+				"en": "World Cup overall champion in 1967 and 1968, winning all three discipline titles in 1967.",
+				"sv": "Totalsegrare i världscupen 1967 och 1968, och vinnare av alla tre grencuperna 1967."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jean-Claude_Killy"
+		},
+		{
+			"text": {
+				"en": "World champion in downhill and combined in 1966.",
+				"sv": "Världsmästare i störtlopp och kombination 1966."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jean-Claude_Killy"
+		}
+	],
+	"wikipedia": {
+		"en": "Jean-Claude Killy",
+		"sv": "Jean-Claude Killy"
+	},
+	"image": {
+		"file": "Jean-Claude Killy.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Jean-Claude_Killy.jpg",
+		"author": "User:Efilguht",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Efilguht",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Jean-Claude Killy.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

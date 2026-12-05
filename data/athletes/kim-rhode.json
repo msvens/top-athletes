@@ -1,0 +1,76 @@
+{
+	"id": "Q233759",
+	"slug": "kim-rhode",
+	"name": "Kim Rhode",
+	"summary": {
+		"en": "Medals at six straight Olympics, three of them gold, across two shotgun events. Shooting has a small player pool and pays very little, which holds her back.",
+		"sv": "Medaljer vid sex OS i rad, varav tre guld, i två hagelgevärsgrenar. Skyttet har få utövare och betalar mycket dåligt, vilket håller henne tillbaka."
+	},
+	"sport": "shooting",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1993,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Olympic gold in double trap in 1996 and 2004 and in skeet in 2012, tying the world record.",
+				"sv": "OS-guld i dubbeltrap 1996 och 2004 och i skeet 2012, då med tangerat världsrekord."
+			}
+		},
+		"longevity": {
+			"value": 98,
+			"rationale": {
+				"en": "Olympic medals at every Games from 1996 to 2016 and world team titles as late as 2019.",
+				"sv": "OS-medaljer vid varje spel från 1996 till 2016 och VM-guld i lag så sent som 2019."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "Women's shotgun is contested by many nations but has a fairly small elite field.",
+				"sv": "Damernas hagelgevärsskytte utövas i många nationer men har en ganska liten elit."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "Well known in American shooting circles; little known outside the sport.",
+				"sv": "Välkänd i amerikanska skyttekretsar; föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Six Olympic medals in six straight Games (1996–2016): three gold, one silver, two bronze.",
+				"sv": "Sex OS-medaljer vid sex spel i rad (1996–2016): tre guld, ett silver och två brons."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kim_Rhode"
+		},
+		{
+			"text": {
+				"en": "Olympic champion in double trap (1996, 2004) and skeet (2012), tying the world record in 2012.",
+				"sv": "Olympisk mästare i dubbeltrap (1996, 2004) och skeet (2012), med tangerat världsrekord 2012."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kim_Rhode"
+		}
+	],
+	"wikipedia": {
+		"en": "Kim Rhode",
+		"sv": "Kim Rhode"
+	},
+	"image": {
+		"file": "Kim rhode 2007.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Kim_rhode_2007.jpg",
+		"author": "Larry D. Moore",
+		"authorUrl": "https://en.wikipedia.org/wiki/User:Nv8200p",
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Kim rhode 2007.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

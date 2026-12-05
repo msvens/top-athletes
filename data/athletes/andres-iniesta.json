@@ -1,0 +1,83 @@
+{
+	"id": "Q43729",
+	"slug": "andres-iniesta",
+	"name": "Andrés Iniesta",
+	"summary": {
+		"en": "The midfield heart of Barcelona and Spain's golden era, scoring the 2010 World Cup winner and winning four Champions Leagues. Football has the biggest player pool, the most nations and the most money.",
+		"sv": "Mittfältets hjärta under Barcelonas och Spaniens guldera, med det avgörande målet i VM-finalen 2010 och fyra Champions League-titlar. Fotbollen har flest utövare, flest nationer och mest pengar."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["ESP"],
+	"career": {
+		"start": 2002,
+		"end": 2024
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "A World Cup, two Euros and Ballon d'Or runner-up in 2010, but always in Messi's shadow.",
+				"sv": "Ett VM-guld, två EM-guld och tvåa i Ballon d'Or 2010, men alltid i skuggan av Messi."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "A world-class midfielder for about a decade, from 2006 until leaving Barcelona in 2018.",
+				"sv": "Mittfältare i världsklass i omkring ett decennium, från 2006 tills han lämnade Barcelona 2018."
+			}
+		},
+		"fieldDepth": {
+			"value": 100,
+			"rationale": {
+				"en": "The modern, fully global and fully professional men's game.",
+				"sv": "Den moderna, helt globala och helt professionella herrfotbollen."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "A Spanish national hero for his World Cup-winning goal and a symbol of Barcelona's tiki-taka style.",
+				"sv": "Spansk nationalhjälte efter målet som gav VM-guldet och en symbol för Barcelonas tiki-taka."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Scored the winning goal in the 2010 World Cup final against the Netherlands.",
+				"sv": "Gjorde segermålet i VM-finalen 2010 mot Nederländerna."
+			},
+			"source": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta"
+		},
+		{
+			"text": {
+				"en": "Won Euro 2008 and Euro 2012 with Spain, named Player of the Tournament in 2012.",
+				"sv": "Europamästare med Spanien 2008 och 2012, och utsedd till turneringens bästa spelare 2012."
+			},
+			"source": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta"
+		},
+		{
+			"text": {
+				"en": "Nine La Liga titles and four Champions League titles among 33 trophies with Barcelona.",
+				"sv": "Nio La Liga-titlar och fyra Champions League-titlar bland 33 troféer med Barcelona."
+			},
+			"source": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta"
+		}
+	],
+	"wikipedia": {
+		"en": "Andrés Iniesta",
+		"sv": "Andrés Iniesta"
+	},
+	"image": {
+		"file": "Andrés Iniesta Argentina v Spain 19 July 2026-034 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9s_Iniesta_Argentina_v_Spain_19_July_2026-034_(cropped).jpg",
+		"author": "Bryan Berlin",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Berlination",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Andrés Iniesta Argentina v Spain 19 July 2026-034 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

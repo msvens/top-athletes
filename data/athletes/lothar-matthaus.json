@@ -1,0 +1,83 @@
+{
+	"id": "Q36386",
+	"slug": "lothar-matthaus",
+	"name": "Lothar Matthäus",
+	"summary": {
+		"en": "Captained West Germany to the 1990 World Cup and won the Ballon d'Or, across five World Cups and 150 caps. Football's huge player pool, every nation competing and big salaries lift him.",
+		"sv": "Lagkapten när Västtyskland tog VM-guld 1990 och vinnare av Ballon d'Or, med fem VM och 150 landskamper. Fotbollens enorma mängd utövare, att alla nationer tävlar och de höga lönerna lyfter honom."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["FRG", "GER"],
+	"career": {
+		"start": 1979,
+		"end": 2000
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "1990 World Cup-winning captain, Ballon d'Or and first FIFA World Player, but shared the top with Maradona and Van Basten.",
+				"sv": "Världsmästare som lagkapten 1990, Ballon d'Or och den förste att utses till FIFA World Player, men delade toppen med Maradona och Van Basten."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "World class for two decades, earning 150 caps from 1980 to 2000 and winning league titles into his late thirties.",
+				"sv": "I världsklass i två decennier, med 150 landskamper 1980–2000 och ligatitlar ända upp i slutet av 30-årsåldern."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "A strong, televised 1980s–90s field, still somewhat narrower and poorer than today's fully global game.",
+				"sv": "Stark, tv-sänd konkurrens på 1980- och 90-talen, men ändå något smalare och fattigare än dagens helt globala fotboll."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "A German football icon and household name across Europe, less known beyond the game's audience.",
+				"sv": "En tysk fotbollsikon och ett välkänt namn i hela Europa, mindre känd utanför fotbollspubliken."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Captained West Germany to the 1990 World Cup and won the 1990 Ballon d'Or and the 1991 FIFA World Player of the Year.",
+				"sv": "Lagkapten när Västtyskland tog VM-guld 1990, vann Ballon d'Or 1990 och utsågs till FIFA World Player of the Year 1991."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lothar_Matth%C3%A4us"
+		},
+		{
+			"text": {
+				"en": "Played five World Cups (1982–1998) and earned 150 caps, a German record.",
+				"sv": "Spelade fem VM (1982–1998) och 150 landskamper, tyskt rekord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lothar_Matth%C3%A4us"
+		},
+		{
+			"text": {
+				"en": "Seven league titles (six Bundesliga, one Serie A) and two UEFA Cups with Inter Milan and Bayern Munich.",
+				"sv": "Sju ligatitlar (sex i Bundesliga, en i Serie A) och två segrar i UEFA-cupen med Inter Milan och Bayern Munich."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lothar_Matth%C3%A4us"
+		}
+	],
+	"wikipedia": {
+		"en": "Lothar Matthäus",
+		"sv": "Lothar Matthäus"
+	},
+	"image": {
+		"file": "2019 Lothar Matthäus.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:2019_Lothar_Matth%C3%A4us.jpg",
+		"author": "Steffen Prößdorf",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Stepro",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "2019 Lothar Matthäus.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

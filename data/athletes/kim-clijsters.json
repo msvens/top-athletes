@@ -1,0 +1,83 @@
+{
+	"id": "Q11685",
+	"slug": "kim-clijsters",
+	"name": "Kim Clijsters",
+	"summary": {
+		"en": "Four Grand Slam singles titles and world No. 1, including a US Open won weeks into her comeback as a mother. Tennis offers good money and wide reach, but rivals won far more majors.",
+		"sv": "Fyra Grand Slam-titlar i singel och världsetta, bland annat en US Open-seger några veckor in i comebacken som mamma. Tennisen ger bra betalt och stor räckvidd, men rivalerna vann betydligt fler majortitlar."
+	},
+	"sport": "tennis",
+	"gender": "f",
+	"countries": ["BEL"],
+	"career": {
+		"start": 1997,
+		"end": 2022
+	},
+	"scores": {
+		"peak": {
+			"value": 82,
+			"rationale": {
+				"en": "World No. 1 with four majors and three WTA Finals titles, but often second to Henin and the Williams sisters.",
+				"sv": "Världsetta med fyra majortitlar och tre titlar i WTA Finals, men ofta tvåa bakom Henin och systrarna Williams."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "At the top from 2001 to 2006 and again from 2009 to 2011, split by retirement.",
+				"sv": "I toppen från 2001 till 2006 och åter från 2009 till 2011, med ett uppehåll då hon hade lagt av."
+			}
+		},
+		"fieldDepth": {
+			"value": 93,
+			"rationale": {
+				"en": "A deep, fully professional global field including the Williams sisters, Henin and the Russian wave.",
+				"sv": "Bred, helprofessionell global konkurrens med systrarna Williams, Henin och den ryska vågen."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "A beloved Belgian star whose comeback as a mother drew wide attention beyond tennis.",
+				"sv": "Älskad belgisk stjärna vars comeback som mamma väckte stor uppmärksamhet även utanför tennisen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four Grand Slam singles titles: the US Open in 2005, 2009 and 2010 and the Australian Open in 2011.",
+				"sv": "Fyra Grand Slam-titlar i singel: US Open 2005, 2009 och 2010 samt Australian Open 2011."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kim_Clijsters"
+		},
+		{
+			"text": {
+				"en": "Won the 2009 US Open as an unranked wildcard in her third tournament back from retirement.",
+				"sv": "Vann US Open 2009 som orankad med wildcard, i sin tredje turnering efter comebacken."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kim_Clijsters"
+		},
+		{
+			"text": {
+				"en": "World No. 1 in singles and doubles, and three-time WTA Finals champion.",
+				"sv": "Världsetta i både singel och dubbel, och trefaldig mästare i WTA Finals."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kim_Clijsters"
+		}
+	],
+	"wikipedia": {
+		"en": "Kim Clijsters",
+		"sv": "Kim Clijsters"
+	},
+	"image": {
+		"file": "Kim Clijsters 2011 crop2.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Kim_Clijsters_2011_crop2.jpg",
+		"author": "User:Vegafi",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Vegafi&amp;action=edit&amp;redlink=1",
+		"license": "CC0",
+		"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+		"rendered": "Kim Clijsters 2011 crop2.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

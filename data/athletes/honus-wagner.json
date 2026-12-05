@@ -1,0 +1,82 @@
+{
+	"id": "Q1316903",
+	"slug": "honus-wagner",
+	"name": "Honus Wagner",
+	"summary": {
+		"en": "Eight batting titles and the era's best shortstop. Baseball pays very well, but it is played seriously in few countries, which holds him back.",
+		"sv": "Åtta titlar som ligans bästa slagman och sin eras främsta shortstop. Baseboll betalar mycket bra, men spelas på allvar i få länder, vilket håller honom tillbaka."
+	},
+	"sport": "baseball",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1897,
+		"end": 1917
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "The National League's best hitter of the 1900s, winning seven batting titles in nine years, but in a thin early field.",
+				"sv": "National Leagues bästa slagman på 1900-talets första decennium, med sju titlar som bästa slagman på nio år, men i en tunn konkurrens i sportens tidiga era."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "An elite player for about 15 of his 21 seasons, winning his last batting title at 37.",
+				"sv": "Spelare i elitklass under cirka 15 av sina 21 säsonger, med den sista titeln som bästa slagman vid 37 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 38,
+			"rationale": {
+				"en": "A dead-ball-era MLB that excluded Black players and drew almost entirely on American talent.",
+				"sv": "MLB under den så kallade dead ball-eran, som stängde ute svarta spelare och nästan uteslutande hämtade talanger från USA."
+			}
+		},
+		"culturalImpact": {
+			"value": 68,
+			"rationale": {
+				"en": "A first-class Hall of Famer whose T206 card is the most famous baseball card ever.",
+				"sv": "Invald i den allra första kullen i Hall of Fame, och hans T206-kort är det mest berömda basebollkortet någonsin."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight National League batting titles, tied for the league record.",
+				"sv": "Åtta titlar som bästa slagman i National League, delat ligarekord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Honus_Wagner"
+		},
+		{
+			"text": {
+				"en": "About 3,420 hits and a .328 career average; won the 1909 World Series with Pittsburgh.",
+				"sv": "Cirka 3 420 hits och ett slaggenomsnitt på ,328 under karriären; vann World Series 1909 med Pittsburgh."
+			},
+			"source": "https://en.wikipedia.org/wiki/Honus_Wagner"
+		},
+		{
+			"text": {
+				"en": "One of the first five Hall of Fame inductees in 1936.",
+				"sv": "En av de fem första som valdes in i Hall of Fame 1936."
+			},
+			"source": "https://en.wikipedia.org/wiki/Honus_Wagner"
+		}
+	],
+	"wikipedia": {
+		"en": "Honus Wagner"
+	},
+	"image": {
+		"file": "Honus Wagner c1915.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Honus_Wagner_c1915.jpg",
+		"author": "unattributed",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Honus Wagner c1915.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

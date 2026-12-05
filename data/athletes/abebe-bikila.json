@@ -1,0 +1,87 @@
+{
+	"id": "Q52596",
+	"slug": "abebe-bikila",
+	"name": "Abebe Bikila",
+	"summary": {
+		"en": "The first to win two Olympic marathons, in world-best times in 1960 and 1964. Athletics is a global sport, though the marathon field of his era was far thinner and paid nothing.",
+		"sv": "Den förste att vinna två OS-maraton, på världsbästatider 1960 och 1964. Friidrott är en global idrott, men konkurrensen i maraton var betydligt tunnare på hans tid och gav inga pengar."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Marathon",
+		"sv": "Maraton"
+	},
+	"gender": "m",
+	"countries": ["ETH"],
+	"career": {
+		"start": 1960,
+		"end": 1968
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Won 12 of his 16 marathons, including two Olympic titles in world-best times, though he raced few marathons at his peak.",
+				"sv": "Vann 12 av sina 16 maratonlopp, däribland två OS-guld på världsbästatider, men sprang få maratonlopp när han var som bäst."
+			}
+		},
+		"longevity": {
+			"value": 66,
+			"rationale": {
+				"en": "At the top from 1960 to about 1966; injury ended his run at the 1968 Olympics.",
+				"sv": "I toppen från 1960 till omkring 1966; en skada satte stopp för hans lopp vid OS 1968."
+			}
+		},
+		"fieldDepth": {
+			"value": 60,
+			"rationale": {
+				"en": "A small, amateur, mostly European and Japanese marathon field before East African distance running took off.",
+				"sv": "Ett litet maratonfält av amatörer, främst från Europa och Japan, innan den östafrikanska långdistanslöpningen tog fart."
+			}
+		},
+		"culturalImpact": {
+			"value": 85,
+			"rationale": {
+				"en": "His barefoot 1960 win in Rome made him Ethiopia's first Olympic champion and a symbol for a continent.",
+				"sv": "Segern barfota i Rom 1960 gjorde honom till Etiopiens första olympiska mästare och till en symbol för en hel kontinent."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic marathon champion in 1960 (barefoot) and 1964, the first to defend the title.",
+				"sv": "Olympisk mästare i maraton 1960 (barfota) och 1964, den förste att försvara titeln."
+			},
+			"source": "https://en.wikipedia.org/wiki/Abebe_Bikila"
+		},
+		{
+			"text": {
+				"en": "Both Olympic wins came in world-best times: 2:15:16.2 in Rome and 2:12:11.2 in Tokyo.",
+				"sv": "Båda OS-segrarna kom på världsbästatider: 2.15.16,2 i Rom och 2.12.11,2 i Tokyo."
+			},
+			"source": "https://en.wikipedia.org/wiki/Abebe_Bikila"
+		},
+		{
+			"text": {
+				"en": "Won 12 of the 16 marathons he ran.",
+				"sv": "Vann 12 av de 16 maratonlopp han sprang."
+			},
+			"source": "https://en.wikipedia.org/wiki/Abebe_Bikila"
+		}
+	],
+	"wikipedia": {
+		"en": "Abebe Bikila",
+		"sv": "Abebe Bikila"
+	},
+	"image": {
+		"file": "Abebe Bikila 1968c.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Abebe_Bikila_1968c.jpg",
+		"author": "Jack de Nijs for Anefo",
+		"authorUrl": "https://commons.wikimedia.org/wiki/Category:Jack_de_Nijs",
+		"license": "CC0",
+		"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+		"rendered": "Abebe Bikila 1968c.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

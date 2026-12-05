@@ -1,0 +1,87 @@
+{
+	"id": "Q1789",
+	"slug": "ashton-eaton",
+	"name": "Ashton Eaton",
+	"summary": {
+		"en": "Two Olympic and two world decathlon titles plus the world record, unbeaten at majors from 2012 to 2016, in a sport contested by nearly every nation. Modest prize money and a short reign hold him back.",
+		"sv": "Två OS-guld och två VM-guld i tiokamp plus världsrekordet, obesegrad i mästerskapen 2012–2016, i en idrott där nästan alla nationer tävlar. Blygsamma prispengar och en kort storhetstid håller honom tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Decathlon",
+		"sv": "Tiokamp"
+	},
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 2008,
+		"end": 2016
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Won every global decathlon title from 2012 to 2016 and twice broke the world record; dominant in his event over a short career.",
+				"sv": "Vann alla globala titlar i tiokamp 2012–2016 och slog världsrekordet två gånger; dominant i sin gren under en kort karriär."
+			}
+		},
+		"longevity": {
+			"value": 72,
+			"rationale": {
+				"en": "World-class from 2011 to 2016, then retired at 28 after his second Olympic title.",
+				"sv": "I världsklass 2011–2016, slutade sedan vid 28 års ålder efter sitt andra OS-guld."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "A modern global decathlon field, though combined events draw fewer serious nations than sprints.",
+				"sv": "Modern global konkurrens i tiokamp, även om mångkampen lockar färre satsande nationer än sprinten."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "Hailed as the world's greatest athlete in Olympic years, but little known outside athletics.",
+				"sv": "Hyllad som världens främsta idrottare under OS-åren, men föga känd utanför friidrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic decathlon champion in 2012 and 2016, and world champion in 2013 and 2015.",
+				"sv": "Olympisk mästare i tiokamp 2012 och 2016 och världsmästare 2013 och 2015."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ashton_Eaton"
+		},
+		{
+			"text": {
+				"en": "Decathlon world record of 9,039 points in 2012, improved to 9,045 at the 2015 World Championships.",
+				"sv": "Världsrekord i tiokamp med 9 039 poäng 2012, förbättrat till 9 045 vid VM 2015."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ashton_Eaton"
+		},
+		{
+			"text": {
+				"en": "Three world indoor heptathlon titles (2012, 2014, 2016) and the indoor heptathlon world record.",
+				"sv": "Tre VM-guld i sjukamp inomhus (2012, 2014, 2016) och världsrekordet i sjukamp inomhus."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ashton_Eaton"
+		}
+	],
+	"wikipedia": {
+		"en": "Ashton Eaton",
+		"sv": "Ashton Eaton"
+	},
+	"image": {
+		"file": "Ashton Eaton 2 Daegu 2011.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Ashton_Eaton_2_Daegu_2011.jpg",
+		"author": "Erik van Leeuwen",
+		"authorUrl": null,
+		"license": "GFDL",
+		"licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+		"rendered": "Ashton Eaton 2 Daegu 2011.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

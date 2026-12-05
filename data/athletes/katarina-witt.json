@@ -1,0 +1,83 @@
+{
+	"id": "Q58028",
+	"slug": "katarina-witt",
+	"name": "Katarina Witt",
+	"summary": {
+		"en": "Two Olympic golds, four world titles and six straight European titles in the 1980s. Figure skating's small player pool, few nations and little prize money hold her back; she was a global icon.",
+		"sv": "Två OS-guld, fyra VM-titlar och sex raka EM-titlar på 1980-talet. Konståkningens få utövare, få nationer och små prispengar håller henne tillbaka; hon var en global ikon."
+	},
+	"sport": "figure-skating",
+	"gender": "f",
+	"countries": ["GDR", "GER"],
+	"career": {
+		"start": 1979,
+		"end": 1994
+	},
+	"scores": {
+		"peak": {
+			"value": 90,
+			"rationale": {
+				"en": "Won eleven of twelve major events from 1984 to 1988, including back-to-back Olympic titles, losing only the 1986 world title.",
+				"sv": "Vann elva av tolv stora mästerskap 1984–1988, däribland två raka OS-guld, och missade bara VM-titeln 1986."
+			}
+		},
+		"longevity": {
+			"value": 74,
+			"rationale": {
+				"en": "On the podium from 1982 to 1988, a long run in a sport with short careers.",
+				"sv": "På prispallen från 1982 till 1988, en lång svit i en idrott med korta karriärer."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "A strong Cold War field from East and West, narrower than today's Asian-led global field.",
+				"sv": "Stark konkurrens från både öst och väst under kalla kriget, men smalare än dagens globala startfält med Asien i täten."
+			}
+		},
+		"culturalImpact": {
+			"value": 82,
+			"rationale": {
+				"en": "A Cold War glamour star known worldwide, whose Emmy-winning 'Carmen on Ice' carried skating into mainstream entertainment.",
+				"sv": "En världskänd glamourstjärna under kalla kriget, vars Emmybelönade 'Carmen on Ice' förde konståkningen in i den breda underhållningen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in 1984 and 1988, the first woman since Sonja Henie to defend the title.",
+				"sv": "Olympisk mästare 1984 och 1988, den första kvinnan sedan Sonja Henie att försvara titeln."
+			},
+			"source": "https://en.wikipedia.org/wiki/Katarina_Witt"
+		},
+		{
+			"text": {
+				"en": "World champion in 1984, 1985, 1987 and 1988.",
+				"sv": "Världsmästare 1984, 1985, 1987 och 1988."
+			},
+			"source": "https://en.wikipedia.org/wiki/Katarina_Witt"
+		},
+		{
+			"text": {
+				"en": "Six consecutive European titles (1983–1988).",
+				"sv": "Sex raka EM-titlar (1983–1988)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Katarina_Witt"
+		}
+	],
+	"wikipedia": {
+		"en": "Katarina Witt",
+		"sv": "Katarina Witt"
+	},
+	"image": {
+		"file": "14-01-10-tbh-260-katarina-witt.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:14-01-10-tbh-260-katarina-witt.jpg",
+		"author": "Ralf Roletschek",
+		"authorUrl": "https://www.wikidata.org/wiki/Q15080600",
+		"license": "CC BY 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+		"rendered": "14-01-10-tbh-260-katarina-witt.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

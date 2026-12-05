@@ -1,0 +1,87 @@
+{
+	"id": "Q1958",
+	"slug": "vreni-schneider",
+	"name": "Vreni Schneider",
+	"summary": {
+		"en": "Three Olympic golds, three overall World Cup titles and 55 race wins, including a then-record 14 in one season. Alpine skiing is raced seriously by few nations and pays modest money, which holds her back.",
+		"sv": "Tre OS-guld, tre totalsegrar i världscupen och 55 segrar i enskilda lopp, varav då rekordstora 14 under en och samma säsong. Få nationer satsar på allvar på alpin skidåkning och pengarna är blygsamma, vilket håller henne tillbaka."
+	},
+	"sport": "alpine-skiing",
+	"discipline": {
+		"en": "Slalom and giant slalom",
+		"sv": "Slalom och storslalom"
+	},
+	"gender": "f",
+	"countries": ["SUI"],
+	"career": {
+		"start": 1984,
+		"end": 1995
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "The best technical skier of her era, winning 14 races in 1988–89 and two Olympic golds, but rarely contested speed events.",
+				"sv": "Sin epoks bästa åkare i de tekniska disciplinerna, med 14 segrar säsongen 1988–89 och två OS-guld, men hon ställde sällan upp i fartgrenarna."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "Won world titles and World Cup races from 1987 to 1995, ending with two overall titles.",
+				"sv": "Vann VM-guld och världscuptävlingar från 1987 till 1995 och avslutade med två totalsegrar."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A strong but narrower field of the late 1980s and early 90s, dominated by a few Alpine nations.",
+				"sv": "Stark men smalare konkurrens under sent 1980-tal och tidigt 1990-tal, dominerad av ett fåtal alpnationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 52,
+			"rationale": {
+				"en": "A Swiss sporting icon at home, but known mainly to winter-sports fans abroad.",
+				"sv": "En idrottsikon hemma i Schweiz, men utomlands känd främst bland vintersportfantaster."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Three Olympic golds: slalom and giant slalom in 1988, slalom in 1994.",
+				"sv": "Tre OS-guld: slalom och storslalom 1988, slalom 1994."
+			},
+			"source": "https://en.wikipedia.org/wiki/Vreni_Schneider"
+		},
+		{
+			"text": {
+				"en": "Three overall World Cup titles (1989, 1994, 1995) and 55 World Cup race wins.",
+				"sv": "Tre totalsegrar i världscupen (1989, 1994, 1995) och 55 segrar i världscuptävlingar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Vreni_Schneider"
+		},
+		{
+			"text": {
+				"en": "14 World Cup wins in the 1988–89 season, a record until 2018–19.",
+				"sv": "14 världscupsegrar säsongen 1988–89, ett rekord som stod sig till 2018–19."
+			},
+			"source": "https://en.wikipedia.org/wiki/Vreni_Schneider"
+		}
+	],
+	"wikipedia": {
+		"en": "Vreni Schneider",
+		"sv": "Vreni Schneider"
+	},
+	"image": {
+		"file": "11. Internationale Sportnacht Davos 2013 (10876291465) (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:11._Internationale_Sportnacht_Davos_2013_(10876291465)_(cropped).jpg",
+		"author": "14. Internationale Sportnacht Davos from Davos, Schweiz",
+		"authorUrl": "https://www.flickr.com/people/89644630@N04",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "11. Internationale Sportnacht Davos 2013 (10876291465) (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q289826",
+	"slug": "annemiek-van-vleuten",
+	"name": "Annemiek van Vleuten",
+	"summary": {
+		"en": "Six Grand Tours, four world titles and Olympic time-trial gold, including the 2022 Giro–Tour–Worlds treble. Women's road cycling has a small player pool, few nations and modest pay.",
+		"sv": "Sex Grand Tour-segrar, fyra VM-guld och OS-guld i tempolopp, däribland trippeln med Giro, Tour och VM 2022. Damernas landsvägscykling har få utövare, få nationer och blygsamma löner."
+	},
+	"sport": "cycling",
+	"gender": "f",
+	"countries": ["NED"],
+	"career": {
+		"start": 2009,
+		"end": 2023
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Won the Giro, Tour and Worlds road race in 2022, adding the Vuelta and Giro at 40.",
+				"sv": "Vann Giron, Touren och VM:s linjelopp 2022 och lade till Vueltan och Giron vid 40 års ålder."
+			}
+		},
+		"longevity": {
+			"value": 85,
+			"rationale": {
+				"en": "A Monument winner in 2011 and dominant from 2017 until retiring after the 2023 season.",
+				"sv": "Vann ett av monumenten 2011 och dominerade från 2017 tills karriären avslutades efter säsongen 2023."
+			}
+		},
+		"fieldDepth": {
+			"value": 82,
+			"rationale": {
+				"en": "A professionalising women's peloton, still led by a few European nations and thinner than the men's.",
+				"sv": "En damklunga på väg att professionaliseras, fortfarande ledd av ett fåtal europeiska nationer och tunnare än herrarnas."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A leading figure in women's cycling's growth, famous mainly within the sport and the Netherlands.",
+				"sv": "En förgrundsgestalt i damcyklingens framväxt, känd främst inom sporten och i Nederländerna."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Six Grand Tours: the Giro Donne (2018, 2019, 2022, 2023), the 2022 Tour de France Femmes and the 2023 Vuelta.",
+				"sv": "Sex Grand Tour-segrar: Giro Donne (2018, 2019, 2022, 2023), Tour de France Femmes 2022 och Vueltan 2023."
+			},
+			"source": "https://en.wikipedia.org/wiki/Annemiek_van_Vleuten"
+		},
+		{
+			"text": {
+				"en": "World champion in the time trial (2017, 2018) and road race (2019, 2022).",
+				"sv": "Världsmästare i tempolopp (2017, 2018) och linjelopp (2019, 2022)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Annemiek_van_Vleuten"
+		},
+		{
+			"text": {
+				"en": "Olympic time-trial gold and road-race silver at Tokyo 2020.",
+				"sv": "OS-guld i tempolopp och OS-silver i linjelopp i Tokyo 2020."
+			},
+			"source": "https://en.wikipedia.org/wiki/Annemiek_van_Vleuten"
+		}
+	],
+	"wikipedia": {
+		"en": "Annemiek van Vleuten",
+		"sv": "Annemiek van Vleuten"
+	},
+	"image": {
+		"file": "Annemiek van Vleuten (2023).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Annemiek_van_Vleuten_(2023).jpg",
+		"author": "Joost Pauwels",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Joost_Pauwels",
+		"license": "CC0",
+		"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+		"rendered": "Annemiek van Vleuten (2023).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

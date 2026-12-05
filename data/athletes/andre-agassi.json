@@ -1,0 +1,83 @@
+{
+	"id": "Q7407",
+	"slug": "andre-agassi",
+	"name": "Andre Agassi",
+	"summary": {
+		"en": "Eight Grand Slam titles and the first man to win all four majors plus Olympic gold, in a sport played in many countries with rich prize money. He shared his era with Sampras.",
+		"sv": "Åtta Grand Slam-titlar och förste manlige spelare att vinna alla fyra majorturneringarna plus OS-guld, i en sport som spelas i många länder och har stora prispengar. Han delade sin epok med Sampras."
+	},
+	"sport": "tennis",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1986,
+		"end": 2006
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "World No. 1 for 101 weeks with majors on every surface, but Sampras won more of their big meetings.",
+				"sv": "Världsetta i 101 veckor med majortitlar på alla underlag, men Sampras vann fler av deras stora möten."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "Won majors from 1992 to 2003 and reached the US Open final at 35 in 2005.",
+				"sv": "Vann majortitlar från 1992 till 2003 och nådde finalen i US Open 2005, 35 år gammal."
+			}
+		},
+		"fieldDepth": {
+			"value": 97,
+			"rationale": {
+				"en": "A fully professional, global field across the 1990s and early 2000s.",
+				"sv": "Helt professionell och global konkurrens under 1990-talet och början av 2000-talet."
+			}
+		},
+		"culturalImpact": {
+			"value": 85,
+			"rationale": {
+				"en": "A pop-culture icon whose image and best-selling memoir reached far beyond tennis.",
+				"sv": "En popkulturell ikon vars image och bästsäljande självbiografi nådde långt utanför tennisen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight Grand Slam singles titles: four Australian Opens, one French Open, one Wimbledon and two US Opens.",
+				"sv": "Åtta Grand Slam-titlar i singel: fyra i Australian Open, en i Franska öppna, en i Wimbledon och två i US Open."
+			},
+			"source": "https://en.wikipedia.org/wiki/Andre_Agassi"
+		},
+		{
+			"text": {
+				"en": "The first man to complete the career Golden Slam, with Olympic gold in 1996 and the 1999 French Open.",
+				"sv": "Förste manlige spelare att fullborda en Golden Slam under karriären, tack vare OS-guldet 1996 och segern i Franska öppna 1999."
+			},
+			"source": "https://en.wikipedia.org/wiki/Andre_Agassi"
+		},
+		{
+			"text": {
+				"en": "101 weeks as world No. 1 and year-end No. 1 in 1999.",
+				"sv": "101 veckor som världsetta och etta på världsrankningen vid årets slut 1999."
+			},
+			"source": "https://en.wikipedia.org/wiki/Andre_Agassi"
+		}
+	],
+	"wikipedia": {
+		"en": "Andre Agassi",
+		"sv": "Andre Agassi"
+	},
+	"image": {
+		"file": "Andre Agassi (2011).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Andre_Agassi_(2011).jpg",
+		"author": "Shinya Suzuki from New York, U.S.A.",
+		"authorUrl": "https://www.flickr.com/people/66489750@N00",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Andre Agassi (2011).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

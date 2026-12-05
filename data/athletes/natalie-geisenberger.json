@@ -1,0 +1,83 @@
+{
+	"id": "Q63114",
+	"slug": "natalie-geisenberger",
+	"name": "Natalie Geisenberger",
+	"summary": {
+		"en": "Six Olympic golds, the joint-most of any luger, including three straight singles titles from 2014 to 2022. Luge is a tiny sport with few nations and little money, which holds her back.",
+		"sv": "Sex OS-guld, delat rekord bland rodelåkare, däribland tre raka singeltitlar från 2014 till 2022. Rodel är en mycket liten idrott med få nationer och lite pengar, vilket håller henne tillbaka."
+	},
+	"sport": "luge",
+	"gender": "f",
+	"countries": ["GER"],
+	"career": {
+		"start": 2007,
+		"end": 2023
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Won Olympic singles gold in 2014, 2018 and 2022 and seven straight overall World Cup titles.",
+				"sv": "Tog OS-guld i singel 2014, 2018 och 2022 och vann den totala världscupen sju gånger i rad."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "On Olympic podiums from 2010 to 2022 and winning world titles from 2009 to 2019.",
+				"sv": "På OS-pallen från 2010 till 2022 och vinnare av VM-guld från 2009 till 2019."
+			}
+		},
+		"fieldDepth": {
+			"value": 92,
+			"rationale": {
+				"en": "Raced against luge's full modern field, with strong German, Austrian, American, Russian and Latvian rivals.",
+				"sv": "Tävlade mot rodelns fulla moderna startfält, med starka rivaler från Tyskland, Österrike, USA, Ryssland och Lettland."
+			}
+		},
+		"culturalImpact": {
+			"value": 40,
+			"rationale": {
+				"en": "Well known in Germany, but respected mainly within winter sports elsewhere.",
+				"sv": "Välkänd i Tyskland, men på andra håll respekterad främst inom vintersporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Six Olympic gold medals: singles and team relay at Sochi 2014, Pyeongchang 2018 and Beijing 2022.",
+				"sv": "Sex OS-guld: singel och lagstafett i Sotji 2014, Pyeongchang 2018 och Peking 2022."
+			},
+			"source": "https://en.wikipedia.org/wiki/Natalie_Geisenberger"
+		},
+		{
+			"text": {
+				"en": "Nine World Championship gold medals between 2009 and 2019.",
+				"sv": "Nio VM-guld mellan 2009 och 2019."
+			},
+			"source": "https://en.wikipedia.org/wiki/Natalie_Geisenberger"
+		},
+		{
+			"text": {
+				"en": "Eight overall World Cup titles: seven straight from 2012–13 to 2018–19, and 2020–21.",
+				"sv": "Åtta totalsegrar i världscupen: sju raka från 2012/13 till 2018/19, samt 2020/21."
+			},
+			"source": "https://en.wikipedia.org/wiki/Natalie_Geisenberger"
+		}
+	],
+	"wikipedia": {
+		"en": "Natalie Geisenberger",
+		"sv": "Natalie Geisenberger"
+	},
+	"image": {
+		"file": "2018-02-26 Frankfurt Flughafen Ankunft Olympiamannschaft-5924.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:2018-02-26_Frankfurt_Flughafen_Ankunft_Olympiamannschaft-5924.jpg",
+		"author": "Olaf Kosinsky",
+		"authorUrl": "https://www.wikidata.org/wiki/Q30108329",
+		"license": "CC BY-SA 3.0 de",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+		"rendered": "2018-02-26 Frankfurt Flughafen Ankunft Olympiamannschaft-5924.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

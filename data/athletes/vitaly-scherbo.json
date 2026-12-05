@@ -1,0 +1,74 @@
+{
+	"id": "Q299095",
+	"slug": "vitaly-scherbo",
+	"name": "Vitaly Scherbo",
+	"summary": {
+		"en": "Six golds at the 1992 Olympics, a gymnastics record for one Games, plus 12 world titles. Gymnastics draws many nations but pays little, and his time at the top was short.",
+		"sv": "Sex guld vid OS 1992, gymnastikrekord för ett enskilt OS, och dessutom 12 VM-titlar. Gymnastiken lockar många nationer men betalar dåligt, och hans tid i toppen var kort."
+	},
+	"sport": "gymnastics",
+	"gender": "m",
+	"countries": ["URS", "BLR"],
+	"career": {
+		"start": 1990,
+		"end": 1996
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Won six of eight golds at Barcelona 1992 and 12 world titles, among the most dominant peaks in men's gymnastics.",
+				"sv": "Vann sex av åtta guld i Barcelona 1992 och 12 VM-titlar, en av de mest dominanta toppnivåerna i herrgymnastiken."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "World-class from 1990 to 1996, about seven seasons ending with four Olympic bronzes in Atlanta, a solid span for a gymnast.",
+				"sv": "I världsklass från 1990 till 1996, omkring sju säsonger som avslutades med fyra OS-brons i Atlanta, en gedigen period för en gymnast."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A broad 1990s field with the former Soviet republics, China, Japan, Germany and the United States.",
+				"sv": "Bred 1990-talskonkurrens med de före detta sovjetrepublikerna, Kina, Japan, Tyskland och USA."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "A national hero in Belarus and a legend among gymnasts, but little known beyond the sport.",
+				"sv": "Nationalhjälte i Belarus och en legend bland gymnaster, men föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Six gold medals at the 1992 Olympics for the Unified Team, including the all-around, the most by a gymnast at one Games.",
+				"sv": "Sex guld vid OS 1992 för Förenade laget, däribland i mångkampen, flest av någon gymnast vid ett och samma OS."
+			},
+			"source": "https://en.wikipedia.org/wiki/Vitaly_Scherbo"
+		},
+		{
+			"text": {
+				"en": "Four bronze medals for Belarus at the 1996 Olympics.",
+				"sv": "Fyra bronsmedaljer för Belarus vid OS 1996."
+			},
+			"source": "https://en.wikipedia.org/wiki/Vitaly_Scherbo"
+		},
+		{
+			"text": {
+				"en": "12 World Championship gold medals.",
+				"sv": "12 VM-guld."
+			},
+			"source": "https://en.wikipedia.org/wiki/Vitaly_Scherbo"
+		}
+	],
+	"wikipedia": {
+		"en": "Vitaly Scherbo",
+		"sv": "Vitalj Sjtjerba"
+	},
+	"researched": "2026-12-05"
+}

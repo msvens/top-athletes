@@ -1,0 +1,83 @@
+{
+	"id": "Q311374",
+	"slug": "alexander-ovechkin",
+	"name": "Alexander Ovechkin",
+	"summary": {
+		"en": "Broke Gretzky's NHL goals record and won nine goal-scoring titles, in one of the best-paid leagues in sport; but ice hockey is played seriously in few countries.",
+		"sv": "Slog Gretzkys målrekord i NHL och vann skytteligan nio gånger, i en av idrottens mest välbetalda ligor; men ishockey spelas på allvar i få länder."
+	},
+	"sport": "ice-hockey",
+	"gender": "m",
+	"countries": ["RUS"],
+	"career": {
+		"start": 2005,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Three Hart Trophies and repeated 50-goal seasons, but shared the top with Sidney Crosby and others.",
+				"sv": "Tre Hart Trophy och upprepade säsonger med 50 mål, men delade tronen med Sidney Crosby och andra."
+			}
+		},
+		"longevity": {
+			"value": 97,
+			"rationale": {
+				"en": "An elite goal scorer for two decades, from his 2005 debut to 40-goal seasons in his late thirties.",
+				"sv": "Målskytt i yppersta klass i två decennier, från debuten 2005 till säsonger med 40 mål i slutet av 30-årsåldern."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "The modern, fully international NHL.",
+				"sv": "Det moderna, helt internationella NHL."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "A star across North America and Russia; his record chase drew attention beyond hockey.",
+				"sv": "Stjärna i både Nordamerika och Ryssland; hans rekordjakt väckte uppmärksamhet även utanför hockeyn."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "NHL career goals leader, passing Wayne Gretzky's 894 in April 2025.",
+				"sv": "Främste målskytten genom tiderna i NHL, efter att ha passerat Wayne Gretzkys 894 mål i april 2025."
+			},
+			"source": "https://en.wikipedia.org/wiki/Alexander_Ovechkin"
+		},
+		{
+			"text": {
+				"en": "Nine Rocket Richard Trophies as the league's top goal scorer, and three Hart Trophies as MVP.",
+				"sv": "Nio Rocket Richard Trophy som ligans främste målskytt och tre Hart Trophy som mest värdefulla spelare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Alexander_Ovechkin"
+		},
+		{
+			"text": {
+				"en": "Stanley Cup champion and playoff MVP with Washington in 2018.",
+				"sv": "Stanley Cup-mästare och slutspelets mest värdefulla spelare med Washington 2018."
+			},
+			"source": "https://en.wikipedia.org/wiki/Alexander_Ovechkin"
+		}
+	],
+	"wikipedia": {
+		"en": "Alexander Ovechkin",
+		"sv": "Aleksandr Ovetjkin"
+	},
+	"image": {
+		"file": "Alex Ovechkin 2017-05-06.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Alex_Ovechkin_2017-05-06.jpg",
+		"author": "Michael Miller",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Pens_Through_My_Lens",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Alex Ovechkin 2017-05-06.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q151269",
+	"slug": "robert-lewandowski",
+	"name": "Robert Lewandowski",
+	"summary": {
+		"en": "Broke Gerd Müller's Bundesliga record with 41 goals and won two FIFA Best awards, in the world's biggest and richest sport. Messi and Ronaldo overshadowed much of his prime.",
+		"sv": "Slog Gerd Müllers Bundesligarekord med 41 mål och vann FIFA:s pris The Best två gånger, i världens största och rikaste idrott. Messi och Ronaldo överskuggade stora delar av hans bästa år."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["POL"],
+	"career": {
+		"start": 2005,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "The world's best striker around 2019–2022 with two FIFA Best awards, but no Ballon d'Or and little international success.",
+				"sv": "Världens bästa anfallare omkring 2019–2022 med två The Best-utmärkelser från FIFA, men utan Ballon d'Or och med små internationella framgångar."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "A top-tier goalscorer for over a decade, from Dortmund through Bayern to Barcelona.",
+				"sv": "Målskytt av högsta klass i över ett decennium, från Dortmund via Bayern till Barcelona."
+			}
+		},
+		"fieldDepth": {
+			"value": 100,
+			"rationale": {
+				"en": "A fully global, professional modern field.",
+				"sv": "Modern, helt global och professionell konkurrens."
+			}
+		},
+		"culturalImpact": {
+			"value": 70,
+			"rationale": {
+				"en": "Poland's greatest sporting star and a household name across European football.",
+				"sv": "Polens största idrottsstjärna och ett välkänt namn i hela Fotbollseuropa."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "41 Bundesliga goals in 2020–21, breaking Gerd Müller's single-season record.",
+				"sv": "41 mål i Bundesliga 2020–21, vilket slog Gerd Müllers rekord för en enskild säsong."
+			},
+			"source": "https://en.wikipedia.org/wiki/Robert_Lewandowski"
+		},
+		{
+			"text": {
+				"en": "FIFA Best Men's Player in 2020 and 2021, and the 2020 Champions League with Bayern.",
+				"sv": "FIFA Best Men's Player 2020 och 2021, samt Champions League-titeln 2020 med Bayern."
+			},
+			"source": "https://en.wikipedia.org/wiki/Robert_Lewandowski"
+		},
+		{
+			"text": {
+				"en": "Poland's all-time top scorer, and 13 league titles across Poland, Germany and Spain.",
+				"sv": "Polens bäste målskytt genom tiderna och 13 ligatitlar i Polen, Tyskland och Spanien."
+			},
+			"source": "https://en.wikipedia.org/wiki/Robert_Lewandowski"
+		}
+	],
+	"wikipedia": {
+		"en": "Robert Lewandowski",
+		"sv": "Robert Lewandowski"
+	},
+	"image": {
+		"file": "Robert Lewandowski NYCFC v Chicago 25 July 2026-383.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Robert_Lewandowski_NYCFC_v_Chicago_25_July_2026-383.jpg",
+		"author": "Bryan Berlin",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Berlination",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Robert Lewandowski NYCFC v Chicago 25 July 2026-383.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q190782",
+	"slug": "ronnie-o-sullivan",
+	"name": "Ronnie O'Sullivan",
+	"summary": {
+		"en": "A record 23 Triple Crown titles and seven world titles across three decades. Snooker has a fair player pool but modest prize money and reach, which holds him back.",
+		"sv": "Rekordhöga 23 titlar i Triple Crown-turneringarna och sju VM-titlar under tre decennier. Snooker har en hyfsad bredd av spelare men blygsamma prispengar och begränsad räckvidd, vilket håller honom tillbaka."
+	},
+	"sport": "snooker",
+	"gender": "m",
+	"countries": ["GBR"],
+	"career": {
+		"start": 1992,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Record 41 ranking titles and seven world titles, though he shared eras with Hendry, Higgins and Williams.",
+				"sv": "Rekordhöga 41 rankingtitlar och sju VM-titlar, även om han delade epok med Hendry, Higgins och Williams."
+			}
+		},
+		"longevity": {
+			"value": 99,
+			"rationale": {
+				"en": "Won majors from 1993 to the 2020s, with world titles 21 years apart (2001 and 2022).",
+				"sv": "Vann stora titlar från 1993 in på 2020-talet, med 21 år mellan VM-titlar (2001 och 2022)."
+			}
+		},
+		"fieldDepth": {
+			"value": 93,
+			"rationale": {
+				"en": "A fully professional field that grew global, with strong Chinese players in his later years.",
+				"sv": "Ett helt professionellt startfält som blev globalt, med starka kinesiska spelare under hans senare år."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "Snooker's biggest draw and a household name in Britain and China; less known elsewhere.",
+				"sv": "Snookerns största dragplåster och ett känt namn i Storbritannien och Kina; mindre känd på andra håll."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven-time world champion (2001, 2004, 2008, 2012, 2013, 2020, 2022).",
+				"sv": "Sjufaldig världsmästare (2001, 2004, 2008, 2012, 2013, 2020, 2022)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ronnie_O'Sullivan"
+		},
+		{
+			"text": {
+				"en": "Record 41 ranking titles and 23 Triple Crown titles, with eight UK Championships and eight Masters.",
+				"sv": "Rekordhöga 41 rankingtitlar och 23 titlar i Triple Crown-turneringarna, varav åtta UK Championship och åtta Masters."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ronnie_O'Sullivan"
+		},
+		{
+			"text": {
+				"en": "Record 17 official maximum breaks, including the fastest ever (5 min 8 s, 1997).",
+				"sv": "Rekordhöga 17 officiella maximumbreak, däribland det snabbaste någonsin (5 min 8 s, 1997)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ronnie_O'Sullivan"
+		}
+	],
+	"wikipedia": {
+		"en": "Ronnie O'Sullivan",
+		"sv": "Ronnie O'Sullivan"
+	},
+	"image": {
+		"file": "Stephen Maguire, Ronnie O’Sullivan, and Michaela Tabb at German Masters Snooker Final (DerHexer) 2012-02-05 05 cropped.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Stephen_Maguire,_Ronnie_O%E2%80%99Sullivan,_and_Michaela_Tabb_at_German_Masters_Snooker_Final_(DerHexer)_2012-02-05_05_cropped.jpg",
+		"author": "Stephen_Maguire,_Ronnie_O’Sullivan,_and_Michaela_Tabb_at_German_Masters_Snooker_Final_(DerHexer)_2012-02-05_05.jpg : DerHexer , Wikimedia Commons derivative work: DerHexer",
+		"authorUrl": "https://commons.wikimedia.org/wiki/File:Stephen_Maguire,_Ronnie_O%E2%80%99Sullivan,_and_Michaela_Tabb_at_German_Masters_Snooker_Final_(DerHexer)_2012-02-05_05.jpg",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Stephen Maguire, Ronnie O’Sullivan, and Michaela Tabb at German Masters Snooker Final (DerHexer) 2012-02-05 05 cropped.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

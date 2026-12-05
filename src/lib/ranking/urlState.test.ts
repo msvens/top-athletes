@@ -11,13 +11,13 @@ describe('urlState', () => {
 	it('round-trips changed settings and filters', () => {
 		const settings = {
 			...DEFAULT_SETTINGS,
-			weights: { ...DEFAULT_SETTINGS.weights, E: 0, C: 30 },
+			weights: { ...DEFAULT_SETTINGS.weights, E: 40, C: 30 },
 			peakBalance: 0.9,
 			fieldDepth: 1
 		};
 		const filters = { gender: 'f' as const, regional: false };
 		const params = encodeState(settings, filters);
-		expect(params.toString()).toBe('e=0&c=30&pk=90&fd=100&g=f&reg=0');
+		expect(params.toString()).toBe('e=40&c=30&pk=90&fd=100&g=f&reg=0');
 		expect(decodeState(params)).toEqual({ settings, filters });
 	});
 

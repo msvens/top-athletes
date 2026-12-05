@@ -1,0 +1,87 @@
+{
+	"id": "Q165516",
+	"slug": "kornelia-ender",
+	"name": "Kornelia Ender",
+	"summary": {
+		"en": "Four golds at the 1976 Olympics and 32 individual world records, in a sport contested by almost every nation. Swimming pays little, and a career over by 18 holds her back.",
+		"sv": "Fyra guld vid OS 1976 och 32 individuella världsrekord, i en idrott där nästan alla nationer tävlar. Simningen betalar dåligt, och en karriär som var över vid 18 års ålder håller henne tillbaka."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Freestyle and butterfly",
+		"sv": "Frisim och fjärilsim"
+	},
+	"gender": "f",
+	"countries": ["GDR"],
+	"career": {
+		"start": 1972,
+		"end": 1976
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Four golds in Montreal and 32 world records, achieved within East Germany's state doping programme.",
+				"sv": "Fyra guld i Montréal och 32 världsrekord, uppnådda inom ramen för Östtysklands statliga dopningsprogram."
+			}
+		},
+		"longevity": {
+			"value": 62,
+			"rationale": {
+				"en": "World-class from 1972 to 1976, a short span even by swimming's standards, before retiring at 18.",
+				"sv": "I världsklass från 1972 till 1976, en kort period även med simningens mått mätt, innan karriären tog slut vid 18 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 70,
+			"rationale": {
+				"en": "A 1970s field dominated by state-doped East Germans and Americans, with few other serious nations.",
+				"sv": "1970-talets konkurrens dominerades av statsdopade östtyskar och av amerikaner, med få andra nationer att räkna med."
+			}
+		},
+		"culturalImpact": {
+			"value": 52,
+			"rationale": {
+				"en": "Famous among swimming fans and in Germany; her story became a symbol of East German doping.",
+				"sv": "Känd bland simfantaster och i Tyskland; hennes historia blev en symbol för den östtyska dopningen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four Olympic golds in 1976 (100 m and 200 m freestyle, 100 m butterfly, medley relay) and three silvers in 1972, aged 13.",
+				"sv": "Fyra OS-guld 1976 (100 m och 200 m frisim, 100 m fjärilsim, lagmedley) och tre silver 1972, vid 13 års ålder."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kornelia_Ender"
+		},
+		{
+			"text": {
+				"en": "Eight world championship golds in 1973 and 1975, winning the 100 m freestyle and 100 m butterfly both times.",
+				"sv": "Åtta VM-guld 1973 och 1975, med seger på både 100 m frisim och 100 m fjärilsim båda gångerna."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kornelia_Ender"
+		},
+		{
+			"text": {
+				"en": "Set 32 world records in individual events.",
+				"sv": "Satte 32 världsrekord i individuella grenar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kornelia_Ender"
+		}
+	],
+	"wikipedia": {
+		"en": "Kornelia Ender",
+		"sv": "Kornelia Grummt-Ender"
+	},
+	"image": {
+		"file": "Kornelia Ender 1973.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Kornelia_Ender_1973.jpg",
+		"author": "Bert Verhoeff for Anefo",
+		"authorUrl": "https://commons.wikimedia.org/wiki/Category:Bert_Verhoeff",
+		"license": "CC BY-SA 3.0 nl",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+		"rendered": "Kornelia Ender 1973.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q734339",
+	"slug": "henry-armstrong",
+	"name": "Henry Armstrong",
+	"summary": {
+		"en": "The first boxer to hold world titles in three divisions at once: featherweight, lightweight and welterweight. Boxing reaches many nations but has a modest player pool, and his era predates big purses.",
+		"sv": "Den förste boxaren som höll världsmästartitlar i tre viktklasser samtidigt: fjädervikt, lättvikt och weltervikt. Boxningen når många nationer men har en blygsam bredd av utövare, och hans epok kom före de stora prispengarna."
+	},
+	"sport": "boxing",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1931,
+		"end": 1945
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "Held three of boxing's eight world titles simultaneously in 1938, after 27 straight knockout wins.",
+				"sv": "Höll tre av boxningens åtta världsmästartitlar samtidigt 1938, efter 27 raka segrar på knockout."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "World-class from 1936 to 1941, with a record 19 welterweight title defences.",
+				"sv": "I världsklass från 1936 till 1941, med rekordet 19 titelförsvar i weltervikt."
+			}
+		},
+		"fieldDepth": {
+			"value": 65,
+			"rationale": {
+				"en": "A busy, deep 1930s field, but largely American and shaped by the colour line.",
+				"sv": "Ett aktivt och brett startfält på 1930-talet, men till stor del amerikanskt och präglat av rasbarriären."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "Revered by boxing historians; less known to the wider public than heavyweight champions.",
+				"sv": "Vördad av boxningshistoriker; mindre känd för den breda allmänheten än tungviktsmästarna."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "World featherweight, lightweight and welterweight champion at the same time in 1938.",
+				"sv": "Världsmästare i fjädervikt, lättvikt och weltervikt samtidigt 1938."
+			},
+			"source": "https://en.wikipedia.org/wiki/Henry_Armstrong"
+		},
+		{
+			"text": {
+				"en": "19 successful welterweight title defences, the most in the division's history.",
+				"sv": "19 lyckade titelförsvar i weltervikt, flest i viktklassens historia."
+			},
+			"source": "https://en.wikipedia.org/wiki/Henry_Armstrong"
+		},
+		{
+			"text": {
+				"en": "151 wins in 183 professional fights, 100 by knockout.",
+				"sv": "151 segrar på 183 proffsmatcher, varav 100 på knockout."
+			},
+			"source": "https://en.wikipedia.org/wiki/Henry_Armstrong"
+		}
+	],
+	"wikipedia": {
+		"en": "Henry Armstrong",
+		"sv": "Henry Armstrong"
+	},
+	"image": {
+		"file": "Henry Armstrong 1937.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Henry_Armstrong_1937.jpg",
+		"author": "Carl Van Vechten",
+		"authorUrl": "https://en.wikipedia.org/wiki/en:Carl_Van_Vechten",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Henry Armstrong 1937.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

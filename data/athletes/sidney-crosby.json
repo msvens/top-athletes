@@ -1,0 +1,83 @@
+{
+	"id": "Q311280",
+	"slug": "sidney-crosby",
+	"name": "Sidney Crosby",
+	"summary": {
+		"en": "Three Stanley Cups, two Olympic golds and two MVP awards as the best player of his generation, in one of the best-paid leagues in sport; but ice hockey is played seriously in few countries.",
+		"sv": "Tre Stanley Cup-titlar, två OS-guld och två MVP-priser som sin generations bäste spelare, i en av idrottens bäst betalande ligor; men ishockey spelas på allvar i få länder."
+	},
+	"sport": "ice-hockey",
+	"gender": "m",
+	"countries": ["CAN"],
+	"career": {
+		"start": 2005,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Widely seen as the world's best player for a decade, with two Hart and two Conn Smythe Trophies, but closely pushed by Ovechkin.",
+				"sv": "Allmänt ansedd som världens bästa spelare under ett decennium, med två Hart Trophy och två Conn Smythe Trophy, men hårt pressad av Ovechkin."
+			}
+		},
+		"longevity": {
+			"value": 96,
+			"rationale": {
+				"en": "Elite from his 2005 debut into his late thirties, still captaining Canada and scoring at a point-per-game pace.",
+				"sv": "I eliten från debuten 2005 till långt upp i 30-årsåldern, fortfarande lagkapten för Kanada och med ett snitt på en poäng per match."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "The modern, fully international NHL.",
+				"sv": "Det moderna, helt internationella NHL."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "The face of hockey since his teens; his 2010 Olympic overtime goal is a Canadian national moment.",
+				"sv": "Ishockeyns ansikte utåt sedan tonåren; hans avgörande mål i förlängningen i OS 2010 är ett nationellt ögonblick i Kanada."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Stanley Cup champion with Pittsburgh in 2009, 2016 and 2017, and playoff MVP in 2016 and 2017.",
+				"sv": "Stanley Cup-mästare med Pittsburgh 2009, 2016 och 2017 och slutspelets mest värdefulle spelare 2016 och 2017."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sidney_Crosby"
+		},
+		{
+			"text": {
+				"en": "Olympic gold in 2010 and 2014, and captain of Canada's 2025 4 Nations Face-Off winners.",
+				"sv": "OS-guld 2010 och 2014 och lagkapten för det kanadensiska lag som vann 4 Nations Face-Off 2025."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sidney_Crosby"
+		},
+		{
+			"text": {
+				"en": "Two Hart Trophies, two Art Ross Trophies and two Rocket Richard Trophies.",
+				"sv": "Två Hart Trophy, två Art Ross Trophy och två Rocket Richard Trophy."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sidney_Crosby"
+		}
+	],
+	"wikipedia": {
+		"en": "Sidney Crosby",
+		"sv": "Sidney Crosby"
+	},
+	"image": {
+		"file": "Sidney Crosby 2019-01-06 1.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Sidney_Crosby_2019-01-06_1.jpg",
+		"author": "Michael Miller",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Pens_Through_My_Lens",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Sidney Crosby 2019-01-06 1.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

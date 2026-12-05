@@ -1,0 +1,83 @@
+{
+	"id": "Q169452",
+	"slug": "shaquille-o-neal",
+	"name": "Shaquille O'Neal",
+	"summary": {
+		"en": "Four NBA titles and three straight Finals MVPs as the era's most dominant center, in a sport with a huge player pool and the best-paid league; narrower international reach holds him back.",
+		"sv": "Fyra NBA-titlar och tre raka utmärkelser som finalseriens MVP som erans mest dominanta center, i en idrott med enormt många utövare och den bäst betalande ligan; den smalare internationella spridningen håller honom tillbaka."
+	},
+	"sport": "basketball",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1992,
+		"end": 2011
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Three straight titles and Finals MVPs in 2000–02 plus one MVP, near-unstoppable inside but with fewer MVPs than the greatest peaks.",
+				"sv": "Tre raka titlar och utmärkelser som finalseriens MVP 2000–02 samt ett MVP-pris, nästan omöjlig att stoppa nära korgen men med färre MVP-priser än de allra största under sina toppår."
+			}
+		},
+		"longevity": {
+			"value": 87,
+			"rationale": {
+				"en": "An All-Star from 1993 to 2009 with titles six years apart, though his elite peak was shorter.",
+				"sv": "All Star-spelare från 1993 till 2009 med titlar med sex års mellanrum, även om hans absoluta toppnivå varade kortare."
+			}
+		},
+		"fieldDepth": {
+			"value": 93,
+			"rationale": {
+				"en": "A fully professional NBA that was steadily becoming international.",
+				"sv": "Ett helprofessionellt NBA som stadigt blev alltmer internationellt."
+			}
+		},
+		"culturalImpact": {
+			"value": 88,
+			"rationale": {
+				"en": "A larger-than-life celebrity across film, music, business and television far beyond basketball.",
+				"sv": "En kändis i jätteformat inom film, musik, affärer och tv, långt bortom basketen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four NBA championships (2000, 2001, 2002, 2006) and three consecutive Finals MVP awards.",
+				"sv": "Fyra NBA-titlar (2000, 2001, 2002, 2006) och tre raka utmärkelser som finalseriens MVP."
+			},
+			"source": "https://en.wikipedia.org/wiki/Shaquille_O%27Neal"
+		},
+		{
+			"text": {
+				"en": "2000 NBA MVP, 15 All-Star selections and two scoring titles.",
+				"sv": "MVP i NBA 2000, 15 gånger uttagen till All Star-matchen och två gånger vinnare av poängligan."
+			},
+			"source": "https://en.wikipedia.org/wiki/Shaquille_O%27Neal"
+		},
+		{
+			"text": {
+				"en": "Olympic gold medal in 1996 and FIBA World Championship gold in 1994.",
+				"sv": "OS-guld 1996 och VM-guld 1994."
+			},
+			"source": "https://en.wikipedia.org/wiki/Shaquille_O%27Neal"
+		}
+	],
+	"wikipedia": {
+		"en": "Shaquille O'Neal",
+		"sv": "Shaquille O'Neal"
+	},
+	"image": {
+		"file": "Shaquille O'Neal October 2017 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Shaquille_O%27Neal_October_2017_(cropped).jpg",
+		"author": "MarkScottAustinTX",
+		"authorUrl": null,
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Shaquille O'Neal October 2017 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

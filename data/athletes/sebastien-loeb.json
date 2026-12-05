@@ -1,0 +1,87 @@
+{
+	"id": "Q7855",
+	"slug": "sebastien-loeb",
+	"name": "Sébastien Loeb",
+	"summary": {
+		"en": "Nine straight world rally titles and 80 WRC wins, the record. Motorsport pays very well, but only a small pool of drivers from a few dozen nations can realistically compete.",
+		"sv": "Nio raka VM-titlar i rally och rekordet 80 segrar i WRC. Motorsporten betalar mycket bra, men bara en liten skara förare från några dussin nationer har en realistisk chans att vara med och tävla."
+	},
+	"sport": "motorsport",
+	"discipline": {
+		"en": "Rallying",
+		"sv": "Rally"
+	},
+	"gender": "m",
+	"countries": ["FRA"],
+	"career": {
+		"start": 1999,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Nine consecutive WRC titles (2004–2012), often by huge margins, in a series with only a few winning works drivers.",
+				"sv": "Nio raka WRC-titlar (2004–2012), ofta med enorma marginaler, i en serie där bara ett fåtal fabriksförare vann."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "Won WRC rallies from 2002 to 2022 and kept finishing on the Dakar podium into his late forties.",
+				"sv": "Vann WRC-rallyn från 2002 till 2022 och fortsatte att ta pallplatser i Dakarrallyt en bra bit upp i 40-årsåldern."
+			}
+		},
+		"fieldDepth": {
+			"value": 82,
+			"rationale": {
+				"en": "A professional global series, but with only a handful of factory teams and works drivers able to win.",
+				"sv": "En professionell global serie, men med bara en handfull fabriksteam och fabriksförare som kunde vinna."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "A French sporting star and the defining figure of modern rallying.",
+				"sv": "En fransk idrottsstjärna och den moderna rallysportens mest tongivande gestalt."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Nine consecutive World Rally Championship titles (2004–2012), a record later equalled by Sébastien Ogier.",
+				"sv": "Nio raka VM-titlar i rally (2004–2012), ett rekord som Sébastien Ogier senare tangerade."
+			},
+			"source": "https://en.wikipedia.org/wiki/S%C3%A9bastien_Loeb"
+		},
+		{
+			"text": {
+				"en": "80 WRC rally wins, the most in history, the last at the 2022 Monte Carlo Rally.",
+				"sv": "80 rallysegrar i WRC, flest i historien, den senaste i Monte Carlo-rallyt 2022."
+			},
+			"source": "https://en.wikipedia.org/wiki/S%C3%A9bastien_Loeb"
+		},
+		{
+			"text": {
+				"en": "Second at the 2006 24 Hours of Le Mans and runner-up at the Dakar Rally in 2017, 2022 and 2023.",
+				"sv": "Tvåa i Le Mans 24-timmars 2006 och tvåa i Dakarrallyt 2017, 2022 och 2023."
+			},
+			"source": "https://en.wikipedia.org/wiki/S%C3%A9bastien_Loeb"
+		}
+	],
+	"wikipedia": {
+		"en": "Sébastien Loeb",
+		"sv": "Sébastien Loeb"
+	},
+	"image": {
+		"file": "Dakar 2016 - Conférence de presse - 20151118 - 079.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Dakar_2016_-_Conf%C3%A9rence_de_presse_-_20151118_-_079.jpg",
+		"author": "Thesupermat",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Thesupermat",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Dakar 2016 - Conférence de presse - 20151118 - 079.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

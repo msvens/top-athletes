@@ -1,0 +1,87 @@
+{
+	"id": "Q5877",
+	"slug": "meseret-defar",
+	"name": "Meseret Defar",
+	"summary": {
+		"en": "Two Olympic and two world 5000 m titles plus four world indoor golds, with world records along the way. Distance running has one of the deepest global fields, though it pays modestly.",
+		"sv": "Två OS-guld och två VM-guld på 5 000 m samt fyra VM-guld inomhus, och världsrekord på vägen. Långdistanslöpningen har en av de bredaste globala konkurrenserna, men ger blygsamt betalt."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Long-distance running (3000 m and 5000 m)",
+		"sv": "Långdistanslöpning (3 000 m och 5 000 m)"
+	},
+	"gender": "f",
+	"countries": ["ETH"],
+	"career": {
+		"start": 2002,
+		"end": 2019
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Set 5000 m and two-mile world records in 2006–07 and won global 5000 m titles, sharing the era with Tirunesh Dibaba.",
+				"sv": "Satte världsrekord på 5 000 m och två engelska mil 2006–07 och vann globala titlar på 5 000 m, i en epok delad med Tirunesh Dibaba."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Won global titles from 2004 to 2013, nearly a decade at the top.",
+				"sv": "Vann globala titlar från 2004 till 2013, nästan ett decennium i toppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 93,
+			"rationale": {
+				"en": "Faced the deep Ethiopian and Kenyan women's distance fields of a fully professional era.",
+				"sv": "Mötte den breda etiopiska och kenyanska eliten på damernas långdistanser under en helt professionell epok."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A national star in Ethiopia, famous mainly within athletics elsewhere.",
+				"sv": "Nationell stjärna i Etiopien, i övrigt känd främst inom friidrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic 5000 m champion in 2004 and 2012, and silver medallist in 2008.",
+				"sv": "OS-guld på 5 000 m 2004 och 2012 samt OS-silver 2008."
+			},
+			"source": "https://en.wikipedia.org/wiki/Meseret_Defar"
+		},
+		{
+			"text": {
+				"en": "World 5000 m champion in 2007 and 2013, and world indoor 3000 m champion four times (2004–2010).",
+				"sv": "Världsmästare på 5 000 m 2007 och 2013 samt fyrfaldig inomhusvärldsmästare på 3 000 m (2004–2010)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Meseret_Defar"
+		},
+		{
+			"text": {
+				"en": "Set the 5000 m world record twice (14:16.63 in 2007) and the two-mile world best.",
+				"sv": "Satte världsrekord på 5 000 m två gånger (14.16,63 år 2007) och världsbästanotering på två engelska mil."
+			},
+			"source": "https://en.wikipedia.org/wiki/Meseret_Defar"
+		}
+	],
+	"wikipedia": {
+		"en": "Meseret Defar",
+		"sv": "Meseret Defar"
+	},
+	"image": {
+		"file": "5106 defar 3000m (26069156306).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:5106_defar_3000m_(26069156306).jpg",
+		"author": "filip bossuyt from Kortrijk, Belgium",
+		"authorUrl": "https://www.flickr.com/people/115827683@N07",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "5106 defar 3000m (26069156306).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

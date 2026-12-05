@@ -1,0 +1,83 @@
+{
+	"id": "Q318204",
+	"slug": "floyd-mayweather",
+	"name": "Floyd Mayweather Jr.",
+	"summary": {
+		"en": "Retired unbeaten at 50–0 with world titles in five weight classes. Boxing reaches many nations and pays its stars well, though its player pool is smaller than the big team sports.",
+		"sv": "Slutade obesegrad med facit 50–0 och världsmästartitlar i fem viktklasser. Boxningen når många länder och betalar sina stjärnor väl, men har färre utövare än de stora lagidrotterna."
+	},
+	"sport": "boxing",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1996,
+		"end": 2017
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Unbeaten defensive master and his era's pound-for-pound best, just below the all-time peak elite of Robinson and Armstrong.",
+				"sv": "Obesegrad defensiv mästare och sin epoks bäste boxare pound for pound, strax under de allra största på toppen av sin förmåga, Robinson och Armstrong."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "World champion from 1998 to 2015, seventeen years at the top without a single professional loss.",
+				"sv": "Världsmästare från 1998 till 2015, sjutton år på toppen utan en enda förlust som proffs."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "A modern global professional field, though split across rival sanctioning bodies with frequent matchmaking avoidance.",
+				"sv": "Modern, global och professionell konkurrens, men splittrad mellan rivaliserande förbund och med toppmöten som ofta undviks."
+			}
+		},
+		"culturalImpact": {
+			"value": 82,
+			"rationale": {
+				"en": "Boxing's biggest pay-per-view draw and repeatedly the world's highest-paid athlete; famous far beyond the sport.",
+				"sv": "Boxningens största dragplåster i pay-per-view och flera gånger världens bäst betalda idrottare; känd långt utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Retired with a perfect 50–0 professional record (27 knockouts).",
+				"sv": "Slutade med det perfekta proffsfacit 50–0 (27 segrar på knockout)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Floyd_Mayweather_Jr."
+		},
+		{
+			"text": {
+				"en": "World titles in five weight divisions, from super featherweight to light middleweight.",
+				"sv": "Världsmästartitlar i fem viktklasser, från superfjädervikt till lätt mellanvikt."
+			},
+			"source": "https://en.wikipedia.org/wiki/Floyd_Mayweather_Jr."
+		},
+		{
+			"text": {
+				"en": "Olympic featherweight bronze medallist (1996).",
+				"sv": "OS-brons i fjädervikt (1996)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Floyd_Mayweather_Jr."
+		}
+	],
+	"wikipedia": {
+		"en": "Floyd Mayweather Jr.",
+		"sv": "Floyd Mayweather, Jr."
+	},
+	"image": {
+		"file": "Floyd Mayweather, Jr. at DeWalt event (5888721735) (rotated 4).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Floyd_Mayweather,_Jr._at_DeWalt_event_(5888721735)_(rotated_4).jpg",
+		"author": "DEWALT POWER TOOLS FIGHT NIGHT CLUB 2010",
+		"authorUrl": "https://www.flickr.com/people/dewaltfightnightclub/",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Floyd Mayweather, Jr. at DeWalt event (5888721735) (rotated 4).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

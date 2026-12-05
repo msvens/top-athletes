@@ -1,0 +1,87 @@
+{
+	"id": "Q311338",
+	"slug": "hannes-kolehmainen",
+	"name": "Hannes Kolehmainen",
+	"summary": {
+		"en": "The first Flying Finn: three distance golds at the 1912 Olympics and the 1920 marathon, with world records at 3000 m, 5000 m and the marathon. A global sport, though amateur-era athletics paid nothing.",
+		"sv": "Den förste ”flygande finnen”: tre guld på långdistans vid OS 1912 och maratonguldet 1920, med världsrekord på 3 000 m, 5 000 m och maraton. En global idrott, men amatörtidens friidrott gav inga pengar."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Long distance",
+		"sv": "Långdistans"
+	},
+	"gender": "m",
+	"countries": ["FIN"],
+	"career": {
+		"start": 1911,
+		"end": 1924
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Swept the 5000 m, 10,000 m and cross-country at the 1912 Olympics, but Nurmi soon eclipsed him.",
+				"sv": "Vann 5 000 m, 10 000 m och terränglöpningen vid OS 1912, men Nurmi överglänste honom snart."
+			}
+		},
+		"longevity": {
+			"value": 72,
+			"rationale": {
+				"en": "World-class from 1911 to his 1920 Olympic marathon win, with the war erasing the Games in between.",
+				"sv": "I världsklass från 1911 till OS-segern i maraton 1920, medan kriget raderade spelen däremellan."
+			}
+		},
+		"fieldDepth": {
+			"value": 35,
+			"rationale": {
+				"en": "Pioneer-era distance running: a handful of European and North American nations under strict amateur rules.",
+				"sv": "Långdistanslöpning under pionjärtiden: en handfull nationer från Europa och Nordamerika under strikta amatörregler."
+			}
+		},
+		"culturalImpact": {
+			"value": 58,
+			"rationale": {
+				"en": "Began Finland's distance-running tradition and lit the 1952 Helsinki Olympic flame with Paavo Nurmi.",
+				"sv": "Grundade Finlands tradition inom långdistanslöpning och tände OS-elden i Helsingfors 1952 tillsammans med Paavo Nurmi."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Three Olympic golds in 1912 (5000 m, 10,000 m, individual cross-country) plus team cross-country silver.",
+				"sv": "Tre OS-guld 1912 (5 000 m, 10 000 m och individuell terränglöpning) samt lagsilver i terränglöpning."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hannes_Kolehmainen"
+		},
+		{
+			"text": {
+				"en": "Olympic marathon champion at Antwerp in 1920, in a world best time.",
+				"sv": "Olympisk mästare i maraton i Antwerpen 1920, på världsbästatid."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hannes_Kolehmainen"
+		},
+		{
+			"text": {
+				"en": "World records at 3000 m and 5000 m, the 5000 m mark standing from 1912 to 1922.",
+				"sv": "Världsrekord på 3 000 m och 5 000 m, där rekordet på 5 000 m stod sig från 1912 till 1922."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hannes_Kolehmainen"
+		}
+	],
+	"wikipedia": {
+		"en": "Hannes Kolehmainen",
+		"sv": "Hannes Kolehmainen"
+	},
+	"image": {
+		"file": "Hannes Kolehmainen 1920 crop.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Hannes_Kolehmainen_1920_crop.jpg",
+		"author": "Agence Rol",
+		"authorUrl": "https://www.wikidata.org/wiki/Q18507700",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Hannes Kolehmainen 1920 crop.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

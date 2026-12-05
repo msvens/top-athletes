@@ -1,0 +1,87 @@
+{
+	"id": "Q2975621",
+	"slug": "clarisse-agbegnenou",
+	"name": "Clarisse Agbegnenou",
+	"summary": {
+		"en": "Six world titles and Olympic gold at 63 kg, plus two mixed-team golds. Women's judo is contested by many nations but has a small player pool and little money, which holds her back.",
+		"sv": "Sex VM-guld och OS-guld i 63 kg, plus två guld i mixedlag. Damjudon utövas i många nationer men har få utövare och lite pengar, vilket håller henne tillbaka."
+	},
+	"sport": "judo",
+	"discipline": {
+		"en": "Half-middleweight (63 kg)",
+		"sv": "Halv mellanvikt (63 kg)"
+	},
+	"gender": "f",
+	"countries": ["FRA"],
+	"career": {
+		"start": 2011,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Six world titles between 2014 and 2023 and Olympic gold in 2021, the clear best at 63 kg for a decade.",
+				"sv": "Sex VM-guld mellan 2014 och 2023 och OS-guld 2021, den klart bästa i 63 kg under ett decennium."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "World medals from 2013 to 2023 and Olympic medals at three straight Games through 2024.",
+				"sv": "VM-medaljer från 2013 till 2023 och OS-medaljer vid tre raka spel fram till 2024."
+			}
+		},
+		"fieldDepth": {
+			"value": 92,
+			"rationale": {
+				"en": "A modern, fully global judo field with strong Japanese, Slovenian and European rivals.",
+				"sv": "En modern, helt global judokonkurrens med starka rivaler från Japan, Slovenien och övriga Europa."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "One of France's best-known Olympians and a defining figure in women's judo.",
+				"sv": "En av Frankrikes mest kända olympier och en tongivande profil inom damjudon."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion at 63 kg in 2020, silver in 2016 and bronze in 2024, plus mixed-team gold in 2020 and 2024.",
+				"sv": "Olympisk mästare i 63 kg 2020, silver 2016 och brons 2024, plus guld i mixedlag 2020 och 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Clarisse_Agbegnenou"
+		},
+		{
+			"text": {
+				"en": "World champion in 2014, 2017, 2018, 2019, 2021 and 2023.",
+				"sv": "Världsmästare 2014, 2017, 2018, 2019, 2021 och 2023."
+			},
+			"source": "https://en.wikipedia.org/wiki/Clarisse_Agbegnenou"
+		},
+		{
+			"text": {
+				"en": "Five European titles, in 2013, 2014, 2018, 2019 and 2020.",
+				"sv": "Fem EM-guld: 2013, 2014, 2018, 2019 och 2020."
+			},
+			"source": "https://en.wikipedia.org/wiki/Clarisse_Agbegnenou"
+		}
+	],
+	"wikipedia": {
+		"en": "Clarisse Agbegnenou",
+		"sv": "Clarisse Agbegnenou"
+	},
+	"image": {
+		"file": "Clarisse Agbegnenou (FRA) 2021.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Clarisse_Agbegnenou_(FRA)_2021.jpg",
+		"author": "AwkwardChester",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:AwkwardChester",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Clarisse Agbegnenou (FRA) 2021.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

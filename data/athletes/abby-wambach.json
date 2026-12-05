@@ -1,0 +1,83 @@
+{
+	"id": "Q233112",
+	"slug": "abby-wambach",
+	"name": "Abby Wambach",
+	"summary": {
+		"en": "184 international goals, a record when she retired, plus two Olympic golds and the 2015 World Cup. Women's football has a huge, global player pool but far less money than the men's game.",
+		"sv": "184 landslagsmål, rekord när hon slutade, samt två OS-guld och VM-guldet 2015. Damfotbollen har enormt många utövare över hela världen men betydligt mindre pengar än herrfotbollen."
+	},
+	"sport": "football",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 2001,
+		"end": 2015
+	},
+	"scores": {
+		"peak": {
+			"value": 84,
+			"rationale": {
+				"en": "The world's most feared striker around 2011–12 and FIFA World Player of the Year 2012, but shared the top with Marta.",
+				"sv": "Världens mest fruktade anfallare kring 2011–12 och årets spelare i världen 2012 enligt FIFA, men delade toppen med Marta."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "A leading forward for the US from 2003 to 2015, with Olympic golds in 2004 and 2012.",
+				"sv": "En ledande forward i USA:s landslag 2003–2015, med OS-guld 2004 och 2012."
+			}
+		},
+		"fieldDepth": {
+			"value": 80,
+			"rationale": {
+				"en": "A broader, more professional field than in the 1990s, but still far from today's global women's game.",
+				"sv": "Bredare och mer professionell konkurrens än på 1990-talet, men fortfarande långt från dagens globala damfotboll."
+			}
+		},
+		"culturalImpact": {
+			"value": 70,
+			"rationale": {
+				"en": "A household name in the US, known for her 2011 World Cup header and for advocacy beyond sport.",
+				"sv": "Ett välkänt namn i hela USA, känd för sitt nickmål i VM 2011 och för sitt samhällsengagemang utanför idrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "184 goals in 255 internationals, the world record until 2020.",
+				"sv": "184 mål på 255 landskamper, världsrekord fram till 2020."
+			},
+			"source": "https://en.wikipedia.org/wiki/Abby_Wambach"
+		},
+		{
+			"text": {
+				"en": "Olympic gold medals in 2004 and 2012 and the 2015 FIFA Women's World Cup.",
+				"sv": "OS-guld 2004 och 2012 samt VM-guld 2015."
+			},
+			"source": "https://en.wikipedia.org/wiki/Abby_Wambach"
+		},
+		{
+			"text": {
+				"en": "FIFA Women's World Player of the Year 2012.",
+				"sv": "Utsedd till årets bästa kvinnliga spelare i världen 2012 av FIFA."
+			},
+			"source": "https://en.wikipedia.org/wiki/Abby_Wambach"
+		}
+	],
+	"wikipedia": {
+		"en": "Abby Wambach",
+		"sv": "Abby Wambach"
+	},
+	"image": {
+		"file": "Abby Wambach at White House 01.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Abby_Wambach_at_White_House_01.jpg",
+		"author": "White House",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Abby Wambach at White House 01.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

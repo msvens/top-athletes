@@ -1,0 +1,87 @@
+{
+	"id": "Q234758",
+	"slug": "federica-pellegrini",
+	"name": "Federica Pellegrini",
+	"summary": {
+		"en": "Eight straight world medals in the 200 m freestyle and a world record that lasted 14 years, in a sport nearly every nation contests. Swimming pays even its stars little.",
+		"sv": "Åtta raka VM-medaljer på 200 m frisim och ett världsrekord som stod sig i 14 år, i en idrott där nästan alla nationer tävlar. Simningen betalar till och med sina stjärnor dåligt."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Freestyle",
+		"sv": "Frisim"
+	},
+	"gender": "f",
+	"countries": ["ITA"],
+	"career": {
+		"start": 2004,
+		"end": 2021
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "Olympic 200 m champion in 2008 and double world champion in 2009 with world records, but she shared the event with rivals.",
+				"sv": "Olympisk mästare på 200 m 2008 och dubbel världsmästare 2009 med världsrekord, men hon delade herraväldet i grenen med rivaler."
+			}
+		},
+		"longevity": {
+			"value": 96,
+			"rationale": {
+				"en": "Won a 200 m freestyle medal at every World Championships from 2005 to 2019, and a world title at 30.",
+				"sv": "Tog medalj på 200 m frisim vid varje VM från 2005 till 2019, och ett VM-guld vid 30 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 92,
+			"rationale": {
+				"en": "A modern, global women's middle-distance freestyle field.",
+				"sv": "Modern, global konkurrens på damernas medeldistans i frisim."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A household name and celebrity in Italy; less known beyond swimming elsewhere.",
+				"sv": "Ett känt namn i varje hem och en kändis i Italien; mindre känd utanför simningen i andra länder."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic 200 m freestyle gold in 2008 and silver in 2004.",
+				"sv": "OS-guld på 200 m frisim 2008 och OS-silver 2004."
+			},
+			"source": "https://en.wikipedia.org/wiki/Federica_Pellegrini"
+		},
+		{
+			"text": {
+				"en": "Eight consecutive World Championship medals in the 200 m freestyle (2005–2019), four of them gold.",
+				"sv": "Åtta VM-medaljer i rad på 200 m frisim (2005–2019), varav fyra guld."
+			},
+			"source": "https://en.wikipedia.org/wiki/Federica_Pellegrini"
+		},
+		{
+			"text": {
+				"en": "First woman under four minutes in the 400 m freestyle; her 2009 200 m world record stood until 2023.",
+				"sv": "Första kvinnan under fyra minuter på 400 m frisim; hennes världsrekord på 200 m från 2009 stod sig till 2023."
+			},
+			"source": "https://en.wikipedia.org/wiki/Federica_Pellegrini"
+		}
+	],
+	"wikipedia": {
+		"en": "Federica Pellegrini",
+		"sv": "Federica Pellegrini"
+	},
+	"image": {
+		"file": "Federica Pellegrini e Luca Marin (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Federica_Pellegrini_e_Luca_Marin_(cropped).jpg",
+		"author": "Original: br1dotcom from Milan, Italy Derivative work: Bill william compton",
+		"authorUrl": "https://www.flickr.com/people/br1dotcom/",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Federica Pellegrini e Luca Marin (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q235022",
+	"slug": "anky-van-grunsven",
+	"name": "Anky van Grunsven",
+	"summary": {
+		"en": "Three straight Olympic dressage golds from 2000 to 2008 and nine World Cup Final titles. Equestrian has a fairly small field of nations and modest prize money, which holds her back.",
+		"sv": "Tre raka OS-guld i dressyr 2000–2008 och nio segrar i världscupfinalen. Ridsporten har relativt få konkurrerande nationer och blygsamma prispengar, vilket håller henne tillbaka."
+	},
+	"sport": "equestrian",
+	"gender": "f",
+	"countries": ["NED"],
+	"career": {
+		"start": 1988,
+		"end": 2012
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "The first rider to win three consecutive Olympic individual dressage golds, rivalling Werth as the best of her era.",
+				"sv": "Den första ryttaren att vinna tre individuella OS-guld i dressyr i rad, och jämte Werth den främsta under sin epok."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "World-class for two decades: Olympic medals at six Games from 1992 to 2012 and World Cup Final wins from 1995 to 2008.",
+				"sv": "I världsklass i två decennier: OS-medaljer vid sex olympiska spel 1992–2012 och segrar i världscupfinalen 1995–2008."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "Dressage is open to both sexes but led by a small group of European nations.",
+				"sv": "Dressyren är öppen för båda könen men domineras av en liten grupp europeiska nationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A national star in the Netherlands who popularised the freestyle to music, but little known outside equestrian sport.",
+				"sv": "En nationell stjärna i Nederländerna som gjorde küren till musik populär, men föga känd utanför ridsporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Individual Olympic dressage gold in 2000, 2004 and 2008, among nine Olympic medals at six Games.",
+				"sv": "Individuellt OS-guld i dressyr 2000, 2004 och 2008, bland totalt nio OS-medaljer vid sex olympiska spel."
+			},
+			"source": "https://en.wikipedia.org/wiki/Anky_van_Grunsven"
+		},
+		{
+			"text": {
+				"en": "Nine FEI Dressage World Cup Final titles between 1995 and 2008.",
+				"sv": "Nio segrar i FEI:s världscupfinal i dressyr mellan 1995 och 2008."
+			},
+			"source": "https://en.wikipedia.org/wiki/Anky_van_Grunsven"
+		},
+		{
+			"text": {
+				"en": "World Equestrian Games individual gold in 1994 and freestyle gold in 2006.",
+				"sv": "Individuellt guld i World Equestrian Games 1994 och guld i küren 2006."
+			},
+			"source": "https://en.wikipedia.org/wiki/Anky_van_Grunsven"
+		}
+	],
+	"wikipedia": {
+		"en": "Anky van Grunsven",
+		"sv": "Anky van Grunsven"
+	},
+	"image": {
+		"file": "Anky van Grunsven (2008-08-25).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Anky_van_Grunsven_(2008-08-25).jpg",
+		"author": "McSmit",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:McSmit",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Anky van Grunsven (2008-08-25).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

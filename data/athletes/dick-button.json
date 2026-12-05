@@ -1,0 +1,83 @@
+{
+	"id": "Q572177",
+	"slug": "dick-button",
+	"name": "Dick Button",
+	"summary": {
+		"en": "Five straight world titles and two Olympic golds, landing the first double axel and triple jump in competition. Figure skating has a small player pool and modest prize money, and his peak was short.",
+		"sv": "Fem raka VM-titlar och två OS-guld, och först att landa en dubbel axel och ett trippelhopp i tävling. Konståkningen har få utövare och blygsamma prispengar, och hans storhetstid var kort."
+	},
+	"sport": "figure-skating",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1946,
+		"end": 1952
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Won every world and Olympic title from 1948 to 1952 while pushing jumping beyond anyone else.",
+				"sv": "Vann varje VM- och OS-titel från 1948 till 1952 och drev samtidigt hoppningen längre än någon annan."
+			}
+		},
+		"longevity": {
+			"value": 62,
+			"rationale": {
+				"en": "About five years at the top before retiring at 22 to study law.",
+				"sv": "Omkring fem år i toppen innan han slutade vid 22 års ålder för att studera juridik."
+			}
+		},
+		"fieldDepth": {
+			"value": 45,
+			"rationale": {
+				"en": "A small postwar amateur field drawn from a handful of European and North American nations.",
+				"sv": "Ett litet amatörstartfält under efterkrigstiden, hämtat från en handfull nationer i Europa och Nordamerika."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "Changed skating into an athletic sport, then shaped how Americans saw it as a TV commentator for decades.",
+				"sv": "Förvandlade konståkningen till en atletisk idrott och formade sedan under decennier som tv-kommentator amerikanernas syn på den."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic men's singles champion in 1948 and 1952.",
+				"sv": "Olympisk mästare i herrarnas singelåkning 1948 och 1952."
+			},
+			"source": "https://en.wikipedia.org/wiki/Dick_Button"
+		},
+		{
+			"text": {
+				"en": "Five consecutive world titles (1948–1952) and the 1948 European title, the only American man to win it.",
+				"sv": "Fem VM-guld i rad (1948–1952) och EM-guldet 1948, som den ende amerikanske herråkaren att vinna det."
+			},
+			"source": "https://en.wikipedia.org/wiki/Dick_Button"
+		},
+		{
+			"text": {
+				"en": "Landed the first double axel (1948) and first triple jump, a triple loop (1952), in competition.",
+				"sv": "Först att i tävling landa en dubbel axel (1948) och ett trippelhopp, en trippel rittberger (1952)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Dick_Button"
+		}
+	],
+	"wikipedia": {
+		"en": "Dick Button",
+		"sv": "Dick Button"
+	},
+	"image": {
+		"file": "Dick Button at 1980 Winter Olympics.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Dick_Button_at_1980_Winter_Olympics.jpg",
+		"author": "Dan Lundberg",
+		"authorUrl": "https://www.flickr.com/people/9508280@N07",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Dick Button at 1980 Winter Olympics.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

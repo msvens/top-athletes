@@ -1,0 +1,80 @@
+{
+	"id": "Q2069",
+	"slug": "juan-manuel-fangio",
+	"name": "Juan Manuel Fangio",
+	"summary": {
+		"en": "Five world titles with four different teams and the highest win rate in F1 history. Motorsport pays very well, but its tiny driver pool from few nations holds him back.",
+		"sv": "Fem VM-titlar med fyra olika stall och den högsta segerprocenten i F1:s historia. Motorsporten betalar mycket bra, men den lilla skaran förare från få nationer håller honom tillbaka."
+	},
+	"sport": "motorsport",
+	"discipline": {
+		"en": "Formula One",
+		"sv": "Formel 1"
+	},
+	"gender": "m",
+	"countries": ["ARG"],
+	"career": {
+		"start": 1950,
+		"end": 1958
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "Four straight titles (1954–1957) and wins in 46% of his Grand Prix entries, still the record.",
+				"sv": "Fyra raka titlar (1954–1957) och seger i 46 % av sina Grand Prix-starter, fortfarande rekord."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "The best driver in the world through most of seven F1 seasons, despite starting at 38 and missing 1952.",
+				"sv": "Världens bästa förare under större delen av sju F1-säsonger, trots att han debuterade vid 38 års ålder och missade 1952."
+			}
+		},
+		"fieldDepth": {
+			"value": 55,
+			"rationale": {
+				"en": "Small grids of mostly European drivers in a young world championship with few competitive cars.",
+				"sv": "Små startfält med mestadels europeiska förare i ett ungt världsmästerskap med få konkurrenskraftiga bilar."
+			}
+		},
+		"culturalImpact": {
+			"value": 75,
+			"rationale": {
+				"en": "A national icon in Argentina and the sport's benchmark for greatness for half a century.",
+				"sv": "En nationalikon i Argentina och i ett halvt sekel sportens måttstock för storhet."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five Formula One World Championships (1951, 1954–1957) with Alfa Romeo, Maserati, Mercedes-Benz and Ferrari.",
+				"sv": "Fem VM-titlar i Formel 1 (1951, 1954–1957) med Alfa Romeo, Maserati, Mercedes-Benz och Ferrari."
+			},
+			"source": "https://en.wikipedia.org/wiki/Juan_Manuel_Fangio"
+		},
+		{
+			"text": {
+				"en": "24 wins and 29 pole positions from 52 entries, the highest win and pole percentages in F1 history.",
+				"sv": "24 segrar och 29 pole positions på 52 starter, den högsta andelen segrar och pole positions i F1:s historia."
+			},
+			"source": "https://en.wikipedia.org/wiki/Juan_Manuel_Fangio"
+		}
+	],
+	"wikipedia": {
+		"en": "Juan Manuel Fangio",
+		"sv": "Juan Manuel Fangio"
+	},
+	"image": {
+		"file": "Juan Manuel Fangio (circa 1952).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Juan_Manuel_Fangio_(circa_1952).jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Juan Manuel Fangio (circa 1952).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

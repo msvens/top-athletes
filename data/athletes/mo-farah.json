@@ -1,0 +1,71 @@
+{
+	"id": "Q1671",
+	"slug": "mo-farah",
+	"name": "Mo Farah",
+	"summary": {
+		"en": "Won the 5000/10,000 m double at two straight Olympics plus six world titles, beating East Africa's best. Athletics reaches almost every nation, though it offers modest prize money.",
+		"sv": "Tog dubbeln på 5 000 och 10 000 m vid två raka OS plus sex VM-guld, i kamp mot Östafrikas bästa. Friidrotten når nästan alla nationer, men prispengarna är blygsamma."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Long-distance running",
+		"sv": "Långdistanslöpning"
+	},
+	"gender": "m",
+	"countries": ["GBR"],
+	"career": {
+		"start": 2006,
+		"end": 2023
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Unbeaten in global track finals from 2012 to 2016, but his times stayed well short of Bekele's and Gebrselassie's records.",
+				"sv": "Obesegrad i globala mästerskapsfinaler på bana 2012–2016, men hans tider låg långt från Bekeles och Gebrselassies rekord."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "World-class on the track from 2010 to 2017, then a top marathoner for a few more years.",
+				"sv": "I världsklass på bana 2010–2017, därefter en toppmaratonlöpare i ytterligare några år."
+			}
+		},
+		"fieldDepth": {
+			"value": 96,
+			"rationale": {
+				"en": "A fully global, professional distance field dominated by Kenyan and Ethiopian runners.",
+				"sv": "Helt global och professionell konkurrens på långdistans, dominerad av kenyanska och etiopiska löpare."
+			}
+		},
+		"culturalImpact": {
+			"value": 78,
+			"rationale": {
+				"en": "A British national icon, knighted, whose story of arriving from Somalia as a child reached far beyond sport.",
+				"sv": "En brittisk nationalikon, adlad, vars berättelse om att komma från Somalia som barn nådde långt utanför idrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion at 5000 m and 10,000 m in both London 2012 and Rio 2016.",
+				"sv": "Olympisk mästare på 5 000 m och 10 000 m i både London 2012 och Rio 2016."
+			},
+			"source": "https://en.wikipedia.org/wiki/Mo_Farah"
+		},
+		{
+			"text": {
+				"en": "Six world titles: 5000 m in 2011, 2013 and 2015, and 10,000 m in 2013, 2015 and 2017.",
+				"sv": "Sex VM-guld: 5 000 m 2011, 2013 och 2015 samt 10 000 m 2013, 2015 och 2017."
+			},
+			"source": "https://en.wikipedia.org/wiki/Mo_Farah"
+		}
+	],
+	"wikipedia": {
+		"en": "Mo Farah",
+		"sv": "Mo Farah"
+	},
+	"researched": "2026-12-05"
+}

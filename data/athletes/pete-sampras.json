@@ -1,0 +1,76 @@
+{
+	"id": "Q9446",
+	"slug": "pete-sampras",
+	"name": "Pete Sampras",
+	"summary": {
+		"en": "14 Grand Slams, seven Wimbledons and a record six straight years as year-end No. 1, in a sport with a large global player base and serious prize money. He never won the French Open.",
+		"sv": "14 Grand Slam-titlar, sju Wimbledonsegrar och rekordet sex raka år som världsetta vid säsongens slut, i en idrott med många utövare världen över och stora prispengar. Han vann aldrig Franska öppna."
+	},
+	"sport": "tennis",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1988,
+		"end": 2002
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Year-end No. 1 for six straight seasons from 1993 to 1998, dominant on grass but never a French Open finalist.",
+				"sv": "Världsetta vid årets slut sex säsonger i rad 1993–1998, dominant på gräs men aldrig i final i Franska öppna."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "Won Grand Slams across thirteen years, from the 1990 US Open to the 2002 US Open.",
+				"sv": "Vann Grand Slam-titlar under ett spann på tretton år, från US Open 1990 till US Open 2002."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "A fully professional, global 1990s men's field, slightly less deep than today's.",
+				"sv": "Helt professionell och global herrkonkurrens på 1990-talet, med något mindre bredd än dagens."
+			}
+		},
+		"culturalImpact": {
+			"value": 70,
+			"rationale": {
+				"en": "A defining champion of 1990s tennis, though his reserved style kept his fame mostly within the sport.",
+				"sv": "En mästare som präglade 1990-talets tennis, även om hans tillbakadragna stil gjorde att berömmelsen mest stannade inom sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "14 Grand Slam singles titles: seven Wimbledons, five US Opens and two Australian Opens.",
+				"sv": "14 Grand Slam-titlar i singel: sju i Wimbledon, fem i US Open och två i Australiska öppna."
+			},
+			"source": "https://en.wikipedia.org/wiki/Pete_Sampras"
+		},
+		{
+			"text": {
+				"en": "Year-end world No. 1 for six consecutive years (1993–1998) and 286 weeks at No. 1.",
+				"sv": "Världsetta vid årets slut sex år i följd (1993–1998) och totalt 286 veckor som etta."
+			},
+			"source": "https://en.wikipedia.org/wiki/Pete_Sampras"
+		}
+	],
+	"wikipedia": {
+		"en": "Pete Sampras",
+		"sv": "Pete Sampras"
+	},
+	"image": {
+		"file": "Pete Sampras (2008) 1, cropped.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Pete_Sampras_(2008)_1,_cropped.jpg",
+		"author": "Craig ONeal",
+		"authorUrl": "https://www.flickr.com/people/36703550@N00",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Pete Sampras (2008) 1, cropped.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

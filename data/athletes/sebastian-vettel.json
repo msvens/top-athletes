@@ -1,0 +1,87 @@
+{
+	"id": "Q42311",
+	"slug": "sebastian-vettel",
+	"name": "Sebastian Vettel",
+	"summary": {
+		"en": "Four straight world titles from 2010 to 2013 and 53 Grand Prix wins. Motorsport pays very well, but only a small pool of drivers from a few dozen nations can realistically compete.",
+		"sv": "Fyra raka VM-titlar 2010–2013 och 53 Grand Prix-segrar. Motorsporten betalar mycket bra, men bara en liten skara förare från några dussin nationer har en realistisk chans att vara med och tävla."
+	},
+	"sport": "motorsport",
+	"discipline": {
+		"en": "Formula One",
+		"sv": "Formel 1"
+	},
+	"gender": "m",
+	"countries": ["GER"],
+	"career": {
+		"start": 2007,
+		"end": 2022
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Four straight titles and nine wins in a row in 2013, but aided by a dominant Red Bull and pushed hard by Alonso.",
+				"sv": "Fyra raka titlar och nio segrar i följd 2013, men med hjälp av en dominant Red Bull och hårt pressad av Alonso."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "Won races in most seasons from 2008 to 2019 and fought for titles with Ferrari in 2017–2018.",
+				"sv": "Vann lopp de flesta säsonger 2008–2019 och slogs om titeln med Ferrari 2017–2018."
+			}
+		},
+		"fieldDepth": {
+			"value": 98,
+			"rationale": {
+				"en": "The modern F1 grid, including rivals such as Alonso and Hamilton.",
+				"sv": "Det moderna F1-startfältet, med rivaler som Alonso och Hamilton."
+			}
+		},
+		"culturalImpact": {
+			"value": 66,
+			"rationale": {
+				"en": "A star in Germany and across F1, later a prominent voice on climate and social issues.",
+				"sv": "En stjärna i Tyskland och i hela F1-världen, senare en framträdande röst i klimat- och samhällsfrågor."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four consecutive Formula One World Championships (2010–2013) with Red Bull, the first at 23 as the then-youngest champion.",
+				"sv": "Fyra raka VM-titlar i Formel 1 (2010–2013) med Red Bull, den första vid 23 års ålder som dittills yngste världsmästare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sebastian_Vettel"
+		},
+		{
+			"text": {
+				"en": "53 Grand Prix wins, 57 pole positions and 122 podiums.",
+				"sv": "53 Grand Prix-segrar, 57 pole position och 122 pallplatser."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sebastian_Vettel"
+		},
+		{
+			"text": {
+				"en": "A then-record nine consecutive race wins in 2013 and a then-record 15 poles in a season in 2011.",
+				"sv": "Nio raka loppsegrar 2013 och 15 pole position under säsongen 2011, båda dåvarande rekord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sebastian_Vettel"
+		}
+	],
+	"wikipedia": {
+		"en": "Sebastian Vettel",
+		"sv": "Sebastian Vettel"
+	},
+	"image": {
+		"file": "Sebastian Vettel 2011 Sebastian Vettel in Yokohama.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Sebastian_Vettel_2011_Sebastian_Vettel_in_Yokohama.jpg",
+		"author": "Morio",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Morio",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Sebastian Vettel 2011 Sebastian Vettel in Yokohama.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

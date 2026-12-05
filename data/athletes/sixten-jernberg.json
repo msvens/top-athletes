@@ -1,0 +1,83 @@
+{
+	"id": "Q314683",
+	"slug": "sixten-jernberg",
+	"name": "Sixten Jernberg",
+	"summary": {
+		"en": "Nine Olympic medals, four of them gold, and 134 race wins across three Winter Games. Cross-country skiing is concentrated in a few snowy countries with modest money, which holds him back.",
+		"sv": "Nio OS-medaljer, varav fyra guld, vid tre olympiska vinterspel och 134 segrar i karriären. Längdskidåkningen är koncentrerad till några få snörika länder och omsätter blygsamma pengar, vilket håller honom tillbaka."
+	},
+	"sport": "cross-country-skiing",
+	"gender": "m",
+	"countries": ["SWE"],
+	"career": {
+		"start": 1952,
+		"end": 1964
+	},
+	"scores": {
+		"peak": {
+			"value": 90,
+			"rationale": {
+				"en": "Won 86 of 161 races from 1955 to 1960 and never finished worse than fifth in 12 Olympic starts.",
+				"sv": "Vann 86 av 161 lopp mellan 1955 och 1960 och var aldrig sämre än femma i tolv OS-starter."
+			}
+		},
+		"longevity": {
+			"value": 84,
+			"rationale": {
+				"en": "World-class from 1954 to 1964, winning Olympic 50 km gold at 34 in his final season.",
+				"sv": "I världsklass från 1954 till 1964, med OS-guld på 5 mil vid 34 års ålder under sin sista säsong."
+			}
+		},
+		"fieldDepth": {
+			"value": 62,
+			"rationale": {
+				"en": "A mid-century field of a few Nordic nations and the Soviet Union.",
+				"sv": "Ett startfält från mitten av 1900-talet med några få nordiska nationer och Sovjetunionen."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A Swedish national hero famed for his toughness, little known outside winter sports.",
+				"sv": "En svensk nationalhjälte berömd för sin seghet, föga känd utanför vintersporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Nine Olympic medals (four gold) at the 1956, 1960 and 1964 Winter Games, a Winter Olympic record until 1988.",
+				"sv": "Nio OS-medaljer (fyra guld) vid vinterspelen 1956, 1960 och 1964, rekord för olympiska vinterspel fram till 1988."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sixten_Jernberg"
+		},
+		{
+			"text": {
+				"en": "Four world championship golds: the 50 km and relay in both 1958 and 1962.",
+				"sv": "Fyra VM-guld: på 5 mil och i stafett både 1958 och 1962."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sixten_Jernberg"
+		},
+		{
+			"text": {
+				"en": "134 wins from 363 starts between 1952 and 1964, plus two Vasaloppet victories.",
+				"sv": "134 segrar på 363 starter mellan 1952 och 1964, samt två segrar i Vasaloppet."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sixten_Jernberg"
+		}
+	],
+	"wikipedia": {
+		"en": "Sixten Jernberg",
+		"sv": "Sixten Jernberg"
+	},
+	"image": {
+		"file": "Sixten Jernberg.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Sixten_Jernberg.jpg",
+		"author": "User:Mr Bullitt",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Mr_Bullitt&amp;action=edit&amp;redlink=1",
+		"license": "CC0",
+		"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+		"rendered": "Sixten Jernberg.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

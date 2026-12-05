@@ -1,0 +1,83 @@
+{
+	"id": "Q271360",
+	"slug": "luciana-aymar",
+	"name": "Luciana Aymar",
+	"summary": {
+		"en": "A record eight FIH Player of the Year awards, two World Cups and six Champions Trophies. Field hockey's small player pool, few nations and modest pay hold her back.",
+		"sv": "Rekordartade åtta utmärkelser som FIH:s bästa spelare, två VM-guld och sex titlar i Champions Trophy. Landhockeyns begränsade utövarskara, få nationer och blygsamma löner håller henne tillbaka."
+	},
+	"sport": "field-hockey",
+	"gender": "f",
+	"countries": ["ARG"],
+	"career": {
+		"start": 1998,
+		"end": 2014
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Eight FIH Player of the Year awards, more than anyone else, made her widely regarded as the greatest women's player ever.",
+				"sv": "Åtta utmärkelser som FIH:s bästa spelare, fler än någon annan, gjorde att hon av många räknas som den bästa kvinnliga spelaren genom tiderna."
+			}
+		},
+		"longevity": {
+			"value": 93,
+			"rationale": {
+				"en": "World Player of the Year across twelve years, from 2001 to 2013, in a sixteen-year international career.",
+				"sv": "Utsedd till världens bästa spelare under ett spann på tolv år, från 2001 till 2013, under en sexton år lång landslagskarriär."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A competitive field led by the Netherlands, Australia, Germany and China, though few nations contend seriously.",
+				"sv": "Hård konkurrens med Nederländerna, Australien, Tyskland och Kina i täten, även om få nationer slåss på allvar om titlarna."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "A national star in Argentina who made 'Las Leonas' famous and is the defining figure of women's hockey.",
+				"sv": "En nationell stjärna i Argentina som gjorde 'Las Leonas' berömda och är damhockeyns stora förgrundsgestalt."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "FIH Player of the Year a record eight times (2001, 2004, 2005, 2007–2010, 2013).",
+				"sv": "Utsedd till FIH:s bästa spelare rekordmånga åtta gånger (2001, 2004, 2005, 2007–2010, 2013)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Luciana_Aymar"
+		},
+		{
+			"text": {
+				"en": "World Cup champion in 2002 and 2010, and six Champions Trophy titles.",
+				"sv": "Världsmästare 2002 och 2010 samt sex titlar i Champions Trophy."
+			},
+			"source": "https://en.wikipedia.org/wiki/Luciana_Aymar"
+		},
+		{
+			"text": {
+				"en": "Four Olympic medals (silver 2000 and 2012, bronze 2004 and 2008) and 376 caps for Argentina.",
+				"sv": "Fyra OS-medaljer (silver 2000 och 2012, brons 2004 och 2008) och 376 landskamper för Argentina."
+			},
+			"source": "https://en.wikipedia.org/wiki/Luciana_Aymar"
+		}
+	],
+	"wikipedia": {
+		"en": "Luciana Aymar",
+		"sv": "Luciana Aymar"
+	},
+	"image": {
+		"file": "Luciana Aymar.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Luciana_Aymar.jpg",
+		"author": "Nick Robinson",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Luciana Aymar.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

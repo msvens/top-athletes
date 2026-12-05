@@ -1,0 +1,83 @@
+{
+	"id": "Q1334428",
+	"slug": "johannes-thingnes-bo",
+	"name": "Johannes Thingnes Bø",
+	"summary": {
+		"en": "Five World Cup overall titles, 23 world titles and a record 16 individual wins in one season. Biathlon is raced seriously in few nations, mostly in Europe, for modest money, which holds him back.",
+		"sv": "Fem totalsegrar i världscupen, 23 VM-guld och rekordet 16 individuella segrar under en säsong. Skidskytte bedrivs seriöst i bara ett fåtal nationer, främst i Europa, för blygsamma pengar, vilket håller honom tillbaka."
+	},
+	"sport": "biathlon",
+	"gender": "m",
+	"countries": ["NOR"],
+	"career": {
+		"start": 2013,
+		"end": 2025
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Set the single-season record of 16 individual World Cup wins in 2018–19 and won five overall titles in six seasons.",
+				"sv": "Satte rekordet med 16 individuella världscupsegrar under en säsong, 2018–19, och tog fem totalsegrar på sex säsonger."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "World-class from 2014 until retiring at the top in 2025.",
+				"sv": "I världsklass från 2014 tills han slutade på toppen 2025."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "A modern professional field with strong French, German and Norwegian rivals.",
+				"sv": "Modern professionell konkurrens med starka franska, tyska och norska rivaler."
+			}
+		},
+		"culturalImpact": {
+			"value": 48,
+			"rationale": {
+				"en": "A star in Norway and across biathlon's European heartland, little known beyond winter sports.",
+				"sv": "En stjärna i Norge och i skidskyttets europeiska kärnländer, föga känd utanför vintersporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five World Cup overall titles, in 2018–19, 2019–20, 2020–21, 2022–23 and 2023–24.",
+				"sv": "Fem totalsegrar i världscupen: 2018–19, 2019–20, 2020–21, 2022–23 och 2023–24."
+			},
+			"source": "https://en.wikipedia.org/wiki/Johannes_Thingnes_B%C3%B8"
+		},
+		{
+			"text": {
+				"en": "Five Olympic gold medals and 23 world championship gold medals.",
+				"sv": "Fem OS-guld och 23 VM-guld."
+			},
+			"source": "https://en.wikipedia.org/wiki/Johannes_Thingnes_B%C3%B8"
+		},
+		{
+			"text": {
+				"en": "134 World Cup wins, 91 of them individual, including a record 16 individual wins in 2018–19.",
+				"sv": "134 världscupsegrar, varav 91 individuella, däribland rekordet 16 individuella segrar 2018–19."
+			},
+			"source": "https://en.wikipedia.org/wiki/Johannes_Thingnes_B%C3%B8"
+		}
+	],
+	"wikipedia": {
+		"en": "Johannes Thingnes Bø",
+		"sv": "Johannes Thingnes Bø"
+	},
+	"image": {
+		"file": "2023-02-19 BMW IBU World Championships Biathlon Oberhof 2023 – Johannes Thingnes Bø by Sandro Halank–001.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:2023-02-19_BMW_IBU_World_Championships_Biathlon_Oberhof_2023_%E2%80%93_Johannes_Thingnes_B%C3%B8_by_Sandro_Halank%E2%80%93001.jpg",
+		"author": "Sandro Halank , Wikimedia Commons",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Sandro_Halank",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "2023-02-19 BMW IBU World Championships Biathlon Oberhof 2023 – Johannes Thingnes Bø by Sandro Halank–001.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

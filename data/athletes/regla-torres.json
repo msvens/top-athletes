@@ -1,0 +1,87 @@
+{
+	"id": "Q463578",
+	"slug": "regla-torres",
+	"name": "Regla Torres",
+	"summary": {
+		"en": "Three Olympic golds and two world titles with Cuba, and named the FIVB's best player of the 20th century. Volleyball has a broad base across many nations but modest pay, which holds her back.",
+		"sv": "Tre OS-guld och två VM-guld med Kuba, och utsedd av FIVB till 1900-talets bästa spelare. Volleybollen har en bred bas i många länder men blygsamma löner, vilket håller henne tillbaka."
+	},
+	"sport": "volleyball",
+	"discipline": {
+		"en": "Middle blocker",
+		"sv": "Center"
+	},
+	"gender": "f",
+	"countries": ["CUB"],
+	"career": {
+		"start": 1991,
+		"end": 2002
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "The centrepiece of Cuba's dynasty, MVP at both World Championships she won and the FIVB's player of the century.",
+				"sv": "Navet i Kubas dynasti, MVP vid båda de VM hon vann och FIVB:s århundradets spelare."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "Won major titles from the 1992 Olympics, at 17, to the 2000 Olympics, a short career by volleyball standards.",
+				"sv": "Vann stora titlar från OS 1992, vid 17 års ålder, till OS 2000, en kort karriär med volleybollmått mätt."
+			}
+		},
+		"fieldDepth": {
+			"value": 80,
+			"rationale": {
+				"en": "A strong 1990s field with China, Russia and Brazil, though fewer nations and less club money than today.",
+				"sv": "Stark konkurrens på 1990-talet med Kina, Ryssland och Brasilien, men färre nationer och mindre klubbpengar än i dag."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A legend in Cuba and among volleyball fans, but little known beyond the sport.",
+				"sv": "En legend på Kuba och bland volleybollfans, men föga känd utanför idrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Three Olympic gold medals with Cuba: 1992, 1996 and 2000.",
+				"sv": "Tre OS-guld med Kuba: 1992, 1996 och 2000."
+			},
+			"source": "https://en.wikipedia.org/wiki/Regla_Torres"
+		},
+		{
+			"text": {
+				"en": "World champion in 1994 and 1998, named MVP both times.",
+				"sv": "Världsmästare 1994 och 1998, utsedd till MVP båda gångerna."
+			},
+			"source": "https://en.wikipedia.org/wiki/Regla_Torres"
+		},
+		{
+			"text": {
+				"en": "Named the FIVB's Best Player of the 20th Century in 2001.",
+				"sv": "Utsedd av FIVB till 1900-talets bästa spelare 2001."
+			},
+			"source": "https://en.wikipedia.org/wiki/Regla_Torres"
+		}
+	],
+	"wikipedia": {
+		"en": "Regla Torres",
+		"sv": "Regla Torres"
+	},
+	"image": {
+		"file": "Regla torres.JPG",
+		"page": "https://commons.wikimedia.org/wiki/File:Regla_torres.JPG",
+		"author": "Kikelinone",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Kikelinone&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Regla torres.JPG|auto"
+	},
+	"researched": "2026-12-05"
+}

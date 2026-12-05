@@ -1,0 +1,83 @@
+{
+	"id": "Q273530",
+	"slug": "nadine-angerer",
+	"name": "Nadine Angerer",
+	"summary": {
+		"en": "Goalkeeper who won the 2007 World Cup without conceding a goal and was the 2013 FIFA World Player of the Year. Women's football has a huge, global field but far less money than the men's game.",
+		"sv": "Målvakten som vann VM 2007 utan att släppa in ett mål och utsågs till Fifas världens bästa spelare 2013. Damfotbollen har en enorm, global konkurrens men betydligt mindre pengar än herrfotbollen."
+	},
+	"sport": "football",
+	"gender": "f",
+	"countries": ["GER"],
+	"career": {
+		"start": 1996,
+		"end": 2015
+	},
+	"scores": {
+		"peak": {
+			"value": 85,
+			"rationale": {
+				"en": "A clean-sheet 2007 World Cup and the 2013 world award, the first goalkeeper to win it.",
+				"sv": "Höll nollan genom hela VM 2007 och vann priset som världens bästa spelare 2013, som första målvakt."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "Germany's first-choice goalkeeper from 2007 to 2015, after years as backup, with five European titles across her career.",
+				"sv": "Tysklands förstamålvakt 2007–2015, efter år som reserv, med fem EM-guld under karriären."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "Women's football in her era was thinner and less professional than today's game.",
+				"sv": "Damfotbollen under hennes epok hade tunnare konkurrens och var mindre professionell än dagens."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "Well known in Germany and among women's football fans, but little beyond.",
+				"sv": "Välkänd i Tyskland och bland dem som följer damfotboll, men föga känd utanför de kretsarna."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Won the 2007 Women's World Cup without conceding a goal, saving a penalty from Marta in the final.",
+				"sv": "Vann VM 2007 utan att släppa in ett mål och räddade en straff från Marta i finalen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nadine_Angerer"
+		},
+		{
+			"text": {
+				"en": "2013 FIFA World Player of the Year, the first goalkeeper to win the award.",
+				"sv": "Utsedd till Fifas världens bästa spelare 2013, som första målvakt att vinna priset."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nadine_Angerer"
+		},
+		{
+			"text": {
+				"en": "Two World Cups (2003 as an unused reserve, 2007) and five European Championships with Germany.",
+				"sv": "Två VM-guld (2003 som reserv utan speltid, 2007) och fem EM-guld med Tyskland."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nadine_Angerer"
+		}
+	],
+	"wikipedia": {
+		"en": "Nadine Angerer",
+		"sv": "Nadine Angerer"
+	},
+	"image": {
+		"file": "Nadine Angerer - UEFA EURO 2024 Fan Zone Hamburg 04.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Nadine_Angerer_-_UEFA_EURO_2024_Fan_Zone_Hamburg_04.jpg",
+		"author": "Frank Schwichtenberg",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Huhu_Uet",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Nadine Angerer - UEFA EURO 2024 Fan Zone Hamburg 04.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

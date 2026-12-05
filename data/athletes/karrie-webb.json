@@ -1,0 +1,83 @@
+{
+	"id": "Q271024",
+	"slug": "karrie-webb",
+	"name": "Karrie Webb",
+	"summary": {
+		"en": "Seven majors and the youngest career Grand Slam, the world's best from 1999 to 2001 before Sorenstam took over. Women's golf pays modestly and draws few nations.",
+		"sv": "Sju majorsegrar och den yngsta att fullborda en karriär-Grand Slam, världens bästa 1999–2001 innan Sörenstam tog över. Damgolfen ger blygsamma inkomster och lockar få nationer."
+	},
+	"sport": "golf",
+	"gender": "f",
+	"countries": ["AUS"],
+	"career": {
+		"start": 1994,
+		"end": 2017
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Won six majors from 1999 to 2002 and two Player of the Year awards, clearly the world's best before Sorenstam's surge.",
+				"sv": "Vann sex majortävlingar 1999–2002 och utsågs två gånger till Player of the Year, klart bäst i världen före Sörenstams genombrott på allvar."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "A top contender from her 1996 rookie season to her 2006 Kraft Nabisco win, and winning into the 2010s.",
+				"sv": "Tillhörde toppen från debutsäsongen 1996 till segern i Kraft Nabisco 2006, och fortsatte att vinna in på 2010-talet."
+			}
+		},
+		"fieldDepth": {
+			"value": 84,
+			"rationale": {
+				"en": "A strong, increasingly international LPGA, slightly narrower than today's Asian-dominated field.",
+				"sv": "En stark och alltmer internationell LPGA-tour, något smalare än dagens asiatiskt dominerade startfält."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "A leading figure in women's golf and a mentor to Australian players, but little known outside the sport.",
+				"sv": "En ledande profil inom damgolfen och mentor för australiska spelare, men föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven major championships, including back-to-back U.S. Women's Opens in 2000 and 2001.",
+				"sv": "Sju majortitlar, däribland två raka segrar i U.S. Women's Open 2000 och 2001."
+			},
+			"source": "https://en.wikipedia.org/wiki/Karrie_Webb"
+		},
+		{
+			"text": {
+				"en": "Youngest player to complete the LPGA Career Grand Slam (2001), and won a Super Career Grand Slam in 2002.",
+				"sv": "Yngsta spelaren att fullborda en karriär-Grand Slam på LPGA-touren (2001), och tog en Super Career Grand Slam 2002."
+			},
+			"source": "https://en.wikipedia.org/wiki/Karrie_Webb"
+		},
+		{
+			"text": {
+				"en": "41 LPGA Tour wins, with Player of the Year awards in 1999 and 2000 and three money titles.",
+				"sv": "41 segrar på LPGA-touren, utsedd till Player of the Year 1999 och 2000 och tre gånger etta i penningligan."
+			},
+			"source": "https://en.wikipedia.org/wiki/Karrie_Webb"
+		}
+	],
+	"wikipedia": {
+		"en": "Karrie Webb",
+		"sv": "Karrie Webb"
+	},
+	"image": {
+		"file": "2009 LPGA Championship - Karrie Webb (6).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:2009_LPGA_Championship_-_Karrie_Webb_(6).jpg",
+		"author": "Keith Allison from Baltimore, USA",
+		"authorUrl": "https://www.flickr.com/people/27003603@N00",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "2009 LPGA Championship - Karrie Webb (6).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

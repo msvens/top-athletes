@@ -1,0 +1,76 @@
+{
+	"id": "Q312684",
+	"slug": "sawao-kato",
+	"name": "Sawao Katō",
+	"summary": {
+		"en": "Eight Olympic golds, the most by any male gymnast, including two all-around titles in Japan's 1960s–70s team dynasty. Gymnastics is a small sport with little money, and the field was narrower then.",
+		"sv": "Åtta OS-guld, flest av alla manliga gymnaster, varav två i mångkampen under det japanska landslagets storhetstid på 1960- och 70-talen. Gymnastik är en liten idrott med lite pengar, och konkurrensen var smalare då."
+	},
+	"sport": "gymnastics",
+	"gender": "m",
+	"countries": ["JPN"],
+	"career": {
+		"start": 1968,
+		"end": 1976
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Olympic all-around champion in 1968 and 1972, with six golds across those two Games.",
+				"sv": "Olympisk mästare i mångkamp 1968 och 1972, med sex guld vid de två spelen."
+			}
+		},
+		"longevity": {
+			"value": 84,
+			"rationale": {
+				"en": "Olympic gold at three Games (1968–1976), a long span at the top for a gymnast.",
+				"sv": "OS-guld vid tre olympiska spel (1968–1976), en lång tid i toppen för en gymnast."
+			}
+		},
+		"fieldDepth": {
+			"value": 72,
+			"rationale": {
+				"en": "A Cold War field contested seriously by Japan, the Soviet Union and a few European nations, like the women's field then.",
+				"sv": "Kalla krigets konkurrens, där Japan, Sovjetunionen och ett fåtal europeiska nationer satsade seriöst, precis som på damsidan då."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "Revered in Japan and among gymnastics fans, but little known beyond the sport.",
+				"sv": "Vördad i Japan och bland gymnastikfans, men föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "12 Olympic medals (8 gold, 3 silver, 1 bronze) at the 1968, 1972 and 1976 Games.",
+				"sv": "12 OS-medaljer (8 guld, 3 silver, 1 brons) vid spelen 1968, 1972 och 1976."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sawao_Kat%C5%8D"
+		},
+		{
+			"text": {
+				"en": "Olympic all-around champion in 1968 and 1972, and all-around silver in 1976.",
+				"sv": "Olympisk mästare i mångkamp 1968 och 1972 samt silver i mångkampen 1976."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sawao_Kat%C5%8D"
+		}
+	],
+	"wikipedia": {
+		"en": "Sawao Katō",
+		"sv": "Sawao Katō"
+	},
+	"image": {
+		"file": "Sawao Kato 1970.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Sawao_Kato_1970.jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Sawao Kato 1970.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

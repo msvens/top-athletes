@@ -1,0 +1,83 @@
+{
+	"id": "Q155010",
+	"slug": "gino-bartali",
+	"name": "Gino Bartali",
+	"summary": {
+		"en": "Two Tours ten years apart, three Giros and seven Monuments, rivalling Coppi. Road cycling's modest player pool and few competing nations hold him back.",
+		"sv": "Två segrar i Tour de France med tio års mellanrum, tre i Giro d'Italia och sju monument, i rivalitet med Coppi. Landsvägscyklingens begränsade antal utövare och få tävlande nationer håller honom tillbaka."
+	},
+	"sport": "cycling",
+	"gender": "m",
+	"countries": ["ITA"],
+	"career": {
+		"start": 1935,
+		"end": 1954
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "The best climber of his era, winning the Tour and Giro, though he shared the top with Coppi after the war.",
+				"sv": "Sin tids bästa klättrare, med segrar i både Touren och Girot, även om han efter kriget fick dela tronen med Coppi."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Won Grand Tours from 1936 to 1948, despite the war taking several prime seasons.",
+				"sv": "Vann Grand Tours från 1936 till 1948, trots att kriget tog flera av hans bästa säsonger."
+			}
+		},
+		"fieldDepth": {
+			"value": 48,
+			"rationale": {
+				"en": "A small peloton drawn mainly from Italy, France, Belgium and a few neighbours.",
+				"sv": "En liten klunga med cyklister främst från Italien, Frankrike, Belgien och några grannländer."
+			}
+		},
+		"culturalImpact": {
+			"value": 78,
+			"rationale": {
+				"en": "An Italian icon, honoured as Righteous Among the Nations for helping Jews during the war.",
+				"sv": "En italiensk ikon, hedrad som Rättfärdig bland folken för att ha hjälpt judar under kriget."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Won the Tour de France in 1938 and 1948, the longest gap between two Tour wins.",
+				"sv": "Vann Tour de France 1938 och 1948, det längsta uppehållet mellan två Toursegrar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gino_Bartali"
+		},
+		{
+			"text": {
+				"en": "Won the Giro d'Italia in 1936, 1937 and 1946.",
+				"sv": "Vann Giro d'Italia 1936, 1937 och 1946."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gino_Bartali"
+		},
+		{
+			"text": {
+				"en": "Seven Monuments: four Milan–San Remos and three Giri di Lombardia.",
+				"sv": "Sju monument: fyra segrar i Milano–San Remo och tre i Giro di Lombardia."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gino_Bartali"
+		}
+	],
+	"wikipedia": {
+		"en": "Gino Bartali",
+		"sv": "Gino Bartali"
+	},
+	"image": {
+		"file": "Gino Bartali 1963.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Gino_Bartali_1963.jpg",
+		"author": "Angelo Cozzi",
+		"authorUrl": "https://www.wikidata.org/wiki/Q48825460",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Gino Bartali 1963.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

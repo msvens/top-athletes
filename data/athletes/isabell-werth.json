@@ -1,0 +1,76 @@
+{
+	"id": "Q238769",
+	"slug": "isabell-werth",
+	"name": "Isabell Werth",
+	"summary": {
+		"en": "Eight Olympic golds across seven Games, the most decorated equestrian ever, winning dressage titles over three decades. Equestrian has a fairly small field of nations and modest prize money, which holds her back.",
+		"sv": "Åtta OS-guld under sju spel och den mest medaljerade ryttaren genom tiderna, med titlar i dressyr under tre decennier. Ridsporten har relativt få nationer i konkurrensen och blygsamma prispengar, vilket håller henne tillbaka."
+	},
+	"sport": "equestrian",
+	"gender": "f",
+	"countries": ["GER"],
+	"career": {
+		"start": 1989,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "World number one in dressage in both the 1990s and the late 2010s, with nine world titles and Olympic individual gold.",
+				"sv": "Världsetta i dressyr både på 1990-talet och i slutet av 2010-talet, med nio VM-guld och individuellt OS-guld."
+			}
+		},
+		"longevity": {
+			"value": 100,
+			"rationale": {
+				"en": "Olympic medals at seven Games from 1992 to 2024 and still winning world medals in 2026.",
+				"sv": "OS-medaljer vid sju spel från 1992 till 2024 och fortfarande VM-medaljer 2026."
+			}
+		},
+		"fieldDepth": {
+			"value": 80,
+			"rationale": {
+				"en": "Dressage is open to men and women alike but led by a small group of European nations.",
+				"sv": "Dressyren är öppen för både män och kvinnor men domineras av en liten grupp europeiska nationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A sporting icon in Germany and the face of dressage, but little known outside equestrian circles.",
+				"sv": "En idrottsikon i Tyskland och dressyrens ansikte utåt, men föga känd utanför ridsportkretsar."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "14 Olympic medals (8 gold, 6 silver) at seven Games from 1992 to 2024, including individual dressage gold in 1996.",
+				"sv": "14 OS-medaljer (8 guld, 6 silver) vid sju spel från 1992 till 2024, däribland individuellt guld i dressyr 1996."
+			},
+			"source": "https://en.wikipedia.org/wiki/Isabell_Werth"
+		},
+		{
+			"text": {
+				"en": "Nine world championship golds and five FEI Dressage World Cup Final titles.",
+				"sv": "Nio VM-guld och fem segrar i världscupfinalen i dressyr (FEI Dressage World Cup Final)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Isabell_Werth"
+		}
+	],
+	"wikipedia": {
+		"en": "Isabell Werth",
+		"sv": "Isabell Werth"
+	},
+	"image": {
+		"file": "Isabell Werth.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Isabell_Werth.jpg",
+		"author": "No machine-readable author provided. FunkyPony assumed (based on copyright claims).",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:FunkyPony&amp;action=edit&amp;redlink=1",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Isabell Werth.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

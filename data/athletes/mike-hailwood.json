@@ -1,0 +1,83 @@
+{
+	"id": "Q173147",
+	"slug": "mike-hailwood",
+	"name": "Mike Hailwood",
+	"summary": {
+		"en": "Nine Grand Prix world titles in three classes and 14 Isle of Man TT wins. Motorcycle racing has a small player pool and few nations, and his era paid far less, which holds him back.",
+		"sv": "Nio VM-titlar i Grand Prix-racing i tre klasser och 14 segrar i Isle of Man TT. Roadracingen har få utövare och få nationer, och under hans tid var ersättningarna långt lägre, vilket håller honom tillbaka."
+	},
+	"sport": "motorcycle-racing",
+	"gender": "m",
+	"countries": ["GBR"],
+	"career": {
+		"start": 1958,
+		"end": 1979
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Four straight 500cc titles from 1962 to 1965, then won 250cc and 350cc titles together in 1966 and 1967.",
+				"sv": "Fyra raka VM-titlar i 500cc 1962–1965, därefter dubbla titlar i 250cc och 350cc både 1966 och 1967."
+			}
+		},
+		"longevity": {
+			"value": 76,
+			"rationale": {
+				"en": "World titles from 1961 to 1967, plus a famous TT win on his 1978 comeback at 38.",
+				"sv": "VM-titlar från 1961 till 1967, plus en berömd TT-seger vid comebacken 1978, 38 år gammal."
+			}
+		},
+		"fieldDepth": {
+			"value": 60,
+			"rationale": {
+				"en": "A thin, mostly European grid with few competitive factory machines.",
+				"sv": "Ett tunt, till största delen europeiskt startfält med få konkurrenskraftiga fabriksmaskiner."
+			}
+		},
+		"culturalImpact": {
+			"value": 70,
+			"rationale": {
+				"en": "A British idol nicknamed 'Mike the Bike', widely seen as one of the most naturally gifted riders.",
+				"sv": "Brittisk idol med smeknamnet 'Mike the Bike', allmänt ansedd som en av de största naturbegåvningarna bland förarna."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Nine world titles: 500cc (1962–1965), 350cc (1966, 1967) and 250cc (1961, 1966, 1967).",
+				"sv": "Nio VM-titlar: 500cc (1962–1965), 350cc (1966, 1967) och 250cc (1961, 1966, 1967)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Mike_Hailwood"
+		},
+		{
+			"text": {
+				"en": "76 Grand Prix wins from 1958 to 1967.",
+				"sv": "76 Grand Prix-segrar från 1958 till 1967."
+			},
+			"source": "https://en.wikipedia.org/wiki/Mike_Hailwood"
+		},
+		{
+			"text": {
+				"en": "14 Isle of Man TT wins, including the 1978 Formula I race after 11 years away.",
+				"sv": "14 segrar i Isle of Man TT, däribland Formula I-loppet 1978 efter 11 års frånvaro."
+			},
+			"source": "https://en.wikipedia.org/wiki/Mike_Hailwood"
+		}
+	],
+	"wikipedia": {
+		"en": "Mike Hailwood",
+		"sv": "Mike Hailwood"
+	},
+	"image": {
+		"file": "Mike Hailwood.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Mike_Hailwood.jpg",
+		"author": "Jack de Nijs for Anefo",
+		"authorUrl": "https://commons.wikimedia.org/wiki/Category:Jack_de_Nijs",
+		"license": "CC BY-SA 3.0 nl",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+		"rendered": "Mike Hailwood.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

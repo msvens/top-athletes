@@ -1,0 +1,83 @@
+{
+	"id": "Q457594",
+	"slug": "carolina-marin",
+	"name": "Carolina Marín",
+	"summary": {
+		"en": "Olympic champion in 2016 and three-time world champion, breaking Asia's grip on women's badminton. A big player pool, but modest prize money and narrow global reach hold her back.",
+		"sv": "OS-guld 2016 och tre VM-guld, och hon bröt Asiens grepp om damernas badminton. Många utövare, men blygsamma prispengar och begränsad global räckvidd håller henne tillbaka."
+	},
+	"sport": "badminton",
+	"gender": "f",
+	"countries": ["ESP"],
+	"career": {
+		"start": 2009,
+		"end": 2024
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "World champion in 2014, 2015 and 2018 and Olympic champion in 2016, sharing the top with Tai Tzu-ying and others.",
+				"sv": "Världsmästare 2014, 2015 och 2018 och olympisk mästare 2016, men delade tronen med Tai Tzu-ying och andra."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "A title contender from 2014 to 2024 despite two serious knee injuries.",
+				"sv": "En titelkandidat från 2014 till 2024 trots två allvarliga knäskador."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "A modern professional field, deepest in East and Southeast Asia.",
+				"sv": "Modern, professionell konkurrens, med störst bredd i Öst- och Sydostasien."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "A national star in Spain and the first European to win Olympic gold in women's singles.",
+				"sv": "En nationell stjärna i Spanien och den första européen att vinna OS-guld i damsingel."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic women's singles champion in 2016.",
+				"sv": "OS-guld i damsingel 2016."
+			},
+			"source": "https://en.wikipedia.org/wiki/Carolina_Mar%C3%ADn"
+		},
+		{
+			"text": {
+				"en": "World champion in 2014, 2015 and 2018.",
+				"sv": "Världsmästare 2014, 2015 och 2018."
+			},
+			"source": "https://en.wikipedia.org/wiki/Carolina_Mar%C3%ADn"
+		},
+		{
+			"text": {
+				"en": "Seven European Championship singles titles between 2014 and 2024.",
+				"sv": "Sju EM-guld i singel mellan 2014 och 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Carolina_Mar%C3%ADn"
+		}
+	],
+	"wikipedia": {
+		"en": "Carolina Marín",
+		"sv": "Carolina Marín"
+	},
+	"image": {
+		"file": "Carolin Marin.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Carolin_Marin.jpg",
+		"author": "TSportsasia",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:TSportsasia&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Carolin Marin.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,86 @@
+{
+	"id": "Q155164",
+	"slug": "imran-khan",
+	"name": "Imran Khan",
+	"summary": {
+		"en": "362 Test wickets at 22.81 and 3,807 runs, then led Pakistan to the 1992 World Cup. Cricket has a large player pool and good pay, but few nations play it seriously, which holds him back.",
+		"sv": "362 wickets och 3 807 runs i testcricket, med ett bowlingsnitt på 22,81, och därefter kapten när Pakistan vann VM 1992. Cricket har många utövare och bra betalt, men få nationer spelar på allvar, vilket håller honom tillbaka."
+	},
+	"sport": "cricket",
+	"discipline": {
+		"en": "All-rounder",
+		"sv": "Allrounder"
+	},
+	"gender": "m",
+	"countries": ["PAK"],
+	"career": {
+		"start": 1971,
+		"end": 1992
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "In the early 1980s the world's most feared fast bowler and a genuine Test batsman, leading the great all-rounder era.",
+				"sv": "I början av 1980-talet världens mest fruktade snabba bowlare och en fullvärdig slagman i testcricket, främst under de stora allroundernas era."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Two decades in Test cricket, world-class from the late 1970s until the 1992 World Cup despite a long shin injury.",
+				"sv": "Två decennier i testcricket, i världsklass från slutet av 1970-talet till VM 1992 trots en långvarig skenbensskada."
+			}
+		},
+		"fieldDepth": {
+			"value": 62,
+			"rationale": {
+				"en": "Only seven or eight Test nations, semi-professional pay for much of it, and South Africa isolated throughout.",
+				"sv": "Bara sju eller åtta testnationer, halvprofessionella villkor under stora delar av tiden och Sydafrika isolerat hela perioden."
+			}
+		},
+		"culturalImpact": {
+			"value": 92,
+			"rationale": {
+				"en": "A national hero who later became Prime Minister of Pakistan, famous far beyond cricket.",
+				"sv": "En nationalhjälte som senare blev Pakistans premiärminister, berömd långt utanför cricketen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "362 Test wickets at 22.81 and 3,807 runs at 37.69 in 88 Tests.",
+				"sv": "362 wickets med snittet 22,81 och 3 807 runs med snittet 37,69 på 88 testmatcher."
+			},
+			"source": "https://en.wikipedia.org/wiki/Imran_Khan"
+		},
+		{
+			"text": {
+				"en": "Captained Pakistan to its first Cricket World Cup title in 1992, top-scoring in the final.",
+				"sv": "Kapten när Pakistan tog sitt första VM-guld i cricket 1992 och gjorde flest runs i finalen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Imran_Khan"
+		},
+		{
+			"text": {
+				"en": "Reached 3,000 runs and 300 wickets in 75 Tests; inducted into the ICC Cricket Hall of Fame in 2009.",
+				"sv": "Nådde 3 000 runs och 300 wickets på 75 testmatcher; invald i ICC Cricket Hall of Fame 2009."
+			},
+			"source": "https://en.wikipedia.org/wiki/Imran_Khan"
+		}
+	],
+	"wikipedia": {
+		"en": "Imran Khan"
+	},
+	"image": {
+		"file": "Prime Minister Imran Khan Adresses the Forum 01.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Imran_Khan_Adresses_the_Forum_01.jpg",
+		"author": "Imran Khan",
+		"authorUrl": "https://m.youtube.com/@ImranKhanOfficialChannel",
+		"license": "CC BY 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+		"rendered": "Prime Minister Imran Khan Adresses the Forum 01.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

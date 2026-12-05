@@ -1,0 +1,83 @@
+{
+	"id": "Q449073",
+	"slug": "ben-ainslie",
+	"name": "Ben Ainslie",
+	"summary": {
+		"en": "Medals at five straight Olympics, including four golds, the best record in Olympic sailing. Sailing has few regular practitioners and modest pay, which holds him back.",
+		"sv": "Medaljer vid fem raka OS, varav fyra guld, den bästa meritlistan i OS-seglingens historia. Segling har få regelbundna utövare och blygsamma inkomster, vilket håller honom tillbaka."
+	},
+	"sport": "sailing",
+	"gender": "m",
+	"countries": ["GBR"],
+	"career": {
+		"start": 1996,
+		"end": 2024
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Four straight Olympic golds and six Finn Gold Cups, the most dominant Olympic sailor of the modern era.",
+				"sv": "Fyra raka OS-guld och sex Finn Gold Cup-segrar, den mest dominanta OS-seglaren i modern tid."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "Olympic medals from 1996 to 2012, then America's Cup and SailGP helmsman until 2024.",
+				"sv": "OS-medaljer från 1996 till 2012, därefter rorsman i America's Cup och SailGP fram till 2024."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A global Olympic field, though serious contenders come from a limited group of well-funded sailing nations.",
+				"sv": "Global OS-konkurrens, även om de verkliga utmanarna kommer från en begränsad grupp seglingsnationer med goda resurser."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A knighted British sporting star who brought the America's Cup back into British focus, but known mainly to sailing fans.",
+				"sv": "En adlad brittisk idrottsstjärna som satte America's Cup i brittiskt fokus igen, men som främst är känd bland seglingsintresserade."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic gold in 2000 (Laser) and 2004, 2008 and 2012 (Finn), after silver in 1996.",
+				"sv": "OS-guld 2000 (Laser) samt 2004, 2008 och 2012 (Finnjolle), efter silver 1996."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ben_Ainslie"
+		},
+		{
+			"text": {
+				"en": "Six Finn Gold Cup world titles and two Laser world titles.",
+				"sv": "Sex VM-titlar i Finnjolle (Finn Gold Cup) och två VM-titlar i Laser."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ben_Ainslie"
+		},
+		{
+			"text": {
+				"en": "Tactician for Oracle Team USA in its 2013 America's Cup comeback win.",
+				"sv": "Taktiker i Oracle Team USA när laget vände och vann America's Cup 2013."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ben_Ainslie"
+		}
+	],
+	"wikipedia": {
+		"en": "Ben Ainslie",
+		"sv": "Ben Ainslie"
+	},
+	"image": {
+		"file": "Sir Charles Benedict Ainslie in 2014.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Sir_Charles_Benedict_Ainslie_in_2014.jpg",
+		"author": "Hpeterswald",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Hpeterswald&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Sir Charles Benedict Ainslie in 2014.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

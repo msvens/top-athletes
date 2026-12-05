@@ -1,0 +1,83 @@
+{
+	"id": "Q725776",
+	"slug": "byron-nelson",
+	"name": "Byron Nelson",
+	"summary": {
+		"en": "Five majors and a 1945 season of 18 wins, 11 in a row, still unmatched. Golf pays richly and has many players, but he starred before big prize money and retired at 34.",
+		"sv": "Fem majors och en säsong 1945 med 18 segrar, 11 av dem i rad, ännu oöverträffat. Golfen betalar rikligt och har många utövare, men hans storhetstid kom före de stora prispengarna och han slutade vid 34 års ålder."
+	},
+	"sport": "golf",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1932,
+		"end": 1946
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Won 18 events and 11 straight in 1945, though wartime absences thinned the fields he beat.",
+				"sv": "Vann 18 tävlingar, varav 11 raka, 1945, även om frånvaron under kriget tunnade ut startfälten han besegrade."
+			}
+		},
+		"longevity": {
+			"value": 70,
+			"rationale": {
+				"en": "A major winner from 1937 to 1945 before retiring to his ranch in 1946.",
+				"sv": "Majorvinnare från 1937 till 1945, innan han drog sig tillbaka till sin ranch 1946."
+			}
+		},
+		"fieldDepth": {
+			"value": 50,
+			"rationale": {
+				"en": "A segregated, largely American field, further depleted by war service in 1944 and 1945.",
+				"sv": "Ett segregerat, till största delen amerikanskt startfält, ytterligare uttunnat av krigstjänst 1944 och 1945."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "His 1945 streak is golf legend, and a long-running PGA Tour event carries his name.",
+				"sv": "Hans segersvit 1945 är en golflegend, och en anrik tävling på PGA-touren bär hans namn."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five major championships: the Masters in 1937 and 1942, the U.S. Open in 1939 and the PGA Championship in 1940 and 1945.",
+				"sv": "Fem majortitlar: Masters 1937 och 1942, US Open 1939 och PGA Championship 1940 och 1945."
+			},
+			"source": "https://en.wikipedia.org/wiki/Byron_Nelson"
+		},
+		{
+			"text": {
+				"en": "Won 18 PGA Tour events in 1945, including a record 11 in a row, with a 68.33 scoring average.",
+				"sv": "Vann 18 tävlingar på PGA-touren 1945, varav rekordmånga 11 i rad, med ett snittresultat på 68,33 slag."
+			},
+			"source": "https://en.wikipedia.org/wiki/Byron_Nelson"
+		},
+		{
+			"text": {
+				"en": "52 PGA Tour wins.",
+				"sv": "52 segrar på PGA-touren."
+			},
+			"source": "https://en.wikipedia.org/wiki/Byron_Nelson"
+		}
+	],
+	"wikipedia": {
+		"en": "Byron Nelson",
+		"sv": "Byron Nelson"
+	},
+	"image": {
+		"file": "Byron Nelson by Acme, 1944.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Byron_Nelson_by_Acme,_1944.jpg",
+		"author": "Acme Telephoto",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Byron Nelson by Acme, 1944.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

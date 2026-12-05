@@ -10,7 +10,7 @@
 		"values": {
 			"m": {
 				"practitioners": {
-					"value": 230000000.0,
+					"value": 230000000,
 					"basis": "FIFA Big Count 2006 reported ~265M players (registered + regular unregistered), ~90% male; held roughly flat.",
 					"sources": [],
 					"confidence": "estimate"
@@ -22,7 +22,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 18000000.0,
+					"value": 18000000,
 					"basis": "Club wages: the ~50th best-paid footballer earns roughly $15–20M/yr in salary.",
 					"sources": [],
 					"confidence": "estimate"
@@ -30,7 +30,7 @@
 			},
 			"f": {
 				"practitioners": {
-					"value": 35000000.0,
+					"value": 35000000,
 					"basis": "FIFA Big Count 2006 ~26M female players; strong growth since (FIFA women's football surveys).",
 					"sources": [],
 					"confidence": "estimate"
@@ -42,7 +42,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 200000.0,
+					"value": 200000,
 					"basis": "Top women's club salaries ~$0.5–1M; the ~50th best-paid around $200k.",
 					"sources": [],
 					"confidence": "estimate"
@@ -61,7 +61,7 @@
 		"values": {
 			"m": {
 				"practitioners": {
-					"value": 40000000.0,
+					"value": 40000000,
 					"basis": "Club athletics plus organised road/trail racing (race finishers), male share; casual jogging excluded.",
 					"sources": [],
 					"confidence": "estimate"
@@ -73,7 +73,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 200000.0,
+					"value": 200000,
 					"basis": "Prize money + appearance fees (Diamond League, majors); the ~50th best-earning man about $200k.",
 					"sources": [],
 					"confidence": "estimate"
@@ -81,7 +81,7 @@
 			},
 			"f": {
 				"practitioners": {
-					"value": 25000000.0,
+					"value": 25000000,
 					"basis": "As for men, female share of club athletics and organised racing.",
 					"sources": [],
 					"confidence": "estimate"
@@ -93,7 +93,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 180000.0,
+					"value": 180000,
 					"basis": "Equal Diamond League prize money; slightly fewer high-fee road races.",
 					"sources": [],
 					"confidence": "estimate"
@@ -112,7 +112,7 @@
 		"values": {
 			"m": {
 				"practitioners": {
-					"value": 15000000.0,
+					"value": 15000000,
 					"basis": "Club/competitive swimmers worldwide (incl. masters, school teams); leisure swimming excluded.",
 					"sources": [],
 					"confidence": "estimate"
@@ -124,7 +124,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 80000.0,
+					"value": 80000,
 					"basis": "Little prize money; national-federation stipends and meet prizes; ~50th man about $80k.",
 					"sources": [],
 					"confidence": "estimate"
@@ -132,7 +132,7 @@
 			},
 			"f": {
 				"practitioners": {
-					"value": 14000000.0,
+					"value": 14000000,
 					"basis": "As for men; near gender parity in club swimming.",
 					"sources": [],
 					"confidence": "estimate"
@@ -144,7 +144,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 80000.0,
+					"value": 80000,
 					"basis": "As for men.",
 					"sources": [],
 					"confidence": "estimate"
@@ -163,7 +163,7 @@
 		"values": {
 			"m": {
 				"practitioners": {
-					"value": 150000000.0,
+					"value": 150000000,
 					"basis": "FIBA cites ~450M 'players' incl. casual; regular male players estimated at about a third.",
 					"sources": [],
 					"confidence": "estimate"
@@ -175,7 +175,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 35000000.0,
+					"value": 35000000,
 					"basis": "NBA salaries: the ~50th highest-paid player earns about $35M.",
 					"sources": [],
 					"confidence": "estimate"
@@ -183,7 +183,7 @@
 			},
 			"f": {
 				"practitioners": {
-					"value": 50000000.0,
+					"value": 50000000,
 					"basis": "Regular female players; well below men's participation.",
 					"sources": [],
 					"confidence": "estimate"
@@ -195,7 +195,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 250000.0,
+					"value": 250000,
 					"basis": "WNBA salaries plus overseas club contracts; ~50th best-paid around $250k.",
 					"sources": [],
 					"confidence": "estimate"
@@ -214,7 +214,7 @@
 		"values": {
 			"m": {
 				"practitioners": {
-					"value": 50000000.0,
+					"value": 50000000,
 					"basis": "ITF Global Tennis Report 2021: ~87M players; male share ~57%.",
 					"sources": [],
 					"confidence": "estimate"
@@ -226,7 +226,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 1300000.0,
+					"value": 1300000,
 					"basis": "ATP prize money: the #50 man earns about $1.3M per season.",
 					"sources": [],
 					"confidence": "estimate"
@@ -234,7 +234,7 @@
 			},
 			"f": {
 				"practitioners": {
-					"value": 37000000.0,
+					"value": 37000000,
 					"basis": "ITF Global Tennis Report 2021, female share ~43%.",
 					"sources": [],
 					"confidence": "estimate"
@@ -246,7 +246,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 1000000.0,
+					"value": 1000000,
 					"basis": "WTA prize money: the #50 woman earns about $1M per season.",
 					"sources": [],
 					"confidence": "estimate"
@@ -265,7 +265,7 @@
 		"values": {
 			"m": {
 				"practitioners": {
-					"value": 10000000.0,
+					"value": 10000000,
 					"basis": "Regular boxing training/competition (clubs, amateur programmes), male.",
 					"sources": [],
 					"confidence": "estimate"
@@ -277,7 +277,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 1000000.0,
+					"value": 1000000,
 					"basis": "Pro purses: the ~50th best-paid boxer earns roughly $1M/yr.",
 					"sources": [],
 					"confidence": "estimate"
@@ -285,7 +285,7 @@
 			},
 			"f": {
 				"practitioners": {
-					"value": 2000000.0,
+					"value": 2000000,
 					"basis": "Female boxing participation, growing since Olympic inclusion in 2012.",
 					"sources": [],
 					"confidence": "estimate"
@@ -297,7 +297,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 100000.0,
+					"value": 100000,
 					"basis": "Women's pro purses are far smaller below the top few names.",
 					"sources": [],
 					"confidence": "estimate"
@@ -316,7 +316,7 @@
 		"values": {
 			"m": {
 				"practitioners": {
-					"value": 40000000.0,
+					"value": 40000000,
 					"basis": "Regular male players; heavily concentrated in South Asia, England and Australasia.",
 					"sources": [],
 					"confidence": "estimate"
@@ -328,7 +328,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 2000000.0,
+					"value": 2000000,
 					"basis": "IPL contracts plus central contracts; the ~50th best-paid about $2M.",
 					"sources": [],
 					"confidence": "estimate"
@@ -336,7 +336,7 @@
 			},
 			"f": {
 				"practitioners": {
-					"value": 4000000.0,
+					"value": 4000000,
 					"basis": "Regular female players; small but growing.",
 					"sources": [],
 					"confidence": "estimate"
@@ -348,7 +348,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 150000.0,
+					"value": 150000,
 					"basis": "WPL contracts plus central contracts; the ~50th best-paid about $150k.",
 					"sources": [],
 					"confidence": "estimate"
@@ -367,7 +367,7 @@
 		"values": {
 			"m": {
 				"practitioners": {
-					"value": 2000000.0,
+					"value": 2000000,
 					"basis": "IIHF member survey: ~1.9M registered players, mostly male; regular unregistered play added.",
 					"sources": [],
 					"confidence": "estimate"
@@ -379,7 +379,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 10000000.0,
+					"value": 10000000,
 					"basis": "NHL salaries: the ~50th best-paid player about $10M.",
 					"sources": [],
 					"confidence": "estimate"
@@ -387,7 +387,7 @@
 			},
 			"f": {
 				"practitioners": {
-					"value": 300000.0,
+					"value": 300000,
 					"basis": "IIHF survey: female registrations, mainly North America and the Nordics.",
 					"sources": [],
 					"confidence": "estimate"
@@ -399,7 +399,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 60000.0,
+					"value": 60000,
 					"basis": "PWHL and European club salaries; ~50th best-paid about $60k.",
 					"sources": [],
 					"confidence": "estimate"
@@ -418,7 +418,7 @@
 		"values": {
 			"m": {
 				"practitioners": {
-					"value": 8000000.0,
+					"value": 8000000,
 					"basis": "Olympic-style wrestling (freestyle + Greco-Roman) clubs and school wrestling, male.",
 					"sources": [],
 					"confidence": "estimate"
@@ -430,7 +430,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 50000.0,
+					"value": 50000,
 					"basis": "Little prize money; state salaries and medal bonuses; ~50th about $50k.",
 					"sources": [],
 					"confidence": "estimate"
@@ -438,7 +438,7 @@
 			},
 			"f": {
 				"practitioners": {
-					"value": 1500000.0,
+					"value": 1500000,
 					"basis": "Women's freestyle wrestling, growing since Olympic inclusion in 2004.",
 					"sources": [],
 					"confidence": "estimate"
@@ -450,7 +450,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 30000.0,
+					"value": 30000,
 					"basis": "As for men, but smaller state programmes.",
 					"sources": [],
 					"confidence": "estimate"
@@ -470,7 +470,7 @@
 		"values": {
 			"m": {
 				"practitioners": {
-					"value": 3000000.0,
+					"value": 3000000,
 					"basis": "Club and race participants (e.g. Vasaloppet-type citizen races), male; leisure touring excluded.",
 					"sources": [],
 					"confidence": "estimate"
@@ -482,7 +482,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 150000.0,
+					"value": 150000,
 					"basis": "FIS prize money plus national-team stipends; ~50th man about $150k.",
 					"sources": [],
 					"confidence": "estimate"
@@ -490,7 +490,7 @@
 			},
 			"f": {
 				"practitioners": {
-					"value": 2000000.0,
+					"value": 2000000,
 					"basis": "As for men, female share.",
 					"sources": [],
 					"confidence": "estimate"
@@ -502,7 +502,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 130000.0,
+					"value": 130000,
 					"basis": "Equal FIS prize money; slightly smaller stipends.",
 					"sources": [],
 					"confidence": "estimate"
@@ -521,7 +521,7 @@
 		"values": {
 			"m": {
 				"practitioners": {
-					"value": 25000000.0,
+					"value": 25000000,
 					"basis": "WBSC cites ~65M baseball/softball players; male baseball the larger share.",
 					"sources": [],
 					"confidence": "estimate"
@@ -533,7 +533,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 25000000.0,
+					"value": 25000000,
 					"basis": "MLB salaries: the ~50th highest-paid player about $25M.",
 					"sources": [],
 					"confidence": "estimate"
@@ -552,7 +552,7 @@
 		"values": {
 			"m": {
 				"practitioners": {
-					"value": 6000000.0,
+					"value": 6000000,
 					"basis": "US high school (~1M), youth and college tackle football, plus small international participation.",
 					"sources": [],
 					"confidence": "estimate"
@@ -564,7 +564,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 30000000.0,
+					"value": 30000000,
 					"basis": "NFL salaries: the ~50th highest-paid player about $30M.",
 					"sources": [],
 					"confidence": "estimate"
@@ -583,7 +583,7 @@
 		"values": {
 			"m": {
 				"practitioners": {
-					"value": 2000000.0,
+					"value": 2000000,
 					"basis": "Licensed racers worldwide incl. competitive karting, male.",
 					"sources": [],
 					"confidence": "estimate"
@@ -595,7 +595,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 4000000.0,
+					"value": 4000000,
 					"basis": "F1, IndyCar, NASCAR and endurance factory drivers; the ~50th best-paid about $4M.",
 					"sources": [],
 					"confidence": "estimate"
@@ -615,7 +615,7 @@
 		"values": {
 			"m": {
 				"practitioners": {
-					"value": 2000000.0,
+					"value": 2000000,
 					"basis": "Club artistic gymnastics (competitive), male.",
 					"sources": [],
 					"confidence": "estimate"
@@ -627,7 +627,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 30000.0,
+					"value": 30000,
 					"basis": "Little prize money; state support and stipends; ~50th man about $30k.",
 					"sources": [],
 					"confidence": "estimate"
@@ -635,7 +635,7 @@
 			},
 			"f": {
 				"practitioners": {
-					"value": 5000000.0,
+					"value": 5000000,
 					"basis": "Club artistic gymnastics (competitive), female; larger than men's.",
 					"sources": [],
 					"confidence": "estimate"
@@ -647,7 +647,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 50000.0,
+					"value": 50000,
 					"basis": "Mostly stipends and sponsorships; ~50th woman about $50k in competition income.",
 					"sources": [],
 					"confidence": "estimate"
@@ -667,7 +667,7 @@
 		"values": {
 			"m": {
 				"practitioners": {
-					"value": 30000000.0,
+					"value": 30000000,
 					"basis": "ITTF cites ~300M players incl. casual; regular competitive/club players far fewer, male.",
 					"sources": [],
 					"confidence": "estimate"
@@ -679,7 +679,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 200000.0,
+					"value": 200000,
 					"basis": "WTT prize money plus Chinese/Japanese/German league salaries; ~50th about $200k.",
 					"sources": [],
 					"confidence": "estimate"
@@ -687,7 +687,7 @@
 			},
 			"f": {
 				"practitioners": {
-					"value": 15000000.0,
+					"value": 15000000,
 					"basis": "As for men, female share.",
 					"sources": [],
 					"confidence": "estimate"
@@ -699,7 +699,7 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 120000.0,
+					"value": 120000,
 					"basis": "As for men, somewhat lower league salaries.",
 					"sources": [],
 					"confidence": "estimate"
@@ -718,7 +718,7 @@
 		"values": {
 			"m": {
 				"practitioners": {
-					"value": 40000000.0,
+					"value": 40000000,
 					"basis": "On-course (9/18-hole) golfers: R&A 2025 report 43.9M outside USA/Mexico + NGF 2025 29.1M in the USA ≈ 73M; ~73% male ≈ 53M. Both count anyone playing in the year, so cut to ~40M for regular (monthly) play. Off-course play (ranges, simulators) excluded; R&A all-forms 112M is an upper bound.",
 					"sources": [
 						"https://www.randa.org/articles/the-randa-aims-to-open-golf-to-the-world-as-global-participation-rises-to-more-than-112-million",
@@ -738,7 +738,7 @@
 					"confidence": "sourced"
 				},
 				"earnings": {
-					"value": 5000000.0,
+					"value": 5000000,
 					"basis": "Prize money only (LIV signing fees excluded). 2025 PGA Tour #50 earned $3.32M; LIV's median (31st of ~60) earned $3.73M. Merging the two lists puts the ~50th best-paid man around $5M.",
 					"sources": [
 						"https://www.golfmonthly.com/news/how-much-average-pga-tour-player-earned-2025",
@@ -750,7 +750,7 @@
 			},
 			"f": {
 				"practitioners": {
-					"value": 15000000.0,
+					"value": 15000000,
 					"basis": "On-course golfers ≈ 73M (R&A 2025 43.9M outside USA/Mexico + NGF 2025 29.1M USA). NGF puts women at a record 28% of US on-course golfers (>8M); the share is lower in Asia, so ~27% globally ≈ 20M. Cut by the same ratio as men (~0.75) for regular (monthly) play ≈ 15M.",
 					"sources": [
 						"https://www.randa.org/articles/the-randa-aims-to-open-golf-to-the-world-as-global-participation-rises-to-more-than-112-million",
@@ -766,7 +766,7 @@
 					"confidence": "sourced"
 				},
 				"earnings": {
-					"value": 900000.0,
+					"value": 900000,
 					"basis": "Prize money only. 2025 LPGA money list: #43 just over $1M, #54 $718k, so LPGA #50 ≈ $800k. Merging in the top JLPGA/KLPGA/LET earners (a handful above $800k) puts the ~50th best-paid woman around $900k.",
 					"sources": [
 						"https://www.golfmonthly.com/news/how-much-money-average-lpga-tour-player-2025",
@@ -789,7 +789,7 @@
 		"values": {
 			"f": {
 				"practitioners": {
-					"value": 300000.0,
+					"value": 300000,
 					"basis": "Competitive canoe/kayak racers (sprint, slalom, marathon), female; recreational paddling excluded. No global census: club racing is concentrated in Europe (e.g. Germany ~280 sprint clubs within a ~120k-member, mostly recreational DKV), plus China, Australasia and the Americas. Roughly 1M racers worldwide, ~30% female.",
 					"sources": [
 						"https://www.statista.com/statistics/956200/number-members-german-canoe-association/",
@@ -811,7 +811,7 @@
 					"confidence": "sourced"
 				},
 				"earnings": {
-					"value": 25000.0,
+					"value": 25000,
 					"basis": "Prize money is negligible (small World Cup season-ranking prizes only); income is state/army stipends and medal bonuses in Hungary, Germany, China etc. The ~50th best-paid woman about $25k, a little below women's wrestling.",
 					"sources": [
 						"https://www.canoeicf.com/sites/default/files/canoe_sprint_2017_classification-on-points_world-cup-series_27-08-2017.pdf"
@@ -833,7 +833,7 @@
 		"values": {
 			"m": {
 				"practitioners": {
-					"value": 80000.0,
+					"value": 80000,
 					"basis": "No global census. Norway, the deepest biathlon nation per capita, has ~7,900 active members (NIF 2024) and ~1,500 licensed racers (~63% male). Scaling across Russia, Germany, the Nordics, Alpine and Eastern European nations and North America gives roughly 120–150k regular biathletes worldwide, ~60% male ≈ 80k.",
 					"sources": [
 						"https://www.idrettsforbundet.no/contentassets/9f94ba79767846d9a67d1a56f4054dc2/nokkeltallsrapport-2024---norges-idrettsforbund.pdf",
@@ -851,11 +851,40 @@
 					"confidence": "sourced"
 				},
 				"earnings": {
-					"value": 80000.0,
+					"value": 80000,
 					"basis": "IBU prize money 2024/25: the 51st man (David Komatz) earned €17,250 (#22 €111k). Most World Cup men also draw army/police/national-team salaries (~$40–60k). Prize plus salary puts the ~50th best-paid man around $80k.",
 					"sources": [
 						"https://salarysport.com/biathlon/athlete/david-komatz/",
 						"https://salarysport.com/biathlon/athlete/vebjorn-sorum/"
+					],
+					"confidence": "estimate"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 50000,
+					"basis": "No global census. Uses the same base as the men's entry: Norway has ~7,900 active members (NIF 2024) and ~1,500 licensed racers (~37% female). Scaling across Russia, Germany, the Nordics, Alpine and Eastern European nations and North America gives roughly 120–150k regular biathletes worldwide; ~40% female ≈ 50k.",
+					"sources": [
+						"https://www.idrettsforbundet.no/contentassets/9f94ba79767846d9a67d1a56f4054dc2/nokkeltallsrapport-2024---norges-idrettsforbund.pdf",
+						"https://skiskyting.no/wp-content/uploads/2020/12/NSSF-A%CC%8Arsrapport-2018-19-endelig-versjon-korrigert-med-riktig-klubboversikt.pdf"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 30,
+					"basis": "IBU World Championships 2025 (Lenzerheide; no Worlds in Olympic years). The women's sprint and women's individual each had the same 30 nations starting, so the union is 30 (incl. Greenland, Brazil, Moldova, Greece, Australia). Russia and Belarus were suspended.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/Biathlon_World_Championships_2025_%E2%80%93_Women%27s_sprint",
+						"https://en.wikipedia.org/wiki/Biathlon_World_Championships_2025_%E2%80%93_Women%27s_individual"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 70000,
+					"basis": "IBU prize money is identical for women and men (€101.5k per World Cup individual race, winner €26k). A mid-ranked World Cup woman earns little prize money: Ukraine's best woman in 2024/25, Dzhima, made €47.5k, and the next, Dytryshyn, €21k. By analogy with the men (51st ≈ €17k), the ~50th woman makes about €15–20k in prize money. Many World Cup women also draw army, police or customs salaries (Germany, Italy, France, Austria) or federation support of ~$40–55k. That puts the ~50th best-paid woman around $70k, a little below the men because fewer women have such posts.",
+					"sources": [
+						"https://www.proxcskiing.com/biathlon/prize-money-changes-for-biathlon/",
+						"https://112.ua/en/stalo-vidomo-skilki-prizovih-zarobili-ukrainski-biatlonisti-za-sezon-kubka-svitu-58923"
 					],
 					"confidence": "estimate"
 				}
@@ -874,7 +903,7 @@
 		"values": {
 			"f": {
 				"practitioners": {
-					"value": 200000.0,
+					"value": 200000,
 					"basis": "No global census. The Dutch KNSB, by far the largest skating federation, has ~214k members across all disciplines (long track, marathon, short track, touring, figure). Adding the smaller racing bases in Norway, Japan, South Korea, China, Germany, Poland, North America and Russia gives roughly 450–500k people regularly training and racing on long-track or marathon ice; female share ~40–45% ≈ 200k. Leisure rink and natural-ice touring excluded.",
 					"sources": ["https://knsb.nl/documents/691/KNSB_-_Mulier_onderzoek_infographic.pdf"],
 					"confidence": "estimate"
@@ -893,8 +922,39 @@
 					"confidence": "estimate"
 				},
 				"earnings": {
-					"value": 35000.0,
+					"value": 35000,
 					"basis": "Prize money is small: about £2.5k per World Cup race field, and even the career prize-money leaders have earned only ~£50–170k in total. Income comes from Dutch commercial-team contracts, Japanese corporate and Korean city-team salaries, and Chinese/Norwegian national-team support. The ~50th best-paid woman earns about $35k, between women's canoeing and biathlon.",
+					"sources": [
+						"https://salarysport.com/speed-skating/mens-vs-womens-prize-money/",
+						"https://isu.org/news/isu-congress-approves-doubling-of-prize-money-for-athletes/"
+					],
+					"confidence": "estimate"
+				}
+			},
+			"m": {
+				"practitioners": {
+					"value": 270000,
+					"basis": "No global census. The Dutch KNSB, by far the largest skating federation, has ~214k members across all disciplines (long track, marathon, short track, touring, figure). Adding the smaller racing bases in Norway, Japan, South Korea, China, Germany, Poland, North America and Russia gives roughly 450–500k people regularly training and racing on long-track or marathon ice. The male share is ~55–60%, about 270k. Leisure rinks and natural-ice touring are excluded. Same method as the women's entry.",
+					"sources": ["https://knsb.nl/documents/691/KNSB_-_Mulier_onderzoek_infographic.pdf"],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 26,
+					"basis": "2025 World Single Distances Championships (Hamar; no single-distance Worlds in the 2026 Olympic year). Men's fields: 500 m (11 nations), 1000 m (12), 1500 m (13), 5000 m (11), 10000 m (10), mass start (17). The union is 20 nations: NED, USA, CAN, JPN, POL, KOR, CHN, KAZ, EST, NOR, ITA, GER, HUN, BEL, AUT, SUI, CZE, FRA, DEN, NZL. Places are earned through the World Cup, which adds nations that entered but did not qualify (e.g. Great Britain, Spain, Chinese Taipei, Latvia, Sweden, Finland, Australia, Romania). The 2026 Olympics had 23 nations across both genders. Roughly 26 nations in total.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2025_World_Single_Distances_Speed_Skating_Championships_%E2%80%93_Men%27s_500_metres",
+						"https://en.wikipedia.org/wiki/2025_World_Single_Distances_Speed_Skating_Championships_%E2%80%93_Men%27s_1000_metres",
+						"https://en.wikipedia.org/wiki/2025_World_Single_Distances_Speed_Skating_Championships_%E2%80%93_Men%27s_1500_metres",
+						"https://en.wikipedia.org/wiki/2025_World_Single_Distances_Speed_Skating_Championships_%E2%80%93_Men%27s_5000_metres",
+						"https://en.wikipedia.org/wiki/2025_World_Single_Distances_Speed_Skating_Championships_%E2%80%93_Men%27s_10000_metres",
+						"https://en.wikipedia.org/wiki/2025_World_Single_Distances_Speed_Skating_Championships_%E2%80%93_Men%27s_mass_start",
+						"https://en.wikipedia.org/wiki/Speed_skating_at_the_2026_Winter_Olympics"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 45000,
+					"basis": "Prize money is small and equal by gender: about £2.5k per World Cup race field, and the career prize-money leaders have earned only ~£50–170k in total. Income comes from Dutch commercial-team contracts (top stars historically in the low hundreds of thousands of euros), Japanese corporate and Korean city-team salaries, and Chinese/Norwegian national-team support. The men's paid professional pool is somewhat larger than the women's (more commercial-team and city-team places), so the ~50th best-paid man earns about $45k, a bit above women ($35k).",
 					"sources": [
 						"https://salarysport.com/speed-skating/mens-vs-womens-prize-money/",
 						"https://isu.org/news/isu-congress-approves-doubling-of-prize-money-for-athletes/"
@@ -904,5 +964,1937 @@
 			}
 		},
 		"notes": "Long-track speed skating (ISU World Cup and World Championships). Short track is a separate sport if added."
+	},
+	{
+		"id": "cycling",
+		"name": {
+			"en": "Road cycling",
+			"sv": "Landsvägscykling"
+		},
+		"category": "cycling",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 20000000,
+					"basis": "No global census. Counts people who ride road bikes for sport at least monthly (club rides, races, sportives/gran fondos); cycling for transport and casual leisure riding are excluded. Sport England measured ~2M adults (~3.5% of England) riding weekly for sport or fitness, which includes mountain biking. A rate of roughly 1–2% across Europe, North America, Oceania and East Asia, plus Latin America, gives about 25M sport cyclists, ~80% male ≈ 20M. Licensed racers are a small subset of this, in the low millions at most.",
+					"sources": [
+						"https://www.bikeradar.com/news/2-1m-brits-cycle-regularly-says-sport-england"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 64,
+					"basis": "2025 UCI Road World Championships (Kigali): 55 countries started the men's elite road race and 36 the men's elite time trial. The union is 64 countries, because the TT added Benin, Comoros, Ethiopia, Ghana, Guinea-Bissau, Jordan, Madagascar, South Sudan and Tanzania. Individual Neutral Athletes and the refugee team are excluded. The first Worlds held in Africa likely lifted African entries somewhat.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2025_UCI_Road_World_Championships_%E2%80%93_Men%27s_road_race",
+						"https://en.wikipedia.org/wiki/2025_UCI_Road_World_Championships_%E2%80%93_Men%27s_time_trial"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 1500000,
+					"basis": "WorldTour team salaries dominate, and prize money is small. A 2026 estimated salary ranking puts riders #48–50 at €1.3M (#30 at €2M), and a few omitted riders push the true 50th slightly higher. Adding modest prize money and bonuses, the ~50th best-paid man earns about €1.3–1.4M ≈ $1.5M. For context, the WorldTour median (self-employed) is €350k.",
+					"sources": [
+						"https://cyclinguptodate.com/cycling/who-are-the-worlds-highest-paid-cyclists-in-2026-pogacar-on-top-ineos-overpaying-seixas-far-from-the-top",
+						"https://www.cyclingnews.com/pro-cycling/teams-riders/2026-mens-worldtour-budgets-total-eur663-million-as-median-male-rider-salaries-touch-eur350-000"
+					],
+					"confidence": "sourced"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 5000000,
+					"basis": "No global census. Same method as the men's entry: people riding road bikes for sport at least monthly (club rides, races, sportives/gran fondos), excluding transport and casual leisure riding. A rate of roughly 1–2% across Europe, North America, Oceania and East Asia, plus Latin America, gives about 25M sport cyclists; women are roughly 20% of club and sportive riders, so ≈ 5M. Licensed female racers are a small fraction of this.",
+					"sources": [
+						"https://www.bikeradar.com/news/2-1m-brits-cycle-regularly-says-sport-england"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 56,
+					"basis": "2026 UCI Road World Championships (Montreal), the latest edition: 55 countries started the women's elite road race (20 with finishers, 35 with DNF riders only) and 33 the women's elite time trial. The TT adds only the Cayman Islands, so the union is 56. One DNF rider with no flag shown (probably a neutral athlete) is excluded. For comparison, the 2025 Kigali Worlds had about 46 countries across the women's RR and TT.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2026_UCI_Road_World_Championships_%E2%80%93_Women%27s_road_race",
+						"https://en.wikipedia.org/wiki/2026_UCI_Road_World_Championships_%E2%80%93_Women%27s_time_trial",
+						"https://en.wikipedia.org/wiki/2025_UCI_Road_World_Championships_%E2%80%93_Women%27s_road_race"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 175000,
+					"basis": "Team salaries dominate, and prize money is small. There are 252 Women's WorldTour riders. About 20 riders reportedly earn over €300k (top: Kopecky ~€900k; several at ~€500k). The 2026 Cyclists' Alliance survey (42 WWT respondents) found 43% over €100k and ~10% over €200k. Applied to 252 riders, that is ~25 over €200k and ~100 over €100k, which puts the 50th best-paid woman at about €150k. With modest prize money and bonuses she earns roughly €150–160k ≈ $175k. The WWT employed minimum is €38k.",
+					"sources": [
+						"https://www.cyclingnews.com/pro-cycling/womens-cycling/over-40-percent-of-womens-worldtour-riders-earn-more-than-eur100-000-survey-finds/",
+						"https://www.tour-magazin.de/en/professional-cycling/latest-news/earnings-on-the-women-s-worldtour-from-the-minimum-wage-to-offers-worth-millions/"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Road racing (Grand Tours, classics, UCI Road World Championships). Track, mountain bike, BMX and cyclo-cross are separate sports if added."
+	},
+	{
+		"id": "alpine-skiing",
+		"name": {
+			"en": "Alpine skiing",
+			"sv": "Alpin skidåkning"
+		},
+		"category": "winter",
+		"regional": true,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 500000,
+					"basis": "Competitive alpine ski racing (club, youth, masters and citizen races); recreational piste skiing excluded, like leisure touring in cross-country. No global census: FIS has ~37–39k licensed athletes across all disciplines, Swiss-Ski reports 62k active members (all disciplines) and Ski Austria ~135k club members. Club racing on a similar or smaller scale in Italy, France, Germany, the Nordics, North America, Japan and Eastern Europe, plus citizen/club race series, gives roughly 700–900k regular racers worldwide, ~60% male ≈ 500k.",
+					"sources": [
+						"https://www.fis-ski.com/inside-fis/about-fis",
+						"https://swissolympic.ch/dam/jcr:d0ec1629-70e4-4c4d-828f-379260ea7e59/Verbandsbefragung_2024_ZF_final.pdf",
+						"https://www.news.at/a/oesv-ski-austria"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 72,
+					"basis": "FIS Alpine World Ski Championships 2025 (Saalbach), qualification races included. The men's slalom alone had 188 competitors from 69 nations. The men's giant slalom (99 competitors, 60 nations) adds nations not in the slalom results table (e.g. Hong Kong, Morocco, San Marino, Portugal, Saudi Arabia), though some of them may already be among the slalom qualifiers. Union ≈ 72; organisers projected 75 nations for both genders together.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/FIS_Alpine_World_Ski_Championships_2025_%E2%80%93_Men%27s_slalom",
+						"https://en.wikipedia.org/wiki/FIS_Alpine_World_Ski_Championships_2025_%E2%80%93_Men%27s_giant_slalom",
+						"https://press.austria.info/uk/winter-25/why-austria-is-the-place-to-be-for-skiing-sporting-events"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 80000,
+					"basis": "World Cup prize money 2024/25: #1 Odermatt CHF 726k, #10 CHF 170k, #40 (Cochran-Siegle) CHF 38k, so #50 is about CHF 25–30k (~$30k). Many World Cup men also draw army/police/customs salaries (Austria, Italy, Germany, France) or federation support of about $40–60k; equipment and sponsor deals are excluded. Prize money plus salary puts the ~50th best-paid man around $80k, level with men's biathlon.",
+					"sources": [
+						"https://snowbrains.com/top-prize-money-earners-for-the-2024-25-fis-alpine-world-cup-season/",
+						"https://www.bluewin.ch/en/odermatt-earns-more-than-700000-francs-in-prize-money-li.2627085"
+					],
+					"confidence": "estimate"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 320000,
+					"basis": "Same base as the men: competitive alpine ski racing (club, youth, masters and citizen races), with recreational piste skiing excluded. There is no global census. FIS has ~37–39k licensed athletes across all disciplines, Swiss-Ski reports 62k active members (all disciplines) and Ski Austria ~135k club members. That points to roughly 700–900k regular racers worldwide. Girls are well represented in youth racing but drop out more in adult and masters racing, so the female share is ~40% ≈ 320k.",
+					"sources": [
+						"https://www.fis-ski.com/inside-fis/about-fis",
+						"https://swissolympic.ch/dam/jcr:d0ec1629-70e4-4c4d-828f-379260ea7e59/Verbandsbefragung_2024_ZF_final.pdf",
+						"https://www.news.at/a/oesv-ski-austria"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 60,
+					"basis": "FIS Alpine World Ski Championships 2025 (Saalbach). Nations were counted from the Wikipedia results tables, qualification included. The women's slalom had 52 nations, and the giant slalom (51 nations) added Chile, Finland, Mexico, New Zealand, Poland and Slovakia. The super-G and downhill added Andorra and Kenya. The union is 60. The team events were not checked, but they draw on the same leading nations, so they are unlikely to add new ones.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/FIS_Alpine_World_Ski_Championships_2025_%E2%80%93_Women%27s_slalom",
+						"https://en.wikipedia.org/wiki/FIS_Alpine_World_Ski_Championships_2025_%E2%80%93_Women%27s_giant_slalom",
+						"https://en.wikipedia.org/wiki/FIS_Alpine_World_Ski_Championships_2025_%E2%80%93_Women%27s_super-G",
+						"https://en.wikipedia.org/wiki/FIS_Alpine_World_Ski_Championships_2025_%E2%80%93_Women%27s_downhill"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 70000,
+					"basis": "World Cup prize money is equal by gender per race. In 2024/25 the leaders were #1 Brignone at CHF 679k, #10 Aicher at CHF 160k and #15 Moltzan at CHF 122k. That is slightly flatter than the men's list (men's #10 earned CHF 170k), so the women's #50 is about CHF 20–25k (~$25k). Like the men, many World Cup women draw army, police or customs salaries (Austria, Italy, Germany, France) or federation support of about $40–60k. Equipment and sponsor deals are excluded. Prize money plus salary puts the ~50th best-paid woman around $70k, just below the men's $80k.",
+					"sources": [
+						"https://snowbrains.com/top-prize-money-earners-for-the-2024-25-fis-alpine-world-cup-season/"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Alpine ski racing (downhill, super-G, giant slalom, slalom, combined); FIS World Cup and World Championships. Recreational skiing is not counted."
+	},
+	{
+		"id": "judo",
+		"name": {
+			"en": "Judo",
+			"sv": "Judo"
+		},
+		"category": "combat",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 5000000,
+					"basis": "No global census. The IJF-linked figure of ~20M practitioners (40M in some press) is an upper bound. Federation counts: France ~600k licensees (2017, mostly children), Japan ~150k registered with the AJJF, Brazil 1–2M claimed practitioners (secondary sources), Germany ~140k, plus strong bases in Russia, the Caucasus, Central Asia, Korea and the rest of Europe. Summing these gives roughly 6–8M people training at least monthly. Judo is about 70% male, so ~5M men (children included, as for wrestling and boxing).",
+					"sources": [
+						"https://gaisf.sport/International-Judo-Federation",
+						"https://www.nippon.com/en/japan-topics/g00686/how-france-is-keeping-the-spirit-of-judo-alive.html",
+						"https://en.wikipedia.org/wiki/French_Judo_Federation",
+						"https://www.educamaisbrasil.com.br/enem/educacao-fisica/judo"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 78,
+					"basis": "2025 World Judo Championships (Budapest): 556 athletes from 93 nations in total (IJF draw report), split almost evenly by gender. Taking the union of the nations listed in the seven men's weight classes on Wikipedia (60 kg 30, 66 kg 38, 73 kg 34, 81 kg 39, 90 kg 34, 100 kg 36, +100 kg 27 nations) gives 74 named countries plus the IJF neutral-flag athletes (Russia). A few nations were cut off on the truncated pages, so ~78. This is an estimate, not an official men's count.",
+					"sources": [
+						"https://www.ijf.org/news/show/the-2025-otp-bank-world-judo-championship-draw-is-done",
+						"https://en.wikipedia.org/wiki/2025_World_Judo_Championships",
+						"https://en.wikipedia.org/wiki/2025_World_Judo_Championships_%E2%80%93_Men%27s_66_kg",
+						"https://en.wikipedia.org/wiki/2025_World_Judo_Championships_%E2%80%93_Men%27s_81_kg"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 60000,
+					"basis": "IJF prize money is modest: a Grand Slam gold pays €5,000 (€4,000 to the athlete), a world title ~€26,000, with 20% to coaches. Even the 2023 top earner (Deguchi) made ~€63k, and the 10th about €15k, so the ~50th man earns perhaps €10–15k in prizes. Most income is salary: Japanese corporate-team contracts, French club and army/police 'high-level athlete' contracts, and state salaries plus medal bonuses in Russia, Georgia, Azerbaijan and Central Asia. Prize plus salary puts the ~50th best-paid man around $60k, a little above men's wrestling.",
+					"sources": [
+						"https://judo-inside.com/news/6282/Who_are_the_top_earners_in_the_IJF_World_Tour",
+						"https://en.wikipedia.org/wiki/2025_Judo_Grand_Slam_Baku",
+						"https://en.wikipedia.org/wiki/2024_World_Judo_Championships"
+					],
+					"confidence": "estimate"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 2000000,
+					"basis": "No global census. The IJF's '20 million practitioners' is treated as an upper bound for regular training in both genders. France, the largest licensed base, had 547,671 licences in 2024 (34.1% women ≈ 187k), Germany, Japan and Brazil add large club bases, and judo is strong across the former USSR, Central Asia, East Asia and Latin America. Roughly 7–8M regular judoka worldwide with a ~25–30% female share gives ≈ 2M, on par with women's boxing and a little above women's wrestling.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/International_Judo_Federation",
+						"https://www.insee.fr/fr/statistiques/2408252"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 75,
+					"basis": "2025 World Judo Championships (Budapest; open entry with no qualification, 93 nations across all events). Union of the seven women's weight-class fields (-48 kg 34 nations, -52 29, -57 29, -63 34, -70 34, -78 27, +78 25) is 74 countries plus the IJF-flagged neutral (Russian) athletes = 75.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2025_World_Judo_Championships",
+						"https://en.wikipedia.org/wiki/2025_World_Judo_Championships_%E2%80%93_Women%27s_48_kg",
+						"https://en.wikipedia.org/wiki/2025_World_Judo_Championships_%E2%80%93_Women%27s_52_kg",
+						"https://en.wikipedia.org/wiki/2025_World_Judo_Championships_%E2%80%93_Women%27s_57_kg",
+						"https://en.wikipedia.org/wiki/2025_World_Judo_Championships_%E2%80%93_Women%27s_63_kg",
+						"https://en.wikipedia.org/wiki/2025_World_Judo_Championships_%E2%80%93_Women%27s_70_kg",
+						"https://en.wikipedia.org/wiki/2025_World_Judo_Championships_%E2%80%93_Women%27s_78_kg",
+						"https://en.wikipedia.org/wiki/2025_World_Judo_Championships_%E2%80%93_Women%27s_%2B78_kg"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 35000,
+					"basis": "IJF prize money is equal for women and men but modest: Grand Slams pay €154k in total (gold €5k, of which €4k goes to the judoka), Grand Prix €98k, and the 2025 Worlds €998k across 15 events (gold €26k). JudoInside reported about $3M per year shared by ~480 medallists, so the ~50th woman takes roughly €10k in prizes. Most World Tour women also draw Japanese corporate-team, army/police or national-team salaries. In total, about $35k, a little above women's wrestling.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2025_Judo_Grand_Slam_Baku",
+						"https://en.wikipedia.org/wiki/2025_Judo_Grand_Prix_Linz",
+						"https://en.wikipedia.org/wiki/2025_World_Judo_Championships",
+						"https://www.ijf.org/news/show/gender-equity-means-pay-equity"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Olympic judo (IJF World Tour and World Championships), individual weight categories."
+	},
+	{
+		"id": "motorcycle-racing",
+		"name": {
+			"en": "Motorcycle racing",
+			"sv": "Motorcykelsport"
+		},
+		"category": "motor",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 1000000,
+					"basis": "Licensed competition riders worldwide across road racing, motocross/supercross, speedway, enduro and trials, plus regular track riders; extrapolated from national federations (France's FFM issues ~100k licences/year) over FIM's ~120 member federations. Overwhelmingly male.",
+					"sources": [
+						"https://moto-net.com/article/la-ffmoto-dresse-son-bilan-2024-et-ses-plans-pour-2025.html",
+						"https://fim-moto.com/en/fim/history-heritage"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 33,
+					"basis": "Nations entered at the 2026 FIM Motocross of Nations (Ernée), the sport's nation-based world championship; 2025 had 38. The MotoGP/Moto2/Moto3 grids draw from about 25 nations.",
+					"sources": [
+						"https://www.speedweek.com/en/a/motocross-championship/2026-motocross-of-nations-national-teams-ernee",
+						"https://www.vurbmoto.com/?p=85338",
+						"https://en.wikipedia.org/wiki/2025_Motocross_des_Nations"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 400000,
+					"basis": "MotoGP's 22 riders earn ~$0.3M–18M; factory WorldSBK riders ~€0.5M; factory 450 supercross riders $150–300k base plus large win/title bonuses; factory MXGP riders below that. The ~50th best-paid, around a mid-field WorldSBK or 450SX factory rider, about $400k.",
+					"sources": [
+						"https://www.gpblog.com/en/motogp/motogp-salaries-marc-marquez-ducati-bagnaia-martin-quartararo",
+						"https://www.roadracingworld.com/news/how-much-do-world-championship-racers-earn-and-how-do-they-earn-it/",
+						"https://racerxonline.com/2025/04/29/silly-season-rumors"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "All FIM disciplines: road racing (MotoGP, WorldSBK), motocross/supercross, speedway, enduro and trials. Car racing is separate (Motorsport)."
+	},
+	{
+		"id": "squash",
+		"name": {
+			"en": "Squash",
+			"sv": "Squash"
+		},
+		"category": "racket",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 3500000,
+					"basis": "World Squash's figure of ~20M players in 185+ countries is a marketing upper bound. National surveys are far lower: England's Active Lives survey counts ~264k regular adult players (2021/22, twice a month or more), and the US has ~1.4M players who play at least once a year. Scaling up for the main squash nations (Egypt, Pakistan, Malaysia, Australia, Europe, the Americas) gives ~4–5M regular players worldwide; about 75% are male, so ~3.5M.",
+					"sources": [
+						"https://squashmad.com/coaching/sport-england-active-lives-survey-squash-participation",
+						"https://squashmad.com/breaking-news/pst-report-more-than-a-million-squash-players-in-the-usa",
+						"https://en.wikipedia.org/wiki/Squash_(sport)"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 26,
+					"basis": "26 nations took part in the 2024 WSF Men's World Team Championships in Hong Kong (the national-team world championship, comparable to the Davis Cup used for tennis). The individual PSA World Championship (64-player draw plus five continental qualifiers) covers a similar spread of nations.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2024_Men%27s_World_Team_Squash_Championships",
+						"https://www.hksquash.org.hk/public/news/detail/page/6/nid/1051.html"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 50000,
+					"basis": "PSA 2024/25: total men's prize money was $6.6M over 606 events. Mostafa Asal topped the list with $401k, and the top-10 average (men and women combined) was $184k. Earnings fall off steeply below the top 20, so the ~50th man earns about $40–50k in prize money, plus small league fees (German Bundesliga, French interclubs). That gives about $50k.",
+					"sources": [
+						"https://squashmad.com/breaking-news/mostafa-asal-pockets-400k-as-psa-records-prize-money-boost"
+					],
+					"confidence": "estimate"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 1200000,
+					"basis": "Same base as the men's estimate: World Squash's ~20M players is a marketing upper bound, while national surveys (England's Active Lives ~264k regular adult players; ~1.4M annual players in the US) scale to ~4–5M regular players worldwide. About a quarter are women, so ~1.2M.",
+					"sources": [
+						"https://squashmad.com/coaching/sport-england-active-lives-survey-squash-participation",
+						"https://squashmad.com/breaking-news/pst-report-more-than-a-million-squash-players-in-the-usa",
+						"https://en.wikipedia.org/wiki/Squash_(sport)"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 23,
+					"basis": "23 nations from all five confederations took part in the 2024 WSF Women's World Team Championships in Hong Kong (the national-team world championship, used for the men's value too).",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2024_Women%27s_World_Team_Squash_Championships"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 30000,
+					"basis": "PSA 2024/25: total women's prize money was $5.9M over 413 events (men $6.6M over 606), with equal pay at the top events. Nouran Gohar topped the list with $400k. The women's field is shallower and money more concentrated at the top, so the ~50th woman earns about $25–35k in prize money, plus small league fees. That gives about $30k, below the men's ~$50k.",
+					"sources": [
+						"https://squashmad.com/breaking-news/mostafa-asal-pockets-400k-as-psa-records-prize-money-boost"
+					],
+					"confidence": "estimate"
+				}
+			}
+		}
+	},
+	{
+		"id": "figure-skating",
+		"name": {
+			"en": "Figure skating",
+			"sv": "Konståkning"
+		},
+		"category": "winter",
+		"regional": false,
+		"values": {
+			"f": {
+				"practitioners": {
+					"value": 400000,
+					"basis": "No global census. U.S. Figure Skating has ~246k members, of whom ~186k are Learn to Skate USA (mostly basic skating, many not figure-specific), so ~60k club figure skaters. Skate Canada had ~207k registrants in 2023/24, a large share in CanSkate learn-to-skate (incl. hockey preparation). Japan's skating federation has only ~7k registered members. Counting club and figure-track lesson skaters: North America ~150k, Russia ~100k, China ~100k, rest of Europe ~100k, Japan/Korea ~30k, others ~20k, about 500k in total. With a female share of ~80%, that is ~400k. Leisure rink skating is excluded.",
+					"sources": [
+						"https://usfigureskating.org/join/membership",
+						"https://old.skatecanada.ca/wp-content/uploads/2024/08/2024_AnnualReport_ENG.pdf",
+						"https://statista.com/statistics/1289735/japan-skating-federation-membership-numbers"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 45,
+					"basis": "There is no qualifying round at the Worlds. Spots come from the previous Worlds, and skaters must reach a minimum technical score at international events. 2026 Worlds women's singles: 26 nations (Russia and Belarus banned). The two continental championships where nations chase those scores, 2026 Europeans (29 nations in women's singles) and 2026 Four Continents (11), give a union of 40 nations, and every Worlds nation appears in one of them. Nations that entered Challenger events but neither championship (e.g. Germany, Australia, Chinese Taipei, Philippines) push the total to roughly 45.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2026_World_Figure_Skating_Championships",
+						"https://en.wikipedia.org/wiki/2026_European_Figure_Skating_Championships",
+						"https://en.wikipedia.org/wiki/2026_Four_Continents_Figure_Skating_Championships"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 25000,
+					"basis": "Prize money is small. Each Grand Prix event paid $180k across all disciplines in 2025/26 ($18k to a singles winner), and total ISU prize money was $5.4M for the season. That total is to rise to $11.1M in 2026/27 and $12M in 2027/28. A ~50th-ranked woman wins only a few thousand dollars in prizes. The rest of her competition income is federation stipends, Japanese corporate-employee contracts and state support (e.g. China, Korea). Ice-show fees and endorsements are excluded, though they are the main income for the stars. Estimated at ~$25k, below women's speed skating ($35k) and artistic gymnastics ($50k).",
+					"sources": [
+						"https://isu-skating.com/figure-skating/news/worlds-best-skaters-to-start-skate-to-milano-olympic-season-campaign-at-isu-grand-prix/",
+						"https://isu.org/news/isu-congress-approves-doubling-of-prize-money-for-athletes/",
+						"https://skatecanada.ca/financial-assistance/"
+					],
+					"confidence": "estimate"
+				}
+			},
+			"m": {
+				"practitioners": {
+					"value": 100000,
+					"basis": "No global census. This uses the same base as women's figure skating: ~500k club and figure-track lesson skaters worldwide (North America ~150k, Russia ~100k, China ~100k, rest of Europe ~100k, Japan/Korea ~30k, others ~20k). U.S. Figure Skating has ~60k non-Learn-to-Skate members, Skate Canada ~207k registrants (mostly CanSkate) and the Japan federation ~7k. The sport is strongly female-dominated at club level, so a male share of ~20% gives ~100k. Leisure rink skating and hockey skating are excluded.",
+					"sources": [
+						"https://usfigureskating.org/join/membership",
+						"https://old.skatecanada.ca/wp-content/uploads/2024/08/2024_AnnualReport_ENG.pdf",
+						"https://statista.com/statistics/1289735/japan-skating-federation-membership-numbers"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 50,
+					"basis": "There is no qualifying round at the Worlds. Spots come from the previous Worlds plus minimum technical scores earned at international events. Men compete in singles and as partners in pairs and ice dance. 2026 Worlds men's singles: 27 nations (Russia and Belarus banned). The union of nations with a male skater in any discipline at the 2026 Europeans (22 nations in men's singles, plus Iceland, Netherlands and Hungary in pairs and Lithuania, Ireland, Cyprus, Azerbaijan and Belgium in ice dance) and the 2026 Four Continents (14 nations: Japan, South Korea, China, Canada, Kazakhstan, USA, Hong Kong, Australia, Chinese Taipei, Malaysia, Mexico, North Korea, Philippines, Brazil), plus Armenia from the Worlds, is 45 nations. Nations that entered only Challenger events push the total to roughly 50, slightly above women's figure skating (45) because pairs and dance add nations.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2026_World_Figure_Skating_Championships",
+						"https://en.wikipedia.org/wiki/2026_European_Figure_Skating_Championships",
+						"https://en.wikipedia.org/wiki/2026_Four_Continents_Figure_Skating_Championships"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 22000,
+					"basis": "Prize money is small. Each Grand Prix event paid $180k across all disciplines in 2025/26 ($18k to a singles winner), and total ISU prize money was $5.4M for the season, rising to $11.1M in 2026/27. A ~50th-ranked man (counting pair and dance partners) wins only a few thousand dollars in prizes. The rest of his competition income is federation stipends, Japanese corporate-employee contracts and state support (China, Korea, Kazakhstan). Ice-show fees and endorsements are excluded. Estimated at ~$22k, just below women's figure skating ($25k) because the men's elite field is thinner and less supported, and below men's speed skating and alpine skiing.",
+					"sources": [
+						"https://isu-skating.com/figure-skating/news/worlds-best-skaters-to-start-skate-to-milano-olympic-season-campaign-at-isu-grand-prix/",
+						"https://isu.org/news/isu-congress-approves-doubling-of-prize-money-for-athletes/",
+						"https://skatecanada.ca/financial-assistance/"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Singles, pairs and ice dance under the ISU. Synchronized skating is excluded."
+	},
+	{
+		"id": "badminton",
+		"name": {
+			"en": "Badminton",
+			"sv": "Badminton"
+		},
+		"category": "racket",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 25000000,
+					"basis": "Federation figures are upper bounds. BWF's 2018 study claimed 339M people playing at least weekly across 35 countries, and China's 2023 National Fitness report counts 250M 'amateur players', mostly casual garden/park play. A BWF-attributed split puts China at ~20M regular vs ~150M casual players. England's Active Lives counts ~0.76M participants (2023); European federations are small (France ~200k licences, Denmark under 100k members). Adding regular club and court players in India, Indonesia, Japan, Korea, Malaysia, Thailand, Taiwan and Europe to China's ~20M gives roughly 45M regular players. About 55% are male, so ~25M, a little below men's table tennis.",
+					"sources": [
+						"https://bwfbadminton.com/news-single/2019/12/31/a-year-in-review",
+						"https://www.chinadaily.com.cn/a/202506/05/WS6840d58aa310a04af22c3367_2.html",
+						"https://Statista.com/statistics/899177/badminton-participation-uk/",
+						"https://badmintonbites.com/how-many-badminton-players-are-there-in-the-world/"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 70,
+					"basis": "2026 Thomas Cup, the men's national-team world championship (used like the Davis Cup for tennis), with its continental qualifiers included. Asia Team Championships had 12 men's teams. European Team Championships had 29: 26 in the qualification stage plus Denmark, Turkey and France entered directly. All Africa had 13, Pan Am Cup 10 (Cuba and Suriname withdrew) and Oceania 6. Total 70, with host Denmark and holder China already among them. A few Oceania entries are territories (Tahiti, New Caledonia, Northern Mariana Islands). The individual 2025 World Championships, filled by ranking, had only 53 nations across both genders.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2026_Thomas_%26_Uber_Cup",
+						"https://en.wikipedia.org/wiki/2026_Badminton_Asia_Team_Championships_%E2%80%93_Men%27s_team_event",
+						"https://en.wikipedia.org/wiki/2026_European_Men%27s_and_Women%27s_Team_Badminton_Championships",
+						"https://en.wikipedia.org/wiki/2026_All_Africa_Men%27s_and_Women%27s_Team_Badminton_Championships",
+						"https://en.wikipedia.org/wiki/2026_Pan_Am_Male_%26_Female_Badminton_Cup",
+						"https://en.wikipedia.org/wiki/2026_Oceania_Men%27s_%26_Women%27s_Team_Badminton_Championships",
+						"https://en.wikipedia.org/wiki/2025_BWF_World_Championships"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 100000,
+					"basis": "BWF World Tour prize money is modest and doubles purses are split by pair. In 2025 India's best men's earner, Lakshya Sen, ranked 13th among men's singles players with just under $100k. Counting singles and doubles players together, the ~50th man takes roughly $40–50k in prizes. Most top men also draw salaries: Korean corporate teams (rookie cap ₩50–60M ≈ $40k, more for veterans), Japanese corporate teams, Chinese and Indonesian national-team/club programmes, and league fees (China, Indonesia Superliga, Denmark, Germany, France). Prize plus salary puts the ~50th best-paid man around $100k, between men's biathlon and table tennis.",
+					"sources": [
+						"https://indiasportshub.com/?p=50967",
+						"https://salarysport.com/badminton/bwf-world-tour-finals/2025/",
+						"https://view.asiae.co.kr/en/article/2024081308292418838"
+					],
+					"confidence": "estimate"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 20000000,
+					"basis": "Uses the same base as the men's entry. Federation figures are upper bounds: BWF's 2018 study claimed 339M weekly players in 35 countries, and China's 2023 report counts 250M 'amateur players', mostly casual. Regular club and court players number about 45M worldwide, with China at ~20M regular, then India, Indonesia, Japan, Korea, Malaysia, Thailand, Taiwan and Europe. Badminton is unusually gender-balanced (England's Active Lives and European licence data show roughly 40–45% women), so ~45% female gives ~20M. That is above women's table tennis (15M) and below the men's 25M.",
+					"sources": [
+						"https://bwfbadminton.com/news-single/2019/12/31/a-year-in-review",
+						"https://www.chinadaily.com.cn/a/202506/05/WS6840d58aa310a04af22c3367_2.html",
+						"https://badmintonbites.com/how-many-badminton-players-are-there-in-the-world/"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 62,
+					"basis": "2026 Uber Cup, the women's national-team world championship (used like the Billie Jean King Cup for tennis), with its continental qualifiers included. Asia Team Championships had 11 women's teams. Europe had 26: 24 in the six qualification groups plus Turkey (host) and Denmark (champion) entered directly. All Africa had 10, Pan Am Cup 9 (Cuba withdrew from 10 entries) and Oceania 6. China, the holder, is among the Asian 11. Total 62. A few Oceania entries are territories (Tahiti, New Caledonia, Northern Mariana Islands, Cook Islands).",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2026_Thomas_%26_Uber_Cup",
+						"https://en.wikipedia.org/wiki/2026_Badminton_Asia_Team_Championships_%E2%80%93_Women%27s_team_event",
+						"https://en.wikipedia.org/wiki/2026_European_Women%27s_Team_Badminton_Championships_qualification_stage",
+						"https://en.wikipedia.org/wiki/2026_European_Men%27s_and_Women%27s_Team_Badminton_Championships",
+						"https://en.wikipedia.org/wiki/2026_All_Africa_Men%27s_and_Women%27s_Team_Badminton_Championships",
+						"https://en.wikipedia.org/wiki/2026_Pan_Am_Male_%26_Female_Badminton_Cup",
+						"https://en.wikipedia.org/wiki/2026_Oceania_Men%27s_%26_Women%27s_Team_Badminton_Championships"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 80000,
+					"basis": "BWF pays equal prize money in men's and women's events. The 2025 World Tour Finals paid $240k to both singles champions, and An Se-young (~$1M) and Wang Zhiyi ($505k) set the two highest season prize totals ever in 2025. So the prize curve matches the men's: the ~50th woman, counting singles and doubles together (doubles purses split by pair), takes roughly $40–50k. Salaries come from Korean and Japanese corporate teams, Chinese and Indonesian national programmes and league fees (China, Indonesia, Denmark, Germany, France). They are similar to the men's but somewhat lower, so the total is about $80k, a little below the men's $100k and below women's table tennis ($120k).",
+					"sources": [
+						"https://bwfworldtourfinals.bwfbadminton.com/news-single/2025/12/20/all-time-records-beckon-an-se-young/",
+						"https://salarysport.com/badminton/bwf-world-tour-finals/2025/",
+						"https://view.asiae.co.kr/en/article/2024081308292418838"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Singles and doubles (BWF World Tour, World Championships, Thomas Cup); mixed doubles players count under their own gender."
+	},
+	{
+		"id": "rowing",
+		"name": {
+			"en": "Rowing",
+			"sv": "Rodd"
+		},
+		"category": "other",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 700000,
+					"basis": "On-water competitive rowing (club, school, university and masters crews); indoor/gym ergometer rowing excluded as fitness. No global census: World Rowing has ~159 member federations. National bases include USRowing 66,500 athlete members, Germany's DRV roughly 80–90k club members, and England just under 250k monthly rowers in British Rowing's survey-based figure (likely inflated by casual and indoor rowing). Smaller club bases in Australia, New Zealand, the Netherlands, Italy, France, the Nordics, Eastern Europe, China, Japan and Latin America add up to roughly 1.1–1.3M regular rowers worldwide. Men are ~60%, so ≈ 700k.",
+					"sources": [
+						"https://usrowing.org/athletes/overall-athlete-stats",
+						"https://worldrowing.com/wp-content/uploads/2025/08/2025_Governance-structure.pdf",
+						"https://britishrowing.org/?p=15778"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 48,
+					"basis": "2025 World Rowing Championships (Shanghai; open entry, 56 delegations in total). Union of the men's heats fields on Wikipedia: single sculls (30), lightweight single (16), double (19), lightweight double (4), pair (21), four (19), quad (14) and eight (10). Together they cover 47 countries plus Individual Neutral Athletes = 48. The other delegations (e.g. Japan, India, Chile, Peru, Israel) apparently entered only women's or para events.",
+					"sources": [
+						"https://www.worldrowing.com/2025/08/28/shanghai-welcomes-the-world-entries-confirmed-for-2025-world-rowing-championships/",
+						"https://en.wikipedia.org/wiki/2025_World_Rowing_Championships_%E2%80%93_Men%27s_single_sculls",
+						"https://en.wikipedia.org/wiki/2025_World_Rowing_Championships_%E2%80%93_Men%27s_lightweight_single_sculls",
+						"https://en.wikipedia.org/wiki/2025_World_Rowing_Championships_%E2%80%93_Men%27s_double_sculls",
+						"https://en.wikipedia.org/wiki/2025_World_Rowing_Championships_%E2%80%93_Men%27s_lightweight_double_sculls",
+						"https://en.wikipedia.org/wiki/2025_World_Rowing_Championships_%E2%80%93_Men%27s_coxless_pair",
+						"https://en.wikipedia.org/wiki/2025_World_Rowing_Championships_%E2%80%93_Men%27s_coxless_four",
+						"https://en.wikipedia.org/wiki/2025_World_Rowing_Championships_%E2%80%93_Men%27s_quadruple_sculls",
+						"https://en.wikipedia.org/wiki/2025_World_Rowing_Championships_%E2%80%93_Men%27s_eight"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 40000,
+					"basis": "Rowing is amateur, with negligible prize money and no professional circuit. Income comes from national-team support: UK lottery funding (£24.85M for rowing over 2025–29), German Bundeswehr/police and Italian armed-forces posts, Chinese state teams, and results-based federation scholarships in Romania, Serbia and Slovenia. US stipends are about $1,000/month plus performance top-ups. The ~50th best-paid man, a medal-level crew member from one of the well-funded nations, earns about $40k, below men's wrestling.",
+					"sources": [
+						"https://www.uksport.gov.uk/sports/olympic/rowing",
+						"https://usrowing.org/race-for-team-usa/olympic-senior/stipend-health-insurance-senior",
+						"https://www.worldrowing.com/news/bringing-payment-rowing-eastern-europe"
+					],
+					"confidence": "estimate"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 480000,
+					"basis": "On-water competitive rowing (club, school, university and masters crews); indoor/gym ergometer rowing excluded as fitness. No global census. National bases include USRowing 66,500 athlete members, Germany's DRV roughly 80–90k club members and France ~43.5k licences (2020). Together with smaller club bases elsewhere, that gives roughly 1.1–1.3M regular rowers worldwide (same base as the men's entry). The female share is ~40%: World Rowing's federation survey found 40% of practising rowers were women, and France had ~18.5k women vs ~25k men in 2020 (43%). That gives ≈ 480k.",
+					"sources": [
+						"https://usrowing.org/athletes/overall-athlete-stats",
+						"https://worldrowing.com/2015/11/26/checking-the-status-women-rowing/",
+						"https://es.statista.com/statistics/1222449/number-licences-french-rowing-federation-by-gender/"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 41,
+					"basis": "2025 World Rowing Championships (Shanghai; open entry, 56 delegations in total). Union of the women's heats fields on Wikipedia: single sculls (19), lightweight single (15, plus Malaysia DNS), double (12), lightweight double (5), pair (15), four (12), quad (12) and eight (10). Together they cover 39 countries plus Individual Neutral Athletes = 40, and 41 counting Malaysia, which entered but did not start.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2025_World_Rowing_Championships_%E2%80%93_Women%27s_single_sculls",
+						"https://en.wikipedia.org/wiki/2025_World_Rowing_Championships_%E2%80%93_Women%27s_lightweight_single_sculls",
+						"https://en.wikipedia.org/wiki/2025_World_Rowing_Championships_%E2%80%93_Women%27s_double_sculls",
+						"https://en.wikipedia.org/wiki/2025_World_Rowing_Championships_%E2%80%93_Women%27s_lightweight_double_sculls",
+						"https://en.wikipedia.org/wiki/2025_World_Rowing_Championships_%E2%80%93_Women%27s_coxless_pair",
+						"https://en.wikipedia.org/wiki/2025_World_Rowing_Championships_%E2%80%93_Women%27s_coxless_four",
+						"https://en.wikipedia.org/wiki/2025_World_Rowing_Championships_%E2%80%93_Women%27s_quadruple_sculls",
+						"https://en.wikipedia.org/wiki/2025_World_Rowing_Championships_%E2%80%93_Women%27s_eight"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 35000,
+					"basis": "Rowing is amateur, with negligible prize money and no professional circuit. Income comes from national-team support, which is largely gender-neutral: UK lottery funding (£24.85M for rowing over 2025–29), US stipends of about $1,000/month plus performance top-ups, German and Italian armed-forces and police posts, and Chinese state teams. Women's fields are smaller than men's (40 vs 48 nations), so the ~50th best-paid woman sits slightly lower in the funding tiers: about $35k, a little below the men ($40k) and level with women's speed skating.",
+					"sources": [
+						"https://www.uksport.gov.uk/sports/olympic/rowing",
+						"https://usrowing.org/race-for-team-usa/olympic-senior/stipend-health-insurance-senior"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Olympic-format sweep and sculling on flat water (World Rowing Cup, World Championships), lightweight included. Coastal, beach-sprint and indoor rowing are not counted."
+	},
+	{
+		"id": "equestrian",
+		"name": {
+			"en": "Equestrian",
+			"sv": "Ridsport"
+		},
+		"category": "other",
+		"regional": false,
+		"values": {
+			"f": {
+				"practitioners": {
+					"value": 5000000,
+					"basis": "No global census. The UK alone has ~1.82M regular (monthly) riders (BETA National Equestrian Survey 2023), ~85% female. The German FN has ~663k members, 75–80% female, and France and the US have similarly large bases. An FEI presentation cites 37M 'active riders' in 15 key markets, which is an upper bound and counts all leisure riding. Regular riders worldwide are perhaps 15M, of whom ~65–70% are women ≈ 10M. Only about half school or compete in the sport disciplines (jumping, dressage, eventing), as opposed to leisure hacking and trail riding, which gives ≈ 5M. That puts it level with women's artistic gymnastics.",
+					"sources": [
+						"https://www.horseandhound.co.uk/news/number-uk-riders-horse-numbers-drop-major-survey-reveals-690369",
+						"https://www.britishequestrian.org.uk/assets/BritishEquestian_StateOfTheNation-2024_FINAL.pdf",
+						"https://www.wbfsh.com/downloads/general-assembly/2022/figures-data-facts-fn.pdf",
+						"https://de.statista.com/statistik/daten/studie/215951/umfrage/mitgliederzahl-der-deutschen-reiterlichen-vereinigung",
+						"https://rr-asia.woah.org/app/uploads/2024/01/3-jack_facts-and-figures-on-fei.pdf"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 50,
+					"basis": "2026 FEI World Championships (Aachen): 66 nations across all disciplines, including para dressage, driving and vaulting. In jumping (145 combinations), dressage (19 teams plus 17 individuals) and eventing, women and men compete together. Leaving out nations whose only entries were men (several Gulf and Middle East jumping teams, and some driving-only nations) leaves roughly 50 nations that entered at least one woman. No official count by gender was found.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2026_FEI_World_Championships",
+						"https://equestrian.ca/?p=39855",
+						"https://jumpernews.com/2026/08/23/steve-guerdat-crowned-world-champion-in-aachen/"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 180000,
+					"basis": "Gross prize money, which riders often share with owners. Jumping holds almost all the money. In Hippomundo's 2025 list, #1 Scott Brash won €3.52M, #10 €1.41M and #20 just over €1M, and the #90 horse alone won €242k. Laura Kraut (#7, €1.61M) was the only woman in the top 10, and the FEI says women are only ~16–20% of the top 100 jumpers, so the 50th woman ranks around 200–250th overall, at roughly €150k. The dressage leader (Werth, €262k) and eventing leader (Canter, €325k) add only a handful of women above that level. The ~50th best-paid woman earns about €160k ≈ $180k.",
+					"sources": [
+						"https://equestrianlife.com.au/articles/scott-brash-the-highest-earning-show-jumper-for-2025/",
+						"https://www.theirishfield.ie/feature-show-jumping-is-king-900709",
+						"https://www.hippomundo.com/en/news/the-highest-earning-riders-of-2025-three-disciplines-three-economic-models",
+						"https://www.horseandhound.co.uk/?p=859394",
+						"https://inside.fei.org/system/files/06_SF2024_Gender_web.pdf"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Olympic equestrian disciplines (jumping, dressage, eventing), where women and men compete together; horse racing, endurance, driving and vaulting are not counted."
+	},
+	{
+		"id": "fencing",
+		"name": {
+			"en": "Fencing",
+			"sv": "Fäktning"
+		},
+		"category": "combat",
+		"regional": false,
+		"values": {
+			"f": {
+				"practitioners": {
+					"value": 250000,
+					"basis": "No global census. The FIE has about 150 member federations, but most are small (FIE affiliation needs only 12 licensed fencers). Largest bases: France 54,747 licences in 2024 (33.1% women ≈ 18k), USA Fencing 45,157 members (record), Italy and Germany roughly 20–25k each, Great Britain 11,645 members (about 32% female), China ~34k CFA members in 2018 plus a claimed ~300k amateurs (an upper bound), and solid club bases in Russia, Hungary, Poland, Ukraine, South Korea, Japan and Hong Kong. Summing these and adding the long tail gives roughly 0.6–0.9M people who fence at least monthly. Fencing is about one-third female in the federations that publish a split, so ≈ 250k women and girls.",
+					"sources": [
+						"https://coindespros.ffessm.fr/wp-content/uploads/2025/12/Licences-fémininés-et-masculines-20232024.pdf",
+						"https://www.thestar.com.my/sport/others/2026/08/21/fencing-usa-fencing-bets-on-la-2028-games-to-break-into-mainstream-american-sports",
+						"https://www.britishfencing.com/?p=114511",
+						"https://global.chinadaily.com.cn/a/201902/18/WS5c6a0718a3106c65c34e9cae.html",
+						"https://static.fie.org/uploads/5/25334-AFFILIATION%20FN-ANG.pdf"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 80,
+					"basis": "2025 Senior World Championships, Tbilisi (113 nations and 1,008 fencers overall, 462 of them women). The FIE entry headers show women's individual épée with 181 fencers from 68 nations, foil 143 from 56 and sabre 125 from 45. Women's team épée had 38 nations, all of them also in the individual events. Many small nations enter épée only, so the overlap is large. The union of the three women's fields is about 80 nations: an estimate, since the FIE pages don't give a combined women's count.",
+					"sources": [
+						"https://www.asoif.com/news/2025-fencing-world-championships-tbilisi-mark-resounding-success",
+						"https://fie.org/competitions/2025/241",
+						"https://fie.org/competitions/2025/243",
+						"https://fie.org/competitions/2025/245",
+						"https://fie.org/competitions/2025/247"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 30000,
+					"basis": "Prize money is minimal. The FIE paid World Championship medallists directly for the first time in 2025 (a CHF 800k pool across all 12 events; USD 1.02M planned for 2026, equal for men and women). World Cups and Grand Prix pay little or nothing beyond ranking-linked stipends of a few thousand dollars. Elite women therefore live on salaries: Italian and French military/police sports groups, Korean city and corporate teams, and state or national-team stipends in China, Russia, Hungary, Ukraine and Poland. The ~50th best-paid woman earns roughly $30k in total, a little below women's judo, which has larger prize money on a similar salary structure.",
+					"sources": [
+						"https://www.francsjeux.com/en/short/Fencing%3A-One-million-dollars-distributed-to-athletes--medals-at-the-world-championships/",
+						"https://karlobag.eu/en/sports/world-fencing-championships-2026-in-hong-kong-set-1-02-million-prize-fund-for-me-xcpnf/",
+						"https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt6faf055980b95242/6945f0e5c82a388cf269873f/2026_AB_Support_Criteria.pdf"
+					],
+					"confidence": "estimate"
+				}
+			},
+			"m": {
+				"practitioners": {
+					"value": 500000,
+					"basis": "No global census. National bases: France's FFE had 62,511 licensees (Jan 2025), USA Fencing a record ~45k members (2024–25), the Chinese Fencing Association ~34k members in 2018 with ~300k amateur fencers claimed nationally, Italy just over 20k active members (2024), plus Germany, Russia, Hungary, Poland, Ukraine, South Korea, Japan, the UK and Canada with roughly 5–25k each. Registered fencers come to ~350–450k worldwide. Adding unaffiliated regular club, school and college fencers (mainly China and the US) gives roughly 0.7–0.9M people fencing at least monthly. The male share is ~60–65%, so ~500k men. Historical fencing (HEMA) is excluded.",
+					"sources": [
+						"https://www.usafencing.org/news_article/show/1124219",
+						"https://www.ffescrime.fr/wp-content/uploads/2025/06/CD-2025-03-29_PV-Approuve-ANNEXE-2.pdf",
+						"https://global.chinadaily.com.cn/a/201902/18/WS5c6a0718a3106c65c34e9cae.html",
+						"https://www.ilpost.it/2026/07/31/scherma-italiana-perche-va-bene-tradizione-contributi-iscritti/"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 105,
+					"basis": "The 2025 World Fencing Championships in Tbilisi had 113 nations and 1,008 fencers (546 men, 462 women), with 115 men's team entries across the three weapons (ASOIF report). Entry is open to every FIE member and there is no qualifying stage. The pools for each individual event are large: the men's épée table of 64 alone drew 34 nations. Men entered from more federations than women did (546 vs 462 fencers, 115 vs 94 team entries), so roughly 105 of the 113 nations entered at least one man. The FIE has not published a men-only nation count, and none was found for the 2026 Worlds in Hong Kong.",
+					"sources": [
+						"https://www.asoif.com/news/2025-fencing-world-championships-tbilisi-mark-resounding-success",
+						"https://en.wikipedia.org/wiki/2025_World_Fencing_Championships",
+						"https://en.wikipedia.org/wiki/Men%27s_%C3%A9p%C3%A9e_at_the_2025_World_Fencing_Championships"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 45000,
+					"basis": "Prize money is minimal. World Cups pay essentially nothing, and the FIE only began paying World Championships medallists in 2025: $40k/$20k/$10k for individual medals and $50k/$25k/$15k shared per team, $1.02M in total split equally by gender. Below the medallists, prize income is near zero. Most income is salary or stipend: Italian military/police sports groups (~€25–35k), French army and INSEP contracts, Korean city-team and Japanese corporate salaries, Hungarian club and state support, Russian and Chinese state teams, and USA Fencing stipends (up to a few thousand dollars a month). The ~50th best-paid man, a top-15 fencer in one of the three weapons, earns about $45k, below men's judo ($60k).",
+					"sources": [
+						"https://www.francsjeux.com/en/short/Fencing%3A-One-million-dollars-distributed-to-athletes--medals-at-the-world-championships/",
+						"https://www.asoif.com/news/2025-fencing-world-championships-tbilisi-mark-resounding-success",
+						"https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt6faf055980b95242/6945f0e5c82a388cf269873f/2026_AB_Support_Criteria.pdf"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Olympic fencing (FIE): épée, foil and sabre together, individual and team."
+	},
+	{
+		"id": "weightlifting",
+		"name": {
+			"en": "Weightlifting",
+			"sv": "Tyngdlyftning"
+		},
+		"category": "other",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 1000000,
+					"basis": "No global census; the IWF publishes only its ~193 member federations. USA Weightlifting, a large federation boosted by CrossFit-adjacent lifters, had 20,522 paying members in 2024 (23,010 in 2023), 58% of them male. Big competitive bases are in China, India, Iran, Indonesia, Thailand, Colombia, Egypt, the former USSR and Eastern Europe, mostly in school, army and sports-school systems. Allowing for people who regularly train the snatch and clean & jerk without joining a federation, the total is about 1.5M worldwide. The sport is roughly 65–70% male, so ~1M men. That is well below judo (5M) and wrestling (8M).",
+					"sources": [
+						"https://assets.contentstack.io/v3/assets/blt9e58afd92a18a0fc/blt05711388e4e160fb/685b1f18de01d67aea3a7a4e/USA_Weightlifting_2024.pdf",
+						"https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt86a3c75128133fa4/672cfc7fadf8c56dabfbe40c/2024-2028USAW_DEI_ActionPlan_(1).pdf",
+						"https://www.olympedia.org/organizations/122"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 71,
+					"basis": "2025 IWF World Championships (Førde; 477 athletes from 87 nations in total, roughly half of them men). The union of nations in the eight men's weight-class fields on Wikipedia (60 kg 21 nations, 65 kg 16, 71 kg 20, 79 kg 29, 88 kg 28, 94 kg 23, 110 kg 27, +110 kg 18) gives 69 named countries. Two class pages showed fewer nations than their stated totals, so a few entries are missing, probably Individual Neutral Athletes and the Weightlifting Refugee Team. That gives ~71. A union count, not an official men's figure.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2025_World_Weightlifting_Championships",
+						"https://en.wikipedia.org/wiki/2025_World_Weightlifting_Championships_%E2%80%93_Men%27s_60_kg",
+						"https://en.wikipedia.org/wiki/2025_World_Weightlifting_Championships_%E2%80%93_Men%27s_65_kg",
+						"https://en.wikipedia.org/wiki/2025_World_Weightlifting_Championships_%E2%80%93_Men%27s_71_kg",
+						"https://en.wikipedia.org/wiki/2025_World_Weightlifting_Championships_%E2%80%93_Men%27s_79_kg",
+						"https://en.wikipedia.org/wiki/2025_World_Weightlifting_Championships_%E2%80%93_Men%27s_88_kg",
+						"https://en.wikipedia.org/wiki/2025_World_Weightlifting_Championships_%E2%80%93_Men%27s_94_kg",
+						"https://en.wikipedia.org/wiki/2025_World_Weightlifting_Championships_%E2%80%93_Men%27s_110_kg",
+						"https://en.wikipedia.org/wiki/2025_World_Weightlifting_Championships_%E2%80%93_Men%27s_%2B110_kg",
+						"https://iwf.sport/2025/10/13/forde-review-big-stars-and-local-heroes-the-mix-that-made-forde-a-world-championships-to-remember/"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 30000,
+					"basis": "The IWF pays essentially no prize money. When Georgia funded medal prizes for the 2026 European Championships it was reported as a first, since prizes had previously come only through national federations. Elite income is state support: national-team salaries, army/police posts and government medal bonuses (e.g. Bulgaria paid Karlos Nasar BGN 60,000 for three European golds). The sport has no professional leagues or corporate-team system like Japanese judo. The ~50th best-paid man, a solid world-level lifter from a state-funded programme, earns roughly $30k. That is below men's wrestling ($50k) and judo ($60k).",
+					"sources": [
+						"https://ewf.sport/2026/04/13/georgian-weightlifting-federation-sets-a-new-standard-with-prize-money-initiative-for-batumi-2026/",
+						"https://www.bta.bg/en/news/987696-youth-and-sports-minister-presents-cash-prize-to-world-weightlifting-champion-ka"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Olympic weightlifting (snatch and clean & jerk; IWF World Championships). Powerlifting is not included."
+	},
+	{
+		"id": "rugby-union",
+		"name": {
+			"en": "Rugby union",
+			"sv": "Rugby union"
+		},
+		"category": "team",
+		"regional": true,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 2600000,
+					"basis": "World Rugby's 2023 census counts 8.46M participants: 1.9M active registered players, 1.5M active non-registered players and 5M other participants (school and introductory programmes, many of them one-off). Only the first two groups play regularly, about 3.4M. Females are almost a quarter of all participants, so men are ~76–78% ≈ 2.6M. Sevens is included.",
+					"sources": [
+						"https://www.world.rugby/news/836825/global-rugby-participation-increasing-ahead-of-rugby-world-cup-2023",
+						"https://www.world.rugby/news/885796/new-report-confirms-community-rugby-contributes-us84-billion-in-social-value-as-global-participation-grows?lang=en"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 56,
+					"basis": "2027 Men's Rugby World Cup (Australia), the latest edition: 44 nations played qualifying for 12 places (2025 Rugby Europe Championship, 2025 Africa Cup, Asia Rugby Championship, South American rounds, Pacific Nations Cup, play-offs and the Dubai Final Qualification Tournament). The 12 teams that qualified automatically from the 2023 pool stages bring the total to 56. Tier 3 unions in Rugby Americas North and Oceania were not invited, and lower European divisions were not part of the pathway, so this undercounts nations that play test rugby.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2027_Men%27s_Rugby_World_Cup_qualifying",
+						"https://www.world.rugby/news/925934/qualification-process-confirmed-for-expanded-mens-rugby-world-cup-2027-in-australia?lang=en"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 700000,
+					"basis": "Club salaries plus test match fees. A Nexia S&A study of Top 14 pay (520 players, average €259k) found 4% (~21 players) above €480k and 10% (~52) at €360–480k, with about ten at €600k or more. Japan League One adds perhaps 20–30 overseas stars near or above Top 14 levels (Kolbe and de Klerk close to €1M), and the Premiership and the NZ/Australia/South Africa national contracts add a few more. Merging these lists puts the ~50th best-paid man at roughly €550–600k in salary; test fees bring him to about $700k. Rich-list estimates put the very top at only about $1–1.5M.",
+					"sources": [
+						"https://www.planetrugby.com/news/top-14s-highest-earners-as-antoine-duponts-salary-rivals-japan-based-springbok-cheslin-kolbe",
+						"https://www.planetrugby.com/news/top-10-highest-paid-rugby-union-players-as-richie-mounga-triples-salary-in-japan-but-misses-out-on-number-one-spot",
+						"https://frontofficesports.com/highest-paid-rugby-players"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Fifteen-a-side rugby union (Rugby World Cup, test rugby and professional club leagues). Sevens players count in participation; rugby league is a separate sport if added."
+	},
+	{
+		"id": "sailing",
+		"name": {
+			"en": "Sailing",
+			"sv": "Segling"
+		},
+		"category": "other",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 2500000,
+					"basis": "People who sail or race sailboats, windsurfers or kites at least monthly in season, cruising included; motor boating excluded. No global census exists. Club bases: Germany's DSV clubs had 194,592 members in 2024, England has over 255,000 sailing-club members (RYA), and France, Italy, the Netherlands and the Nordics add similar club bases, so Europe has roughly 1.5–2M club sailors. The US adds about 1M regular sailors out of several million who sail at least once a year. Australia, New Zealand, Canada, Japan, China and Latin America are smaller. That makes about 3.5M regular sailors worldwide. Men are ~70%, so ≈ 2.5M.",
+					"sources": [
+						"https://www.yacht.de/special/menschen/segeln-fuer-einsteiger-interview-mit-dem-dsv-ueber-den-schritt-in-den-segelsport/",
+						"https://www.rya.org.uk/news/end-of-year-reflection-2022",
+						"https://www.statista.com/statistics/531635/sailing-participants-by-region-us/"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 75,
+					"basis": "2023 Sailing World Championships (The Hague; combined Olympic-class Worlds and the main Paris 2024 qualifier, 80 nations in total). Union of the nations with men in the men's or mixed Olympic events: ILCA 7 (66 nations), plus Bulgaria, Colombia, Dominican Republic, Mauritius, South Korea, Tonga, Ukraine and Venezuela from men's Formula Kite (43), Oman from men's iQFoil (43), with the 49er (35), 470 and Nacra 17 adding no new nations. Total 75. The other five (Fiji, Macau, Malta, Mozambique, Romania) entered only women's or para events.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2023_Sailing_World_Championships",
+						"https://en.wikipedia.org/wiki/2023_Sailing_World_Championships_%E2%80%93_ILCA_7",
+						"https://en.wikipedia.org/wiki/2023_Sailing_World_Championships_%E2%80%93_Men%27s_Formula_Kite",
+						"https://en.wikipedia.org/wiki/2023_Sailing_World_Championships_%E2%80%93_Men%27s_iQFoil",
+						"https://en.wikipedia.org/wiki/2023_Sailing_World_Championships_%E2%80%93_49er",
+						"https://en.wikipedia.org/wiki/2023_Sailing_World_Championships_%E2%80%93_470",
+						"https://en.wikipedia.org/wiki/2023_Sailing_World_Championships_%E2%80%93_Nacra_17"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 200000,
+					"basis": "Unlike most Olympic sports, sailing has a real professional tier: SailGP (about 13 teams with 5–6 salaried sailors each, plus prize money of almost $7M per season shared mainly among sailors), America's Cup crews (court filings showed an Oracle grinder, typically the lowest-paid crew role, earning ~$300k/yr, and star helmsmen earn $1M+), and paid crew on TP52, maxi and ocean-racing programmes. With roughly 150–200 salaried pros, the ~50th best-paid man is an America's Cup or SailGP crew member earning about $200k. Olympic-class sailors outside these circuits live on federation funding well below that. No published salary data, so this is an estimate.",
+					"sources": [
+						"https://sailgp.com/news/24/season-4-prize-money-which-teams-won-most",
+						"https://www.giornaledellavela.com/2022/09/28/how-much-do-americas-cup-sailors-earn-find-out-with-us-and-guess-who-are-the-lowest-paid/?lang=en"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Olympic classes (dinghy, skiff, multihull, windsurfing, kiteboarding) together with professional fleet and match racing (SailGP, America's Cup) and offshore racing. Motor boating and para sailing are not counted."
+	},
+	{
+		"id": "short-track-speed-skating",
+		"name": {
+			"en": "Short track speed skating",
+			"sv": "Short track"
+		},
+		"category": "winter",
+		"regional": true,
+		"values": {
+			"f": {
+				"practitioners": {
+					"value": 50000,
+					"basis": "No global census. Short track needs a hockey-size rink and padded boards, so racing is concentrated in South Korea, China, Canada, the USA, the Netherlands, Japan, Italy, Hungary and a handful of other European clubs. Speed Skating Canada (~15k members, mostly short track) and a few thousand registered racers each in Korea, the Netherlands and the US, plus China's post-2022 youth programmes, give roughly 100–150k regular short-track racers worldwide. With a female share of ~40%, that is about 50k. This is well below the long-track figure, which includes the very large Dutch KNSB base.",
+					"sources": ["https://www.newsis.com/view/NISX20220114_0001725379"],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 28,
+					"basis": "2026 ISU World Short Track Championships (Montreal, 13–15 March): 38 nations across both genders. The women's 500 m alone had 48 skaters from 19 nations. Women's skaters in the 1000 m, 1500 m and relay from nations missing from the 500 m (e.g. Ukraine, Latvia, Australia, Austria, Slovakia, Bulgaria) push the women's union to about 23–25. Worlds quota places are earned on the ISU World Tour, which adds nations that entered but did not qualify. That gives roughly 28 nations in total.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2026_World_Short_Track_Speed_Skating_Championships",
+						"https://globalsportsarchive.com/en/short-track-speed-skating/competition/montreal-2026-2027/82424"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 35000,
+					"basis": "ISU World Tour prize money is small, comparable to long track. Income comes from Korean city/corporate team salaries (Korea alone supplies many of the best-paid skaters), Chinese national-team support, Dutch, Italian and Hungarian federation or army/police contracts, and North American carding stipends. The ~50th best-paid woman earns about $35k, the same as women's long-track speed skating.",
+					"sources": [
+						"https://isu.org/news/isu-congress-approves-doubling-of-prize-money-for-athletes/"
+					],
+					"confidence": "estimate"
+				}
+			},
+			"m": {
+				"practitioners": {
+					"value": 75000,
+					"basis": "No global census. Short track needs a hockey-size rink and padded boards, so racing is concentrated in South Korea, China, Canada, the USA, the Netherlands, Japan, Italy, Hungary and a handful of other European clubs. Speed Skating Canada (~15k members, mostly short track) and a few thousand registered racers each in Korea, the Netherlands and the US, plus China's post-2022 youth programmes, give roughly 100–150k regular short-track racers worldwide. The male share is ~60%, about 75k. Same method as the women's entry (50k). This is well below the long-track figure, which includes the very large Dutch KNSB base.",
+					"sources": ["https://www.newsis.com/view/NISX20220114_0001725379"],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 36,
+					"basis": "2026 ISU World Short Track Championships (Montreal, 13–15 March): 38 nations and 212 athletes across both genders. Most of the eleven single-athlete nations (e.g. Bosnia and Herzegovina, Brazil, India, Ireland, Luxembourg, New Zealand, Philippines, Singapore, Serbia, Slovenia, Switzerland) and Turkey (Furkan Akar, 500 m bronze) entered men. That puts the men's union at about 33–35, compared with ~23–25 for the women. Worlds quota places are earned on the ISU World Tour, which adds a few nations that entered but did not qualify. That gives roughly 36 nations in total. Per-gender entry lists were not available.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2026_World_Short_Track_Speed_Skating_Championships",
+						"https://isu.org/news/this-crowd-is-amazing-cnsg-world-championships-start-in-style/",
+						"https://globalsportsarchive.com/en/short-track-speed-skating/competition/montreal-2026-2027/82424"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 45000,
+					"basis": "ISU World Tour prize money is small and equal by gender, comparable to long track. Income comes from Korean city/corporate team salaries (Korea supplies many of the best-paid skaters), Chinese national-team support, Dutch, Italian and Hungarian federation or army/police contracts, and North American carding stipends. The men's paid pool is somewhat larger than the women's (more Korean city-team places), so the ~50th best-paid man earns about $45k. That is a bit above the women ($35k) and the same as men's long-track speed skating.",
+					"sources": [
+						"https://isu.org/news/isu-congress-approves-doubling-of-prize-money-for-athletes/"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Short track speed skating (ISU World Tour and World Short Track Championships). Long-track speed skating is a separate sport."
+	},
+	{
+		"id": "beach-volleyball",
+		"name": {
+			"en": "Beach volleyball",
+			"sv": "Beachvolleyboll"
+		},
+		"category": "team",
+		"regional": false,
+		"values": {
+			"f": {
+				"practitioners": {
+					"value": 4000000,
+					"basis": "No global census exists. The often-repeated '200M beach volleyball players' and FIVB's '800M volleyball players' are marketing upper bounds that include casual holiday play. The best national data is the US (SFIA/Statista): ~3.9M people played beach volleyball at least once in 2023, down from ~5M in 2017. Only a fraction of these play regularly (monthly, in season), roughly 1M. Adding regular club and league players in Brazil, Europe (Germany, Netherlands, Italy, Poland, Switzerland, Scandinavia), Australia, China and Japan gives about 9M regular players worldwide. Women make up ~45%, so ~4M, just above men's squash.",
+					"sources": [
+						"https://statista.com/statistics/191708/participants-in-beach-volleyball-in-the-us-since-2006",
+						"https://youthsportsbusinessreport.com/volleyball-global-reach-1-2-billion-nielsen/"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 90,
+					"basis": "The 2025 World Championships in Adelaide had 48 women's pairs from 28 federations. That field is filled mostly by world ranking plus continental quotas, so it understates how many nations compete. The broad national-team qualifying route is the Olympic Continental Cup (two pairs per country, used here like the Davis Cup for tennis). In the Paris 2024 cycle, 31 women's teams entered the CEV Nations Cup preliminary round, with the top European nations seeded directly into later rounds. AVC phase 1 ran zonal tournaments with ~50 women's entries, though some zones may have counted pairs rather than nations. CAVB ran zonal qualifiers across Africa (8 nations reached the final alone), and the CSV (6) and NORCECA (8) finals add more. Allowing for nations counted twice and for AVC entries that were pairs gives roughly 90 nations.",
+					"sources": [
+						"https://www.fivb.com/2025-in-review-tina-anastasija-write-history-as-the-2025-womens-world-champions/",
+						"https://asianvolleyball.net/new/?p=109170",
+						"https://www.cev.eu/articles/beach-volleyball/the-road-to-paris-cev-nations-cup-to-give-olympic-hopes-for-35-countries",
+						"https://en.wikipedia.org/wiki/Beach_volleyball_at_the_2024_Summer_Olympics_%E2%80%93_Women%27s_qualification"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 40000,
+					"basis": "Prize money is equal for men and women and modest. 2025 Beach Pro Tour purses per gender: Elite16 $150k per event (12 events), Challenge $75k (7) and Futures $5k (37), plus the Finals and World Championships. In total that is roughly $3M a year for women, and every payout is split between the two players of a pair. Even Olympic champions Ana Patrícia/Duda took only $31k as a team on the 2024 tour. The ~50th woman is on about the 25th-best team and takes roughly $10–20k a year in FIVB and AVP prizes. Most players at that level also get national-programme support: German sports-soldier/police posts, Italian military sports groups, Dutch NOC*NSF A-status stipends, and Brazilian CBV/Bolsa Atleta grants, worth about $20–30k. Prize plus support puts the ~50th best-paid woman around $40k, a little below men's squash.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2025_Volleyball_World_Beach_Pro_Tour",
+						"https://sandcastvolleyball.com/womens-beach-pro-tour-player-awards-ana-patricia-duda-dominate-2024/",
+						"https://www.fivb.com/2025-in-review-women-compete-at-a-record-tying-49-beach-pro-tour-events-in-2025/"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Two-player beach volleyball (Beach Pro Tour, World Championships, Olympics); indoor volleyball is a separate sport."
+	},
+	{
+		"id": "snooker",
+		"name": {
+			"en": "Snooker",
+			"sv": "Snooker"
+		},
+		"category": "target",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 7000000,
+					"basis": "No census exists, and the available figures are marketing upper bounds. The often-quoted '120 million players worldwide' is the sport's general claim. The China Billiards and Snooker Association (2019) claimed 60M snooker amateurs in China, 25M of them regular; Chinese eight-ball is far more widely played than snooker, so regular snooker players in China are taken as ~5M. Add ~1M in the UK and Ireland and ~2M across Thailand, India, Pakistan, Iran, the Gulf, Hong Kong and continental Europe, for ~8M regular players. Close to 90% are male, so ~7M, well below men's table tennis and badminton.",
+					"sources": [
+						"https://www.chinadaily.com.cn/a/201904/01/WS5ca163aaa3104842260b3925_3.html",
+						"https://www.aljazeera.com/sports/2023/1/26/snooker-match-fixing-chinese-players-suspended",
+						"https://theculturetrip.com/asia/china/articles/is-world-snooker-set-for-chinese-domination"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 75,
+					"basis": "The professional World Championship is closed to nations without tour players, so this uses the open amateur world championship, IBSF Worlds 2025 (Doha). Its main draw now has only ~52 players, filled mostly through continental championships, so those count as qualifying. Field sizes per continent: 2026 EBSA European Championship had 172–180 players from 40 nations, with the home nations counted separately. The 2025 ACBS Asian Championship had 21 countries across its men's, women's and U21 events, taken as ~18 for men. The 2025 All-Africa Championship had 50 players, taken as ~10 nations. The 2025 Pan American Championship drew players mainly from the USA, Canada and Brazil plus a few others (~5). Oceania adds ~2 (Australia, New Zealand). Together ~75. For comparison, the last fully open IBSF Worlds (2016) had 52 nations.",
+					"sources": [
+						"https://www.ebsa.tv/ebsa-set-a-new-record-for-gandia/",
+						"https://maltadaily.mt/sports/five-maltese-players-set-for-european-snooker-championship-in-gandia",
+						"https://www.gulf-times.com/article/700310/sport/doha-ready-to-host-three-premier-asian-snooker-championships",
+						"https://www.worldsnookerfederation.org/?p=2783",
+						"https://www.wpbsa.com/igor-figueriedo-does-the-double-at-2025-pan-american-snooker-championships/",
+						"https://wcbs.sport/2025-ibsf-world-snooker-championship/",
+						"https://en.wikipedia.org/wiki/2016_IBSF_World_Snooker_Championship_%E2%80%93_Men%27s"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 100000,
+					"basis": "World Snooker Tour players earn only prize money: there are no salaries or appearance fees below the elite. The official world ranking is two-year ranking-event prize money in GBP. After the 2026 World Championship, #50 (Long Zehuang) had £138,450, about £69k a year. Add non-ranking events (Championship League, invitationals) and purses that are still rising (WST paid a record £18.2M in 2024/25, up from £14.2M). That puts the ~50th best-paid man at ~£75–80k ≈ $100k, about level with men's badminton.",
+					"sources": [
+						"https://www.snooker.org/res/index.asp?template=31&season=2025",
+						"https://www.wst.tv/news/2025/may/30/snooker-prize-money-records-smashed"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Professional snooker (World Snooker Tour, World Championship, majors); amateur IBSF/continental championships are used for nations. Pool and carom billiards are separate sports if added."
+	},
+	{
+		"id": "darts",
+		"name": {
+			"en": "Darts",
+			"sv": "Dart"
+		},
+		"category": "target",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 7000000,
+					"basis": "No global census exists. The US has ~17M people who play at least once a year (SFIA), but only ~100k active league players; most play less than monthly. Adding the US, the UK/Ireland pub and league scene, the Dutch/German/Austrian steel and e-dart leagues and Japan's soft-tip boom gives roughly 10M monthly players worldwide. About 75% are men, so ~7M. The US annual-play count is an upper bound, not a value.",
+					"sources": [
+						"https://www.inkl.com/news/17-million-americans-play-darts-so-where-are-the-world-class-stars",
+						"https://statista.com/statistics/191903/participants-in-darts-in-the-us-since-2006",
+						"https://www.dartscorner.co.uk/blogs/darts-fun/where-is-darts-the-most-popular"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 47,
+					"basis": "WDF World Cup 2025 (Seoul), the national-team world championship: 47 nations sent men's players (184 players). The PDC World Championship 2026 field had 34 nations, but it is filled mainly through the PDC ranking and regional qualifiers, not national entries. The PDC World Cup of Darts is invitational and capped at 40.",
+					"sources": [
+						"https://mastercaller.com/tournaments/wdf-world-cup-men-teams/2025",
+						"https://www.adodarts.com/2025/09/21/2025-wdf-world-cup-preview/",
+						"https://en.wikipedia.org/wiki/2026_PDC_World_Darts_Championship"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 115000,
+					"basis": "The PDC Order of Merit adds up two years of ranking prize money. On 29 Nov 2026, #50 (Raymond van Barneveld) had £166.5k, about £83k a year. Non-ranking events (World Series, World Cup, Grand Slam qualifiers) add a little, so about £85–90k a year. At ~1.3 USD/GBP that is ~$115k. WDF and other circuits pay far less, so they don't change the ranking.",
+					"sources": ["https://en.wikipedia.org/wiki/PDC_Order_of_Merit"],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Steel-tip darts (PDC and WDF circuits)."
+	},
+	{
+		"id": "sumo",
+		"name": {
+			"en": "Sumo",
+			"sv": "Sumo"
+		},
+		"category": "combat",
+		"regional": true,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 100000,
+					"basis": "No census exists. The Japan Sumo Federation reports ~3,200 registered male competitors (Sasakawa Sports Foundation NF survey 2024), but that misses most school and children's club wrestlers. Professional ozumo has ~600 rikishi. Adding Japanese school, university and youth clubs (tens of thousands), plus small amateur scenes in the IFS's ~84 member federations (Mongolia, Georgia, Ukraine, Russia, Eastern Europe, Brazil, USA, Egypt, Thailand), gives roughly 100k regular male practitioners. Mongolian bökh and other folk wrestling are not counted.",
+					"sources": [
+						"https://www.ssf.or.jp/files/NF2024cp_03.pdf",
+						"https://www.olympedia.org/organizations/99",
+						"https://japantimes.co.jp/sports/2019/05/13/sumo/sumo-101-amateur-sumo"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 50,
+					"basis": "The 26th Sumo World Championships (IFS, amateur, Bangkok, September 2025) had athletes from more than 50 countries, men and women together. Almost every nation that enters women also enters men, so the men's field is about 50. Professional ozumo, the sport's real top level, has no national entries; its foreign wrestlers come from about 10 countries.",
+					"sources": [
+						"https://montsame.mn/en/read/378218",
+						"https://www.sumo.hu/wp-content/uploads/2025/06/Sumo-World-Championships-2025.pdf"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 100000,
+					"basis": "Only ozumo's ~70 sekitori (42 makuuchi plus 28 juryo) draw salaries. The 2026 monthly pay is ¥1.1M for juryo and ¥1.4M for maegashira, rising about 10% from January 2027. The ~50th best-paid man is a low maegashira or top juryo wrestler. His salary of ~¥13–17M, plus per-tournament mochikyukin bonuses and a few kensho sponsor prizes, comes to about ¥15M, or ~$100k. Amateur sumo pays nothing.",
+					"sources": [
+						"https://tachiai.org/2026/07/31/sumo-news-update-july-2026/",
+						"https://www.daily.co.jp/general/2026/07/30/0020650540.shtml",
+						"https://www.inkl.com/news/the-sumo-scene-unique-payroll-system-rewards-wrestlers-for-winning-performances"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Professional ozumo (Japan Sumo Association) and amateur sumo (International Sumo Federation) together; the athletes in this dataset are professional rikishi."
+	},
+	{
+		"id": "surfing",
+		"name": {
+			"en": "Surfing",
+			"sv": "Surfing"
+		},
+		"category": "aquatics",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 7000000,
+					"basis": "No census, and the ISA has never published a participation study. Published global estimates of 17–35M surfers (ISA, SIMA, Surfing Australia; ISA told the IOC ~35M in 2012) count anyone surfing in a year, and some include bodyboarding. They are upper bounds. Australia (~2.5M 'surfers', ~10% of the population) and the US (3.3M in a 2000 NOAA survey) are the best-measured markets. Taking ~20M annual stand-up surfers, about half surf at least monthly (SFIA's 'core' threshold is 8+ times a year) ≈ 10M, and ~70–75% are male ≈ 7M.",
+					"sources": [
+						"https://www.surfertoday.com/surfing/14228-how-many-surfers-are-there-in-the-world",
+						"https://stabmag.com/news/heres-how-many-people-in-the-world-surf/",
+						"https://www.surfrider.org/news/how-many-surfers"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 60,
+					"basis": "2025 ISA World Surfing Games (El Salvador, LA28 qualifying pathway): 61 nations at the opening ceremony, men and women together, with a record 297 surfers. Almost every team enters men. The men-only count was not available in a readable source, so ~60. The 2023 edition had 63 nations in total.",
+					"sources": [
+						"https://isasurf.org/event/2025-isa-world-surfing-games/",
+						"https://isasurf.org/10-things-to-know-about-the-2025-surf-city-el-salvador-isa-world-surfing-games/",
+						"https://olympics.com/en/news/best-moments-highlights-2023-isa-world-surfing-games"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 50000,
+					"basis": "Prize money only (sponsor contracts are endorsements). The 2025 men's CT purse was $6.1M over 11 events, and the champion Yago Dora earned $560k. The 36-man field means even surfers cut at mid-season collect ~$10.5–11.6k per event × 7 ≈ $75–80k, so the 36th best-paid man earns ~$80k. Ranks 37–50 are Challenger Series and QS surfers (80 men on the CS), whose purses are much smaller. The ~50th best-paid man earns about $50k.",
+					"sources": [
+						"https://www.yardbarker.com/surfing/articles/2025_championship_tour_surfers_are_getting_11_million_in_prize_money/s1_17305_41940422",
+						"https://www.theinertia.com/?p=311134",
+						"https://stabmag.com/news/who-made-the-2025-challenger-series"
+					],
+					"confidence": "estimate"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 3000000,
+					"basis": "No census, and the ISA has never published a participation study. Published global estimates of 17–35M surfers (ISA, SIMA, Surfing Australia) count anyone surfing in a year, and some include bodyboarding, so they are upper bounds. As for men: ~20M annual stand-up surfers, about half surf at least monthly ≈ 10M. Women are roughly 25–30% of regular surfers, so ≈ 3M.",
+					"sources": [
+						"https://www.surfertoday.com/surfing/14228-how-many-surfers-are-there-in-the-world",
+						"https://stabmag.com/news/heres-how-many-people-in-the-world-surf/",
+						"https://www.surfrider.org/news/how-many-surfers"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 50,
+					"basis": "2025 ISA World Surfing Games (El Salvador, LA28 qualifying pathway): 61 nations in total and 127 women (44% of ~297 surfers). Teams may enter up to three women, so at least 43 nations entered women. A women's-only nation count was not available in a readable source; at the ~2.5 women per entering nation typical of national teams, about 50.",
+					"sources": [
+						"https://surfingnz.co.nz/?p=19337",
+						"https://isasurf.org/event/2025-isa-world-surfing-games/",
+						"https://surfingnz.co.nz/nz-surfing-team/"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 12000,
+					"basis": "Prize money only (sponsor contracts are endorsements). The 2025 women's CT purse was $4.1M over 11 events for an 18-woman field: winners got $80k–100k, and even surfers cut at mid-season collected ≥$11.6k × 7 ≈ $80k. So the top ~18 earn $80k+, and ranks 19–50 are Challenger Series (48 women, 5 events, much smaller equal-pay purses) and QS surfers. The ~50th best-paid woman, a mid-to-low CS surfer, earns about $10–15k.",
+					"sources": [
+						"https://www.yardbarker.com/surfing/articles/2025_championship_tour_surfers_are_getting_11_million_in_prize_money/s1_17305_41940422",
+						"https://stabmag.com/news/who-made-the-2025-challenger-series",
+						"https://surfingaustralia.com/wsl-announces-expanded-womens-field-for-2026-championship-tour/"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Shortboard surfing (WSL Championship Tour, ISA World Surfing Games, Olympics). Longboard and big-wave surfing excluded."
+	},
+	{
+		"id": "diving",
+		"name": {
+			"en": "Diving",
+			"sv": "Simhopp"
+		},
+		"category": "aquatics",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 50000,
+					"basis": "Competitive springboard/platform divers who train at least monthly (club, school, college, masters); recreational pool jumping excluded. No global census exists. USA Diving had 6,390 paying members in 2024 (7,458 in 2022); US high-school and NCAA divers outside that membership add perhaps 10–15k more. China's sport-school and provincial system, the big European programmes (GB, Germany, Italy, Russia, Ukraine, Spain), Mexico, Canada, Australia and smaller bases elsewhere bring the world total to roughly 100–120k regular divers. With men at about 45%, that is ≈ 50k. Diving needs deep pools and high boards, so it is far smaller than artistic gymnastics.",
+					"sources": [
+						"https://assets.contentstack.io/v3/assets/blt9e58afd92a18a0fc/blt64c57cb283b38071/685b1f818481f9c5f3ed51bc/USA_Diving_2024.pdf",
+						"https://assets.contentstack.io/v3/assets/blt9e58afd92a18a0fc/bltebf31a17c4645e68/649a6930eaac9d7ce13902fe/Scorecard_Diving_2022_F_FINAL-ua.pdf"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 45,
+					"basis": "2025 World Aquatics Championships (Singapore). Union of the men's individual preliminary fields on Wikipedia: 3 m springboard (40 nations), 1 m springboard (37) and 10 m platform (29). The 1 m field adds Bulgaria and Denmark, and the platform adds Armenia, North Korea and Serbia, giving 44 countries plus Neutral Athletes B = 45. Synchro entries were not checked separately; synchro teams nearly always come from nations already in the individual events.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/Diving_at_the_2025_World_Aquatics_Championships_%E2%80%93_Men%27s_3_metre_springboard",
+						"https://en.wikipedia.org/wiki/Diving_at_the_2025_World_Aquatics_Championships_%E2%80%93_Men%27s_1_metre_springboard",
+						"https://en.wikipedia.org/wiki/Diving_at_the_2025_World_Aquatics_Championships_%E2%80%93_Men%27s_10_metre_platform"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 30000,
+					"basis": "Diving has no professional circuit. World Aquatics paid $1.99M in diving prize money across all its 2025 events, for men and women together, so prize money beyond the top ~15 men is small. Most income is state or federation support: Chinese provincial and national teams, UK Sport lottery funding, the Bundeswehr in Germany, armed-forces sports groups in Italy and Mexico, and US stipends. The ~50th best-paid man, a funded national-team diver from one of these programmes, earns about $30k, on par with men's artistic gymnastics.",
+					"sources": [
+						"https://www.worldaquatics.com/news/4409674/prize-money-aquatics-athlete-win-10-million-world-aquatics-events-2025"
+					],
+					"confidence": "estimate"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 70000,
+					"basis": "No global census. Competitive diving needs springboard/platform facilities, which are scarce (Britain went from ~296 such facilities in 1977 to under 100 by 2011). USA Diving had 6,390 members in 2024 (7,458 in 2022), and US high-school and college divers add perhaps another 10–15k who are not NGB members. China's sports-school system has maybe 10–20k young divers. Europe (Russia, Germany, Britain, Italy, Ukraine and others) has a few thousand club divers per major nation, and Canada, Australia, Mexico and East/Southeast Asia have smaller bases. Altogether roughly 120–150k people dive regularly, and club diving is somewhat more than half female, so ≈ 70k women and girls. Scuba and recreational jumping are excluded.",
+					"sources": [
+						"https://assets.contentstack.io/v3/assets/blt9e58afd92a18a0fc/blt64c57cb283b38071/685b1f818481f9c5f3ed51bc/USA_Diving_2024.pdf",
+						"https://assets.contentstack.io/v3/assets/blt9e58afd92a18a0fc/bltebf31a17c4645e68/649a6930eaac9d7ce13902fe/Scorecard_Diving_2022_F_FINAL-ua.pdf",
+						"https://en.wikipedia.org/wiki/Great_Britain_Diving_Federation"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 41,
+					"basis": "2025 World Aquatics Championships, Singapore (no separate qualifying round; 54 nations and 278 divers across all 13 diving events). Counted from the preliminary-round lists of the women's individual events: 3 m springboard 32 nations, 1 m springboard 32, 10 m platform 26 (Neutral Athletes counted as one). Their union is 41 nations. Synchronized pairs come almost entirely from nations already in the individual events, so the total is about 41.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/Diving_at_the_2025_World_Aquatics_Championships_%E2%80%93_Women%27s_3_metre_springboard",
+						"https://en.wikipedia.org/wiki/Diving_at_the_2025_World_Aquatics_Championships_%E2%80%93_Women%27s_1_metre_springboard",
+						"https://en.wikipedia.org/wiki/Diving_at_the_2025_World_Aquatics_Championships_%E2%80%93_Women%27s_10_metre_platform",
+						"https://resources.fina.org/fina/document/2025/11/05/019aedf8-afb9-4a3a-bb1e-f2a153acd30d/Singapore-2025-DV-Results-Report.pdf"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 20000,
+					"basis": "World Aquatics paid $1.99M in diving prize money across all its 2025 events, for both genders together. The World Cup Super Final pays the top 12 in individual events, with a top prize of $25k. That money goes mostly to the top ~20 divers (mainly Chinese), so a ~50th-ranked woman wins only a few thousand dollars. The rest of her competition income is state salary and bonuses (China, North Korea, Russia), national-team funding (e.g. UK Sport, Australian and Canadian carding, Mexican CONADE) and military/police sports groups in Europe. NCAA scholarships are not income. Estimated at ~$20k, a little below women's figure skating ($25k) and well below women's artistic gymnastics ($50k).",
+					"sources": [
+						"https://www.worldaquatics.com/news/4409674/prize-money-aquatics-athlete-win-10-million-world-aquatics-events-2025",
+						"https://www.worldaquatics.com/news/4240373/innovative-new-format-for-world-aquatics-diving-world-cup-super-final-to-deliver-more-excitement-and-thrills"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Olympic springboard and platform diving (1 m, 3 m, 10 m, synchro). High diving is not counted."
+	},
+	{
+		"id": "rhythmic-gymnastics",
+		"name": {
+			"en": "Rhythmic gymnastics",
+			"sv": "Rytmisk gymnastik"
+		},
+		"category": "gymnastics",
+		"regional": false,
+		"values": {
+			"f": {
+				"practitioners": {
+					"value": 1000000,
+					"basis": "No global census, and federations rarely split rhythmic out of gymnastics totals. Moscow alone has ~15k children in ~1,300 rhythmic sections (mos.ru), which suggests roughly 200–300k across Russia, the sport's centre. Spain's whole gymnastics federation has ~47–50k licences (CSD), with rhythmic the largest discipline. Add Ukraine, Bulgaria, Belarus, Italy, Israel, Japan, China, Brazil and the wider Eastern European and Central Asian base, plus smaller club programmes elsewhere, and the total is roughly 1M girls and women training regularly. That is well below women's artistic gymnastics. Almost all participants are female.",
+					"sources": [
+						"https://www.mos.ru/news/item/167351073/",
+						"https://educacionfpydeportes.gob.es/dam/jcr:dc8515cb-4d2e-4a24-b410-2cb6f48227fa/estadistica-de-deporte-federado-2023.pdf"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 77,
+					"basis": "2025 World Championships, Rio de Janeiro: Wikipedia gives a record 76 nations registered, 109 individuals and 36 groups. Its participating-countries table lists 77, and Spieth reports 78. There is no qualifying stage, since entry goes straight through the national federation. Russia and Belarus were excluded and did not enter. 77 is the value used.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2025_Rhythmic_Gymnastics_World_Championships",
+						"https://www.spieth-gymnastics.com/blog/the-largest-rg-world-championships-ever-in-brazil"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 15000,
+					"basis": "Prize money is token: FIG World Cup and World Challenge Cup stages pay only the top three per event, and there is no professional circuit. Income is state support: Russian and Uzbek national-team salaries, Italian military and police sports-group contracts (roughly €20–25k), Japanese corporate support for the national group, Spanish ADO grants, and much smaller stipends in Bulgaria and Ukraine. Group gymnasts make up a large share of the elite. The ~50th best-paid woman earns about $15k, below women's artistic gymnastics.",
+					"sources": [
+						"https://www.gymnastics.sport/publicdir/rules/files/en_1.5%20-%20RG%20World%20Challenge%20Cup%20Rules%202025-2028.pdf",
+						"https://en.wikipedia.org/wiki/Rhythmic_Gymnastics_World_Cup"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Individual and group events (FIG). Artistic gymnastics is a separate sport. At world level the sport is essentially women only."
+	},
+	{
+		"id": "volleyball",
+		"name": {
+			"en": "Volleyball",
+			"sv": "Volleyboll"
+		},
+		"category": "team",
+		"regional": false,
+		"values": {
+			"f": {
+				"practitioners": {
+					"value": 30000000,
+					"basis": "FIVB's claim of ~800M people playing volleyball covers every form and setting, so it is only an upper bound. Federation and survey figures are much lower. The US has ~493k high-school girls playing (NFHS 2024-25, the No. 2 girls' sport) plus club, college and adult league play, giving roughly 2–3M regular female players. Italy's FIPAV had ~322k registered players in 2017/18, most of them women. Turkey, Poland, France, Brazil and Japan have similarly large female federation and school bases. The biggest numbers are regular school and informal play in China, Southeast Asia, India and Latin America, where volleyball is a leading women's team sport. Taken together, that is roughly 30M women and girls playing at least monthly. That is below women's basketball (50M) and above women's table tennis (15M). Beach volleyball is excluded where it can be separated, but casual sand and grass play is hard to split out.",
+					"sources": [
+						"https://www.nfhs.org/articles/participation-in-high-school-sports-hits-record-high-with-sizable-increase-in-2024-25/",
+						"https://www.statista.com/statistics/1032592/number-of-members-of-the-italian-volleyball-federation-by-role/",
+						"https://statista.com/statistics/1032641/number-of-athletes-of-italian-volleyball-federation-by-gender"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 80,
+					"basis": "2025 FIVB Women's World Championship (Thailand, 32 teams). Thailand and Serbia qualified directly. The other places came from the 2023 continental championships and the FIVB World Ranking of August 2024. Wikipedia counts 71+2 teams in the qualifying continental championships: Asia 13+1, Africa 12, South America 5, NORCECA 7, and Europe about 32 (12 direct entrants plus 20 teams in the six qualification pools). Several more teams entered only through the ranking (Kosovo, Luxembourg, North Macedonia, Suriname, Trinidad and Tobago, US Virgin Islands; the article mentions up to nine). That gives about 80, close to the article's infobox figure of 82 entrants from 5 confederations. The FIVB women's ranking lists many more nations, so this is a floor for how widely the sport is played.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2025_FIVB_Women%27s_Volleyball_World_Championship_qualification",
+						"https://en.wikipedia.org/wiki/2025_FIVB_Women%27s_Volleyball_World_Championship"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 300000,
+					"basis": "Club salaries make up nearly all income; FIVB prize money is small. Contracts are rarely disclosed. Published estimates put the top stars (Zhu Ting, Egonu, Gabi, Kim Yeon-koung, Bošković) at about $1–1.6M. Turkey's Sultanlar Ligi pays the most: its four big clubs (VakıfBank, Fenerbahçe, Eczacıbaşı, Galatasaray) each carry several players on six-figure deals. Italian press puts A1 top players at about €150–250k+. In Korea's V-League, Kang So-hui earns ₩800M (~$560k), and the team cap is ₩2.7B (~$1.9M) for each of 7 teams, so a dozen or more Korean players earn over $250k. China, Japan's SV.League and Brazil add more well-paid players. Combining these, the ~50th best-paid woman earns about $300k. That is just above women's basketball outside the WNBA's top tier (sports.json: $250k) and women's football ($200k).",
+					"sources": [
+						"https://volleycountry.com/news/top-8-highest-paid-female-volleyball-players-in-2026-who-earns-the-most",
+						"https://www.starnewskorea.com/en/sports/2026/07/01/2026070108205212931",
+						"https://sport.virgilio.it/egonu-sylla-e-orro-guadagnano-piu-di-giannelli-e-michieletto-nel-volley-il-gender-gap-e-a-favore-delle-donne-922866"
+					],
+					"confidence": "estimate"
+				}
+			},
+			"m": {
+				"practitioners": {
+					"value": 50000000,
+					"basis": "No federation census exists. The FIVB's often-quoted '800 million players' is a marketing upper bound (its 1.2 billion figure from Nielsen measures fans, not players). An older FIVB statement cited about 33M registered players. Adding regular informal and school play, which is large in China, Japan, Iran, the Philippines, Brazil, Poland, Italy, Turkey and the US, gives roughly 100–120M regular players. Men are a bit under half of them, so about 50M. Recreational beach and grass play is excluded, as beach volleyball would be a separate entry.",
+					"sources": [
+						"https://youthsportsbusinessreport.com/volleyball-global-reach-1-2-billion-nielsen/",
+						"https://mpsaworld.blogspot.com/"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 81,
+					"basis": "2025 FIVB Men's World Championship (Philippines, 32 teams). Qualifying ran through the five 2023 continental championships: Asian 17 teams, African 15, South American 5, NORCECA 7, plus Europe, where 24 teams played the European Championship finals and about 12 more were knocked out in the 2022 qualifiers (≈36 distinct nations). Adding host Philippines gives about 81. The other 15 places went by FIVB World Ranking, which reflects these same events plus the Nations League and Challenger Cup, so few nations are added.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2025_FIVB_Men%27s_Volleyball_World_Championship_qualification",
+						"https://en.wikipedia.org/wiki/2023_Men%27s_European_Volleyball_Championship_qualification"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 250000,
+					"basis": "Club salaries; national team prize money is small. Contracts aren't public. Press estimates put the very top at around €0.5–1M (Wilfredo León about €900k at Perugia; top PlusLiga contracts above 2M złoty, about $500k; Simone Giannelli about €450k among the best-paid in the SuperLega). The best-paid players are spread across Italy, Poland, Japan's SV League, Turkey, Russia, Brazil and the Gulf. Merging these lists puts the ~50th best-paid man at about €200–250k, around $250k.",
+					"sources": [
+						"https://sport.virgilio.it/egonu-sylla-e-orro-guadagnano-piu-di-giannelli-e-michieletto-nel-volley-il-gender-gap-e-a-favore-delle-donne-922866",
+						"https://quifinanza.it/sport-economy/pallavolo-quanto-guadagna-zaytsev/223613/",
+						"https://xyz.pl/?p=101166"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Indoor volleyball (FIVB World Championship, VNL, club leagues); beach volleyball is a separate sport."
+	},
+	{
+		"id": "field-hockey",
+		"name": {
+			"en": "Field hockey",
+			"sv": "Landhockey"
+		},
+		"category": "team",
+		"regional": false,
+		"values": {
+			"f": {
+				"practitioners": {
+					"value": 1200000,
+					"basis": "FIH gives no global registration census. Built bottom-up from the main women's hockey nations: Netherlands (KNHB ~250k members, majority female, so ~130k women and girls), England (club players ~51% female per England Hockey, plus extensive girls' school hockey, ~150k), Argentina (the leading women's team sport, ~120k), Australia (~90k), USA (~60k high-school girls plus college and youth, ~120k), South Africa (large girls' school game, ~100k), Germany and Belgium (~70k combined), New Zealand (~30k), India (~80k, mainly school/state level), and ~250k across the rest of Europe, Asia, the Americas and Africa. Sum about 1.1–1.3M regular female players.",
+					"sources": [
+						"https://www.statista.com/statistics/946724/number-of-members-royal-dutch-hockey-association/",
+						"https://www.englandhockey.co.uk/media/news/international-women-s-day-2022"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 45,
+					"basis": "Distinct nations entering the qualifying path of the 2026 Women's FIH Hockey World Cup: the 2025 EuroHockey Championship (8) and EuroHockey Championship II (8), both feeding World Cup Qualifier berths; the 2025 Pan American Cup (7 playing, Trinidad and Tobago withdrew) plus 3 more from the 2024 Pan American Challenge that fed it (Bermuda, Brazil, Guyana); the 2025 Asia Cup (8) plus 4 more from the 2025 AHF Cup that fed it (Hong Kong, Indonesia, Sri Lanka, Uzbekistan); the 2025 Oceania Cup (2); and the 2025 Africa Cup of Nations (5). Total 45.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2026_Women%27s_FIH_Hockey_World_Cup",
+						"https://en.wikipedia.org/wiki/2026_Women%27s_FIH_Hockey_World_Cup_Qualifiers",
+						"https://en.wikipedia.org/wiki/2025_Women%27s_EuroHockey_Championship",
+						"https://en.wikipedia.org/wiki/2025_Women%27s_EuroHockey_Championship_II",
+						"https://en.wikipedia.org/wiki/2025_Women%27s_Pan_American_Cup",
+						"https://en.wikipedia.org/wiki/2024_Women%27s_Pan_American_Challenge",
+						"https://en.wikipedia.org/wiki/2025_Women%27s_Hockey_Asia_Cup",
+						"https://en.wikipedia.org/wiki/2025_Women%27s_AHF_Cup",
+						"https://en.wikipedia.org/wiki/2025_Women%27s_Oceania_Cup",
+						"https://en.wikipedia.org/wiki/2025_Women%27s_Hockey_Africa_Cup_of_Nations"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 30000,
+					"basis": "No published pay lists. Dutch Hoofdklasse: female internationals earn about €20–25k a year from their clubs (NOS 2023), non-internationals up to €10k. The Women's Hockey India League (4 teams, INR 2 crore cap each, ~$0.9M in total) pays a dozen stars $20–50k (top INR 42 lakh) but most overseas players INR 5–15 lakh ($6–18k) for a few weeks. National programmes (NOC*NSF, UK Sport, AIS, ENARD stipends) add roughly $15–30k for core squad players. The ~50th best-paid woman, typically a top-nation international, combines club pay and a national stipend for about $30k.",
+					"sources": [
+						"https://nos.nl/l/2476919",
+						"https://khelnow.com/hockey/womens-hockey-india-league-auction-report-202509"
+					],
+					"confidence": "estimate"
+				}
+			},
+			"m": {
+				"practitioners": {
+					"value": 1400000,
+					"basis": "FIH gives no global registration census. Its Academy cites '34+ million participants, 50:50 worldwide' with no source or year, so ~17M men is a marketing upper bound only. Built bottom-up from the main men's hockey nations: India (large school, state and services/departmental game, ~350k regular male players), Pakistan (~100k), Netherlands (KNHB ~250k members, ~45% male, ~110k), England (~70k men and boys in clubs plus boys' school hockey), Germany and Belgium (~90k combined), Australia (~80k), Argentina (~60k), Spain, France and the rest of Europe (~150k), Malaysia, Korea, Japan and China (~80k), South Africa (~50k), New Zealand (~20k), USA/Canada (~20k, small men's game), and ~150k across the rest of Asia, the Americas and Africa. Sum about 1.3–1.5M regular male players, a little above the women's ~1.2M because of the South Asian men's base.",
+					"sources": [
+						"https://academy.fih.hockey/hockey11",
+						"https://www.statista.com/statistics/946724/number-of-members-royal-dutch-hockey-association/"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 51,
+					"basis": "Distinct nations entering the qualifying path of the 2026 Men's FIH Hockey World Cup, counted the same way as for women: the 2025 EuroHockey Championship (8) and EuroHockey Championship II (8, top three to the World Cup Qualifiers); the 2025 Pan American Cup (8 incl. Trinidad and Tobago, which withdrew) plus Guatemala, Paraguay and Peru from the 2024 Pan American Challenge that fed it (11); the 2025 Asia Cup's 5 directly qualified teams (India, China, Japan, Malaysia, South Korea), Pakistan (withdrew from the Asia Cup but played the World Cup Qualifier) and the 10 teams of the 2025 AHF Cup that fed it (16); the 2025 Oceania Cup (2); and the 2025 Africa Cup of Nations (6 playing; Namibia withdrew). Total 51. Lower European and African regional qualifiers are excluded, as for women.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2026_Men%27s_FIH_Hockey_World_Cup",
+						"https://en.wikipedia.org/wiki/2025_Men%27s_EuroHockey_Championship",
+						"https://en.wikipedia.org/wiki/2025_Men%27s_EuroHockey_Championship_II",
+						"https://en.wikipedia.org/wiki/2025_Men%27s_Pan_American_Cup",
+						"https://en.wikipedia.org/wiki/2024_Men%27s_Pan_American_Challenge",
+						"https://en.wikipedia.org/wiki/2025_Men%27s_Hockey_Asia_Cup",
+						"https://en.wikipedia.org/wiki/2025_Men%27s_AHF_Cup",
+						"https://en.wikipedia.org/wiki/2025_Men%27s_Oceania_Cup",
+						"https://en.wikipedia.org/wiki/2025_Men%27s_Hockey_Africa_Cup_of_Nations"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 70000,
+					"basis": "No published pay lists. Dutch Hoofdklasse: top male internationals earn from €60k, with outliers up to €90k, from their clubs (NOS 2023); non-internationals up to €25k. Hockey India League (8 men's teams, INR 4 crore cap each, ~$3.8M in total): the 2024 auction topped out at INR 78 lakh (~$90k, Harmanpreet Singh), with several stars at INR 60–72 lakh and overseas internationals at INR 10–42 lakh ($12–50k) for about six weeks. Indian internationals also draw government/PSU job salaries, and European and Australian squad players get national stipends. The ~50th best-paid man, typically a Dutch, Belgian or Indian international combining club or HIL pay with a stipend or job, earns about $70k, more than twice the women's ~$30k.",
+					"sources": [
+						"https://nos.nl/l/2476919",
+						"https://deccanherald.com/sports/hil-auction-soorma-hockey-club-grab-india-captain-harmanpreet-singh-for-rs-78-lakh-3230642",
+						"https://khelnow.com/hockey/mens-hockey-india-league-auction-report-202509"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Outdoor 11-a-side field hockey (FIH). Indoor hockey and Hockey5s are not counted separately."
+	},
+	{
+		"id": "archery",
+		"name": {
+			"en": "Archery",
+			"sv": "Bågskytte"
+		},
+		"category": "target",
+		"regional": false,
+		"values": {
+			"f": {
+				"practitioners": {
+					"value": 2500000,
+					"basis": "No global census. World Archery has about 166 member federations, but club membership is modest: France (FFTA) had a record ~77,300 licences in Nov 2024, 36.3% of them women (~28k); Archery GB had just under 30,000 members in Oct 2024, about 30% female; USA Archery has ~10,000 female members (over 40% of its membership). Informal shooting is far larger in the US: the USFWS 2022 survey estimated ~19M Americans shot archery targets at least once, about 39% of them women, but most shoot less than monthly, so that is an upper bound, not a value. Adding a few million regular US target shooters, European club, field and 3D archery, and Asian bases (Korea, Japan, China, India, Chinese Taipei, Turkey, Mongolia, Bhutan traditional archery) gives roughly 6–8M people who shoot at least monthly. With a women's share of about 35%, that is ~2.5M. Bowhunting itself is not counted.",
+					"sources": [
+						"https://sportmag.fr/le-tir-a-larc-francais-dans-une-nouvelle-dimension",
+						"https://archerygb.org/files/board-meeting-minutes-24-11-2024-230525155500.docx",
+						"https://www.archerygb.org/why-are-we-supporting-an-archery-for-girls-course/",
+						"https://usarchery.org/news/usa-archery-celebrates-female-archers-on-international-women-s-day",
+						"https://www.fws.gov/sites/default/files/documents/2025-03/target-shooting-in-the-us-participation-demographics-and-relationship-with-hunting-and-fishing.pdf",
+						"https://www.worldarchery.sport/news/178470/toms-blog-look-archerys-international-growth-world-archerys-89th-birthday"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 60,
+					"basis": "2025 World Archery Championships, Gwangju (501 archers from 74 nations overall; there is no qualifying stage). Women's individual recurve had 123 archers from 50 nations and women's individual compound 103 from 48. The union of the two entry lists is 61 entries, one of which is the Individual Neutral Athletes group, so 60 nations entered at least one woman. Counted from the Wikipedia event pages; World Archery doesn't publish a combined count by gender.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2025_World_Archery_Championships",
+						"https://en.wikipedia.org/wiki/2025_World_Archery_Championships_%E2%80%93_Women%27s_individual_recurve",
+						"https://en.wikipedia.org/wiki/2025_World_Archery_Championships_%E2%80%93_Women%27s_individual_compound"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 40000,
+					"basis": "Prize money is small. Hyundai Archery World Cup stages pay about CHF 4,500 to the winner, down to CHF 300 for 8th, and the World Cup Final pays CHF 30,000 to the winner. US compound pro events (e.g. the Vegas Shoot) add a little for a few compound women. Elite women therefore live on salaries: Korea's many city and corporate teams (each with about 4–6 women), Chinese and Chinese Taipei state programmes, Indian government jobs and Japanese corporate teams. A Korean team archer earns roughly 40–80M KRW a year, and Olympic medals bring large one-off bonuses that are not counted here. The ~50th best-paid woman earns roughly $40k, slightly above women's fencing because of Korea's deep salaried team system. No published salary data was found, so this is an estimate.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2025_Archery_World_Cup",
+						"https://en.wikipedia.org/wiki/Archery_World_Cup",
+						"https://knnews.co.kr/news/articleView.php?idxno=1276311"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Target archery under World Archery rules, recurve and compound together; the bow type is the athlete's discipline. Field, 3D and traditional archery count towards practitioners."
+	},
+	{
+		"id": "mixed-martial-arts",
+		"name": {
+			"en": "Mixed martial arts",
+			"sv": "MMA"
+		},
+		"category": "combat",
+		"regional": false,
+		"values": {
+			"f": {
+				"practitioners": {
+					"value": 750000,
+					"basis": "No census exists. SFIA's US survey counts ~2.5M 'MMA for fitness' participants (2022), but that means at least once a year; perhaps 40% train monthly, and women are roughly 30%, so about 300k regular US women. The US is the largest MMA market, and gyms in Brazil, Europe, Russia/Central Asia and East Asia add roughly as much again, giving ~750k regular female practitioners worldwide. That is below women's wrestling and boxing. Boxing-only and BJJ-only training are not counted.",
+					"sources": [
+						"https://statista.com/statistics/756780/mixed-martial-arts-for-fitness-participants-us",
+						"https://immaf.org/wp-content/uploads/2021/01/ENGAGING-WOMEN-AND-GIRLS-IN-MMA_compressed.pdf"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 30,
+					"basis": "The 2025 IMMAF (amateur) World Championships in Tbilisi had athletes from 63 countries, junior and senior, men and women together (Tashkent 2024: 72). Women have six senior divisions against ten for men and are a small share of entries, so roughly half the nations entered women, about 30. No official women's nation count was found. The professional top level (UFC) has 116 women from roughly 25–30 countries, so the two measures agree.",
+					"sources": [
+						"https://zamin.uz/en/sport/162363-the-uzbekistan-mma-team-is-writing-a-new-history-in-tbilisi.html",
+						"https://immaf.org/?p=56326",
+						"https://agentmma.com/mma-lab/female-ufc-fighters"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 100000,
+					"basis": "The UFC has 116 active women (Nov 2026) across strawweight, flyweight and bantamweight, so the ~50th best-paid woman is a mid-roster UFC fighter. Disclosed purses run about $20–40k to show plus an equal win bonus, plus $4–8k compliance pay, over about two fights a year: roughly $100k. PFL and other promotions pay their top women similar or less. Disclosed women's median pay is about 68% of men's. About the same as women's boxing.",
+					"sources": [
+						"https://agentmma.com/mma-lab/female-ufc-fighters",
+						"https://agentmma.com/mma-lab/ufc-fighter-pay-explained",
+						"https://www.weforum.org/stories/equity-diversity-and-inclusion/ufc-gender-pay-gap/"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Professional MMA (UFC, PFL and other promotions) and amateur MMA (IMMAF) together; the athletes in this dataset are professionals."
+	},
+	{
+		"id": "handball",
+		"name": {
+			"en": "Handball",
+			"sv": "Handboll"
+		},
+		"category": "team",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 5000000,
+					"basis": "No recent global census. The IHF's often-quoted ~27M 'registered players' (2016) is an upper bound. The two largest federations are France (FFHandball, 602,218 licences in 2025, ~35% female) and Germany (DHB, ~750k members in the DOSB count, including youth and non-players). Add the Nordics, Spain, the Balkans, Hungary and Poland, and Europe has roughly 3M registered players. Club and school handball in North Africa, the Gulf, Iran, Korea, Japan, Brazil and Argentina adds several million more. That gives about 8M people playing at least monthly, ~60% male ≈ 5M.",
+					"sources": [
+						"https://www.ffhandball.fr/wp-content/uploads/2025/08/NOTE-INTERSAISON-2025.pdf",
+						"https://de.statista.com/statistik/daten/studie/215950/umfrage/mitgliederzahl-des-deutschen-handball-bundes",
+						"https://statista.com/statistics/1364943/handball-participation-key-figures"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 78,
+					"basis": "2027 IHF Men's World Championship (Germany) qualification, completed in May 2026: the infobox lists 78 teams from 6 confederations. By confederation: Europe 36 (EHF Euro 2026 plus its qualifiers and the European play-offs), Africa 16, Asia 14–16, and South/Central America, North America & Caribbean and Oceania about 11 together. The 2025 edition had 83 entrants.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2027_World_Men%27s_Handball_Championship_qualification",
+						"https://en.wikipedia.org/wiki/2025_World_Men%27s_Handball_Championship_qualification"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 250000,
+					"basis": "Club salaries, since prize money is negligible. Reported top salaries: Gidsel ~€50k/month (≈€600k/yr, Bild 2026), and Karabatić ~€1.8M at his 2023 peak. A 2022 top-10 list ran from €1.5M (Hansen) down to €475k at #10. About ten clubs (Veszprém, PSG, Kiel, Magdeburg, Barcelona, Füchse, Kielce, Szeged, Aalborg, Flensburg) pay star salaries; the typical HBL player earns ~€70–100k. The steep drop below the top 10 puts the ~50th best-paid man at about €200–250k ≈ $250k.",
+					"sources": [
+						"https://www.flashscore.com/news/handball-ehf-euro-bundesliga-ace-absurd-that-handball-s-biggest-stars-earn-fraction-of-footballers-wages/MD1GCOVq",
+						"https://www.novosti.rs/sport/ostali-sportovi/1081296/najplaceniji-rukometasi-nikola-karabatic-mikel-hansen-rukomet-novac-zarade",
+						"https://statista.com/statistics/1364876/handball-highest-paid-players"
+					],
+					"confidence": "estimate"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 3000000,
+					"basis": "No recent global census. The IHF's ~27M 'registered players' (2016) is an upper bound for both genders. France's FFHandball had 602,218 licences in 2025, ~35% female (≈210k). Germany's DHB (~750k members in the DOSB count) and Norway, Denmark, Sweden, Hungary, Romania, the Netherlands and the Balkans have large women's club bases, where handball is often the leading women's team sport. Outside Europe, the women's game is smaller (Brazil, Korea, Japan, Angola and North Africa). Using the same ~8M regular players worldwide as the men's entry, with a ~40% female share, gives ≈ 3M.",
+					"sources": [
+						"https://www.ffhandball.fr/wp-content/uploads/2025/08/NOTE-INTERSAISON-2025.pdf",
+						"https://de.statista.com/statistik/daten/studie/215950/umfrage/mitgliederzahl-des-deutschen-handball-bundes",
+						"https://statista.com/statistics/1364943/handball-participation-key-figures"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 69,
+					"basis": "2025 IHF Women's World Championship (Germany/Netherlands, 32 teams), qualification included. The detailed qualification summary on Wikipedia gives the teams that started, by confederation: Europe 36 (34 plus the 2 hosts), Africa 12, South and Central America 8, Asia 8, North America and Caribbean 5, and Oceania 0, since its place went unused and became a wildcard. That totals 69, below the men's 2027 qualification (78).",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2025_World_Women%27s_Handball_Championship_qualification"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 100000,
+					"basis": "Club salaries, since prize money is negligible. CSM București, one of the richest clubs, published its 2024 payroll: Neagu €20k net/month, six more players at €10–17k, and most of the rest at €5–10k (≈€2.6M per season gross). Earlier reports put the world's top earners (Neagu, Mørk at Győr) at about €240–300k a year. Star salaries are paid by about ten clubs (Győr, CSM, Metz, Brest, Esbjerg, Odense, Ferencváros, Rapid, Krim, Ikast/Bietigheim), each with a few players above €100k; Danish top internationals are reported at DKK 0.6–1.5M. The ~50th best-paid woman earns about €90k ≈ $100k, well below the men's ~$250k.",
+					"sources": [
+						"https://newsweek.ro/sport/ce-salariu-urias-are-cristina-neagu-la-csm-bucuresti-10-jucatoare-iau-peste-10000-eurluna",
+						"https://www.romania-insider.com/cristina-neagu-salary",
+						"https://www.romania-insider.com/romanian-handball-star-cristian-neagu-returns-home-play-csm-bucuresti",
+						"https://www.skagenonline.dk/faq/hvad-tjener-de-danske-handbold-kvinder"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Indoor team handball (IHF World Championship, EHF Champions League). Beach handball is not included."
+	},
+	{
+		"id": "luge",
+		"name": {
+			"en": "Luge",
+			"sv": "Rodel"
+		},
+		"category": "winter",
+		"regional": true,
+		"values": {
+			"f": {
+				"practitioners": {
+					"value": 3000,
+					"basis": "No global census. Artificial-track luge needs one of only ~20 refrigerated sliding tracks worldwide, so organised sliding is concentrated in Germany, Austria, Italy, Latvia, Russia, the USA and Canada, with small programmes in Poland, Romania, Ukraine, Switzerland, Korea, China and elsewhere. FIL has 52 member federations, most with only a handful of active sliders. Roughly 8–10k people regularly train and race artificial-track luge (mostly juniors in the German, Austrian, Italian and Latvian club systems), and the female share is ~35%, giving about 3k. Natural-track luge and recreational tobogganing are excluded.",
+					"sources": [
+						"https://www.fil-luge.org/en/about-fil/member-federations",
+						"https://www.olympedia.org/sports/LUG"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 18,
+					"basis": "2025 FIL World Championships (Whistler; no Worlds in the 2026 Olympic year). The women's singles final field had 31 sliders from 14 nations (GER, USA, CAN, SUI, AUT, LAT, ITA, ARG, SWE, UKR, ROU, KOR, IRL, POL). The women's doubles (9 nations) added none. A preliminary qualifying run before the final added a few more sliders from smaller federations that did not advance, and China, which competed at the 2026 Olympics, is in the wider field. That gives roughly 18 nations entering. Russia was suspended.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2025_FIL_World_Luge_Championships_%E2%80%93_Women%27s_singles",
+						"https://en.wikipedia.org/wiki/2025_FIL_World_Luge_Championships_%E2%80%93_Women%27s_doubles",
+						"https://fil-luge.org/cdn/uploads/preliminary-run-women-s-singles-wch-whistler-result.pdf",
+						"https://en.wikipedia.org/wiki/Luge_at_the_2026_Winter_Olympics_%E2%80%93_Women%27s_singles"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 15000,
+					"basis": "FIL World Cup prize money is small. Elite income comes from state-sport positions: German Bundeswehr or police posts, Austrian army, Italian military or police sports groups, US Army WCAP, and Latvian and Canadian national-team support, typically $30–45k. Only about 25–30 women hold such posts. The ~50th best-paid woman is a slider from a small federation with a modest stipend, about $15k. That is below women's short-track and long-track speed skating ($35k).",
+					"sources": [],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Artificial-track luge (FIL World Cup and World Championships), singles and doubles. Natural-track luge, skeleton and bobsleigh are excluded."
+	},
+	{
+		"id": "sport-climbing",
+		"name": {
+			"en": "Sport climbing",
+			"sv": "Sportklättring"
+		},
+		"category": "other",
+		"regional": false,
+		"values": {
+			"f": {
+				"practitioners": {
+					"value": 9000000,
+					"basis": "The IFSC's study with Vertical Life estimates 44.5M climbers worldwide, indoor and outdoor, excluding hikers and adventure parks. It weighted each country's climbing share by population, gave no frequency threshold, and is federation-commissioned, so it is treated as an upper bound for anyone who climbs at all. Assuming about half climb at least monthly gives ~22M. Women are ~42–45% of gym climbers (USA Climbing 43% of members in 2025; US indoor surveys 42–45%) and fewer outdoors, so ~40% overall ≈ 9M women.",
+					"sources": [
+						"https://climbingbusinessjournal.com/?p=22801",
+						"https://gearjunkie.com/climbing/state-of-climbing-report",
+						"https://www.indoorclimbing.com/Indoor_Climbing_Demographics.html"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 40,
+					"basis": "2025 World Climbing Championships, Seoul (boulder, lead, speed). The IFSC reported 370 climbers and 204 para climbers registered from a record 55 nations; that figure includes the para championships (29 nations, mostly the same ones). 72 women started boulder qualification against 90 men, and women's teams are smaller and come from fewer nations. No women-only nation count was published, so the estimate is ~40 nations entering women.",
+					"sources": [
+						"https://www.worldclimbing.com/events/ifsc-para-climbing-world-championships-seoul-2025/news/where-to-watch-the-ifsc-climbing-and-para-climbing-world-championships-seoul-2025",
+						"https://gripped.com/news/these-boulderers-are-off-to-semis-at-the-world-championships/",
+						"https://www.koreatimes.co.kr/sports/20250919/seoul-to-host-sport-climbing-world-championships-for-1st-time"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 15000,
+					"basis": "Prize money is tiny. In 2024 each individual World Cup event paid €11,700 to the top six (€374k for the whole season, both genders). From 2026 each event pays €20,000 to the top eight (winner €6,000, 8th €1,000). Only ~40 different women earn any World Cup prize money in a season, so the ~50th earns almost nothing from prizes. Her income is a national-programme salary: Japanese corporate contracts, Italian, French and German military or police sports groups, Korean city teams, and Chinese national-team support, typically ~$15–25k. Many US and UK climbers rely on sponsorship (an endorsement, so not counted). About $15k, level with rhythmic gymnastics and just below women's diving.",
+					"sources": [
+						"https://www.worldclimbing.com/news/world-climbing-allocates-over-1-million-in-record-2026-prize-money",
+						"https://www.asoif.com/news/world-climbing-allocates-over-%E2%82%AC1-million-record-2026-prize-money"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Competition climbing under World Climbing (IFSC): boulder, lead and speed. Practitioners include recreational indoor and outdoor climbing; mountaineering and adventure parks are excluded."
+	},
+	{
+		"id": "ski-jumping",
+		"name": {
+			"en": "Ski jumping",
+			"sv": "Backhoppning"
+		},
+		"category": "winter",
+		"regional": true,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 20000,
+					"basis": "No global census. Ski jumping needs purpose-built hills, so it exists only as organised club training. FIS reportedly lists ~1,300 active licensed ski jumpers (unverified secondary source), out of ~39k FIS-licensed athletes in all disciplines. Adding youth and club jumpers below FIS level in Norway, Austria, Germany, Poland, Slovenia, Finland, Japan, the Czech Republic, Switzerland and the US (club bases of a few hundred to a few thousand per nation; Norwegian jumping numbers have roughly halved in ten years) gives ~25k regular jumpers worldwide. About 80% are male, so ~20k, far below men's biathlon.",
+					"sources": [
+						"https://www.fis-ski.com/inside-fis/about-fis",
+						"https://askwonder.com/research/olympic-sport-ski-jumping-how-athletes-there-people-watch-during-olympics-ez84rqtrx",
+						"https://www.skiforbundet.no/contentassets/78939e5c1532474daff8fe234befae78/hoppende-glede---hostmotet-buskerud-skikrets.pdf"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 20,
+					"basis": "FIS Nordic World Ski Championships 2025 (Trondheim): the men's normal-hill and large-hill qualification rounds each had 61 jumpers from the same 20 nations (Austria, Bulgaria, China, Czech Republic, Estonia, Finland, France, Germany, Italy, Japan, Kazakhstan, Norway, Poland, Romania, Slovakia, Slovenia, Switzerland, Turkey, Ukraine, United States). Team events added none. Russia was suspended.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/FIS_Nordic_World_Ski_Championships_2025_%E2%80%93_Men%27s_individual_normal_hill",
+						"https://en.wikipedia.org/wiki/FIS_Nordic_World_Ski_Championships_2025_%E2%80%93_Men%27s_individual_large_hill"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 50000,
+					"basis": "FIS World Cup prize money 2024/25: #1 Tschofenig over CHF 350k, Hörl ~CHF 240k, Kraft ~CHF 170–180k, #14 Wąsek CHF 80,650. Kamil Stoch took CHF 23.5k, Kubacki 21k, Wolny 14.2k and Żyła 12.7k, so the ~50th man earns roughly CHF 8–10k (~$10k). A win pays CHF 13k and 30th place CHF 400. Most World Cup men also draw army, police or customs salaries (Austria, Germany, Slovenia), Japanese corporate-team salaries, or national-team stipends of ~$30–50k. In total, about $50k, below men's biathlon and alpine skiing.",
+					"sources": [
+						"https://www.eska.pl/news/sport/puchar-swiata-w-skokach-tyle-zarobili-zawodnicy-w-tym-sezonie-wasek-najbogatszy-wsrod-polakow-aa-WUZi-KpYz-TWDi.html",
+						"https://www.flashscore.pl/wiadomosci/tschofenig-niezmiennie-liderem-listy-p-ac-w-tym-sezonie-wasek-najwyzej-z-polakow/CdPSxTYF/"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Individual and team ski jumping (FIS World Cup, Four Hills Tournament, Nordic World Ski Championships). Nordic combined is separate if added."
+	},
+	{
+		"id": "track-cycling",
+		"name": {
+			"en": "Track cycling",
+			"sv": "Bancykling"
+		},
+		"category": "cycling",
+		"regional": false,
+		"values": {
+			"m": {
+				"practitioners": {
+					"value": 150000,
+					"basis": "No global census. Counts people who ride a velodrome at least monthly for training, track leagues or racing. Track riding needs a velodrome and usually an accreditation course, which caps participation. Several hundred velodromes are in regular use worldwide, mainly in Western Europe, the UK, Japan (43 keirin tracks, ~2,400 JKA professionals plus school and university track programmes), Australia/NZ, the Americas and East/Southeast Asia. A few hundred regular riders per track gives roughly 150–250k regular track cyclists, ~75–80% male ≈ 150k. This is a small, specialised subset of the road-cycling population.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/List_of_cycling_tracks_and_velodromes",
+						"https://globalkeirin.com/2026/01/jka-data-reveals-average-earnings-of-japanese-keirin-professionals/"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 34,
+					"basis": "2025 UCI Track World Championships (Santiago): the union of nations across all men's events (sprint 20 nations, keirin 21, 1 km TT 23, individual pursuit 19, scratch 24, points race 24, elimination 24, omnium 24, madison 18, team sprint 15, team pursuit 16) is 34. Individual Neutral Athletes are excluded. Entry depends on UCI-ranking quotas earned in the Nations Cup and continental championships, with no separate qualifying round at the Worlds. Several Asian track nations (e.g. China, Malaysia, Hong Kong) skipped this edition, and including nations that raced the qualifying Nations Cup would lift the total to about 40. The UCI's pre-event entry list for both genders had 38 nations.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2025_UCI_Track_Cycling_World_Championships_%E2%80%93_Men%27s_sprint",
+						"https://en.wikipedia.org/wiki/2025_UCI_Track_Cycling_World_Championships_%E2%80%93_Men%27s_keirin",
+						"https://en.wikipedia.org/wiki/2025_UCI_Track_Cycling_World_Championships_%E2%80%93_Men%27s_1_km_time_trial",
+						"https://en.wikipedia.org/wiki/2025_UCI_Track_Cycling_World_Championships_%E2%80%93_Men%27s_individual_pursuit",
+						"https://en.wikipedia.org/wiki/2025_UCI_Track_Cycling_World_Championships_%E2%80%93_Men%27s_scratch",
+						"https://en.wikipedia.org/wiki/2025_UCI_Track_Cycling_World_Championships_%E2%80%93_Men%27s_omnium",
+						"https://en.wikipedia.org/wiki/2025_UCI_Track_Cycling_World_Championships_%E2%80%93_Men%27s_elimination",
+						"https://www.uci.org/article/tissot-uci-track-world-championships-history-makers-to-storm-santiago/7qBCuEoDsTc1ulEkAjgtYC"
+					],
+					"confidence": "sourced"
+				},
+				"earnings": {
+					"value": 275000,
+					"basis": "Japanese professional keirin, raced on velodromes, sets the pay scale. The 2025 men's keirin money list has #1 at £1.30M, #10 at £473k, #30 at £259k and #50 at £206k ≈ $275k (2024: #50 £202k). JKA data for 2025 shows 9 SS-class riders averaging ~$925k and 210 S1 riders averaging ~$207k. Outside Japan, track-only income is small: UCI Track Champions League and Worlds prize money plus national-programme stipends. Track riders who are also WorldTour road pros earn that money on the road, so it is excluded. Every top-50 earner is a keirin professional, so the ~50th best-paid man makes about $275k.",
+					"sources": [
+						"https://salarysport.com/keirin/mens-money-list/prize-money/",
+						"https://salarysport.com/keirin/mens-money-list/2024/prize-money/",
+						"https://globalkeirin.com/2026/01/jka-data-reveals-average-earnings-of-japanese-keirin-professionals/"
+					],
+					"confidence": "sourced"
+				}
+			},
+			"f": {
+				"practitioners": {
+					"value": 30000,
+					"basis": "No global census. Counts women who train or race on a velodrome at least monthly (track leagues, club track sessions, national-programme and keirin-school riders). Leisure and road riding are excluded. Track racing needs one of a few hundred velodromes worldwide. British Cycling's racing membership peaked at ~62k across all disciplines; perhaps 10–15% of that is regular track racing, and women are roughly 20% of it, so only a few thousand women in the UK. Scaling across the other track nations (Netherlands, France, Germany, Italy, Belgium, Denmark, Australia, NZ, USA, Canada, Japan with 212 female keirin pros plus amateurs, China's and Korea's state programmes, Latin America) gives roughly 150k regular track riders worldwide, ~20% female ≈ 30k. That puts it below women's short track (50k).",
+					"sources": [
+						"https://www.cyclingweekly.com/news/latest-news/british-cycling-membership-doubles-since-london-2012-olympics-139031",
+						"https://globalkeirin.com/2026/01/jka-data-reveals-average-earnings-of-japanese-keirin-professionals/"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 40,
+					"basis": "2026 UCI Track Cycling World Championships (Shanghai, 14–18 Oct): 45 nations across both genders. The union of nations in the women's sprint, keirin, 1 km TT, individual pursuit, scratch, points race, elimination, omnium and madison start lists is 31 countries: AUS, BEL, CAN, CHI, CHN, COL, CZE, DEN, EGY, ESP, FRA, GBR, GER, HKG, INA, IRL, ITA, JPN, LTU, MAS, MEX, NED, NOR, NZL, POL, POR, SUI, TTO, UKR, USA, UZB. Individual Neutral Athletes are excluded, and so is one rider listed under Belarus. Worlds quota places are earned through the 2026 UCI Track World Cup (Perth, Hong Kong, Nilai) and continental championships. Nations that raced there but did not qualify for Shanghai (e.g. Korea, India, Kazakhstan, Thailand, Austria, Argentina) push the 'including qualifying' count to about 40.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2026_UCI_Track_Cycling_World_Championships",
+						"https://en.wikipedia.org/wiki/2026_UCI_Track_Cycling_World_Championships_%E2%80%93_Women%27s_sprint",
+						"https://en.wikipedia.org/wiki/2026_UCI_Track_Cycling_World_Championships_%E2%80%93_Women%27s_omnium",
+						"https://en.wikipedia.org/wiki/2026_UCI_Track_Cycling_World_Championships_%E2%80%93_Women%27s_individual_pursuit",
+						"https://en.wikipedia.org/wiki/2026_UCI_Track_Cycling_World_Championships_%E2%80%93_Women%27s_elimination",
+						"https://www.uci.org/article/2026-uci-track-world-cup-all-eyes-on-final-in-nilai/5EcUvuQurezQdrVSbdla10"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 80000,
+					"basis": "UCI track prize money is small, and the Track Champions League ended after 2024. The best-paid women on the track are Japan's professional keirin riders. In 2025 there were 212 women pros averaging ¥10.07M (~$64k), with all of the top 20 earning over $100k (#1 Mina Sato ~$310k, #2 Aoi Kodama ~$162k). The 50th-ranked keirin woman is therefore roughly $75–85k. Outside Japan, pure track riders live on federation stipends or army/police contracts of about $30–50k. Road salaries of road-track crossover stars (e.g. Wiebes, Kopecky) are not counted as track income. The ~50th best-paid woman earns about $80k.",
+					"sources": [
+						"https://globalkeirin.com/2026/01/jka-data-reveals-average-earnings-of-japanese-keirin-professionals/",
+						"https://globalkeirin.com/2025/01/japans-keirin-incomes-up-35-in-3-years-but-gender-gap-persists/",
+						"https://www.cyclingnews.com/news/uci-track-champions-league-axed-after-just-four-years-with-track-cyclings-calendar-set-to-be-revitalised"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Velodrome racing: Olympic sprint and endurance events (UCI Track World Championships, Nations Cup, Track Champions League), including Japanese professional keirin. Road racing is a separate sport."
+	},
+	{
+		"id": "triathlon",
+		"name": {
+			"en": "Triathlon",
+			"sv": "Triathlon"
+		},
+		"category": "other",
+		"regional": false,
+		"values": {
+			"f": {
+				"practitioners": {
+					"value": 450000,
+					"basis": "People who train for and race triathlon at least monthly; one-off charity or sprint finishers who don't otherwise train are excluded. No global census. USA Triathlon, the largest federation, counts ~303k unique active members in 2025, a figure that includes one-day licences, down from a 564k peak in 2011. Germany's DTU, the second largest, has a record 61k members (2025). France, Britain, Australia, Spain, Italy, Japan, China and Latin America add a few hundred thousand more registered athletes, and some regular triathletes never take out a licence. That gives roughly 1.3–1.6M regular triathletes worldwide. The female share is ~30%: federation memberships run 20–39% women (USAT ~39%), while women are 17% of IRONMAN and 25% of 70.3 entries. That gives ≈ 450k.",
+					"sources": [
+						"https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt4ccd1f5b40a3f0a2/6984c852626f64831b471714/2025_Impact_Report.pdf",
+						"https://slowtwitch.com/news/2024-us-triathlon-participation-good-news-and-bad-news/",
+						"https://slowtwitch.com/industry/digging-into-ironmans-data-on-participation-and-barriers-to-entry/",
+						"https://triathlon.org/news/international-womens-day"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 55,
+					"basis": "The world championship is the 2025 World Triathlon Championship Series: eight races, ending in the Wollongong Grand Final. Entry is through the World Triathlon rankings, which are built up in the World Cup and continental cups. Full start lists could not be retrieved. The Wollongong top 20 alone covered 12 nations, the start-list preview named women from 17, and across the season roughly 30 nations raced in WTCS women's fields. The qualifying World Cup races add many more: the Dubai Women's Cup field alone came from more than 30 countries. Counting the series and its qualifying circuit together, roughly 55 nations, comparable to women's canoe sprint (50).",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2025_World_Triathlon_Championship_Series",
+						"https://triathlon.org/news/first-look-at-the-womens-wtcs-wollongong-2025-start-lists",
+						"https://triathlon.org/news/dubai-sets-the-stage-for-history-with-inaugural-world-triathlon-womens-cup-dubai"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 60000,
+					"basis": "Prize money is equal by gender and spread across short course (WTCS, World Cup, Supertri) and long course (T100, IRONMAN Pro Series, Challenge). In 2025, 15 women earned six figures from prize money and series payouts alone (#1 Kate Waugh ~$340k, #10 ~$150–190k). Below that, the ~50th woman's prize money is roughly $30–40k (estimated from the size of the fields; no published ranking goes that deep). On top come undisclosed T100 contracts, the IRONMAN Pro Series year-end pool (paid to the top 50 per gender), and national funding for short-course athletes (UK Sport, French and German army posts). Total ≈ $60k, above women's rowing and speed skating ($35k).",
+					"sources": [
+						"https://triathlonmagazine.ca/racing/growing-economic-opportunity-32-athletes-earned-six-figures-in-prize-money-and-series-payouts-in-2025/",
+						"https://slowtwitch.com/triathlon/a-year-in-triathlon-the-top-earning-athletes-of-2025/",
+						"https://www.triathlete.com/culture/news/the-richest-pro-triathletes-of-2024?scope=anon"
+					],
+					"confidence": "estimate"
+				}
+			},
+			"m": {
+				"practitioners": {
+					"value": 1500000,
+					"basis": "People who train swim-bike-run regularly and race triathlon. There is no global census (World Triathlon has 172 member federations but publishes no athlete total). National bases: USA Triathlon about 302k unique members in 2024 (including one-day race licences), British Triathlon about 28.6k members, and federations in Germany, France, Spain, Italy and Australia of very roughly 15–70k licence holders each. Many Ironman/70.3 and local-race entrants hold no licence. In total that is roughly 2–2.5M regular triathletes worldwide. About two thirds are men (e.g. British Triathlon is 31% women), so ≈ 1.5M. People who only do a single race per year are excluded.",
+					"sources": [
+						"https://www.sportsdestinations.com/sports/triathlonduathlonbiathlon/boost-triathlon-participation-comes-heels-changes-35655",
+						"https://the5krunner.com/2026/02/17/triathlon-industry-2026-uk/",
+						"https://triathlon.org/members"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 95,
+					"basis": "The elite World Championship race (WTCS Grand Final) is closed and filled from the World Triathlon rankings. The qualifying pathway is therefore the 2025 ranked circuit: WTCS, World Cups and continental cups. The 2025 Africa continental men's ranking alone covers 13 nations. Europe has roughly 40, the Americas roughly 25, Asia roughly 15–20 and Oceania a handful, so about 95 nations had ranked elite men. For comparison, the Paris 2024 men's Olympic race had 31 nations, and the WTCS 2025 top-40 series standings covered 18. The full world-ranking page was too large to tally exactly, so this is an estimate.",
+					"sources": [
+						"https://entries.triathlon.org/rankings/world_rankings_2025/male",
+						"https://entries.triathlon.org/rankings/africa_2025/male",
+						"https://en.wikipedia.org/wiki/2025_World_Triathlon_Championship_Series",
+						"https://en.wikipedia.org/wiki/Triathlon_at_the_2024_Summer_Olympics_%E2%80%93_Men%27s"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 45000,
+					"basis": "Prize money across T100, Ironman Pro Series, Ironman/70.3, Challenge, WTCS and Supertri was about $16.9M in total for 2025, both genders. The top man, Hayden Wilde, earned about $380k. 17 men passed $100k from long-course alone. In TriRating's combined money list (both genders, all series), rank 45 is at $89k, which means only about 23–25 men earned more than about $90k. Extrapolating down, the ~50th man takes roughly $35–45k in prize money. T100 contracts and federation/military support add a little, so ≈ $45k. That is close to rowing ($40k) and below athletics ($200k).",
+					"sources": [
+						"https://www.trirating.com/?p=15600",
+						"https://triathlonmagazine.ca/racing/growing-economic-opportunity-32-athletes-earned-six-figures-in-prize-money-and-series-payouts-in-2025/",
+						"https://www.slowtwitch.com/triathlon/a-year-in-triathlon-the-top-earning-athletes-of-2025/",
+						"https://www.endurancesportswire.com/the-richest-pro-triathletes-of-2025/"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Short course (WTCS, Olympic distance) and long course (T100, IRONMAN, Challenge) together. Duathlon, aquathlon and off-road triathlon are not counted."
+	},
+	{
+		"id": "shooting",
+		"name": {
+			"en": "Shooting",
+			"sv": "Sportskytte"
+		},
+		"category": "target",
+		"regional": false,
+		"values": {
+			"f": {
+				"practitioners": {
+					"value": 1500000,
+					"basis": "No global census. Counts people who shoot target rifle, pistol or clay targets for sport at least monthly (club and range competition); hunting and occasional plinking are excluded. Germany's DSB alone has ~1.3M members in 14,000 clubs, many of them only social Schützenverein members. The US has the largest base of clay and target shooters, but NSSF's tens of millions of annual 'target shooters' are mostly occasional; women made up 32% of US sport-shooting participants in 2022. Adding the club bases in the rest of Europe, the Nordics, Russia, India, China, Korea and Australasia gives roughly 6–8M regular sport shooters worldwide. At a ~20–25% female share among regular club shooters (below the US casual-participant share), that is ≈ 1.5M women, below women's judo and well above women's canoeing.",
+					"sources": [
+						"https://www.bundeswehr.de/de/selbstverstaendnis/sport-in-der-bundeswehr/militaersport/schiessen",
+						"https://nrahlf.org/articles/2023/6/8/new-study-sheds-light-on-women-s-participation-in-hunting-and-shooting"
+					],
+					"confidence": "estimate"
+				},
+				"nations": {
+					"value": 65,
+					"basis": "The 2025 ISSF World Championships were split in two: rifle/pistol in Cairo (720 athletes; 71 federations / 70 NOCs across both genders) and shotgun in Athens (383 athletes from 67 nations). Every women's event has open entry with no qualification. Women's fields were large: the women's 10 m air rifle qualification ran to at least 120 shooters. Women were ~41% of all athletes competing in ISSF events in 2025 (32% in shotgun). Most nations at both Worlds sent at least one woman, and the shotgun Worlds adds nations that sent no rifle/pistol team. Per-event entry lists were only available as image PDFs, so the union of the women's fields is estimated at ~65 nations.",
+					"sources": [
+						"https://en.wikipedia.org/wiki/2025_ISSF_World_Shooting_Championships",
+						"https://www.issf-sports.org/competitions/3275/results",
+						"https://backoffice.issf-sports.org/media/calendar/2025/3332/completeresult/WCH-SH-Athens-2025-Results-Book.pdf",
+						"https://www.issf-sports.org/news/4787",
+						"https://issf-sports.org/news/4953"
+					],
+					"confidence": "estimate"
+				},
+				"earnings": {
+					"value": 30000,
+					"basis": "Prize money is negligible: even the ISSF World Cup Final pays only €5,000/€4,000/€2,000 for the medals, and ordinary World Cup stages pay little or nothing. Elite women live on state support: army/police sports-unit posts (Germany, Italy, France and others), Chinese and Korean provincial, city or corporate team salaries, Indian government jobs plus TOPS stipends, and medal bonuses. The ~50th best-paid woman earns about $30k, between women's canoeing and women's judo.",
+					"sources": [
+						"https://issf-sports.org/competitions/world-cup-final",
+						"https://issf-sports.org/news/4601"
+					],
+					"confidence": "estimate"
+				}
+			}
+		},
+		"notes": "Olympic-format ISSF shooting: rifle, pistol and shotgun (trap, skeet). Archery and other shooting disciplines (IPSC, field target) are not included."
 	}
 ]

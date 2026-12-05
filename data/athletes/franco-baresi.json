@@ -1,0 +1,83 @@
+{
+	"id": "Q189984",
+	"slug": "franco-baresi",
+	"name": "Franco Baresi",
+	"summary": {
+		"en": "Captained Milan to three European Cups and six Serie A titles as perhaps the finest defender of his era. Football has the biggest player pool, the most nations and the most money.",
+		"sv": "Lagkapten i ett Milan som vann tre Europacuptitlar och sex Serie A-titlar, och kanske sin epoks främste försvarare. Fotbollen har flest utövare, flest nationer och mest pengar."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["ITA"],
+	"career": {
+		"start": 1977,
+		"end": 1997
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "The leader of Milan's great defence and Ballon d'Or runner-up in 1989, a rare honour for a defender.",
+				"sv": "Ledaren för Milans legendariska försvar och tvåa i Ballon d'Or 1989, en sällsynt ära för en försvarare."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "Twenty seasons at Milan, world-class from the early 1980s into the mid-1990s.",
+				"sv": "Tjugo säsonger i Milan, i världsklass från början av 1980-talet till mitten av 1990-talet."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "Serie A was the world's strongest league, though the pre-Bosman game was less global than today's.",
+				"sv": "Serie A var världens starkaste liga, även om fotbollen före Bosmandomen var mindre global än i dag."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A Milan legend whose number 6 was retired; a byword for defending among football fans.",
+				"sv": "En Milanlegendar vars nummer 6 har pensionerats; bland fotbollsfans själva sinnebilden för försvarsspel."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Three European Cups (1989, 1990, 1994) and six Serie A titles, all with AC Milan.",
+				"sv": "Tre Europacuptitlar (1989, 1990, 1994) och sex Serie A-titlar, samtliga med AC Milan."
+			},
+			"source": "https://en.wikipedia.org/wiki/Franco_Baresi"
+		},
+		{
+			"text": {
+				"en": "Runner-up for the 1989 Ballon d'Or.",
+				"sv": "Tvåa i omröstningen om Ballon d'Or 1989."
+			},
+			"source": "https://en.wikipedia.org/wiki/Franco_Baresi"
+		},
+		{
+			"text": {
+				"en": "Unused member of Italy's 1982 World Cup-winning squad; captain in the 1994 World Cup final; 81 caps.",
+				"sv": "Med i Italiens VM-vinnande trupp 1982 utan att få speltid; lagkapten i VM-finalen 1994; 81 landskamper."
+			},
+			"source": "https://en.wikipedia.org/wiki/Franco_Baresi"
+		}
+	],
+	"wikipedia": {
+		"en": "Franco Baresi",
+		"sv": "Franco Baresi"
+	},
+	"image": {
+		"file": "Franco baresi panini card 1979.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Franco_baresi_panini_card_1979.jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Franco baresi panini card 1979.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

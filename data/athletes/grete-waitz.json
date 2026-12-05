@@ -1,0 +1,87 @@
+{
+	"id": "Q233880",
+	"slug": "grete-waitz",
+	"name": "Grete Waitz",
+	"summary": {
+		"en": "Nine New York Marathon wins, four marathon world records and the first world marathon title. Athletics is contested by almost every nation but pays its stars modestly, which holds her back.",
+		"sv": "Nio segrar i New York Marathon, fyra världsrekord i maraton och det första VM-guldet i distansen. Friidrott utövas i nästan alla länder men ger sina stjärnor blygsamt betalt, vilket håller henne tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Marathon",
+		"sv": "Maraton"
+	},
+	"gender": "f",
+	"countries": ["NOR"],
+	"career": {
+		"start": 1972,
+		"end": 1992
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Four marathon world records, five world cross-country titles and the 1983 world marathon title, but no Olympic gold.",
+				"sv": "Fyra världsrekord i maraton, fem VM-guld i terränglöpning och VM-guldet i maraton 1983, men inget OS-guld."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "World-class from the mid-1970s track years to her ninth New York win in 1988.",
+				"sv": "I världsklass från banåren i mitten av 1970-talet till den nionde segern i New York 1988."
+			}
+		},
+		"fieldDepth": {
+			"value": 68,
+			"rationale": {
+				"en": "Women's marathoning was new; the Olympic event began only in 1984, and East African women were mostly absent.",
+				"sv": "Dammaraton var en ung gren; den kom på OS-programmet först 1984, och östafrikanska kvinnor saknades till stor del."
+			}
+		},
+		"culturalImpact": {
+			"value": 68,
+			"rationale": {
+				"en": "A pioneer who popularized women's marathon running and became a fixture of the New York Marathon.",
+				"sv": "En pionjär som gjorde maratonlöpning för kvinnor populär och blev en institution i New York Marathon."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Won the New York City Marathon nine times (1978–1988).",
+				"sv": "Vann New York City Marathon nio gånger (1978–1988)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Grete_Waitz"
+		},
+		{
+			"text": {
+				"en": "1983 world champion in the marathon and 1984 Olympic silver medallist.",
+				"sv": "Världsmästare i maraton 1983 och OS-silvermedaljör 1984."
+			},
+			"source": "https://en.wikipedia.org/wiki/Grete_Waitz"
+		},
+		{
+			"text": {
+				"en": "Set the marathon world record four times and won five World Cross Country titles.",
+				"sv": "Satte världsrekord i maraton fyra gånger och tog fem VM-guld i terränglöpning."
+			},
+			"source": "https://en.wikipedia.org/wiki/Grete_Waitz"
+		}
+	],
+	"wikipedia": {
+		"en": "Grete Waitz",
+		"sv": "Grete Waitz"
+	},
+	"image": {
+		"file": "Grete Waitz (NYC Marathon, 2010) 2.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Grete_Waitz_(NYC_Marathon,_2010)_2.jpg",
+		"author": "Shannon",
+		"authorUrl": "https://www.flickr.com/people/7830943@N03",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Grete Waitz (NYC Marathon, 2010) 2.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

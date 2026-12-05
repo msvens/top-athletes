@@ -80,7 +80,7 @@ const en: Translations = {
 	home: {
 		heading: 'The greatest athletes of all time',
 		intro:
-			'A ranking built from dominance, the size and reach of each sport, and the money that pulls talent into it. Adjust the weights and watch it change.'
+			'A ranking built from how dominant each athlete was, scaled by the size and global reach of their sport. Adjust the weights, or add money and cultural impact, and watch it change.'
 	},
 	controls: {
 		show: 'Adjust ranking',
@@ -190,7 +190,7 @@ const sv: Translations = {
 	home: {
 		heading: 'Tidernas största idrottare',
 		intro:
-			'En rankning byggd på dominans, idrottens storlek och spridning, och pengarna som drar talang till den. Ändra viktningen och se hur listan förändras.'
+			'En rankning byggd på hur dominant varje idrottare var, viktad efter idrottens storlek och globala spridning. Ändra viktningen, eller lägg till pengar och kulturell betydelse, och se hur listan förändras.'
 	},
 	controls: {
 		show: 'Justera rankningen',

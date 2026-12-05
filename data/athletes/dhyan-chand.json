@@ -1,0 +1,75 @@
+{
+	"id": "Q381138",
+	"slug": "dhyan-chand",
+	"name": "Dhyan Chand",
+	"summary": {
+		"en": "Three straight Olympic golds (1928–1936) and 37 goals in 12 Olympic matches. Field hockey's small player pool, few nations and modest pay hold him back, as does the thin early field.",
+		"sv": "Tre raka OS-guld (1928–1936) och 37 mål på 12 OS-matcher. Landhockeyns begränsade antal utövare, få nationer och blygsamma ersättningar håller honom tillbaka, liksom den tunna konkurrensen under den tidiga eran."
+	},
+	"sport": "field-hockey",
+	"gender": "m",
+	"countries": ["IND"],
+	"career": {
+		"start": 1926,
+		"end": 1949
+	},
+	"scores": {
+		"peak": {
+			"value": 97,
+			"rationale": {
+				"en": "Scored 37 goals in 12 Olympic matches across three gold-medal Games; widely regarded as the greatest player in hockey history.",
+				"sv": "Gjorde 37 mål på 12 OS-matcher under tre spel som alla gav guld; anses allmänt vara landhockeyhistoriens största spelare."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "The world's best player from 1928 through 1936 and still scoring for India into the late 1940s.",
+				"sv": "Världens bästa spelare från 1928 till och med 1936 och gjorde fortfarande mål för Indien i slutet av 1940-talet."
+			}
+		},
+		"fieldDepth": {
+			"value": 35,
+			"rationale": {
+				"en": "Few nations played seriously, and Olympic fields of the era were tiny and largely European.",
+				"sv": "Få nationer spelade på allvar, och dåtidens OS-turneringar hade mycket små och till största delen europeiska startfält."
+			}
+		},
+		"culturalImpact": {
+			"value": 75,
+			"rationale": {
+				"en": "A national hero in India, whose birthday is the country's National Sports Day and whose name is on its top sports award.",
+				"sv": "En nationalhjälte i Indien, vars födelsedag är landets nationella idrottsdag och vars namn bärs av landets finaste idrottspris."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic gold medals in 1928, 1932 and 1936, captaining India in Berlin.",
+				"sv": "OS-guld 1928, 1932 och 1936, som lagkapten för Indien i Berlin."
+			},
+			"source": "https://en.wikipedia.org/wiki/Dhyan_Chand"
+		},
+		{
+			"text": {
+				"en": "Top scorer at the 1928 Olympics with 14 goals, and 37 goals in 12 Olympic matches overall.",
+				"sv": "Skyttekung i OS 1928 med 14 mål, och totalt 37 mål på 12 OS-matcher."
+			},
+			"source": "https://en.wikipedia.org/wiki/Dhyan_Chand"
+		}
+	],
+	"wikipedia": {
+		"en": "Dhyan Chand"
+	},
+	"image": {
+		"file": "Dhyan Chand closeup.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Dhyan_Chand_closeup.jpg",
+		"author": "The original uploader was Faizhaider at English Wikipedia .",
+		"authorUrl": "https://en.wikipedia.org/wiki/User:Faizhaider",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Dhyan Chand closeup.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q242278",
+	"slug": "candace-parker",
+	"name": "Candace Parker",
+	"summary": {
+		"en": "Two WNBA MVPs, titles with three different teams and two Olympic golds as the league's most complete player. Women's basketball pays modestly and draws fewer nations and players than the most global sports.",
+		"sv": "Två MVP-titlar i WNBA, mästerskap med tre olika lag och två OS-guld som ligans mest kompletta spelare. Dambasketen betalar blygsamt och lockar färre nationer och utövare än de mest globala idrotterna."
+	},
+	"sport": "basketball",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 2008,
+		"end": 2023
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "MVP and Rookie of the Year in 2008 and MVP again in 2013, but shared the top with Taurasi and Moore.",
+				"sv": "MVP och årets rookie 2008 och MVP igen 2013, men delade tronen med Taurasi och Moore."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "An elite player from 2008 to 2022, winning Defensive Player of the Year at 34.",
+				"sv": "Spelare i den absoluta eliten från 2008 till 2022, och utsedd till årets försvarsspelare vid 34 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 82,
+			"rationale": {
+				"en": "A professional WNBA and strong European leagues, though the US dominated and few nations contended.",
+				"sv": "Ett professionellt WNBA och starka europeiska ligor, men USA dominerade och få nationer var med i toppstriden."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "A WNBA star and later a prominent broadcaster, but modestly known beyond basketball.",
+				"sv": "Stjärna i WNBA och senare en framträdande tv-profil, men ganska okänd utanför basketen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "WNBA MVP in 2008 and 2013, the 2008 MVP coming in her rookie season.",
+				"sv": "MVP i WNBA 2008 och 2013, den första redan under debutsäsongen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Candace_Parker"
+		},
+		{
+			"text": {
+				"en": "WNBA champion with Los Angeles (2016, Finals MVP), Chicago (2021) and Las Vegas (2023).",
+				"sv": "WNBA-mästare med Los Angeles (2016, finalseriens MVP), Chicago (2021) och Las Vegas (2023)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Candace_Parker"
+		},
+		{
+			"text": {
+				"en": "Olympic gold medals in 2008 and 2012 with the United States.",
+				"sv": "OS-guld 2008 och 2012 med USA."
+			},
+			"source": "https://en.wikipedia.org/wiki/Candace_Parker"
+		}
+	],
+	"wikipedia": {
+		"en": "Candace Parker",
+		"sv": "Candace Parker"
+	},
+	"image": {
+		"file": "Candace Parker (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Candace_Parker_(cropped).jpg",
+		"author": "Lorie Shaull",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Lashaull",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Candace Parker (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

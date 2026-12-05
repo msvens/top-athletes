@@ -1,0 +1,83 @@
+{
+	"id": "Q529207",
+	"slug": "ronaldo",
+	"name": "Ronaldo",
+	"summary": {
+		"en": "Two Ballons d'Or, three FIFA World Player awards and the 2002 World Cup with eight goals, in the sport with the most players, nations and money. Knee injuries cut short his time at the top.",
+		"sv": "Två Ballon d'Or, tre FIFA World Player-utmärkelser och VM-guldet 2002 med åtta mål, i idrotten med flest utövare, flest nationer och mest pengar. Knäskador förkortade hans tid på toppen."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["BRA"],
+	"career": {
+		"start": 1993,
+		"end": 2011
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Near-unstoppable in 1996–98 and World Cup Golden Boot winner in 2002, though injuries kept his dominant spells short.",
+				"sv": "Nästan omöjlig att stoppa 1996–98 och skyttekung i VM 2002, även om skador gjorde hans dominanta perioder korta."
+			}
+		},
+		"longevity": {
+			"value": 76,
+			"rationale": {
+				"en": "World-class from 1996 to about 2006, but serious knee injuries cost him most of 1999–2002.",
+				"sv": "I världsklass från 1996 till omkring 2006, men svåra knäskador kostade honom större delen av 1999–2002."
+			}
+		},
+		"fieldDepth": {
+			"value": 96,
+			"rationale": {
+				"en": "A fully global, professional field after the Bosman ruling, slightly less wealthy and deep than today's game.",
+				"sv": "Helt global och professionell konkurrens efter Bosmandomen, något mindre penningstark och bred än dagens fotboll."
+			}
+		},
+		"culturalImpact": {
+			"value": 90,
+			"rationale": {
+				"en": "A global superstar of the 1990s and 2000s whose dribbling and finishing redefined the modern centre-forward.",
+				"sv": "En global superstjärna på 1990- och 2000-talen vars dribblingar och avslut omdefinierade den moderna centerforwarden."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Won the 2002 World Cup as top scorer with eight goals, including both in the final; also in the 1994 winning squad.",
+				"sv": "Världsmästare 2002 och turneringens skyttekung med åtta mål, däribland båda i finalen; ingick även i den segrande VM-truppen 1994."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)"
+		},
+		{
+			"text": {
+				"en": "Ballon d'Or in 1997 and 2002 and FIFA World Player of the Year in 1996, 1997 and 2002.",
+				"sv": "Ballon d'Or 1997 och 2002 samt FIFA World Player of the Year 1996, 1997 och 2002."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)"
+		},
+		{
+			"text": {
+				"en": "15 World Cup goals, a tournament record at the time, and 62 goals in 98 matches for Brazil.",
+				"sv": "15 VM-mål, då rekord i VM-historien, och 62 mål på 98 landskamper för Brasilien."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)"
+		}
+	],
+	"wikipedia": {
+		"en": "Ronaldo (Brazilian footballer)",
+		"sv": "Ronaldo Luís Nazário de Lima"
+	},
+	"image": {
+		"file": "051119SMcC0014.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:051119SMcC0014.jpg",
+		"author": "Web Summit",
+		"authorUrl": null,
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "051119SMcC0014.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

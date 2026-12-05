@@ -1,0 +1,87 @@
+{
+	"id": "Q217354",
+	"slug": "gail-devers",
+	"name": "Gail Devers",
+	"summary": {
+		"en": "Two Olympic 100 m titles and three world 100 m hurdles titles, a rare sprint-hurdles double, in a sport contested by almost every nation. Athletics pays its stars modestly.",
+		"sv": "Två OS-guld på 100 m och tre VM-guld på 100 m häck, en sällsynt kombination av slät sprint och häck, i en idrott där nästan alla nationer tävlar. Friidrotten betalar sina stjärnor blygsamt."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Sprinting and 100 m hurdles",
+		"sv": "Sprint och 100 m häck"
+	},
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1988,
+		"end": 2007
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Won Olympic 100 m golds in 1992 and 1996 and the 1993 world 100 m and hurdles double.",
+				"sv": "Tog OS-guld på 100 m 1992 och 1996 och VM-dubbeln på 100 m och 100 m häck 1993."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Won global titles from 1992 to 2004 and was still winning indoor races at 40.",
+				"sv": "Vann globala titlar från 1992 till 2004 och segrade fortfarande i inomhuslopp vid 40 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "Women's sprinting in the 1990s was global and professional, with deep American and Jamaican fields.",
+				"sv": "Damsprinten på 1990-talet var global och professionell, med stor bredd bland amerikanskor och jamaicanskor."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "Her comeback from Graves' disease to Olympic gold made her widely known in the United States.",
+				"sv": "Comebacken från Graves sjukdom till OS-guld gjorde henne allmänt känd i USA."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic 100 m champion in 1992 and 1996, and 4 × 100 m relay champion in 1996.",
+				"sv": "Olympisk mästare på 100 m 1992 och 1996 samt i stafetten 4 × 100 m 1996."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gail_Devers"
+		},
+		{
+			"text": {
+				"en": "World 100 m hurdles champion in 1993, 1995 and 1999, and world 100 m champion in 1993.",
+				"sv": "Världsmästare på 100 m häck 1993, 1995 och 1999 samt på 100 m 1993."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gail_Devers"
+		},
+		{
+			"text": {
+				"en": "Four world indoor titles between 1993 and 2004.",
+				"sv": "Fyra VM-guld inomhus mellan 1993 och 2004."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gail_Devers"
+		}
+	],
+	"wikipedia": {
+		"en": "Gail Devers",
+		"sv": "Gail Devers"
+	},
+	"image": {
+		"file": "Devers2.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Devers2.jpg",
+		"author": "Trackinfo",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Trackinfo",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Devers2.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q105542",
+	"slug": "miguel-indurain",
+	"name": "Miguel Induráin",
+	"summary": {
+		"en": "Five straight Tours de France and two Giro–Tour doubles, plus Olympic and world time-trial golds. Road cycling pays well, but its modest player pool and few competing nations hold him back.",
+		"sv": "Fem raka segrar i Tour de France och två dubblar i Giro d'Italia och touren, plus OS-guld och VM-guld i tempo. Landsvägscyklingen betalar bra, men det blygsamma antalet utövare och få tävlande nationer håller honom tillbaka."
+	},
+	"sport": "cycling",
+	"gender": "m",
+	"countries": ["ESP"],
+	"career": {
+		"start": 1984,
+		"end": 1996
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Five straight Tours (1991–1995) won in the time trials, but a narrower Grand Tour-only record than Hinault or Anquetil.",
+				"sv": "Fem raka segrar i Tour de France (1991–1995), avgjorda på tempoetapperna, men ett snävare facit än Hinaults eller Anquetils, begränsat till Grand Tours."
+			}
+		},
+		"longevity": {
+			"value": 72,
+			"rationale": {
+				"en": "Dominant for six seasons, from his first Tour win in 1991 to Olympic time-trial gold in 1996.",
+				"sv": "Dominant i sex säsonger, från den första tourensegern 1991 till OS-guldet i tempo 1996."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "A professional peloton broadening beyond Western Europe, with riders from the Americas and the former Eastern Bloc.",
+				"sv": "En proffsklunga som breddades bortom Västeuropa, med cyklister från Nord- och Sydamerika och det forna östblocket."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A Spanish national hero and one of cycling's great names, little known outside the sport elsewhere.",
+				"sv": "Nationalhjälte i Spanien och ett av cykelsportens stora namn, men i övriga världen föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five consecutive Tour de France wins, 1991–1995.",
+				"sv": "Fem raka segrar i Tour de France, 1991–1995."
+			},
+			"source": "https://en.wikipedia.org/wiki/Miguel_Indur%C3%A1in"
+		},
+		{
+			"text": {
+				"en": "Giro d'Italia winner in 1992 and 1993, both times also winning the Tour that year.",
+				"sv": "Vinnare av Giro d'Italia 1992 och 1993, båda åren även segrare i Tour de France."
+			},
+			"source": "https://en.wikipedia.org/wiki/Miguel_Indur%C3%A1in"
+		},
+		{
+			"text": {
+				"en": "World time trial champion in 1995, Olympic time trial champion in 1996, and the hour record (53.040 km) in 1994.",
+				"sv": "Världsmästare i tempo 1995, olympisk mästare i tempo 1996 och timvärldsrekord (53,040 km) 1994."
+			},
+			"source": "https://en.wikipedia.org/wiki/Miguel_Indur%C3%A1in"
+		}
+	],
+	"wikipedia": {
+		"en": "Miguel Induráin",
+		"sv": "Miguel Induráin"
+	},
+	"image": {
+		"file": "Miguel Indurain 2.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Miguel_Indurain_2.jpg",
+		"author": "Darz Mol",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Darz_Mol&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+		"rendered": "Miguel Indurain 2.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

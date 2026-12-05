@@ -1,0 +1,83 @@
+{
+	"id": "Q8991894",
+	"slug": "giannis-antetokounmpo",
+	"name": "Giannis Antetokounmpo",
+	"summary": {
+		"en": "Two MVPs, a Defensive Player of the Year and a 2021 title with Finals MVP. Basketball pays the most and draws a huge global pool, though his peak was shared with rivals.",
+		"sv": "Två MVP-priser, ett pris som bäste försvarsspelare och en NBA-titel 2021 som finalseriens MVP. Basketen betalar bäst och lockar utövare från hela världen, men under sina bästa år delade han toppen med rivaler."
+	},
+	"sport": "basketball",
+	"gender": "m",
+	"countries": ["GRE"],
+	"career": {
+		"start": 2013,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Back-to-back MVPs plus DPOY in 2020 and a dominant 2021 Finals, but shared the top with Jokić, Curry and LeBron.",
+				"sv": "MVP två år i rad, bäste försvarsspelare 2020 och en dominant finalserie 2021, men delade toppen med Jokić, Curry och LeBron."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "Seven straight All-NBA First Teams (2019–2025); injuries cut into his 2025–26 season.",
+				"sv": "Sju raka år i All-NBA First Team (2019–2025); skador kortade hans säsong 2025–26."
+			}
+		},
+		"fieldDepth": {
+			"value": 97,
+			"rationale": {
+				"en": "The most international, talent-rich NBA era ever.",
+				"sv": "Den mest internationella och talangrika eran i NBA:s historia."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "A global star and immigrant success story whose rise from Athens made him a national icon in Greece.",
+				"sv": "En global stjärna och en framgångssaga för ett invandrarbarn, vars resa från Aten gjorde honom till nationalikon i Grekland."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "NBA Most Valuable Player in 2019 and 2020, and Defensive Player of the Year in 2020.",
+				"sv": "NBA:s mest värdefulla spelare (MVP) 2019 och 2020, och årets försvarsspelare 2020."
+			},
+			"source": "https://en.wikipedia.org/wiki/Giannis_Antetokounmpo"
+		},
+		{
+			"text": {
+				"en": "NBA champion and Finals MVP with the Milwaukee Bucks in 2021.",
+				"sv": "NBA-mästare och finalseriens MVP med Milwaukee Bucks 2021."
+			},
+			"source": "https://en.wikipedia.org/wiki/Giannis_Antetokounmpo"
+		},
+		{
+			"text": {
+				"en": "Nine All-NBA selections, including seven straight First Teams (2019–2025).",
+				"sv": "Uttagen i All-NBA nio gånger, varav sju raka år i First Team (2019–2025)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Giannis_Antetokounmpo"
+		}
+	],
+	"wikipedia": {
+		"en": "Giannis Antetokounmpo",
+		"sv": "Giannis Antetokounmpo"
+	},
+	"image": {
+		"file": "Giannis Antetokounmpo (24845003687) (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Giannis_Antetokounmpo_(24845003687)_(cropped).jpg",
+		"author": "Keith Allison from Hanover, MD, USA",
+		"authorUrl": "https://www.flickr.com/people/27003603@N00",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Giannis Antetokounmpo (24845003687) (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

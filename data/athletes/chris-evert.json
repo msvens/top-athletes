@@ -1,0 +1,83 @@
+{
+	"id": "Q14286",
+	"slug": "chris-evert",
+	"name": "Chris Evert",
+	"summary": {
+		"en": "18 Grand Slam singles titles, a record seven French Opens and a major every year from 1974 to 1986, in women's tennis, the best-paid women's sport, played seriously in over a hundred countries.",
+		"sv": "18 Grand Slam-titlar i singel, rekordhöga sju segrar i Franska öppna och minst en major varje år från 1974 till 1986, i damtennisen, den bäst betalda damidrotten, som utövas på allvar i över hundra länder."
+	},
+	"sport": "tennis",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1972,
+		"end": 1989
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Year-end No. 1 from 1974 to 1978 and a 125-match clay-court winning streak, but Navratilova's peak clearly surpassed hers.",
+				"sv": "Världsetta vid årets slut från 1974 till 1978 och 125 raka segrar på grus, men Navratilovas toppnivå var klart högre än hennes."
+			}
+		},
+		"longevity": {
+			"value": 96,
+			"rationale": {
+				"en": "Won at least one major in 13 consecutive years (1974–1986) and was year-end No. 1 seven times.",
+				"sv": "Vann minst en major 13 år i följd (1974–1986) och var världsetta vid årets slut sju gånger."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "An early Open Era tour with Navratilova and Court, but few serious nations and a thin field behind the top.",
+				"sv": "En tidig tour under den öppna eran med Navratilova och Court, men få seriösa nationer och tunn konkurrens bakom toppen."
+			}
+		},
+		"culturalImpact": {
+			"value": 78,
+			"rationale": {
+				"en": "America's tennis sweetheart who popularised the two-handed backhand; her rivalry with Navratilova drove the women's game.",
+				"sv": "USA:s tennisälskling som gjorde tvåhandsbackhanden populär; rivaliteten med Navratilova drev damtennisen framåt."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "18 Grand Slam singles titles, including a record seven French Open titles.",
+				"sv": "18 Grand Slam-titlar i singel, varav rekordhöga sju i Franska öppna."
+			},
+			"source": "https://en.wikipedia.org/wiki/Chris_Evert"
+		},
+		{
+			"text": {
+				"en": "260 weeks as world No. 1 and seven year-end No. 1 finishes.",
+				"sv": "260 veckor som världsetta och sju säsonger avslutade som världsetta."
+			},
+			"source": "https://en.wikipedia.org/wiki/Chris_Evert"
+		},
+		{
+			"text": {
+				"en": "A career singles record of 1,309–146 (90%), with a 125-match clay-court winning streak from 1973 to 1979.",
+				"sv": "Matchfacit i singel under karriären på 1 309–146 (90 %), med 125 raka segrar på grus från 1973 till 1979."
+			},
+			"source": "https://en.wikipedia.org/wiki/Chris_Evert"
+		}
+	],
+	"wikipedia": {
+		"en": "Chris Evert",
+		"sv": "Chris Evert"
+	},
+	"image": {
+		"file": "Chris Evert.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Chris_Evert.jpg",
+		"author": "unknown, Florida Memory",
+		"authorUrl": "https://www.flickr.com/people/31846825@N04",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Chris Evert.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

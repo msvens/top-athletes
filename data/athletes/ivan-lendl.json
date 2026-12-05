@@ -1,0 +1,83 @@
+{
+	"id": "Q182736",
+	"slug": "ivan-lendl",
+	"name": "Ivan Lendl",
+	"summary": {
+		"en": "Eight Grand Slam titles from 19 finals and 270 weeks at world No. 1, in a sport played in many countries with rich prize money. He never won Wimbledon.",
+		"sv": "Åtta Grand Slam-titlar på 19 finaler och 270 veckor som världsetta, i en idrott som spelas i många länder och har stora prispengar. Han vann aldrig Wimbledon."
+	},
+	"sport": "tennis",
+	"gender": "m",
+	"countries": ["TCH", "USA"],
+	"career": {
+		"start": 1978,
+		"end": 1994
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Dominated 1985–1987 with three straight US Opens and two French Opens, the clear world No. 1.",
+				"sv": "Dominerade 1985–1987 med tre raka titlar i US Open och två i Franska öppna, den klara världsettan."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Reached Grand Slam finals from 1981 to 1991, including eight straight US Open finals.",
+				"sv": "Spelade Grand Slam-finaler från 1981 till 1991, däribland åtta raka finaler i US Open."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "A strong professional 1980s field with McEnroe, Wilander and Becker, slightly narrower than today's.",
+				"sv": "Stark professionell konkurrens på 1980-talet med McEnroe, Wilander och Becker, något smalare än dagens."
+			}
+		},
+		"culturalImpact": {
+			"value": 58,
+			"rationale": {
+				"en": "Pioneered power baseline tennis and professional fitness, but never became a popular star.",
+				"sv": "Banade väg för kraftfullt baslinjespel och professionell fysträning, men blev aldrig någon folkkär stjärna."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight Grand Slam singles titles from 19 finals: three French Opens, three US Opens and two Australian Opens.",
+				"sv": "Åtta Grand Slam-titlar i singel på 19 finaler: tre i Franska öppna, tre i US Open och två i Australian Open."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ivan_Lendl"
+		},
+		{
+			"text": {
+				"en": "270 weeks as world No. 1 and 94 ATP singles titles.",
+				"sv": "270 veckor som världsetta och 94 ATP-titlar i singel."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ivan_Lendl"
+		},
+		{
+			"text": {
+				"en": "Reached eight consecutive US Open finals, from 1982 to 1989.",
+				"sv": "Nådde åtta raka finaler i US Open, från 1982 till 1989."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ivan_Lendl"
+		}
+	],
+	"wikipedia": {
+		"en": "Ivan Lendl",
+		"sv": "Ivan Lendl"
+	},
+	"image": {
+		"file": "Ivan Lendl.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Ivan_Lendl.jpg",
+		"author": "Charlie Cowins",
+		"authorUrl": "https://www.flickr.com/people/15586134@N00",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Ivan Lendl.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

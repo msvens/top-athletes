@@ -1,0 +1,83 @@
+{
+	"id": "Q312645",
+	"slug": "boris-shakhlin",
+	"name": "Boris Shakhlin",
+	"summary": {
+		"en": "13 Olympic medals over three Games, seven of them gold, with the 1958 world and 1960 Olympic all-around titles. Gymnastics pays little, and the field of his era was thin.",
+		"sv": "13 OS-medaljer från tre spel, varav sju guld, samt mångkampstitlarna vid VM 1958 och OS 1960. Gymnastiken ger lite pengar, och konkurrensen under hans era var tunn."
+	},
+	"sport": "gymnastics",
+	"gender": "m",
+	"countries": ["URS"],
+	"career": {
+		"start": 1954,
+		"end": 1966
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "World all-around champion in 1958 and Olympic all-around champion in 1960, but one Olympic all-around title to Chukarin's and Kato's two.",
+				"sv": "Världsmästare i mångkamp 1958 och olympisk mästare i mångkamp 1960, men med ett OS-guld i mångkamp mot Tjukarins och Katos två."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Won world or Olympic medals from 1954 to 1964, a decade at the top in a sport of short careers.",
+				"sv": "Tog VM- eller OS-medaljer från 1954 till 1964, ett decennium i toppen i en idrott med korta karriärer."
+			}
+		},
+		"fieldDepth": {
+			"value": 68,
+			"rationale": {
+				"en": "A mid-century field contested seriously by the Soviet Union, Japan and a few European nations, similar to Latynina's era.",
+				"sv": "Konkurrens kring mitten av seklet där Sovjetunionen, Japan och några få europeiska länder satsade på allvar, likt Latyninas era."
+			}
+		},
+		"culturalImpact": {
+			"value": 40,
+			"rationale": {
+				"en": "Famous in the Soviet Union as the 'man of iron', but known mainly to gymnastics followers.",
+				"sv": "Berömd i Sovjetunionen som ”järnmannen”, men känd främst bland dem som följer gymnastik."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "13 Olympic medals (7 gold, 4 silver, 2 bronze) at the 1956, 1960 and 1964 Games.",
+				"sv": "13 OS-medaljer (7 guld, 4 silver, 2 brons) vid spelen 1956, 1960 och 1964."
+			},
+			"source": "https://en.wikipedia.org/wiki/Boris_Shakhlin"
+		},
+		{
+			"text": {
+				"en": "Olympic all-around champion in 1960, winning four golds at those Games.",
+				"sv": "Olympisk mästare i mångkamp 1960, med fyra guld vid de spelen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Boris_Shakhlin"
+		},
+		{
+			"text": {
+				"en": "World all-around champion in 1958.",
+				"sv": "Världsmästare i mångkamp 1958."
+			},
+			"source": "https://en.wikipedia.org/wiki/Boris_Shakhlin"
+		}
+	],
+	"wikipedia": {
+		"en": "Boris Shakhlin",
+		"sv": "Boris Sjachlin"
+	},
+	"image": {
+		"file": "De Russische Boris Chaklin in aktie aan de ringen, Bestanddeelnr 919-5889.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:De_Russische_Boris_Chaklin_in_aktie_aan_de_ringen,_Bestanddeelnr_919-5889.jpg",
+		"author": "Anefo",
+		"authorUrl": null,
+		"license": "CC0",
+		"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+		"rendered": "De Russische Boris Chaklin in aktie aan de ringen, Bestanddeelnr 919-5889.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

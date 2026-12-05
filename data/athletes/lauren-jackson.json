@@ -1,0 +1,87 @@
+{
+	"id": "Q270653",
+	"slug": "lauren-jackson",
+	"name": "Lauren Jackson",
+	"summary": {
+		"en": "Three WNBA MVPs, two titles and a world title with Australia in women's basketball, a sport with a large player pool. Modest pay and fewer competing nations than the men's game hold her back.",
+		"sv": "Tre MVP-priser i WNBA, två titlar och ett VM-guld med Australien i dambasket, en idrott med många utövare. Blygsam betalning och färre tävlande nationer än på herrsidan håller henne tillbaka."
+	},
+	"sport": "basketball",
+	"discipline": {
+		"en": "Power forward / center",
+		"sv": "Powerforward / center"
+	},
+	"gender": "f",
+	"countries": ["AUS"],
+	"career": {
+		"start": 1997,
+		"end": 2024
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "WNBA MVP in 2003, 2007 and 2010, arguably the world's best player for most of that span.",
+				"sv": "MVP i WNBA 2003, 2007 och 2010, och under större delen av den perioden kanske världens bästa spelare."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Elite from the late 1990s to 2012, with Olympic medals from 2000 to 2012 before injuries cut her prime.",
+				"sv": "I eliten från slutet av 1990-talet till 2012, med OS-medaljer från 2000 till 2012 innan skador kortade hennes bästa år."
+			}
+		},
+		"fieldDepth": {
+			"value": 75,
+			"rationale": {
+				"en": "A young professional league and an international field led by a few strong nations.",
+				"sv": "En ung proffsliga och en internationell konkurrens ledd av ett fåtal starka nationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A household name in Australia and the best non-American player the WNBA has seen.",
+				"sv": "Ett känt namn i varje australiskt hem och den bästa icke-amerikanska spelare WNBA har sett."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Three WNBA MVP awards (2003, 2007, 2010) and two WNBA titles with the Seattle Storm (2004, 2010), with 2010 Finals MVP.",
+				"sv": "Tre MVP-priser i WNBA (2003, 2007, 2010) och två WNBA-titlar med Seattle Storm (2004, 2010), samt finalseriens MVP 2010."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lauren_Jackson"
+		},
+		{
+			"text": {
+				"en": "World champion with Australia in 2006 and five Olympic medals: silver in 2000, 2004 and 2008, bronze in 2012 and 2024.",
+				"sv": "Världsmästare med Australien 2006 och fem OS-medaljer: silver 2000, 2004 och 2008, brons 2012 och 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lauren_Jackson"
+		},
+		{
+			"text": {
+				"en": "Seven WNBL titles and four WNBL MVP awards; inducted into the Naismith Hall of Fame in 2021.",
+				"sv": "Sju WNBL-titlar och fyra MVP-priser i WNBL; invald i Naismith Hall of Fame 2021."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lauren_Jackson"
+		}
+	],
+	"wikipedia": {
+		"en": "Lauren Jackson",
+		"sv": "Lauren Jackson"
+	},
+	"image": {
+		"file": "Lauren Jackson at the Welcome Home parade in Sydney (1).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Lauren_Jackson_at_the_Welcome_Home_parade_in_Sydney_(1).jpg",
+		"author": "Bidgee",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Bidgee",
+		"license": "CC BY-SA 3.0 au",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+		"rendered": "Lauren Jackson at the Welcome Home parade in Sydney (1).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

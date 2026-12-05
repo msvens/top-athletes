@@ -1,0 +1,87 @@
+{
+	"id": "Q235315",
+	"slug": "sarah-sjostrom",
+	"name": "Sarah Sjöström",
+	"summary": {
+		"en": "Fourteen world titles and Olympic golds eight years apart, ruling sprint butterfly and freestyle. Swimming is contested by almost every nation, but it pays its stars little, which holds her back.",
+		"sv": "Fjorton VM-guld och OS-guld med åtta års mellanrum, som härskare över sprintdistanserna i fjärilsim och frisim. Nästan alla nationer tävlar i simning, men sporten betalar sina stjärnor lite, vilket håller henne tillbaka."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Sprint butterfly and freestyle",
+		"sv": "Sprint i fjärilsim och frisim"
+	},
+	"gender": "f",
+	"countries": ["SWE"],
+	"career": {
+		"start": 2008,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 90,
+			"rationale": {
+				"en": "Held the 50 m and 100 m butterfly and freestyle world records at once, winning sprints by clear margins.",
+				"sv": "Innehade samtidigt världsrekorden på 50 och 100 m fjärilsim och frisim och vann sprintlopp med klar marginal."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "World champion from 2009 into the 2020s and Olympic champion in 2016 and again in 2024.",
+				"sv": "Världsmästare från 2009 in på 2020-talet och olympisk mästare 2016 och på nytt 2024."
+			}
+		},
+		"fieldDepth": {
+			"value": 93,
+			"rationale": {
+				"en": "Women's sprints are among swimming's deepest, most global events.",
+				"sv": "Damernas sprintdistanser hör till simningens mest konkurrensutsatta och globala grenar."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "A household name in Sweden; famous within swimming worldwide.",
+				"sv": "Ett namn som alla känner till i Sverige; berömd i simvärlden över hela jorden."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Three Olympic golds: 100 m butterfly in 2016, and 50 m and 100 m freestyle in 2024.",
+				"sv": "Tre OS-guld: 100 m fjärilsim 2016 samt 50 och 100 m frisim 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sarah_Sj%C3%B6str%C3%B6m"
+		},
+		{
+			"text": {
+				"en": "Fourteen long-course world titles and 25 world championship medals in total.",
+				"sv": "Fjorton VM-guld i långbana och totalt 25 VM-medaljer."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sarah_Sj%C3%B6str%C3%B6m"
+		},
+		{
+			"text": {
+				"en": "Has set world records in the 50 m and 100 m butterfly and freestyle; still holds the 50 m butterfly record.",
+				"sv": "Har satt världsrekord på 50 och 100 m fjärilsim och frisim; innehar fortfarande rekordet på 50 m fjärilsim."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sarah_Sj%C3%B6str%C3%B6m"
+		}
+	],
+	"wikipedia": {
+		"en": "Sarah Sjöström",
+		"sv": "Sarah Sjöström"
+	},
+	"image": {
+		"file": "Kazan 2015 - Sjöström WR award cropped.JPG",
+		"page": "https://commons.wikimedia.org/wiki/File:Kazan_2015_-_Sj%C3%B6str%C3%B6m_WR_award_cropped.JPG",
+		"author": "Oleg Bkhambri (Voltmetro)",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Voltmetro",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Kazan 2015 - Sjöström WR award cropped.JPG|auto"
+	},
+	"researched": "2026-12-05"
+}

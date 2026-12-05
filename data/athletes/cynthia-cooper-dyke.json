@@ -1,0 +1,83 @@
+{
+	"id": "Q271409",
+	"slug": "cynthia-cooper-dyke",
+	"name": "Cynthia Cooper-Dyke",
+	"summary": {
+		"en": "Won the first four WNBA titles and Finals MVPs, plus two league MVPs, after a decade in Europe. Women's basketball has a big player pool but modest pay.",
+		"sv": "Vann de fyra första WNBA-titlarna och utsågs till finalseriens MVP varje gång, plus två MVP-priser för grundserien, efter ett decennium i Europa. Dambasketen har många utövare men blygsamma löner."
+	},
+	"sport": "basketball",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1986,
+		"end": 2003
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Four straight WNBA titles and Finals MVPs, two MVPs and three scoring titles from 1997 to 2000.",
+				"sv": "Fyra raka WNBA-titlar och MVP-priser i finalserien, två MVP-priser och tre poängligasegrar från 1997 till 2000."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "World champion in 1986 and still the WNBA's best at 37, but only four full WNBA seasons.",
+				"sv": "Världsmästare 1986 och fortfarande bäst i WNBA vid 37 års ålder, men bara fyra hela säsonger i WNBA."
+			}
+		},
+		"fieldDepth": {
+			"value": 70,
+			"rationale": {
+				"en": "A new eight-to-sixteen-team WNBA and few contending nations internationally.",
+				"sv": "Ett nystartat WNBA med åtta till sexton lag och få nationer i toppstriden internationellt."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "The WNBA's first star, central to establishing the league, but known mainly within basketball.",
+				"sv": "WNBA:s första stjärna, central för att etablera ligan, men känd främst inom basketen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "WNBA champion and Finals MVP four straight times, 1997 to 2000, with the Houston Comets.",
+				"sv": "WNBA-mästare och MVP i finalserien fyra år i rad, 1997 till 2000, med Houston Comets."
+			},
+			"source": "https://en.wikipedia.org/wiki/Cynthia_Cooper-Dyke"
+		},
+		{
+			"text": {
+				"en": "WNBA MVP in 1997 and 1998 and scoring champion from 1997 to 1999.",
+				"sv": "MVP i WNBA 1997 och 1998 och vinnare av poängligan från 1997 till 1999."
+			},
+			"source": "https://en.wikipedia.org/wiki/Cynthia_Cooper-Dyke"
+		},
+		{
+			"text": {
+				"en": "Olympic gold in 1988 and world champion in 1986 and 1990 with the United States.",
+				"sv": "OS-guld 1988 och världsmästare 1986 och 1990 med USA."
+			},
+			"source": "https://en.wikipedia.org/wiki/Cynthia_Cooper-Dyke"
+		}
+	],
+	"wikipedia": {
+		"en": "Cynthia Cooper-Dyke",
+		"sv": "Cynthia Cooper-Dyke"
+	},
+	"image": {
+		"file": "Cynthia Cooper-Dyke in 2011.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Cynthia_Cooper-Dyke_in_2011.jpg",
+		"author": "Neon Tommy",
+		"authorUrl": null,
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Cynthia Cooper-Dyke in 2011.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

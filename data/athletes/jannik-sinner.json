@@ -1,0 +1,83 @@
+{
+	"id": "Q54812588",
+	"slug": "jannik-sinner",
+	"name": "Jannik Sinner",
+	"summary": {
+		"en": "Five Grand Slam titles and two ATP Finals since 2024, sharing the top with Alcaraz, in a sport played in many countries with rich prize money. His short time at the top so far holds him back.",
+		"sv": "Fem Grand Slam-titlar och två titlar i ATP-slutspelet sedan 2024, med delad tronplats med Alcaraz, i en idrott som spelas i många länder och har stora prispengar. Den hittills korta tiden i toppen håller honom tillbaka."
+	},
+	"sport": "tennis",
+	"gender": "m",
+	"countries": ["ITA"],
+	"career": {
+		"start": 2018,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "World No. 1 for over 90 weeks with five majors in three seasons, but shared dominance with Alcaraz.",
+				"sv": "Världsetta i över 90 veckor med fem Grand Slam-titlar på tre säsonger, men har delat dominansen med Alcaraz."
+			}
+		},
+		"longevity": {
+			"value": 62,
+			"rationale": {
+				"en": "At the very top since 2023, about four seasons so far.",
+				"sv": "I den absoluta toppen sedan 2023, hittills omkring fyra säsonger."
+			}
+		},
+		"fieldDepth": {
+			"value": 100,
+			"rationale": {
+				"en": "A fully global, fully professional modern men's tour.",
+				"sv": "En helt global och helt professionell modern herrtour."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A national star in Italy and a face of the post-Big Three era, famous mainly within tennis.",
+				"sv": "Nationell stjärna i Italien och ett av ansiktena för eran efter de tre stora, berömd främst inom tennisen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five Grand Slam singles titles: Australian Open 2024 and 2025, US Open 2024, Wimbledon 2025 and 2026.",
+				"sv": "Fem Grand Slam-titlar i singel: Australian Open 2024 och 2025, US Open 2024 samt Wimbledon 2025 och 2026."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jannik_Sinner"
+		},
+		{
+			"text": {
+				"en": "ATP Finals champion in 2024 and 2025, and year-end world No. 1 in 2024.",
+				"sv": "Vinnare av ATP-slutspelet 2024 och 2025 samt världsetta vid årets slut 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jannik_Sinner"
+		},
+		{
+			"text": {
+				"en": "Led Italy to Davis Cup titles in 2023 and 2024.",
+				"sv": "Förde Italien till titlarna i Davis Cup 2023 och 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jannik_Sinner"
+		}
+	],
+	"wikipedia": {
+		"en": "Jannik Sinner",
+		"sv": "Jannik Sinner"
+	},
+	"image": {
+		"file": "Jannik Sinner US Open 2025 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Jannik_Sinner_US_Open_2025_(cropped).jpg",
+		"author": "The White House derivative work: Kacir",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Kacir",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Jannik Sinner US Open 2025 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

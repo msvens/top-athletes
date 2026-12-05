@@ -1,0 +1,83 @@
+{
+	"id": "Q17500",
+	"slug": "xavi-hernandez",
+	"name": "Xavi",
+	"summary": {
+		"en": "The playmaker who ran Barcelona and Spain's tiki-taka era, winning the 2010 World Cup, two Euros and four Champions Leagues. Football's huge player pool, near-universal reach and big money lift him.",
+		"sv": "Spelfördelaren som styrde Barcelonas och Spaniens tiki-taka-era och vann VM 2010, två EM och fyra Champions League-titlar. Fotbollens enorma antal utövare, nästan världsomspännande räckvidd och stora pengar lyfter honom."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["ESP"],
+	"career": {
+		"start": 1998,
+		"end": 2019
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Euro 2008 Player of the Tournament and three Ballon d'Or podiums, but always behind Messi and Ronaldo.",
+				"sv": "Utsedd till turneringens bästa spelare i EM 2008 och tre gånger på prispallen i Ballon d'Or, men alltid bakom Messi och Ronaldo."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "A world-class midfielder for about a decade, from 2005 to 2015.",
+				"sv": "En mittfältare i världsklass under ungefär ett decennium, från 2005 till 2015."
+			}
+		},
+		"fieldDepth": {
+			"value": 100,
+			"rationale": {
+				"en": "The modern, fully global and fully professional men's game.",
+				"sv": "Den moderna, helt globala och helt professionella herrfotbollen."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "The face of tiki-taka, a style that reshaped how football is played and coached.",
+				"sv": "Ansiktet utåt för tiki-taka, en stil som förändrade hur fotboll spelas och tränas."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Won the 2010 World Cup and Euro 2008 and 2012 with Spain; Player of the Tournament at Euro 2008.",
+				"sv": "Vann VM 2010 samt EM 2008 och 2012 med Spanien; utsedd till turneringens bästa spelare i EM 2008."
+			},
+			"source": "https://en.wikipedia.org/wiki/Xavi_(footballer,_born_1980)"
+		},
+		{
+			"text": {
+				"en": "Four Champions League titles and eight La Liga titles with Barcelona.",
+				"sv": "Fyra Champions League-titlar och åtta La Liga-titlar med Barcelona."
+			},
+			"source": "https://en.wikipedia.org/wiki/Xavi_(footballer,_born_1980)"
+		},
+		{
+			"text": {
+				"en": "Third in the Ballon d'Or voting in 2009, 2010 and 2011.",
+				"sv": "Trea i omröstningen om Ballon d'Or 2009, 2010 och 2011."
+			},
+			"source": "https://en.wikipedia.org/wiki/Xavi_(footballer,_born_1980)"
+		}
+	],
+	"wikipedia": {
+		"en": "Xavi (footballer, born 1980)",
+		"sv": "Xavi"
+	},
+	"image": {
+		"file": "Xavi 13981129001173637176666027076571.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Xavi_13981129001173637176666027076571.jpg",
+		"author": "Mehdi Zare",
+		"authorUrl": null,
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Xavi 13981129001173637176666027076571.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

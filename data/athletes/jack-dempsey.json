@@ -1,0 +1,83 @@
+{
+	"id": "Q313686",
+	"slug": "jack-dempsey",
+	"name": "Jack Dempsey",
+	"summary": {
+		"en": "Heavyweight champion from 1919 to 1926, whose ferocious knockouts drew boxing's first million-dollar gate. Boxing reaches many nations but has a modest player pool, and he made only five title defences.",
+		"sv": "Världsmästare i tungvikt 1919–1926, vars våldsamma knockouter gav boxningens första publikintäkter på en miljon dollar. Boxningen når många länder men har ett måttligt antal utövare, och han försvarade titeln bara fem gånger."
+	},
+	"sport": "boxing",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1914,
+		"end": 1927
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Destroyed Jess Willard to take the title and knocked out Carpentier and Firpo, but made only five defences.",
+				"sv": "Krossade Jess Willard och tog titeln, och knockade Carpentier och Firpo, men gjorde bara fem titelförsvar."
+			}
+		},
+		"longevity": {
+			"value": 68,
+			"rationale": {
+				"en": "Champion for seven years, but fought rarely after 1923 and lost twice to Tunney.",
+				"sv": "Mästare i sju år, men gick sällan matcher efter 1923 och förlorade två gånger mot Tunney."
+			}
+		},
+		"fieldDepth": {
+			"value": 45,
+			"rationale": {
+				"en": "A mostly American 1920s field shaped by the colour line; the leading Black contender, Harry Wills, never got a title shot.",
+				"sv": "Ett till största delen amerikanskt startfält på 1920-talet, präglat av rasbarriären; den främste svarte utmanaren, Harry Wills, fick aldrig en titelmatch."
+			}
+		},
+		"culturalImpact": {
+			"value": 88,
+			"rationale": {
+				"en": "A defining icon of the Roaring Twenties who turned boxing into a mass spectacle.",
+				"sv": "En av det glada 20-talets stora ikoner, som gjorde boxningen till ett massnöje."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "World heavyweight champion from 1919, when he beat Jess Willard, until losing to Gene Tunney in 1926.",
+				"sv": "Världsmästare i tungvikt från 1919, då han besegrade Jess Willard, tills han förlorade mot Gene Tunney 1926."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jack_Dempsey"
+		},
+		{
+			"text": {
+				"en": "His 1921 fight with Georges Carpentier drew boxing's first million-dollar gate.",
+				"sv": "Hans match mot Georges Carpentier 1921 gav boxningens första publikintäkter på en miljon dollar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jack_Dempsey"
+		},
+		{
+			"text": {
+				"en": "The 1927 'Long Count' rematch with Tunney drew the first two-million-dollar gate.",
+				"sv": "Returmatchen mot Tunney 1927, känd som ”Long Count”, gav de första publikintäkterna på två miljoner dollar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jack_Dempsey"
+		}
+	],
+	"wikipedia": {
+		"en": "Jack Dempsey",
+		"sv": "Jack Dempsey"
+	},
+	"image": {
+		"file": "Jack Dempsey 3.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Jack_Dempsey_3.jpg",
+		"author": "Bain News Service, publisher",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Jack Dempsey 3.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,87 @@
+{
+	"id": "Q223672",
+	"slug": "carolina-kluft",
+	"name": "Carolina Klüft",
+	"summary": {
+		"en": "Unbeaten in multi-events from 2002 to 2007, with Olympic gold and three world heptathlon titles, in a sport contested by nearly every nation. Modest prize money and a short reign hold her back.",
+		"sv": "Obesegrad i mångkamp från 2002 till 2007, med OS-guld och tre VM-guld i sjukamp, i en idrott där nästan alla nationer tävlar. Blygsamma prispengar och en kort regentperiod håller henne tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Heptathlon",
+		"sv": "Sjukamp"
+	},
+	"gender": "f",
+	"countries": ["SWE"],
+	"career": {
+		"start": 2002,
+		"end": 2012
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Won 22 straight multi-event competitions and nine consecutive major golds, but just one Olympic title before leaving the heptathlon young.",
+				"sv": "Vann 22 mångkampstävlingar i rad och nio raka mästerskapsguld, men tog bara ett OS-guld innan hon lämnade sjukampen i unga år."
+			}
+		},
+		"longevity": {
+			"value": 66,
+			"rationale": {
+				"en": "Dominant from 2002 to 2007, then left the heptathlon at 24 for the long jump.",
+				"sv": "Dominant från 2002 till 2007, men lämnade sedan sjukampen vid 24 års ålder för längdhoppet."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "A modern, global professional athletics field.",
+				"sv": "Modern, global och professionell friidrottskonkurrens."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A household name in Sweden, known for her joyful style in the golden years of Swedish athletics.",
+				"sv": "Folkkär i hela Sverige och känd för sin glädjefyllda stil under svensk friidrotts guldår."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic heptathlon champion in 2004 and world champion in 2003, 2005 and 2007.",
+				"sv": "OS-guld i sjukamp 2004 och VM-guld 2003, 2005 och 2007."
+			},
+			"source": "https://en.wikipedia.org/wiki/Carolina_Kl%C3%BCft"
+		},
+		{
+			"text": {
+				"en": "Unbeaten in 22 heptathlon and pentathlon competitions from 2002 to 2007.",
+				"sv": "Obesegrad i 22 tävlingar i sjukamp och femkamp från 2002 till 2007."
+			},
+			"source": "https://en.wikipedia.org/wiki/Carolina_Kl%C3%BCft"
+		},
+		{
+			"text": {
+				"en": "European record of 7,032 points in 2007, second on the all-time heptathlon list.",
+				"sv": "Europarekord med 7 032 poäng 2007, tvåa genom tiderna i sjukamp."
+			},
+			"source": "https://en.wikipedia.org/wiki/Carolina_Kl%C3%BCft"
+		}
+	],
+	"wikipedia": {
+		"en": "Carolina Klüft",
+		"sv": "Carolina Klüft"
+	},
+	"image": {
+		"file": "Carolina Klüft in 2025-4-2.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Carolina_Kl%C3%BCft_in_2025-4-2.jpg",
+		"author": "Frankie Fouganthin",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:FrankieF",
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Carolina Klüft in 2025-4-2.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

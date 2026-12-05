@@ -90,5 +90,7 @@ The original spec above has been turned into a concrete model. Summary (full det
   athlete's era was thin: few nations, segregation, amateur rules, boycotts.
 - **Cultural impact** (new, per athlete, default weight 0) is an opt-in axis for "transcended
   the sport".
+- **The score is multiplicative:** the athlete's dominance (stretched, so outliers count) is
+  scaled by the sport's reach. Money (E) has weight 0 by default and is an opt-in lever.
 - The 25-athlete thematic tiers (§3C) are not hard-coded. They are expected to emerge from the
   default weights.

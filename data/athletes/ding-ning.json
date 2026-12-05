@@ -1,0 +1,83 @@
+{
+	"id": "Q242496",
+	"slug": "ding-ning",
+	"name": "Ding Ning",
+	"summary": {
+		"en": "Olympic singles champion and three-time world champion, completing the career Grand Slam against China's own deep field. A big player pool, but moderate reach and little money outside Asia's leagues.",
+		"sv": "Olympisk mästare i singel och trefaldig världsmästare, med en komplett Grand Slam i karriären mot Kinas egen breda konkurrens. Antalet utövare är stort, men räckvidden är måttlig och pengarna små utanför Asiens ligor."
+	},
+	"sport": "table-tennis",
+	"gender": "f",
+	"countries": ["CHN"],
+	"career": {
+		"start": 2007,
+		"end": 2021
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Career Grand Slam with three world singles titles, but shared the top with Li Xiaoxia and Liu Shiwen.",
+				"sv": "Komplett Grand Slam i karriären med tre VM-guld i singel, men delade toppen med Li Xiaoxia och Liu Shiwen."
+			}
+		},
+		"longevity": {
+			"value": 85,
+			"rationale": {
+				"en": "Won major singles titles from 2011 to 2018 and stayed world-class until about 2019.",
+				"sv": "Vann stora singeltitlar från 2011 till 2018 och höll världsklass till omkring 2019."
+			}
+		},
+		"fieldDepth": {
+			"value": 92,
+			"rationale": {
+				"en": "Modern table tennis is global, though Chinese players dominate the top.",
+				"sv": "Modern bordtennis är global, även om kinesiska spelare dominerar toppen."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "A star in China, little known outside table tennis elsewhere.",
+				"sv": "En stjärna i Kina, på andra håll föga känd utanför bordtennisen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic singles champion in 2016 and team champion in 2012 and 2016.",
+				"sv": "Olympisk mästare i singel 2016 och i lag 2012 och 2016."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ding_Ning"
+		},
+		{
+			"text": {
+				"en": "World singles champion in 2011, 2015 and 2017.",
+				"sv": "Världsmästare i singel 2011, 2015 och 2017."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ding_Ning"
+		},
+		{
+			"text": {
+				"en": "World Cup singles champion in 2011, 2014 and 2018.",
+				"sv": "Segrare i World Cup i singel 2011, 2014 och 2018."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ding_Ning"
+		}
+	],
+	"wikipedia": {
+		"en": "Ding Ning",
+		"sv": "Ding Ning"
+	},
+	"image": {
+		"file": "Mondial Ping -Women's Singles - Quarterfinal - Ding Ning-Ri Myong Sun - 17.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Mondial_Ping_-Women%27s_Singles_-_Quarterfinal_-_Ding_Ning-Ri_Myong_Sun_-_17.jpg",
+		"author": "Pierre-Yves Beaudouin",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Pyb",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Mondial Ping -Women's Singles - Quarterfinal - Ding Ning-Ri Myong Sun - 17.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

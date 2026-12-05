@@ -1,0 +1,86 @@
+{
+	"id": "Q992223",
+	"slug": "evgeni-plushenko",
+	"name": "Evgeni Plushenko",
+	"summary": {
+		"en": "Won Olympic medals at four Games (2002–2014), including 2006 singles gold, plus three world and seven European titles. Figure skating's small player pool, few nations and little prize money hold him back.",
+		"sv": "Tog OS-medaljer i fyra olympiska spel (2002–2014), däribland singelguldet 2006, samt tre VM-titlar och sju EM-titlar. Konståkningens få utövare, få nationer och små prispengar håller honom tillbaka."
+	},
+	"sport": "figure-skating",
+	"discipline": {
+		"en": "Men's singles",
+		"sv": "Singel herrar"
+	},
+	"gender": "m",
+	"countries": ["RUS"],
+	"career": {
+		"start": 1998,
+		"end": 2014
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Three world titles and a dominant 2006 Olympic win, but shared the top with Yagudin, who beat him at the 2002 Olympics.",
+				"sv": "Tre VM-titlar och en överlägsen OS-seger 2006, men delade tronen med Yagudin, som besegrade honom vid OS 2002."
+			}
+		},
+		"longevity": {
+			"value": 89,
+			"rationale": {
+				"en": "A world medallist at 15 in 1998 and still an Olympic medallist in 2010 and 2014, after long injury breaks.",
+				"sv": "VM-medaljör som 15-åring 1998 och fortfarande OS-medaljör 2010 och 2014, efter långa skadeuppehåll."
+			}
+		},
+		"fieldDepth": {
+			"value": 86,
+			"rationale": {
+				"en": "A strong international field led by Russia, North America and Japan, narrower than today's quad era.",
+				"sv": "Stark internationell konkurrens, ledd av Ryssland, Nordamerika och Japan, men smalare än i dagens era av fyrdubbla hopp."
+			}
+		},
+		"culturalImpact": {
+			"value": 70,
+			"rationale": {
+				"en": "A celebrity in Russia and a defining figure of men's skating, known for pushing quadruple jumps.",
+				"sv": "Kändis i Ryssland och en förgrundsgestalt i herrarnas konståkning, känd för att ha drivit på utvecklingen av fyrdubbla hopp."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in 2006, silver medallist in 2002 and 2010, and team gold in 2014.",
+				"sv": "Olympisk mästare 2006, OS-silver 2002 och 2010 samt OS-guld i lagtävlingen 2014."
+			},
+			"source": "https://en.wikipedia.org/wiki/Evgeni_Plushenko"
+		},
+		{
+			"text": {
+				"en": "World champion in 2001, 2003 and 2004, and seven-time European champion.",
+				"sv": "Världsmästare 2001, 2003 och 2004 och sjufaldig europamästare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Evgeni_Plushenko"
+		},
+		{
+			"text": {
+				"en": "Four Grand Prix Final titles and ten Russian national titles.",
+				"sv": "Fyra segrar i Grand Prix-finalen och tio ryska mästerskapstitlar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Evgeni_Plushenko"
+		}
+	],
+	"wikipedia": {
+		"en": "Evgeni Plushenko"
+	},
+	"image": {
+		"file": "Yevgeny Plushenko at the Champions Union show.png",
+		"page": "https://commons.wikimedia.org/wiki/File:Yevgeny_Plushenko_at_the_Champions_Union_show.png",
+		"author": "Divmel ic",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Divmel_ic&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Yevgeny Plushenko at the Champions Union show.png|auto"
+	},
+	"researched": "2026-12-05"
+}

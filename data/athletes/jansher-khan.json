@@ -1,0 +1,83 @@
+{
+	"id": "Q174595",
+	"slug": "jansher-khan",
+	"name": "Jansher Khan",
+	"summary": {
+		"en": "A record eight world titles and a decade as world No. 1, with a winning record against Jahangir Khan. Squash's small player pool, few nations and modest prize money hold him back.",
+		"sv": "Rekordartade åtta VM-titlar och ett decennium som världsetta, med fler segrar än förluster mot Jahangir Khan. Squashens begränsade antal utövare, få nationer och blygsamma prispengar håller honom tillbaka."
+	},
+	"sport": "squash",
+	"gender": "m",
+	"countries": ["PAK"],
+	"career": {
+		"start": 1986,
+		"end": 2001
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Won eight World Opens and six straight British Opens, edging Jahangir Khan 19–17 head to head.",
+				"sv": "Vann World Open åtta gånger och British Open sex gånger i rad, och hade ett knappt övertag mot Jahangir Khan med 19–17 i inbördes möten."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "World No. 1 from 1988 to 1998, with world titles spanning 1987 to 1996.",
+				"sv": "Världsetta från 1988 till 1998, med VM-titlar från 1987 till 1996."
+			}
+		},
+		"fieldDepth": {
+			"value": 75,
+			"rationale": {
+				"en": "A 1990s professional field drawn mainly from Pakistan, Australia, Britain and Egypt, narrower than today's.",
+				"sv": "Ett proffsfält på 1990-talet med spelare främst från Pakistan, Australien, Storbritannien och Egypten, smalare än dagens."
+			}
+		},
+		"culturalImpact": {
+			"value": 48,
+			"rationale": {
+				"en": "A national hero in Pakistan, but overshadowed in fame by Jahangir and little known beyond squash.",
+				"sv": "Nationalhjälte i Pakistan, men i skuggan av Jahangirs berömmelse och föga känd utanför squashen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight World Open titles (1987, 1989, 1990, 1992–1996), a men's record.",
+				"sv": "Åtta titlar i World Open (1987, 1989, 1990, 1992–1996), rekord på herrsidan."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jansher_Khan"
+		},
+		{
+			"text": {
+				"en": "Six consecutive British Open titles (1992–1997).",
+				"sv": "Sex raka titlar i British Open (1992–1997)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jansher_Khan"
+		},
+		{
+			"text": {
+				"en": "World No. 1 from January 1988 to January 1998.",
+				"sv": "Världsetta från januari 1988 till januari 1998."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jansher_Khan"
+		}
+	],
+	"wikipedia": {
+		"en": "Jansher Khan",
+		"sv": "Jansher Khan"
+	},
+	"image": {
+		"file": "Jansher Khan in happy mood.jpeg",
+		"page": "https://commons.wikimedia.org/wiki/File:Jansher_Khan_in_happy_mood.jpeg",
+		"author": "Ayaz SherKhan",
+		"authorUrl": "https://en.wikipedia.org/wiki/User:Ayaz_SherKhan",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Jansher Khan in happy mood.jpeg|auto"
+	},
+	"researched": "2026-12-05"
+}

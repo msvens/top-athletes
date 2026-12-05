@@ -1,0 +1,87 @@
+{
+	"id": "Q185044",
+	"slug": "ian-thorpe",
+	"name": "Ian Thorpe",
+	"summary": {
+		"en": "Five Olympic golds and eleven world titles, with teenage freestyle world records. Swimming is contested by almost every nation, but it pays its stars little, which holds him back.",
+		"sv": "Fem OS-guld och elva VM-titlar, med världsrekord i frisim redan som tonåring. Simning utövas i nästan alla nationer, men betalar sina stjärnor lite, vilket håller honom tillbaka."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Freestyle",
+		"sv": "Frisim"
+	},
+	"gender": "m",
+	"countries": ["AUS"],
+	"career": {
+		"start": 1997,
+		"end": 2012
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Unbeaten in the 400 m freestyle for years and set repeated world records; won the 'race of the century' 200 m in 2004.",
+				"sv": "Obesegrad på 400 m frisim i flera år och satte världsrekord gång på gång; vann ”århundradets lopp” på 200 m 2004."
+			}
+		},
+		"longevity": {
+			"value": 72,
+			"rationale": {
+				"en": "On top from 1998 to 2004, about seven years; retired at 24 and his comeback failed.",
+				"sv": "I toppen 1998–2004, omkring sju år; slutade vid 24 och comebacken misslyckades."
+			}
+		},
+		"fieldDepth": {
+			"value": 93,
+			"rationale": {
+				"en": "A modern global field including Hackett, van den Hoogenband and a young Phelps.",
+				"sv": "Modern global konkurrens med bland andra Hackett, van den Hoogenband och en ung Phelps."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "An Australian national icon and the face of the Sydney 2000 Olympics.",
+				"sv": "En nationalikon i Australien och ansiktet utåt för OS i Sydney 2000."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five Olympic golds: three at Sydney 2000 and the 200 m and 400 m freestyle at Athens 2004.",
+				"sv": "Fem OS-guld: tre i Sydney 2000 samt 200 m och 400 m frisim i Aten 2004."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ian_Thorpe"
+		},
+		{
+			"text": {
+				"en": "Eleven long-course world championship titles.",
+				"sv": "Elva VM-guld i långbana."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ian_Thorpe"
+		},
+		{
+			"text": {
+				"en": "Lowered the 400 m freestyle world record five times, to 3:40.08 in 2002.",
+				"sv": "Förbättrade världsrekordet på 400 m frisim fem gånger, till 3.40,08 år 2002."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ian_Thorpe"
+		}
+	],
+	"wikipedia": {
+		"en": "Ian Thorpe",
+		"sv": "Ian Thorpe"
+	},
+	"image": {
+		"file": "Ian Thorpe 2012.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Ian_Thorpe_2012.jpg",
+		"author": "Doha Stadium Plus Qatar from Doha, Qatar",
+		"authorUrl": "https://www.flickr.com/people/66463488@N06",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Ian Thorpe 2012.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

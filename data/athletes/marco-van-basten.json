@@ -1,0 +1,83 @@
+{
+	"id": "Q483629",
+	"slug": "marco-van-basten",
+	"name": "Marco van Basten",
+	"summary": {
+		"en": "Three Ballon d'Or awards, Euro 1988 and two European Cups with Milan, in the world's most-played and richest sport. An ankle injury that ended his career at 28 holds him back.",
+		"sv": "Tre Ballon d'Or, EM-guldet 1988 och två titlar i Europacupen för mästarlag med Milan, i världens största och rikaste idrott. En fotledsskada som avslutade karriären vid 28 års ålder håller honom tillbaka."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["NED"],
+	"career": {
+		"start": 1982,
+		"end": 1993
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Three Ballons d'Or and the world's finest striker in 1988–92, but injury limited that peak to a few seasons.",
+				"sv": "Tre Ballon d'Or och världens främsta anfallare 1988–92, men skador begränsade toppnivån till några få säsonger."
+			}
+		},
+		"longevity": {
+			"value": 70,
+			"rationale": {
+				"en": "About seven years at the top before an ankle injury stopped him in 1993, aged 28.",
+				"sv": "Omkring sju år i toppen innan en fotledsskada satte stopp 1993, när han var 28 år."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "Serie A in its strongest era drew the world's best, though the global talent pool was narrower than today.",
+				"sv": "Serie A under sin starkaste epok lockade världens bästa, även om den globala talangbasen var smalare än i dag."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "His Euro 1988 final volley is one of football's most famous goals; a defining striker of his era.",
+				"sv": "Volleymålet i EM-finalen 1988 är ett av fotbollens mest berömda mål; en av de anfallare som präglade sin epok."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Ballon d'Or in 1988, 1989 and 1992, and FIFA World Player of the Year 1992.",
+				"sv": "Ballon d'Or 1988, 1989 och 1992 samt FIFA World Player of the Year 1992."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marco_van_Basten"
+		},
+		{
+			"text": {
+				"en": "European Championship 1988 with the Netherlands, as top scorer, including a famous volley in the final.",
+				"sv": "EM-guld 1988 med Nederländerna som skyttekung, med bland annat ett berömt volleymål i finalen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marco_van_Basten"
+		},
+		{
+			"text": {
+				"en": "European Cups in 1989 and 1990 and four Serie A titles with AC Milan.",
+				"sv": "Europacupen för mästarlag 1989 och 1990 och fyra Serie A-titlar med AC Milan."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marco_van_Basten"
+		}
+	],
+	"wikipedia": {
+		"en": "Marco van Basten",
+		"sv": "Marco van Basten"
+	},
+	"image": {
+		"file": "Marco van Basten (ca 2006).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Marco_van_Basten_(ca_2006).jpg",
+		"author": "Paul Blank - Postproduktie.nl",
+		"authorUrl": null,
+		"license": "CC BY 2.5",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+		"rendered": "Marco van Basten (ca 2006).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

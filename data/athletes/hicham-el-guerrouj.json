@@ -1,0 +1,87 @@
+{
+	"id": "Q83905",
+	"slug": "hicham-el-guerrouj",
+	"name": "Hicham El Guerrouj",
+	"summary": {
+		"en": "Four straight world 1500 m titles, a 1500 m world record standing since 1998, and a rare Olympic 1500/5000 m double, in a deep global field, though athletics offers modest prize money.",
+		"sv": "Fyra raka VM-guld på 1 500 m, ett världsrekord på 1 500 m som stått sig sedan 1998 och en sällsynt OS-dubbel på 1 500 och 5 000 m, i hård global konkurrens, även om friidrotten ger blygsamma prispengar."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Middle-distance running",
+		"sv": "Medeldistanslöpning"
+	},
+	"gender": "m",
+	"countries": ["MAR"],
+	"career": {
+		"start": 1994,
+		"end": 2004
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Dominated the 1500 m and mile for years with a still-standing world record, but lost two Olympic finals before his 2004 double.",
+				"sv": "Dominerade 1 500 m och engelska milen i flera år, med ett världsrekord som fortfarande står sig, men förlorade två OS-finaler före dubbeln 2004."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "At the top of middle-distance running from 1995 to 2004, about nine years.",
+				"sv": "I toppen av medeldistanslöpningen från 1995 till 2004, omkring nio år."
+			}
+		},
+		"fieldDepth": {
+			"value": 96,
+			"rationale": {
+				"en": "A fully global, professional middle-distance field with strong Kenyan and North African rivals.",
+				"sv": "Helt global och professionell konkurrens på medeldistans med starka rivaler från Kenya och Nordafrika."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "A national icon in Morocco and widely seen as the greatest miler ever.",
+				"sv": "En nationalikon i Marocko och av många ansedd som den störste milelöparen genom tiderna."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion at 1500 m and 5000 m in Athens 2004.",
+				"sv": "Olympisk mästare på 1 500 m och 5 000 m i Aten 2004."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hicham_El_Guerrouj"
+		},
+		{
+			"text": {
+				"en": "World 1500 m champion four times in a row (1997–2003).",
+				"sv": "Världsmästare på 1 500 m fyra gånger i rad (1997–2003)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hicham_El_Guerrouj"
+		},
+		{
+			"text": {
+				"en": "His 1500 m world record of 3:26.00, set in Rome in 1998, still stands.",
+				"sv": "Hans världsrekord på 1 500 m, 3.26,00, satt i Rom 1998, står sig fortfarande."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hicham_El_Guerrouj"
+		}
+	],
+	"wikipedia": {
+		"en": "Hicham El Guerrouj",
+		"sv": "Hicham El Guerrouj"
+	},
+	"image": {
+		"file": "Hicham El Guerrouj cropped.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Hicham_El_Guerrouj_cropped.jpg",
+		"author": "Sebastien from Montreal, Canada",
+		"authorUrl": "https://www.flickr.com/people/36855437@N00",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Hicham El Guerrouj cropped.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

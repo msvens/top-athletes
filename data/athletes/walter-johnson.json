@@ -1,0 +1,86 @@
+{
+	"id": "Q722059",
+	"slug": "walter-johnson",
+	"name": "Walter Johnson",
+	"summary": {
+		"en": "417 wins and an all-time record 110 shutouts, often called the greatest pitcher ever. Baseball is played seriously in few countries, and his pre-TV, segregated era counts against him.",
+		"sv": "417 vinster och rekordet på 110 shutouts, ofta kallad den störste pitchern någonsin. Baseboll spelas på allvar i få länder, och att han verkade före tv-åldern under rassegregationens tid talar emot honom."
+	},
+	"sport": "baseball",
+	"discipline": {
+		"en": "Pitcher",
+		"sv": "Pitcher"
+	},
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1907,
+		"end": 1927
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "From 1910 to 1919 the most overpowering pitcher in baseball, with three pitching Triple Crowns and a 1.14 ERA in 1913.",
+				"sv": "Från 1910 till 1919 basebollens mest överväldigande pitcher, med tre Triple Crowns för pitchers och en ERA på 1,14 säsongen 1913."
+			}
+		},
+		"longevity": {
+			"value": 93,
+			"rationale": {
+				"en": "Twenty-one seasons with Washington, elite for well over a decade and still MVP in 1924 at age 36.",
+				"sv": "Tjugoen säsonger i Washington, i den yttersta eliten i långt över ett decennium och fortfarande MVP 1924 vid 36 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 42,
+			"rationale": {
+				"en": "Dead-ball-era MLB excluded Black players and drew almost entirely on American talent.",
+				"sv": "Under den så kallade dead ball-eran stängde MLB ute svarta spelare och rekryterade nästan uteslutande amerikanska talanger."
+			}
+		},
+		"culturalImpact": {
+			"value": 70,
+			"rationale": {
+				"en": "One of the five original Hall of Fame inductees and the era's emblem of the fastball; known mainly to baseball fans today.",
+				"sv": "En av de fem första som valdes in i Hall of Fame och tidens symbol för fastballen; i dag känd främst bland basebollfans."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "417 career wins, second all-time, and an MLB-record 110 shutouts.",
+				"sv": "417 vinster under karriären, näst flest genom tiderna, och MLB-rekordet på 110 shutouts."
+			},
+			"source": "https://en.wikipedia.org/wiki/Walter_Johnson"
+		},
+		{
+			"text": {
+				"en": "3,508 strikeouts, the career record from 1919 until 1983.",
+				"sv": "3 508 strikeouts, karriärrekord från 1919 till 1983."
+			},
+			"source": "https://en.wikipedia.org/wiki/Walter_Johnson"
+		},
+		{
+			"text": {
+				"en": "Two AL MVP awards (1913, 1924), three pitching Triple Crowns and the 1924 World Series title.",
+				"sv": "Utsedd till MVP i American League två gånger (1913, 1924), tre Triple Crowns för pitchers och World Series-titeln 1924."
+			},
+			"source": "https://en.wikipedia.org/wiki/Walter_Johnson"
+		}
+	],
+	"wikipedia": {
+		"en": "Walter Johnson"
+	},
+	"image": {
+		"file": "Walter Johnson 1924.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Walter_Johnson_1924.jpg",
+		"author": "Jackson, William Henry, 1843-1942, photographer",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Walter Johnson 1924.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

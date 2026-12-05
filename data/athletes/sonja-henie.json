@@ -1,0 +1,83 @@
+{
+	"id": "Q204205",
+	"slug": "sonja-henie",
+	"name": "Sonja Henie",
+	"summary": {
+		"en": "Ten straight world titles and three Olympic golds, unbeaten for a decade. Figure skating's small player pool, few nations and little prize money hold her back; she later became a Hollywood star.",
+		"sv": "Tio raka VM-guld och tre OS-guld, obesegrad i ett decennium. Konståkningens lilla utövarskara, få nationer och små prispengar håller henne tillbaka; senare blev hon Hollywoodstjärna."
+	},
+	"sport": "figure-skating",
+	"gender": "f",
+	"countries": ["NOR"],
+	"career": {
+		"start": 1924,
+		"end": 1936
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "Won every World Championship from 1927 to 1936 and three straight Olympic titles, a decade without a real rival.",
+				"sv": "Vann varje VM från 1927 till 1936 och tre raka OS-guld, ett decennium utan någon verklig rival."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "World champion for ten consecutive years, long for a sport where careers are usually short.",
+				"sv": "Världsmästare tio år i rad, länge i en idrott där karriärerna vanligtvis är korta."
+			}
+		},
+		"fieldDepth": {
+			"value": 35,
+			"rationale": {
+				"en": "Interwar women's skating was a small, mostly European field in a young sport.",
+				"sv": "Damernas konståkning under mellankrigstiden hade ett litet, huvudsakligen europeiskt startfält i en ung idrott."
+			}
+		},
+		"culturalImpact": {
+			"value": 85,
+			"rationale": {
+				"en": "Became one of Hollywood's highest-paid stars and popularised figure skating and ice shows worldwide.",
+				"sv": "Blev en av Hollywoods bäst betalda stjärnor och gjorde konståkning och isshower populära över hela världen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in 1928, 1932 and 1936.",
+				"sv": "Olympisk mästare 1928, 1932 och 1936."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sonja_Henie"
+		},
+		{
+			"text": {
+				"en": "Ten consecutive world titles (1927–1936) and six European titles (1931–1936).",
+				"sv": "Tio raka VM-guld (1927–1936) och sex EM-guld (1931–1936)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sonja_Henie"
+		},
+		{
+			"text": {
+				"en": "Starred in a run of hit Twentieth Century Fox films from 1936 to 1943.",
+				"sv": "Spelade huvudrollen i en rad succéfilmer för Twentieth Century Fox från 1936 till 1943."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sonja_Henie"
+		}
+	],
+	"wikipedia": {
+		"en": "Sonja Henie",
+		"sv": "Sonja Henie"
+	},
+	"image": {
+		"file": "Sonja Henie 1942.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Sonja_Henie_1942.jpg",
+		"author": "Toronto Star",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Sonja Henie 1942.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,87 @@
+{
+	"id": "Q233812",
+	"slug": "irina-rodnina",
+	"name": "Irina Rodnina",
+	"summary": {
+		"en": "Ten straight world pairs titles and three Olympic golds with two partners, never beaten in a major after 1969. Figure skating's small player pool, few nations and little prize money hold her back.",
+		"sv": "Tio raka VM-guld i paråkning och tre OS-guld med två olika partner, obesegrad i mästerskap efter 1969. Konståkningens få utövare, få nationer och små prispengar håller henne tillbaka."
+	},
+	"sport": "figure-skating",
+	"discipline": {
+		"en": "Pairs",
+		"sv": "Paråkning"
+	},
+	"gender": "f",
+	"countries": ["URS"],
+	"career": {
+		"start": 1968,
+		"end": 1980
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "Won every world title from 1969 to 1978 and three Olympic golds, the most dominant pair skater ever.",
+				"sv": "Vann varje VM-titel från 1969 till 1978 och tre OS-guld, den mest dominanta paråkaren genom tiderna."
+			}
+		},
+		"longevity": {
+			"value": 93,
+			"rationale": {
+				"en": "World or Olympic champion every year she competed from 1969 to 1980, long for figure skating.",
+				"sv": "Världs- eller olympisk mästare varje år hon tävlade från 1969 till 1980, en lång period för konståkning."
+			}
+		},
+		"fieldDepth": {
+			"value": 65,
+			"rationale": {
+				"en": "Pairs skating was a narrow field dominated by the Soviet Union and East Germany.",
+				"sv": "Paråkningen hade en smal konkurrens som dominerades av Sovjetunionen och Östtyskland."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "A Soviet sporting icon, famous for her tears on the 1980 podium, and later a politician.",
+				"sv": "En sovjetisk idrottsikon, känd för sina tårar på prispallen 1980, och senare politiker."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic pairs champion in 1972, 1976 and 1980, the first with two different partners.",
+				"sv": "Olympisk mästare i paråkning 1972, 1976 och 1980, den första med två olika partner."
+			},
+			"source": "https://en.wikipedia.org/wiki/Irina_Rodnina"
+		},
+		{
+			"text": {
+				"en": "Ten consecutive world titles (1969–1978), four with Alexei Ulanov and six with Alexander Zaitsev.",
+				"sv": "Tio raka VM-guld (1969–1978), fyra med Alexej Ulanov och sex med Aleksandr Zajtsev."
+			},
+			"source": "https://en.wikipedia.org/wiki/Irina_Rodnina"
+		},
+		{
+			"text": {
+				"en": "Eleven European championship titles.",
+				"sv": "Elva EM-guld."
+			},
+			"source": "https://en.wikipedia.org/wiki/Irina_Rodnina"
+		}
+	],
+	"wikipedia": {
+		"en": "Irina Rodnina",
+		"sv": "Irina Rodnina"
+	},
+	"image": {
+		"file": "Irina Rodnina 2018.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Irina_Rodnina_2018.jpg",
+		"author": "duma.gov.ru",
+		"authorUrl": null,
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Irina Rodnina 2018.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q139075",
+	"slug": "mikaela-shiffrin",
+	"name": "Mikaela Shiffrin",
+	"summary": {
+		"en": "Over 100 World Cup wins, the most by any alpine skier, man or woman. Alpine skiing is raced seriously by few nations and pays modest money, which holds her back.",
+		"sv": "Över 100 segrar i världscupen, flest av alla alpina skidåkare, damer som herrar. Alpin skidåkning utövas på allvar i få nationer och ger blygsamma pengar, vilket håller henne tillbaka."
+	},
+	"sport": "alpine-skiing",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 2011,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "Set the all-time World Cup wins record, including a record 17 wins in 2018–19, and won six overall titles.",
+				"sv": "Har satt rekordet för flest världscupsegrar genom tiderna, med rekordnoteringen 17 segrar säsongen 2018–19, och vunnit totalcupen sex gånger."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "Won World Cup races and major titles from 2012 into the mid-2020s, including Olympic golds twelve years apart.",
+				"sv": "Har vunnit världscuptävlingar och mästerskapstitlar från 2012 in i mitten av 2020-talet, däribland OS-guld med tolv års mellanrum."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "A modern professional field, though medals are concentrated in a handful of Alpine and Nordic nations.",
+				"sv": "Modern, professionell konkurrens, även om medaljerna är koncentrerade till en handfull alpländer och nordiska länder."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "The face of modern ski racing and well known in America, though little followed outside winter sports.",
+				"sv": "Den moderna alpina skidsportens ansikte och välkänd i USA, men föga följd utanför vintersporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "The all-time record for World Cup race wins, passing Ingemar Stenmark's 86 in 2023.",
+				"sv": "Rekordet för flest världscupsegrar genom tiderna, sedan hon 2023 passerade Ingemar Stenmarks 86."
+			},
+			"source": "https://en.wikipedia.org/wiki/Mikaela_Shiffrin"
+		},
+		{
+			"text": {
+				"en": "Six overall World Cup titles (2017, 2018, 2019, 2022, 2023, 2026).",
+				"sv": "Sex totalsegrar i världscupen (2017, 2018, 2019, 2022, 2023, 2026)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Mikaela_Shiffrin"
+		},
+		{
+			"text": {
+				"en": "Three Olympic gold medals: slalom in 2014 and 2026, giant slalom in 2018.",
+				"sv": "Tre OS-guld: slalom 2014 och 2026, storslalom 2018."
+			},
+			"source": "https://en.wikipedia.org/wiki/Mikaela_Shiffrin"
+		}
+	],
+	"wikipedia": {
+		"en": "Mikaela Shiffrin",
+		"sv": "Mikaela Shiffrin"
+	},
+	"image": {
+		"file": "Mikaela Shiffrin (Portrait).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Mikaela_Shiffrin_(Portrait).jpg",
+		"author": "Manfred Werner (Tsui)",
+		"authorUrl": null,
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Mikaela Shiffrin (Portrait).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

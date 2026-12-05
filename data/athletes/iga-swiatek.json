@@ -1,0 +1,74 @@
+{
+	"id": "Q26840238",
+	"slug": "iga-swiatek",
+	"name": "Iga Świątek",
+	"summary": {
+		"en": "Six Grand Slam titles, four at Roland Garros, and 125 weeks at No. 1 in women's tennis, the best-paid women's sport, played in over a hundred countries. Her short career so far holds her back.",
+		"sv": "Sex Grand Slam-titlar, varav fyra på Roland Garros, och 125 veckor som världsetta i damtennisen, den bäst betalda damidrotten, som spelas i över hundra länder. Hennes än så länge korta karriär håller henne tillbaka."
+	},
+	"sport": "tennis",
+	"gender": "f",
+	"countries": ["POL"],
+	"career": {
+		"start": 2019,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "World No. 1 by a wide margin in 2022–24, with a 37-match winning streak and three French Opens in a row.",
+				"sv": "Överlägsen världsetta 2022–2024, med 37 raka matchsegrar och tre raka titlar i Franska öppna."
+			}
+		},
+		"longevity": {
+			"value": 76,
+			"rationale": {
+				"en": "Grand Slam titles from 2020 to 2025 and still a top-ten player, about six years at the top.",
+				"sv": "Grand Slam-titlar från 2020 till 2025 och fortfarande topp tio, omkring sex år i toppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "Modern, global professional women's tennis.",
+				"sv": "Modern, global professionell damtennis."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "A national star in Poland and a defining player of her generation within tennis.",
+				"sv": "En nationell stjärna i Polen och en av de tongivande spelarna i sin tennisgeneration."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Six Grand Slam singles titles: French Open 2020, 2022, 2023, 2024, US Open 2022 and Wimbledon 2025.",
+				"sv": "Sex Grand Slam-titlar i singel: Franska öppna 2020, 2022, 2023 och 2024, US Open 2022 och Wimbledon 2025."
+			},
+			"source": "https://en.wikipedia.org/wiki/Iga_%C5%9Awi%C4%85tek"
+		},
+		{
+			"text": {
+				"en": "125 weeks as world No. 1 and the 2023 WTA Finals title.",
+				"sv": "125 veckor som världsetta och segrare i WTA Finals 2023."
+			},
+			"source": "https://en.wikipedia.org/wiki/Iga_%C5%9Awi%C4%85tek"
+		},
+		{
+			"text": {
+				"en": "Won 37 consecutive matches in 2022, the longest streak of the 21st century on the WTA Tour.",
+				"sv": "Vann 37 matcher i rad 2022, den längsta sviten på WTA-touren under 2000-talet."
+			},
+			"source": "https://en.wikipedia.org/wiki/Iga_%C5%9Awi%C4%85tek"
+		}
+	],
+	"wikipedia": {
+		"en": "Iga Świątek",
+		"sv": "Iga Świątek"
+	},
+	"researched": "2026-12-05"
+}

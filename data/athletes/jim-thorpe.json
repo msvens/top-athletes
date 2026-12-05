@@ -1,0 +1,87 @@
+{
+	"id": "Q221482",
+	"slug": "jim-thorpe",
+	"name": "Jim Thorpe",
+	"summary": {
+		"en": "Won both the 1912 Olympic pentathlon and decathlon, the decathlon by 688 points, in a sport almost every nation contests. A very short athletics career and athletics' modest money hold him back.",
+		"sv": "Tog OS-guld i både femkamp och tiokamp 1912, tiokampen med 688 poängs marginal, i en idrott där nästan alla nationer tävlar. En mycket kort friidrottskarriär och friidrottens blygsamma pengar håller honom tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Combined events",
+		"sv": "Mångkamp"
+	},
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1907,
+		"end": 1913
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Won the 1912 Olympic pentathlon and decathlon by huge margins, but was at the top of athletics for only one season.",
+				"sv": "Vann OS-guld i femkamp och tiokamp 1912 med enorma marginaler, men var i friidrottens topp i bara en säsong."
+			}
+		},
+		"longevity": {
+			"value": 50,
+			"rationale": {
+				"en": "His elite athletics career was essentially 1911 to 1913 before he turned to professional baseball and football.",
+				"sv": "Hans friidrottskarriär på elitnivå varade i princip från 1911 till 1913, innan han övergick till professionell baseboll och amerikansk fotboll."
+			}
+		},
+		"fieldDepth": {
+			"value": 35,
+			"rationale": {
+				"en": "Combined events were brand new in 1912, with a small field from a handful of nations.",
+				"sv": "Mångkampen var helt ny 1912, med ett litet startfält från en handfull nationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 90,
+			"rationale": {
+				"en": "A Native American icon, named the AP's Athlete of the Half-Century in 1950, whose stripped medals became a famous injustice.",
+				"sv": "En ikon för USA:s ursprungsbefolkning, utsedd av AP till halvseklets idrottare 1950, vars fråntagna medaljer blev en berömd orättvisa."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in both the pentathlon and the decathlon at Stockholm 1912.",
+				"sv": "Olympisk mästare i både femkamp och tiokamp i Stockholm 1912."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jim_Thorpe"
+		},
+		{
+			"text": {
+				"en": "Stripped of his medals in 1913 for having played semi-professional baseball; restored as sole champion of both events by the IOC in 2022.",
+				"sv": "Fråntogs medaljerna 1913 för att ha spelat halvprofessionell baseboll; återinsattes av IOK 2022 som ensam mästare i båda grenarna."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jim_Thorpe"
+		},
+		{
+			"text": {
+				"en": "Also played six MLB seasons and professional football, and was the first president of the league that became the NFL.",
+				"sv": "Spelade även sex säsonger i MLB och professionell amerikansk fotboll, och var den förste presidenten för ligan som blev NFL."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jim_Thorpe"
+		}
+	],
+	"wikipedia": {
+		"en": "Jim Thorpe",
+		"sv": "Jim Thorpe"
+	},
+	"image": {
+		"file": "Jim Thorpe 1910s2.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Jim_Thorpe_1910s2.jpg",
+		"author": "Harris & Ewing",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Jim Thorpe 1910s2.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

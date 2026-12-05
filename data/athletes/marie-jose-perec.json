@@ -1,0 +1,87 @@
+{
+	"id": "Q228808",
+	"slug": "marie-jose-perec",
+	"name": "Marie-José Pérec",
+	"summary": {
+		"en": "Three Olympic golds, including the rare 200 m and 400 m double in 1996, in a sport contested by nearly every nation. Modest prize money and a short peak hold her back.",
+		"sv": "Tre OS-guld, däribland den sällsynta dubbeln på 200 och 400 meter 1996, i en idrott som utövas i nästan alla länder. Blygsamma prispengar och en kort storhetstid håller henne tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Sprints (200 m and 400 m)",
+		"sv": "Sprint (200 och 400 meter)"
+	},
+	"gender": "f",
+	"countries": ["FRA"],
+	"career": {
+		"start": 1988,
+		"end": 2004
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Unbeaten in global 400 m finals from 1991 to 1996, crowned by the Atlanta 200 m and 400 m double, without setting world records.",
+				"sv": "Obesegrad i globala mästerskapsfinaler på 400 meter 1991–1996, krönt med dubbeln på 200 och 400 meter i Atlanta, dock utan att sätta världsrekord."
+			}
+		},
+		"longevity": {
+			"value": 68,
+			"rationale": {
+				"en": "World-class from 1991 to 1996; injuries and her Sydney 2000 withdrawal meant she never contended again before retiring in 2004.",
+				"sv": "I världsklass från 1991 till 1996; skador och avhoppet från OS i Sydney 2000 gjorde att hon aldrig mer var med i toppstriden innan hon slutade 2004."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "A strong, largely global 1990s sprint field after the Cold War blocs had opened up.",
+				"sv": "Stark och i stort sett global sprintkonkurrens på 1990-talet, efter att kalla krigets block hade öppnats upp."
+			}
+		},
+		"culturalImpact": {
+			"value": 66,
+			"rationale": {
+				"en": "A sporting icon in France, famous across athletics but not a global household name.",
+				"sv": "En idrottsikon i Frankrike och välkänd i friidrottsvärlden, men inget namn som alla känner till globalt."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic 400 m gold in 1992 and the 200 m and 400 m double in 1996, the 400 m in an Olympic record 48.25 s.",
+				"sv": "OS-guld på 400 meter 1992 och dubbeln på 200 och 400 meter 1996, med olympiskt rekord på 400 meter, 48,25."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marie-José_Pérec"
+		},
+		{
+			"text": {
+				"en": "World 400 m champion in 1991 and 1995.",
+				"sv": "Världsmästare på 400 meter 1991 och 1995."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marie-José_Pérec"
+		},
+		{
+			"text": {
+				"en": "European champion in the 400 m and 4 × 400 m relay in 1994.",
+				"sv": "Europamästare på 400 meter och i stafetten 4 × 400 meter 1994."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marie-José_Pérec"
+		}
+	],
+	"wikipedia": {
+		"en": "Marie-José Pérec",
+		"sv": "Marie-José Pérec"
+	},
+	"image": {
+		"file": "Marie-José Pérec Cannes 2016 2.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Marie-Jos%C3%A9_P%C3%A9rec_Cannes_2016_2.jpg",
+		"author": "Georges Biard",
+		"authorUrl": null,
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Marie-José Pérec Cannes 2016 2.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

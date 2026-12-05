@@ -1,0 +1,83 @@
+{
+	"id": "Q949410",
+	"slug": "walter-hagen",
+	"name": "Walter Hagen",
+	"summary": {
+		"en": "11 majors, third all-time, including four straight PGA Championships. Golf pays richly and has many players, but he won in a small, mostly American and British field long before big prize money.",
+		"sv": "11 majorsegrar, trea genom tiderna, däribland fyra raka PGA Championship. Golfen är lukrativ och har många utövare, men han vann i ett litet, mestadels amerikanskt och brittiskt startfält långt före de stora prispengarna."
+	},
+	"sport": "golf",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1912,
+		"end": 1939
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "The dominant professional of the 1920s with four straight PGA titles, though amateur Bobby Jones outshone him in the Opens.",
+				"sv": "1920-talets dominerande proffs med fyra raka PGA-titlar, även om amatören Bobby Jones överglänste honom i de öppna mästerskapen."
+			}
+		},
+		"longevity": {
+			"value": 85,
+			"rationale": {
+				"en": "Won majors from the 1914 U.S. Open to the 1929 Open Championship, about 15 years at the top.",
+				"sv": "Vann majors från U.S. Open 1914 till The Open Championship 1929, omkring 15 år i toppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 38,
+			"rationale": {
+				"en": "An early-era field of American and British club professionals, with the top amateurs like Jones playing separately.",
+				"sv": "Ett tidigt startfält av amerikanska och brittiska klubbproffs, medan toppamatörer som Jones tävlade separat."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "Golf's first showman and full-time touring pro, who raised the status and pay of professionals.",
+				"sv": "Golfens första showman och turnerande proffs på heltid, som höjde proffsens status och ersättningar."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "11 majors: two U.S. Opens, four Open Championships and five PGA Championships.",
+				"sv": "11 majorsegrar: två i U.S. Open, fyra i The Open Championship och fem i PGA Championship."
+			},
+			"source": "https://en.wikipedia.org/wiki/Walter_Hagen"
+		},
+		{
+			"text": {
+				"en": "Won four PGA Championships in a row, from 1924 to 1927, all at match play.",
+				"sv": "Vann PGA Championship fyra år i rad, 1924–1927, samtliga i matchspel."
+			},
+			"source": "https://en.wikipedia.org/wiki/Walter_Hagen"
+		},
+		{
+			"text": {
+				"en": "First native-born American to win the Open Championship (1922), and captain of the first six U.S. Ryder Cup teams.",
+				"sv": "Förste USA-födde vinnaren av The Open Championship (1922) och kapten för de sex första amerikanska Ryder Cup-lagen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Walter_Hagen"
+		}
+	],
+	"wikipedia": {
+		"en": "Walter Hagen",
+		"sv": "Walter Hagen"
+	},
+	"image": {
+		"file": "Walter Hagen 1914.png",
+		"page": "https://commons.wikimedia.org/wiki/File:Walter_Hagen_1914.png",
+		"author": "Pietzker, St. Louis",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Walter Hagen 1914.png|auto"
+	},
+	"researched": "2026-12-05"
+}

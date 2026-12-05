@@ -1,0 +1,83 @@
+{
+	"id": "Q231516",
+	"slug": "ludmilla-tourischeva",
+	"name": "Ludmilla Tourischeva",
+	"summary": {
+		"en": "Olympic all-around champion in 1972 and world champion in 1970 and 1974, unbeaten in all-around finals for five years. Gymnastics is a small sport with little money, and the field was narrower then.",
+		"sv": "OS-mästare i mångkamp 1972 och världsmästare 1970 och 1974, obesegrad i mångkampsfinaler i fem år. Gymnastiken är en liten idrott med lite pengar, och konkurrensen var smalare på den tiden."
+	},
+	"sport": "gymnastics",
+	"gender": "f",
+	"countries": ["URS"],
+	"career": {
+		"start": 1967,
+		"end": 1976
+	},
+	"scores": {
+		"peak": {
+			"value": 91,
+			"rationale": {
+				"en": "Won every major all-around from 1970 to 1974 and swept all five titles at the 1975 World Cup.",
+				"sv": "Vann varje stor mångkamp från 1970 till 1974 och tog hem alla fem titlarna i världscupen 1975."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "Won team gold at three Olympics (1968–1976), a long span at the top for a gymnast.",
+				"sv": "Tog lagguld i tre OS (1968–1976), en lång tid i toppen för en gymnast."
+			}
+		},
+		"fieldDepth": {
+			"value": 72,
+			"rationale": {
+				"en": "Women's gymnastics was dominated by the Eastern Bloc, with few other nations contending seriously.",
+				"sv": "Damgymnastiken dominerades av östblocket, och få andra nationer var med och slogs på allvar."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "Respected within gymnastics, but overshadowed in public fame by Korbut and Comăneci.",
+				"sv": "Respekterad inom gymnastiken, men hamnade i skuggan av Korbut och Comăneci hos den breda publiken."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "9 Olympic medals (4 gold, 3 silver, 2 bronze), including the 1972 all-around title.",
+				"sv": "9 OS-medaljer (4 guld, 3 silver, 2 brons), däribland guldet i mångkamp 1972."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ludmilla_Tourischeva"
+		},
+		{
+			"text": {
+				"en": "World all-around champion in 1970 and 1974, and European all-around champion in 1971 and 1973.",
+				"sv": "Världsmästare i mångkamp 1970 och 1974 samt europamästare i mångkamp 1971 och 1973."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ludmilla_Tourischeva"
+		},
+		{
+			"text": {
+				"en": "Won the all-around and all four event finals at the 1975 World Cup.",
+				"sv": "Vann mångkampen och alla fyra grenfinalerna i världscupen 1975."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ludmilla_Tourischeva"
+		}
+	],
+	"wikipedia": {
+		"en": "Ludmilla Tourischeva",
+		"sv": "Ljudmilla Turisjtjeva"
+	},
+	"image": {
+		"file": "Tourischeva cortada.JPG",
+		"page": "https://commons.wikimedia.org/wiki/File:Tourischeva_cortada.JPG",
+		"author": "Ulrich Kohls",
+		"authorUrl": "https://www.wikidata.org/wiki/Q88470034",
+		"license": "CC BY-SA 3.0 de",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+		"rendered": "Tourischeva cortada.JPG|auto"
+	},
+	"researched": "2026-12-05"
+}

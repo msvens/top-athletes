@@ -1,0 +1,86 @@
+{
+	"id": "Q600090",
+	"slug": "ellyse-perry",
+	"name": "Ellyse Perry",
+	"summary": {
+		"en": "Swept the ICC's three women's awards for the decade and won nine World Cups as cricket's greatest all-rounder. Women's cricket has a small player pool, few nations and modest pay.",
+		"sv": "Tog hem ICC:s alla tre damutmärkelser för årtiondet och har vunnit nio VM-titlar som crickets största allrounder. Damcricketen har få utövare, få nationer och blygsamma löner."
+	},
+	"sport": "cricket",
+	"discipline": {
+		"en": "All-rounder",
+		"sv": "Allrounder"
+	},
+	"gender": "f",
+	"countries": ["AUS"],
+	"career": {
+		"start": 2007,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "World-class with bat and ball at once in the late 2010s; ICC women's cricketer of the decade.",
+				"sv": "I världsklass både med slagträ och boll under slutet av 2010-talet; utsedd av ICC till årtiondets kvinnliga cricketspelare."
+			}
+		},
+		"longevity": {
+			"value": 96,
+			"rationale": {
+				"en": "Has played for Australia since debuting at 16 in 2007, near the top for most of two decades.",
+				"sv": "Har spelat i Australiens landslag sedan debuten som 16-åring 2007 och hållit sig nära toppen under större delen av två decennier."
+			}
+		},
+		"fieldDepth": {
+			"value": 60,
+			"rationale": {
+				"en": "Few nations compete seriously in women's cricket, and full professionalism arrived only mid-career.",
+				"sv": "Få nationer satsar på allvar på damcricket, och full professionalism kom först mitt i karriären."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "The face of women's cricket's professional era, who also played at a FIFA Women's World Cup.",
+				"sv": "Ansiktet utåt för damcricketens proffsera, som dessutom har spelat fotbolls-VM."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Nine World Cup titles, the most of any cricketer: the ODI World Cup twice and the T20 World Cup seven times.",
+				"sv": "Nio VM-titlar, flest av alla cricketspelare: två i ODI-VM och sju i T20-VM."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ellyse_Perry"
+		},
+		{
+			"text": {
+				"en": "Swept the ICC's women's awards for the decade 2011–2020 across all formats.",
+				"sv": "Tog hem ICC:s damutmärkelser för årtiondet 2011–2020 över alla spelformer."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ellyse_Perry"
+		},
+		{
+			"text": {
+				"en": "First player to reach 1,000 runs and 100 wickets in T20 internationals.",
+				"sv": "Första spelaren att nå 1 000 runs och 100 wickets i T20-landskamper."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ellyse_Perry"
+		}
+	],
+	"wikipedia": {
+		"en": "Ellyse Perry"
+	},
+	"image": {
+		"file": "Ellyse Perry 2014.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Ellyse_Perry_2014.jpg",
+		"author": "Department of Foreign Affairs and Trade",
+		"authorUrl": null,
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Ellyse Perry 2014.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

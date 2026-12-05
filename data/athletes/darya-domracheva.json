@@ -1,0 +1,83 @@
+{
+	"id": "Q209193",
+	"slug": "darya-domracheva",
+	"name": "Darya Domracheva",
+	"summary": {
+		"en": "Three individual golds at Sochi 2014, four Olympic golds in all, and the 2015 overall World Cup. Biathlon is raced seriously in few nations, mostly in Europe, for modest money, which holds her back.",
+		"sv": "Tre individuella guld vid OS i Sotji 2014, fyra OS-guld totalt och segern i den totala världscupen 2015. Skidskytte utövas på allvar i få länder, mest i Europa, och för blygsamma pengar, vilket håller henne tillbaka."
+	},
+	"sport": "biathlon",
+	"gender": "f",
+	"countries": ["BLR"],
+	"career": {
+		"start": 2006,
+		"end": 2018
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "Swept three individual golds in Sochi and won the 2015 overall title, but shared the top with rivals such as Berger and Mäkäräinen.",
+				"sv": "Tog tre individuella guld i Sotji och vann totalcupen 2015, men delade toppen med rivaler som Berger och Mäkäräinen."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "Won Olympic medals from 2010 to 2018 and stayed among the world's best for about eight seasons.",
+				"sv": "Tog OS-medaljer från 2010 till 2018 och tillhörde världseliten i omkring åtta säsonger."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "A modern professional field with strong Norwegian, German, French and Finnish rivals.",
+				"sv": "Modern, professionell konkurrens med starka rivaler från Norge, Tyskland, Frankrike och Finland."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A national hero in Belarus, named Hero of Belarus, but little known outside winter sports.",
+				"sv": "Nationalhjälte i Belarus, utnämnd till Belarus hjälte, men föga känd utanför vintersporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Six Olympic medals (four gold): individual, pursuit and mass start in 2014 and relay in 2018.",
+				"sv": "Sex OS-medaljer (fyra guld): distans, jaktstart och masstart 2014 samt stafett 2018."
+			},
+			"source": "https://en.wikipedia.org/wiki/Darya_Domracheva"
+		},
+		{
+			"text": {
+				"en": "Overall World Cup winner in 2014–15, with 34 individual World Cup wins.",
+				"sv": "Vann den totala världscupen 2014–15 och har 34 individuella världscupsegrar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Darya_Domracheva"
+		},
+		{
+			"text": {
+				"en": "World champion in the pursuit (2012) and the mass start (2013).",
+				"sv": "Världsmästare i jaktstart (2012) och masstart (2013)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Darya_Domracheva"
+		}
+	],
+	"wikipedia": {
+		"en": "Darya Domracheva",
+		"sv": "Darja Domratjeva"
+	},
+	"image": {
+		"file": "2018-01-04 IBU Biathlon World Cup Oberhof 2018 - Sprint Women 43.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:2018-01-04_IBU_Biathlon_World_Cup_Oberhof_2018_-_Sprint_Women_43.jpg",
+		"author": "Wikijunkie",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Wikijunkie",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "2018-01-04 IBU Biathlon World Cup Oberhof 2018 - Sprint Women 43.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

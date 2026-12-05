@@ -1,0 +1,83 @@
+{
+	"id": "Q190152",
+	"slug": "larry-bird",
+	"name": "Larry Bird",
+	"summary": {
+		"en": "Three straight MVPs and three titles with Boston, in a sport with a huge player pool and the richest league. Basketball's narrower international reach and a back-shortened prime hold him back.",
+		"sv": "Tre raka MVP-utmärkelser och tre titlar med Boston, i en idrott med en enorm spelarbas och den rikaste ligan. Basketens smalare internationella räckvidd och en storhetstid som förkortades av ryggbesvär håller honom tillbaka."
+	},
+	"sport": "basketball",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1979,
+		"end": 1992
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Three consecutive MVPs and two Finals MVPs from 1984 to 1986, sharing the top with Magic Johnson, who won more titles.",
+				"sv": "Tre raka MVP-utmärkelser och två gånger finalseriens MVP 1984–1986, delad tron med Magic Johnson, som vann fler titlar."
+			}
+		},
+		"longevity": {
+			"value": 76,
+			"rationale": {
+				"en": "Elite from his 1980 rookie season to about 1988, before back injuries wore him down.",
+				"sv": "I eliten från debutsäsongen 1980 till omkring 1988, innan ryggskadorna slet ner honom."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A strong 1980s NBA, but overwhelmingly American and with fewer teams than today.",
+				"sv": "Ett starkt NBA på 1980-talet, men överväldigande amerikanskt och med färre lag än i dag."
+			}
+		},
+		"culturalImpact": {
+			"value": 80,
+			"rationale": {
+				"en": "His rivalry with Magic Johnson revived the NBA and helped launch its global era.",
+				"sv": "Rivaliteten med Magic Johnson gav NBA nytt liv och bidrog till att inleda ligans globala era."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Three NBA championships with the Boston Celtics (1981, 1984, 1986) and two Finals MVPs.",
+				"sv": "Tre NBA-titlar med Boston Celtics (1981, 1984, 1986) och två gånger finalseriens MVP."
+			},
+			"source": "https://en.wikipedia.org/wiki/Larry_Bird"
+		},
+		{
+			"text": {
+				"en": "Three consecutive NBA MVP awards (1984–1986).",
+				"sv": "Utsedd till NBA:s MVP tre år i rad (1984–1986)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Larry_Bird"
+		},
+		{
+			"text": {
+				"en": "Olympic gold with the 1992 Dream Team.",
+				"sv": "OS-guld med Dream Team 1992."
+			},
+			"source": "https://en.wikipedia.org/wiki/Larry_Bird"
+		}
+	],
+	"wikipedia": {
+		"en": "Larry Bird",
+		"sv": "Larry Bird"
+	},
+	"image": {
+		"file": "Larrybird.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Larrybird.jpg",
+		"author": "Kurt Shimala",
+		"authorUrl": "https://www.flickr.com/people/58512585@N00",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Larrybird.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

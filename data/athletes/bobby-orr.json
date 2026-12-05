@@ -1,0 +1,83 @@
+{
+	"id": "Q348017",
+	"slug": "bobby-orr",
+	"name": "Bobby Orr",
+	"summary": {
+		"en": "The only defenceman to win the NHL scoring title, with eight straight Norris Trophies, in a well-paid league. Ice hockey is played seriously in few countries, and knee injuries cut his career short.",
+		"sv": "Den ende backen som vunnit NHL:s poängliga, med åtta raka Norris Trophy, i en välbetald liga. Ishockey spelas på allvar i få länder, och knäskador förkortade hans karriär."
+	},
+	"sport": "ice-hockey",
+	"gender": "m",
+	"countries": ["CAN"],
+	"career": {
+		"start": 1966,
+		"end": 1978
+	},
+	"scores": {
+		"peak": {
+			"value": 97,
+			"rationale": {
+				"en": "Won two scoring titles and three Hart Trophies as a defenceman, and set the +124 single-season record.",
+				"sv": "Vann som back poängligan två gånger och Hart Trophy tre gånger, och satte rekordet +124 under en enskild säsong."
+			}
+		},
+		"longevity": {
+			"value": 72,
+			"rationale": {
+				"en": "Eight elite seasons from 1967 to 1975 before knee injuries ended his career.",
+				"sv": "Åtta säsonger i absoluta toppen från 1967 till 1975 innan knäskador satte stopp för karriären."
+			}
+		},
+		"fieldDepth": {
+			"value": 70,
+			"rationale": {
+				"en": "An almost entirely Canadian NHL, diluted by expansion and the rival WHA.",
+				"sv": "Ett nästan helt kanadensiskt NHL, urvattnat av expansionen och konkurrentligan WHA."
+			}
+		},
+		"culturalImpact": {
+			"value": 70,
+			"rationale": {
+				"en": "A Canadian icon who changed how defencemen play; his flying Cup-winning goal is famous.",
+				"sv": "En kanadensisk ikon som förändrade backspelet; hans flygande mål som avgjorde Stanley Cup är berömt."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight consecutive Norris Trophies and three consecutive Hart Trophies as NHL MVP.",
+				"sv": "Åtta raka Norris Trophy och tre raka Hart Trophy som NHL:s mest värdefulla spelare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bobby_Orr"
+		},
+		{
+			"text": {
+				"en": "Two Art Ross Trophies as scoring leader, the only defenceman ever to win one.",
+				"sv": "Två Art Ross Trophy som poängligavinnare, som den ende backen någonsin att vinna priset."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bobby_Orr"
+		},
+		{
+			"text": {
+				"en": "Two Stanley Cups with Boston (1970, 1972), scoring the winning goal and taking the Conn Smythe both times.",
+				"sv": "Två Stanley Cup-titlar med Boston (1970, 1972), där han båda gångerna gjorde det avgörande målet och vann Conn Smythe Trophy."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bobby_Orr"
+		}
+	],
+	"wikipedia": {
+		"en": "Bobby Orr",
+		"sv": "Bobby Orr"
+	},
+	"image": {
+		"file": "Bobby Orr 2010 WinterCl (3x4a).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Bobby_Orr_2010_WinterCl_(3x4a).jpg",
+		"author": "Aaron Frutman",
+		"authorUrl": "https://www.flickr.com/people/35791064@N04",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Bobby Orr 2010 WinterCl (3x4a).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

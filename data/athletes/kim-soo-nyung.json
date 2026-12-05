@@ -1,0 +1,78 @@
+{
+	"id": "Q239901",
+	"slug": "kim-soo-nyung",
+	"name": "Kim Soo-nyung",
+	"summary": {
+		"en": "Four Olympic golds and both world titles in 1989 and 1991, named the 20th century's best female archer. Archery's modest player pool, mid-sized field of nations and little pay hold her back.",
+		"sv": "Fyra OS-guld och dubbla VM-guld både 1989 och 1991, utsedd till 1900-talets bästa kvinnliga bågskytt. Bågskyttets blygsamma antal utövare, medelstora skara nationer och låga ersättningar håller henne tillbaka."
+	},
+	"sport": "archery",
+	"discipline": {
+		"en": "Recurve",
+		"sv": "Recurve"
+	},
+	"gender": "f",
+	"countries": ["KOR"],
+	"career": {
+		"start": 1988,
+		"end": 2000
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Olympic champion at 17 and individual and team world champion in 1989 and 1991, the clear best archer of her time.",
+				"sv": "Olympisk mästare vid 17 års ålder och världsmästare både individuellt och i lag 1989 och 1991, sin tids klart bästa bågskytt."
+			}
+		},
+		"longevity": {
+			"value": 76,
+			"rationale": {
+				"en": "Dominant from 1988 to 1992, then returned after seven years away to win Olympic team gold and individual bronze in 2000.",
+				"sv": "Dominant från 1988 till 1992 och återvände sedan efter sju års frånvaro för att ta OS-guld i lag och individuellt brons 2000."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "A solid international field including the Soviet bloc, though smaller and less professional than today's.",
+				"sv": "Ett gediget internationellt startfält med östblocket, om än mindre och mindre professionellt än dagens."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A sporting heroine in Korea who began its archery dynasty, but known mainly to the sport's audience abroad.",
+				"sv": "En idrottshjältinna i Korea som inledde landets bågskyttedynasti, men utomlands mest känd för sportens egen publik."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four Olympic golds: individual and team in 1988, team in 1992 and 2000, plus individual silver and bronze.",
+				"sv": "Fyra OS-guld: individuellt och i lag 1988, i lag 1992 och 2000, samt individuellt silver och brons."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kim_Soo-nyung"
+		},
+		{
+			"text": {
+				"en": "World champion in both individual and team events in 1989 and 1991.",
+				"sv": "Världsmästare både individuellt och i lag 1989 och 1991."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kim_Soo-nyung"
+		},
+		{
+			"text": {
+				"en": "Named Female Archer of the 20th Century by the international archery federation.",
+				"sv": "Utsedd till 1900-talets kvinnliga bågskytt av det internationella bågskytteförbundet."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kim_Soo-nyung"
+		}
+	],
+	"wikipedia": {
+		"en": "Kim Soo-nyung",
+		"sv": "Kim Soo-nyung"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,87 @@
+{
+	"id": "Q154559",
+	"slug": "marita-koch",
+	"name": "Marita Koch",
+	"summary": {
+		"en": "Olympic 400 m champion whose 1985 world record of 47.60 still stands, one of 16 outdoor records. Athletics is global but pays modestly, and East German state doping clouds her marks.",
+		"sv": "Olympisk mästare på 400 m vars världsrekord på 47,60 från 1985 fortfarande står sig, ett av 16 rekord utomhus. Friidrotten är global men ger blygsamt betalt, och den östtyska statsdopningen kastar en skugga över hennes resultat."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Sprints (200 m and 400 m)",
+		"sv": "Sprint (200 m och 400 m)"
+	},
+	"gender": "f",
+	"countries": ["GDR"],
+	"career": {
+		"start": 1978,
+		"end": 1986
+	},
+	"scores": {
+		"peak": {
+			"value": 91,
+			"rationale": {
+				"en": "Dominated the 400 m for nearly a decade with a world record still unbroken, though aided by documented state doping.",
+				"sv": "Dominerade 400 m i nästan ett decennium, med ett världsrekord som ännu står sig, om än med hjälp av dokumenterad statsdopning."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "World-class from 1978 to 1986, winning three straight European 400 m titles.",
+				"sv": "I världsklass från 1978 till 1986, med tre raka EM-guld på 400 m."
+			}
+		},
+		"fieldDepth": {
+			"value": 72,
+			"rationale": {
+				"en": "A Cold War field weakened by boycotts in 1980 and 1984 and distorted by systematic doping.",
+				"sv": "Kalla krigets konkurrens, försvagad av bojkotter 1980 och 1984 och snedvriden av systematisk dopning."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "Famous within athletics, her name now tied to the East German doping debate.",
+				"sv": "Berömd inom friidrotten, med ett namn som i dag är förknippat med debatten om den östtyska dopningen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic 400 m champion in 1980 and triple world champion in 1983 (200 m and both relays).",
+				"sv": "OS-guld på 400 m 1980 och tre VM-guld 1983 (200 m och båda stafetterna)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marita_Koch"
+		},
+		{
+			"text": {
+				"en": "Set the 400 m world record of 47.60 in 1985, still unbroken, among 16 outdoor world records.",
+				"sv": "Satte världsrekordet på 400 m, 47,60, år 1985, ännu oslaget och ett av 16 världsrekord utomhus."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marita_Koch"
+		},
+		{
+			"text": {
+				"en": "European 400 m champion in 1978, 1982 and 1986.",
+				"sv": "Europamästare på 400 m 1978, 1982 och 1986."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marita_Koch"
+		}
+	],
+	"wikipedia": {
+		"en": "Marita Koch",
+		"sv": "Marita Koch"
+	},
+	"image": {
+		"file": "Bundesarchiv Bild 183-1983-0618-022, Marita Koch, Silke Gladisch.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1983-0618-022,_Marita_Koch,_Silke_Gladisch.jpg",
+		"author": "Ulrich Haessler",
+		"authorUrl": "https://www.wikidata.org/wiki/Q110694449",
+		"license": "CC BY-SA 3.0 de",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+		"rendered": "Bundesarchiv Bild 183-1983-0618-022, Marita Koch, Silke Gladisch.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

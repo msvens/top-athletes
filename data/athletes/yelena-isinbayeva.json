@@ -1,0 +1,87 @@
+{
+	"id": "Q6319",
+	"slug": "yelena-isinbayeva",
+	"name": "Yelena Isinbayeva",
+	"summary": {
+		"en": "Two Olympic golds and 30 world records in the pole vault, the first woman over five metres. Athletics is contested by nearly every nation, but its modest prize money holds her back.",
+		"sv": "Två OS-guld och 30 världsrekord i stavhopp, och första kvinna över fem meter. Friidrott utövas i nästan alla länder, men de måttliga prispengarna håller henne tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Pole vault",
+		"sv": "Stavhopp"
+	},
+	"gender": "f",
+	"countries": ["RUS"],
+	"career": {
+		"start": 2001,
+		"end": 2016
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Set 30 world records (17 outdoor, 13 indoor) and cleared 5.06 m, far beyond her rivals; the best ever in her event.",
+				"sv": "Satte 30 världsrekord (17 utomhus, 13 inomhus) och klarade 5,06 m, långt före rivalerna; den bästa genom tiderna i sin gren."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "Won global titles from 2004 to 2013, about ten years at or near the top.",
+				"sv": "Vann globala titlar från 2004 till 2013, omkring tio år i eller nära toppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 80,
+			"rationale": {
+				"en": "Women's pole vault was still a young event, with a thinner field than established disciplines.",
+				"sv": "Damernas stavhopp var fortfarande en ung gren, med tunnare konkurrens än i etablerade grenar."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "A star in Russia and the defining figure of women's pole vaulting, later an IOC member.",
+				"sv": "Stjärna i Ryssland och den tongivande gestalten i damernas stavhopp, senare IOK-ledamot."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic pole vault champion in 2004 and 2008, with bronze in 2012.",
+				"sv": "OS-guld i stavhopp 2004 och 2008, samt brons 2012."
+			},
+			"source": "https://en.wikipedia.org/wiki/Yelena_Isinbayeva"
+		},
+		{
+			"text": {
+				"en": "Three outdoor world titles (2005, 2007, 2013) and four world indoor titles.",
+				"sv": "Tre VM-guld utomhus (2005, 2007, 2013) och fyra VM-guld inomhus."
+			},
+			"source": "https://en.wikipedia.org/wiki/Yelena_Isinbayeva"
+		},
+		{
+			"text": {
+				"en": "First woman to clear five metres (2005); her 5.06 m from 2009 stood as the world record for over a decade.",
+				"sv": "Första kvinna att klara fem meter (2005); hennes 5,06 m från 2009 stod sig som världsrekord i över ett decennium."
+			},
+			"source": "https://en.wikipedia.org/wiki/Yelena_Isinbayeva"
+		}
+	],
+	"wikipedia": {
+		"en": "Yelena Isinbayeva",
+		"sv": "Jelena Isinbajeva"
+	},
+	"image": {
+		"file": "Елена Исинбаев в Кремле.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:%D0%95%D0%BB%D0%B5%D0%BD%D0%B0_%D0%98%D1%81%D0%B8%D0%BD%D0%B1%D0%B0%D0%B5%D0%B2_%D0%B2_%D0%9A%D1%80%D0%B5%D0%BC%D0%BB%D0%B5.jpg",
+		"author": "Russian Presidential Press and Information Office",
+		"authorUrl": null,
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Елена Исинбаев в Кремле.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

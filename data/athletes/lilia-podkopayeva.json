@@ -1,0 +1,83 @@
+{
+	"id": "Q237276",
+	"slug": "lilia-podkopayeva",
+	"name": "Lilia Podkopayeva",
+	"summary": {
+		"en": "World all-around champion in 1995 and Olympic all-around and floor champion in 1996. Gymnastics is practised in many nations but pays almost nothing, and her time at the top was brief.",
+		"sv": "Världsmästare i mångkamp 1995 och olympisk mästare i mångkamp och fristående 1996. Gymnastik utövas i många länder men ger nästan inga pengar, och hennes tid i toppen blev kort."
+	},
+	"sport": "gymnastics",
+	"gender": "f",
+	"countries": ["UKR"],
+	"career": {
+		"start": 1993,
+		"end": 1997
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Held world, European and Olympic all-around titles at once in 1995–96, the best gymnast of those years.",
+				"sv": "Innehade VM-, EM- och OS-titeln i mångkamp samtidigt 1995–96 och var de årens bästa gymnast."
+			}
+		},
+		"longevity": {
+			"value": 62,
+			"rationale": {
+				"en": "About four seasons at the top, 1993–1996, before she retired in 1997.",
+				"sv": "Omkring fyra säsonger i toppen, 1993–1996, innan hon slutade 1997."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "A broad post-Soviet field with strong Romanian, Russian, American and Chinese teams.",
+				"sv": "Ett brett postsovjetiskt startfält med starka lag från Rumänien, Ryssland, USA och Kina."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A national hero in Ukraine and famous among gymnastics fans.",
+				"sv": "Nationalhjälte i Ukraina och berömd bland gymnastikfans."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "1996 Olympic gold in the all-around and floor exercise, plus silver on balance beam.",
+				"sv": "OS-guld 1996 i mångkamp och fristående samt silver i bom."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lilia_Podkopayeva"
+		},
+		{
+			"text": {
+				"en": "1995 world champion in the all-around and vault.",
+				"sv": "Världsmästare 1995 i mångkamp och hopp."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lilia_Podkopayeva"
+		},
+		{
+			"text": {
+				"en": "1996 European champion in the all-around, uneven bars and floor exercise.",
+				"sv": "Europamästare 1996 i mångkamp, barr och fristående."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lilia_Podkopayeva"
+		}
+	],
+	"wikipedia": {
+		"en": "Lilia Podkopayeva",
+		"sv": "Lilia Podkopajeva"
+	},
+	"image": {
+		"file": "Liliya Podkopayeva.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Liliya_Podkopayeva.jpg",
+		"author": "Лілія Подкопаєва",
+		"authorUrl": null,
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Liliya Podkopayeva.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

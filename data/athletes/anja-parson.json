@@ -1,0 +1,83 @@
+{
+	"id": "Q1933",
+	"slug": "anja-parson",
+	"name": "Anja Pärson",
+	"summary": {
+		"en": "Two overall World Cup titles and seven world golds, the first to win world titles in all five disciplines. Alpine skiing is raced seriously by few nations and pays modest money, which holds her back.",
+		"sv": "Två totalsegrar i världscupen och sju VM-guld, först med att vinna VM-titlar i alla fem discipliner. I alpin skidåkning tävlar få nationer på allvar och ersättningarna är blygsamma, vilket håller tillbaka henne."
+	},
+	"sport": "alpine-skiing",
+	"gender": "f",
+	"countries": ["SWE"],
+	"career": {
+		"start": 1998,
+		"end": 2012
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Back-to-back overall titles in 2004 and 2005 and three world golds in 2007, though Kostelić matched her for several seasons.",
+				"sv": "Två raka totalsegrar i världscupen 2004 och 2005 och tre VM-guld 2007, även om Kostelić stod sig jämbördigt med henne under flera säsonger."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "Won world or Olympic medals from 2001 to 2010, moving from slalom to speed events along the way.",
+				"sv": "Tog VM- eller OS-medaljer från 2001 till 2010 och gick under vägen från slalom till fartgrenarna."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "A professional field with strong rivals such as Kostelić and Vonn, though medals concentrated in a handful of Alpine nations.",
+				"sv": "Professionell konkurrens med starka rivaler som Kostelić och Vonn, även om medaljerna samlades hos en handfull alpina nationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 58,
+			"rationale": {
+				"en": "A national star in Sweden and a well-known figure across the skiing world.",
+				"sv": "Folkkär stjärna i Sverige och ett välkänt namn i hela skidvärlden."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven world championship gold medals between 2001 and 2007, the first skier to win world titles in all five disciplines.",
+				"sv": "Sju VM-guld mellan 2001 och 2007 och den första skidåkaren att vinna VM-titlar i alla fem discipliner."
+			},
+			"source": "https://en.wikipedia.org/wiki/Anja_P%C3%A4rson"
+		},
+		{
+			"text": {
+				"en": "Two overall World Cup titles (2004, 2005) and 42 World Cup wins in all five disciplines.",
+				"sv": "Två totalsegrar i världscupen (2004, 2005) och 42 världscupsegrar fördelade på alla fem discipliner."
+			},
+			"source": "https://en.wikipedia.org/wiki/Anja_P%C3%A4rson"
+		},
+		{
+			"text": {
+				"en": "Six Olympic medals across three Games, including slalom gold in 2006.",
+				"sv": "Sex OS-medaljer från tre olympiska spel, däribland guld i slalom 2006."
+			},
+			"source": "https://en.wikipedia.org/wiki/Anja_P%C3%A4rson"
+		}
+	],
+	"wikipedia": {
+		"en": "Anja Pärson",
+		"sv": "Anja Pärson"
+	},
+	"image": {
+		"file": "Anja Pärson på Idrottsgalan 2013.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Anja_P%C3%A4rson_p%C3%A5_Idrottsgalan_2013.jpg",
+		"author": "Frankie Fouganthin",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Lesula",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Anja Pärson på Idrottsgalan 2013.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

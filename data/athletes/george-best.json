@@ -1,0 +1,80 @@
+{
+	"id": "Q164521",
+	"slug": "george-best",
+	"name": "George Best",
+	"summary": {
+		"en": "A dazzling winger who won the 1968 European Cup and Ballon d'Or, but his peak lasted only a few seasons. Football's huge global player pool and money lift him.",
+		"sv": "En bländande ytter som vann Europacupen och Ballon d'Or 1968, men vars toppnivå bara varade några säsonger. Fotbollens enorma globala spelarbas och pengar lyfter honom."
+	},
+	"sport": "football",
+	"discipline": {
+		"en": "Winger",
+		"sv": "Ytter"
+	},
+	"gender": "m",
+	"countries": ["GBR"],
+	"career": {
+		"start": 1963,
+		"end": 1983
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "In 1968 the best player in Europe, winning the European Cup and Ballon d'Or with Manchester United.",
+				"sv": "Europas bäste spelare 1968, då han vann Europacupen med Manchester United och tilldelades Ballon d'Or."
+			}
+		},
+		"longevity": {
+			"value": 62,
+			"rationale": {
+				"en": "World-class from roughly 1964 to 1971; drinking ended his top-level career at United by 27.",
+				"sv": "I världsklass från ungefär 1964 till 1971; drickandet satte punkt för hans karriär på toppnivå i United vid 27 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 72,
+			"rationale": {
+				"en": "1960s European football was strong but far less global and professionalised than today's game.",
+				"sv": "1960-talets europeiska fotboll var stark men långt mindre global och professionaliserad än dagens."
+			}
+		},
+		"culturalImpact": {
+			"value": 85,
+			"rationale": {
+				"en": "Football's first pop-star celebrity, the 'Fifth Beatle', whose fame reached far beyond the game.",
+				"sv": "Fotbollens första popstjärnekändis, ”den femte Beatlen”, vars berömmelse nådde långt utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "European Cup winner and Ballon d'Or in 1968.",
+				"sv": "Vinnare av Europacupen och Ballon d'Or 1968."
+			},
+			"source": "https://en.wikipedia.org/wiki/George_Best"
+		},
+		{
+			"text": {
+				"en": "Two English league titles (1965, 1967) and 179 goals in 470 games for Manchester United.",
+				"sv": "Två engelska ligatitlar (1965, 1967) och 179 mål på 470 matcher för Manchester United."
+			},
+			"source": "https://en.wikipedia.org/wiki/George_Best"
+		}
+	],
+	"wikipedia": {
+		"en": "George Best",
+		"sv": "George Best"
+	},
+	"image": {
+		"file": "George Best (1976).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:George_Best_(1976).jpg",
+		"author": "Hans Peters for Anefo",
+		"authorUrl": "https://commons.wikimedia.org/wiki/Category:Hans_Peters",
+		"license": "CC0",
+		"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+		"rendered": "George Best (1976).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,87 @@
+{
+	"id": "Q229937",
+	"slug": "natalie-coughlin",
+	"name": "Natalie Coughlin",
+	"summary": {
+		"en": "Twelve Olympic medals and back-to-back 100 m backstroke golds, in a sport contested by almost every nation. Swimming pays its stars little, and she shared the top with strong rivals.",
+		"sv": "Tolv OS-medaljer och två raka OS-guld på 100 m ryggsim, i en idrott där nästan alla nationer tävlar. Simningen ger sina stjärnor små inkomster, och hon delade toppen med starka rivaler."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Backstroke",
+		"sv": "Ryggsim"
+	},
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 2001,
+		"end": 2013
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "First woman under one minute in the 100 m backstroke and Olympic champion in 2004 and 2008, plus medals across freestyle and medley.",
+				"sv": "Första kvinnan under minuten på 100 m ryggsim och olympisk mästare 2004 och 2008, dessutom medaljer i både frisim och medley."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "Won world titles from 2001 to 2013 and Olympic medals at three Games, 2004 to 2012.",
+				"sv": "Tog VM-guld från 2001 till 2013 och OS-medaljer vid tre spel, 2004 till 2012."
+			}
+		},
+		"fieldDepth": {
+			"value": 92,
+			"rationale": {
+				"en": "A modern, global women's swimming field, deepened by Australian, Chinese and European rivals.",
+				"sv": "Modern, global konkurrens i damsimningen, med extra bredd genom australiska, kinesiska och europeiska rivaler."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "Well known in the US during Olympic years, but mainly famous within swimming.",
+				"sv": "Välkänd i USA under OS-åren, men främst känd inom simningen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Twelve Olympic medals (3 gold, 4 silver, 5 bronze) from 2004 to 2012, including the 100 m backstroke in 2004 and 2008.",
+				"sv": "Tolv OS-medaljer (3 guld, 4 silver, 5 brons) från 2004 till 2012, bland annat på 100 m ryggsim 2004 och 2008."
+			},
+			"source": "https://en.wikipedia.org/wiki/Natalie_Coughlin"
+		},
+		{
+			"text": {
+				"en": "First woman to swim the 100 m backstroke under one minute, in 2002, and lowered the world record again to 59.44 in 2007.",
+				"sv": "Första kvinnan att simma 100 m ryggsim under en minut, 2002, och sänkte världsrekordet på nytt till 59,44 år 2007."
+			},
+			"source": "https://en.wikipedia.org/wiki/Natalie_Coughlin"
+		},
+		{
+			"text": {
+				"en": "Seven long-course world championship gold medals between 2001 and 2013.",
+				"sv": "Sju VM-guld i långbana mellan 2001 och 2013."
+			},
+			"source": "https://en.wikipedia.org/wiki/Natalie_Coughlin"
+		}
+	],
+	"wikipedia": {
+		"en": "Natalie Coughlin",
+		"sv": "Natalie Coughlin"
+	},
+	"image": {
+		"file": "Natalie Coughlin, 2018 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Natalie_Coughlin,_2018_(cropped).jpg",
+		"author": "Fuzheado",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Fuzheado",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Natalie Coughlin, 2018 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

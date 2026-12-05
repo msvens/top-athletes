@@ -1,0 +1,87 @@
+{
+	"id": "Q79031",
+	"slug": "mike-tyson",
+	"name": "Mike Tyson",
+	"summary": {
+		"en": "Youngest heavyweight champion at 20 and undisputed from 1987 to 1990, in a sport with big purses at the top. His reign at the summit was short, which holds him back; a global icon.",
+		"sv": "Tidernas yngste tungviktsmästare vid 20 och obestridd mästare 1987–1990, i en sport med stora prispengar i toppen. Hans tid på tronen blev kort, vilket håller honom tillbaka; en global ikon."
+	},
+	"sport": "boxing",
+	"discipline": {
+		"en": "Heavyweight",
+		"sv": "Tungvikt"
+	},
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1985,
+		"end": 2024
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Unified all three heavyweight belts at 21 and crushed Spinks in 91 seconds, but his dominance lasted only about four years.",
+				"sv": "Förenade alla tre tungviktsbälten vid 21 och krossade Spinks på 91 sekunder, men dominansen varade bara i omkring fyra år."
+			}
+		},
+		"longevity": {
+			"value": 62,
+			"rationale": {
+				"en": "Dominant only from 1986 to 1990, with a brief second title reign in 1996.",
+				"sv": "Dominant endast 1986–1990, med en kort andra period som mästare 1996."
+			}
+		},
+		"fieldDepth": {
+			"value": 82,
+			"rationale": {
+				"en": "A professional field, but the late-1980s heavyweight division was thinner than the Ali era.",
+				"sv": "Professionell konkurrens, men tungviktsklassen i slutet av 1980-talet var tunnare än under Alis era."
+			}
+		},
+		"culturalImpact": {
+			"value": 92,
+			"rationale": {
+				"en": "One of the most famous athletes on earth, a pop-culture figure long after his career.",
+				"sv": "En av världens mest berömda idrottare, en populärkulturell figur långt efter karriären."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Youngest heavyweight champion in history, beating Trevor Berbick in 1986 at 20 years and 4 months.",
+				"sv": "Historiens yngste tungviktsmästare, efter segern mot Trevor Berbick 1986 vid 20 år och 4 månaders ålder."
+			},
+			"source": "https://en.wikipedia.org/wiki/Mike_Tyson"
+		},
+		{
+			"text": {
+				"en": "Undisputed heavyweight champion (WBA, WBC and IBF) from 1987 until his loss to Buster Douglas in 1990.",
+				"sv": "Obestridd tungviktsmästare (WBA, WBC och IBF) från 1987 till förlusten mot Buster Douglas 1990."
+			},
+			"source": "https://en.wikipedia.org/wiki/Mike_Tyson"
+		},
+		{
+			"text": {
+				"en": "Professional record of 50 wins, 44 by knockout.",
+				"sv": "50 segrar som proffs, varav 44 på knockout."
+			},
+			"source": "https://en.wikipedia.org/wiki/Mike_Tyson"
+		}
+	],
+	"wikipedia": {
+		"en": "Mike Tyson",
+		"sv": "Mike Tyson"
+	},
+	"image": {
+		"file": "Mike Tyson Photo Op GalaxyCon Austin 2023.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Mike_Tyson_Photo_Op_GalaxyCon_Austin_2023.jpg",
+		"author": "Super Festivals",
+		"authorUrl": null,
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Mike Tyson Photo Op GalaxyCon Austin 2023.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

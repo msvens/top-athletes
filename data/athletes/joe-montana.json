@@ -1,0 +1,83 @@
+{
+	"id": "Q348011",
+	"slug": "joe-montana",
+	"name": "Joe Montana",
+	"summary": {
+		"en": "Four Super Bowls in four tries, three as MVP and without an interception, in one of the best-paid leagues in sport. American football is played seriously in barely one country, which caps his rank.",
+		"sv": "Fyra Super Bowl på fyra försök, tre gånger som MVP och utan en enda interception, i en av idrottens bäst betalande ligor. Amerikansk fotboll spelas seriöst i knappt mer än ett land, vilket begränsar hans placering."
+	},
+	"sport": "american-football",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1979,
+		"end": 1994
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Four Super Bowl titles in nine seasons and back-to-back NFL MVP awards in 1989 and 1990.",
+				"sv": "Fyra Super Bowl-titlar på nio säsonger och utsedd till NFL:s MVP två år i rad, 1989 och 1990."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "Elite quarterback from 1981 to 1990, with a late Pro Bowl in 1993 after injuries.",
+				"sv": "Quarterback i eliten från 1981 till 1990, med en sen Pro Bowl-plats 1993 efter skador."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "A fully integrated 1980s NFL with a deep American player pool, though smaller than today's.",
+				"sv": "Ett fullt integrerat NFL på 1980-talet med ett brett amerikanskt spelarunderlag, om än mindre än dagens."
+			}
+		},
+		"culturalImpact": {
+			"value": 78,
+			"rationale": {
+				"en": "'Joe Cool' was a US household name and the face of the 49ers dynasty.",
+				"sv": "”Joe Cool” var ett välkänt namn i varje amerikanskt hem och ansiktet utåt för 49ers-dynastin."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four Super Bowl titles (XVI, XIX, XXIII, XXIV) and three Super Bowl MVP awards.",
+				"sv": "Fyra Super Bowl-titlar (XVI, XIX, XXIII, XXIV) och tre gånger Super Bowls MVP."
+			},
+			"source": "https://en.wikipedia.org/wiki/Joe_Montana"
+		},
+		{
+			"text": {
+				"en": "122 Super Bowl passes without an interception, a record.",
+				"sv": "122 passningar i Super Bowl utan en interception, rekord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Joe_Montana"
+		},
+		{
+			"text": {
+				"en": "NFL MVP in 1989 and 1990, and eight Pro Bowls.",
+				"sv": "NFL:s MVP 1989 och 1990 samt åtta Pro Bowl-uttagningar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Joe_Montana"
+		}
+	],
+	"wikipedia": {
+		"en": "Joe Montana",
+		"sv": "Joe Montana"
+	},
+	"image": {
+		"file": "Joe Montana ESPN cropped2.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Joe_Montana_ESPN_cropped2.jpg",
+		"author": "photo taken by flcikr user Phil Hull",
+		"authorUrl": "https://www.flickr.com/photos/philhull/",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Joe Montana ESPN cropped2.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

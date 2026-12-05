@@ -1,0 +1,83 @@
+{
+	"id": "Q27995553",
+	"slug": "aitana-bonmati",
+	"name": "Aitana Bonmatí",
+	"summary": {
+		"en": "The first three-time Ballon d'Or winner, with World Cup and four Champions League titles. Women's football has a huge global field but far less money than the men's game.",
+		"sv": "Den första att vinna Ballon d'Or tre gånger, med ett VM-guld och fyra Champions League-titlar. Damfotbollen har en enorm global konkurrens men betydligt mindre pengar än herrfotbollen."
+	},
+	"sport": "football",
+	"gender": "f",
+	"countries": ["ESP"],
+	"career": {
+		"start": 2016,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Three straight Ballon d'Or and FIFA Best awards (2023–2025), plus the 2023 World Cup Golden Ball.",
+				"sv": "Tre raka Ballon d'Or och FIFA The Best-utmärkelser (2023–2025), plus Guldbollen i VM 2023."
+			}
+		},
+		"longevity": {
+			"value": 76,
+			"rationale": {
+				"en": "World-class since about 2021 and still active, though a broken leg in late 2025 cost months.",
+				"sv": "I världsklass sedan omkring 2021 och fortfarande aktiv, även om ett benbrott i slutet av 2025 kostade flera månader."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "The most professional and global women's game yet, though still thinner than the men's.",
+				"sv": "Den hittills mest professionella och globala damfotbollen, men fortfarande med tunnare konkurrens än på herrsidan."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "A star in Spain and a face of the women's football boom in Europe.",
+				"sv": "En stjärna i Spanien och ett av ansiktena för damfotbollens uppsving i Europa."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Ballon d'Or Féminin and The Best FIFA Women's Player in 2023, 2024 and 2025, the first to win the Ballon d'Or three times.",
+				"sv": "Ballon d'Or Féminin och The Best FIFA Women's Player 2023, 2024 och 2025, den första att vinna Ballon d'Or tre gånger."
+			},
+			"source": "https://en.wikipedia.org/wiki/Aitana_Bonmat%C3%AD"
+		},
+		{
+			"text": {
+				"en": "Won the 2023 Women's World Cup with Spain and the Golden Ball as its best player.",
+				"sv": "Vann VM 2023 med Spanien och fick Guldbollen som turneringens bästa spelare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Aitana_Bonmat%C3%AD"
+		},
+		{
+			"text": {
+				"en": "Four UEFA Women's Champions League titles with Barcelona (2021, 2023, 2024, 2026).",
+				"sv": "Fyra titlar i Women's Champions League med Barcelona (2021, 2023, 2024, 2026)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Aitana_Bonmat%C3%AD"
+		}
+	],
+	"wikipedia": {
+		"en": "Aitana Bonmatí",
+		"sv": "Aitana Bonmatí"
+	},
+	"image": {
+		"file": "25th Laureus World Sports Awards - Red Carpet - Aitana Bonmatí - 240422 193345-2 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Aitana_Bonmat%C3%AD_-_240422_193345-2_(cropped).jpg",
+		"author": "Barcex",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Barcex",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "25th Laureus World Sports Awards - Red Carpet - Aitana Bonmatí - 240422 193345-2 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

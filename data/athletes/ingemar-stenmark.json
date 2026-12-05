@@ -1,0 +1,87 @@
+{
+	"id": "Q530",
+	"slug": "ingemar-stenmark",
+	"name": "Ingemar Stenmark",
+	"summary": {
+		"en": "86 World Cup wins, still the men's record, from slalom and giant slalom alone. Alpine skiing has a small racing pool, few serious nations and modest money, which holds him back.",
+		"sv": "86 segrar i världscupen, fortfarande rekord på herrsidan, enbart i slalom och storslalom. Alpin skidåkning har få tävlande, få nationer av betydelse och måttligt med pengar, vilket håller honom tillbaka."
+	},
+	"sport": "alpine-skiing",
+	"discipline": {
+		"en": "Slalom and giant slalom",
+		"sv": "Slalom och storslalom"
+	},
+	"gender": "m",
+	"countries": ["SWE"],
+	"career": {
+		"start": 1974,
+		"end": 1989
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "Three straight overall titles and a record 4.06-second winning margin; nearly unbeatable in the technical events for years.",
+				"sv": "Tre raka totalsegrar i världscupen och en rekordstor segermarginal på 4,06 sekunder; i åratal nästan oslagbar i teknikgrenarna."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "Won World Cup races from 1974 to 1989 and was the leading technical skier for about a decade.",
+				"sv": "Vann världscuptävlingar från 1974 till 1989 och var den ledande teknikåkaren i omkring ett decennium."
+			}
+		},
+		"fieldDepth": {
+			"value": 82,
+			"rationale": {
+				"en": "Strong Alpine-nation rivals, though 1970s racing was narrower and amateur rules still excluded professionals.",
+				"sv": "Starka rivaler från alpnationerna, även om 1970-talets konkurrens var smalare och amatörreglerna fortfarande stängde ute proffs."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "A national phenomenon in Sweden who made alpine skiing popular there; a legend within the sport.",
+				"sv": "Ett nationellt fenomen i Sverige som gjorde alpin skidåkning populär i landet; en legend inom sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "86 World Cup race wins (46 giant slalom, 40 slalom), the men's record.",
+				"sv": "86 segrar i världscupen (46 i storslalom, 40 i slalom), rekord på herrsidan."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ingemar_Stenmark"
+		},
+		{
+			"text": {
+				"en": "Three World Cup overall titles (1976–1978) and eight titles each in slalom and giant slalom.",
+				"sv": "Tre totalsegrar i världscupen (1976–1978) och åtta cuptitlar vardera i slalom och storslalom."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ingemar_Stenmark"
+		},
+		{
+			"text": {
+				"en": "Olympic champion in slalom and giant slalom in 1980 and five-time world champion.",
+				"sv": "OS-guld i slalom och storslalom 1980 och femfaldig världsmästare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ingemar_Stenmark"
+		}
+	],
+	"wikipedia": {
+		"en": "Ingemar Stenmark",
+		"sv": "Ingemar Stenmark"
+	},
+	"image": {
+		"file": "Ingemar Stenmark, June 2014-P6170012-1.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Ingemar_Stenmark,_June_2014-P6170012-1.jpg",
+		"author": "Bengt Nyman",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Bengt_Nyman",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Ingemar Stenmark, June 2014-P6170012-1.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

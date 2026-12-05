@@ -1,0 +1,83 @@
+{
+	"id": "Q171583",
+	"slug": "bobby-charlton",
+	"name": "Bobby Charlton",
+	"summary": {
+		"en": "Won the 1966 World Cup and Ballon d'Or, then the 1968 European Cup, in the sport with the most players, nations and money. A peak shared with Eusébio and Best keeps him below the very top.",
+		"sv": "Vann VM-guld och Ballon d'Or 1966 och sedan Europacupen 1968, i idrotten med flest utövare, flest nationer och mest pengar. Att han delade toppen med Eusébio och Best håller honom strax under de allra största."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["ENG"],
+	"career": {
+		"start": 1956,
+		"end": 1973
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "World Cup winner and Ballon d'Or in 1966, runner-up in 1967 and 1968, but shared the top with Eusébio and Best.",
+				"sv": "Världsmästare och vinnare av Ballon d'Or 1966, tvåa i omröstningen 1967 och 1968, men delade toppen med Eusébio och Best."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "A Manchester United and England regular for about fifteen years, earning 106 caps from 1958 to 1970.",
+				"sv": "Ordinarie i Manchester United och engelska landslaget i omkring femton år, med 106 landskamper 1958–1970."
+			}
+		},
+		"fieldDepth": {
+			"value": 70,
+			"rationale": {
+				"en": "A 1960s field centred on Europe and South America, with modest money and few strong nations.",
+				"sv": "1960-talets konkurrens var centrerad till Europa och Sydamerika, med blygsamma pengar och få starka nationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 82,
+			"rationale": {
+				"en": "A Munich air disaster survivor who became the face of English football, admired worldwide for decades.",
+				"sv": "Överlevde flygolyckan i München och blev den engelska fotbollens ansikte, beundrad över hela världen i decennier."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Won the 1966 World Cup with England, taking the Golden Ball, and the 1966 Ballon d'Or.",
+				"sv": "Vann VM-guld med England 1966, där han tilldelades Guldbollen, och fick Ballon d'Or samma år."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bobby_Charlton"
+		},
+		{
+			"text": {
+				"en": "Captained Manchester United to the 1968 European Cup, scoring twice in the final, and won three league titles.",
+				"sv": "Förde som lagkapten Manchester United till seger i Europacupen 1968, med två mål i finalen, och vann tre ligatitlar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bobby_Charlton"
+		},
+		{
+			"text": {
+				"en": "106 caps and 49 goals for England, long the national scoring record.",
+				"sv": "106 landskamper och 49 mål för England, länge målrekordet i landslaget."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bobby_Charlton"
+		}
+	],
+	"wikipedia": {
+		"en": "Bobby Charlton",
+		"sv": "Bobby Charlton"
+	},
+	"image": {
+		"file": "Bobby Charlton en 1966 160.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Bobby_Charlton_en_1966_160.jpg",
+		"author": "Panini",
+		"authorUrl": "https://en.wikipedia.org/wiki/Panini_Group",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Bobby Charlton en 1966 160.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

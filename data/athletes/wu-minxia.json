@@ -1,0 +1,87 @@
+{
+	"id": "Q233779",
+	"slug": "wu-minxia",
+	"name": "Wu Minxia",
+	"summary": {
+		"en": "Five Olympic golds, a joint record for a diver, with a synchro gold at four straight Games and eight world titles. Diving is a tiny sport with few nations and almost no money, which holds her back.",
+		"sv": "Fem OS-guld, delat rekord för en simhoppare, med guld i parhopp vid fyra raka OS och åtta VM-titlar. Simhopp är en mycket liten idrott med få nationer och nästan inga pengar, vilket håller henne tillbaka."
+	},
+	"sport": "diving",
+	"discipline": {
+		"en": "Springboard",
+		"sv": "Svikt"
+	},
+	"gender": "f",
+	"countries": ["CHN"],
+	"career": {
+		"start": 2001,
+		"end": 2016
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Unbeatable in synchro springboard and Olympic individual champion in 2012, but shared the individual top, often second to Guo Jingjing.",
+				"sv": "Oslagbar i parhopp från svikt och individuell olympisk mästare 2012, men delade den individuella toppen och var ofta tvåa bakom Guo Jingjing."
+			}
+		},
+		"longevity": {
+			"value": 97,
+			"rationale": {
+				"en": "Won world titles from 2001 to 2015 and Olympic golds at four Games from 2004 to 2016.",
+				"sv": "Vann VM-titlar från 2001 till 2015 och OS-guld vid fyra olympiska spel från 2004 till 2016."
+			}
+		},
+		"fieldDepth": {
+			"value": 82,
+			"rationale": {
+				"en": "A competitive modern field, though diving is narrow and her main rivals were Chinese teammates.",
+				"sv": "En konkurrenskraftig modern tävlingsmiljö, även om simhoppet är smalt och hennes främsta rivaler var kinesiska lagkamrater."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "Well known in China and within diving, but rarely recognised outside the sport elsewhere.",
+				"sv": "Välkänd i Kina och inom simhoppet, men sällan igenkänd utanför sporten på andra håll."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five Olympic golds: synchronized 3 m springboard in 2004, 2008, 2012 and 2016, and 3 m springboard in 2012.",
+				"sv": "Fem OS-guld: parhopp 3 m svikt 2004, 2008, 2012 och 2016 samt 3 m svikt 2012."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wu_Minxia"
+		},
+		{
+			"text": {
+				"en": "Eight World Championship golds from 2001 to 2015, seven in synchronized 3 m and the 3 m springboard in 2011.",
+				"sv": "Åtta VM-guld från 2001 till 2015, sju i parhopp 3 m och ett på 3 m svikt 2011."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wu_Minxia"
+		},
+		{
+			"text": {
+				"en": "Seven Olympic medals in total, adding individual silver in 2004 and bronze in 2008.",
+				"sv": "Totalt sju OS-medaljer, med individuellt silver 2004 och brons 2008 därtill."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wu_Minxia"
+		}
+	],
+	"wikipedia": {
+		"en": "Wu Minxia",
+		"sv": "Wu Minxia"
+	},
+	"image": {
+		"file": "Wu Minxia.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Wu_Minxia.jpg",
+		"author": "Tksteven",
+		"authorUrl": null,
+		"license": "CC BY-SA 2.5",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+		"rendered": "Wu Minxia.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q257980",
+	"slug": "lisa-leslie",
+	"name": "Lisa Leslie",
+	"summary": {
+		"en": "Three WNBA MVPs, two titles and four straight Olympic golds in women's basketball, a sport with a large player pool. Modest pay and fewer competing nations than the men's game hold her back.",
+		"sv": "Tre MVP-priser i WNBA, två titlar och fyra raka OS-guld i dambasket, en idrott med många utövare. Blygsamma löner och färre tävlande nationer än på herrsidan håller henne tillbaka."
+	},
+	"sport": "basketball",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1994,
+		"end": 2009
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "League MVP in 2001, 2004 and 2006 and Finals MVP twice, sharing the top with Cooper, Swoopes and Jackson.",
+				"sv": "Seriens MVP 2001, 2004 och 2006 och två gånger finalseriens MVP, men delade toppen med Cooper, Swoopes och Jackson."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "Elite from the 1996 Olympics to 2009, winning Olympic gold four times across 12 years.",
+				"sv": "I eliten från OS 1996 till 2009, med fyra OS-guld under loppet av 12 år."
+			}
+		},
+		"fieldDepth": {
+			"value": 75,
+			"rationale": {
+				"en": "A young professional league and an international field led by a few strong nations.",
+				"sv": "En ung proffsliga och en internationell konkurrens dominerad av några få starka nationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 66,
+			"rationale": {
+				"en": "A founding star of the WNBA and the first woman to dunk in a WNBA game.",
+				"sv": "En av WNBA:s stjärnor från starten och första kvinnan att dunka i en WNBA-match."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four consecutive Olympic gold medals (1996, 2000, 2004, 2008).",
+				"sv": "Fyra raka OS-guld (1996, 2000, 2004, 2008)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lisa_Leslie"
+		},
+		{
+			"text": {
+				"en": "Three WNBA MVP awards and two WNBA championships with the Los Angeles Sparks (2001, 2002), each with Finals MVP.",
+				"sv": "Tre MVP-priser i WNBA och två WNBA-titlar med Los Angeles Sparks (2001, 2002), båda gångerna som finalseriens MVP."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lisa_Leslie"
+		},
+		{
+			"text": {
+				"en": "Retired as the WNBA's career leader in points and rebounds; first player to dunk in a WNBA game (2002).",
+				"sv": "Slutade som den som gjort flest poäng och tagit flest returer i WNBA:s historia; första spelaren att dunka i en WNBA-match (2002)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lisa_Leslie"
+		}
+	],
+	"wikipedia": {
+		"en": "Lisa Leslie",
+		"sv": "Lisa Leslie"
+	},
+	"image": {
+		"file": "LisaLeslieDec10.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:LisaLeslieDec10.jpg",
+		"author": "Angela George at https://www.flickr.com/photos/sharongraphics/",
+		"authorUrl": "https://www.flickr.com/photos/sharongraphics/",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "LisaLeslieDec10.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -110,6 +110,8 @@ export interface RunResult {
 	/** What was denied (tool + input summary), to spot gaps in the allow list. */
 	denied: string[];
 	error?: string;
+	/** The run ended without a result (killed, timed out, crashed): say nothing about the items. */
+	aborted?: boolean;
 }
 
 export type SkillRunner = (skill: string, args: string, opts: RunOptions) => Promise<RunResult>;
@@ -148,6 +150,7 @@ export const runSkill: SkillRunner = (skill, args, opts) => {
 		});
 		let stderr = '';
 		let refusedApiKey = false;
+		let limited: string | undefined;
 		let result: Omit<RunResult, 'error'> | undefined;
 		let resultError: string | undefined;
 
@@ -161,6 +164,13 @@ export const runSkill: SkillRunner = (skill, args, opts) => {
 			}
 			if (event.type === 'system' && event.subtype === 'init' && event.apiKeySource !== 'none') {
 				refusedApiKey = true;
+				child.kill('SIGTERM');
+			}
+			const limit = event.rate_limit_info as { status?: string; resetsAt?: number } | undefined;
+			if (event.type === 'rate_limit_event' && limit?.status === 'rejected') {
+				// Usage limit reached: waiting would only hang until the timeout.
+				const resets = limit.resetsAt ? new Date(limit.resetsAt * 1000).toLocaleString() : '?';
+				limited = `stopped: Claude usage limit reached (resets ${resets})`;
 				child.kill('SIGTERM');
 			}
 			if (event.type === 'result') {
@@ -186,7 +196,7 @@ export const runSkill: SkillRunner = (skill, args, opts) => {
 				}
 			}
 		});
-		const timer = setTimeout(() => child.kill('SIGTERM'), opts.timeoutMs ?? 30 * 60_000);
+		const timer = setTimeout(() => child.kill('SIGTERM'), opts.timeoutMs ?? 15 * 60_000);
 
 		child.on('close', (code) => {
 			clearTimeout(timer);
@@ -200,6 +210,17 @@ export const runSkill: SkillRunner = (skill, args, opts) => {
 					denied: [],
 					error: 'stopped: the run would have used an API key instead of the Claude subscription'
 				});
+			} else if (limited) {
+				resolve({
+					ok: false,
+					text: '',
+					costUsd: 0,
+					turns: 0,
+					permissionDenials: 0,
+					denied: [],
+					error: limited,
+					aborted: true
+				});
 			} else if (result) {
 				resolve({ ...result, ...(resultError && { error: resultError }) });
 			} else {
@@ -210,7 +231,8 @@ export const runSkill: SkillRunner = (skill, args, opts) => {
 					turns: 0,
 					permissionDenials: 0,
 					denied: [],
-					error: `claude exited ${code} without a result: ${stderr.slice(0, 500)}`
+					error: `claude exited ${code} without a result: ${stderr.slice(0, 500)}`,
+					aborted: true
 				});
 			}
 		});

@@ -1,0 +1,87 @@
+{
+	"id": "Q233689",
+	"slug": "elisabeta-lipa",
+	"name": "Elisabeta Lipă",
+	"summary": {
+		"en": "Five Olympic golds and eight medals across six Games from 1984 to 2004, the most of any rower. Rowing is a small sport with few nations and little money, which holds her back.",
+		"sv": "Fem OS-guld och åtta medaljer på sex OS från 1984 till 2004, flest av alla roddare. Rodd är en liten idrott med få nationer och lite pengar, vilket håller henne tillbaka."
+	},
+	"sport": "rowing",
+	"discipline": {
+		"en": "Sculling and sweep rowing",
+		"sv": "Scullerrodd och årrodd"
+	},
+	"gender": "f",
+	"countries": ["ROU"],
+	"career": {
+		"start": 1982,
+		"end": 2004
+	},
+	"scores": {
+		"peak": {
+			"value": 85,
+			"rationale": {
+				"en": "Olympic single sculls and world champion, then part of Romania's unbeaten Olympic eight, but often second at the Worlds.",
+				"sv": "Olympisk mästare och världsmästare i singelsculler, sedan en del av Rumäniens i OS obesegrade åtta, men ofta tvåa på VM."
+			}
+		},
+		"longevity": {
+			"value": 98,
+			"rationale": {
+				"en": "Olympic gold medals 20 years apart, 1984 and 2004, the longest span in rowing.",
+				"sv": "OS-guld med 20 års mellanrum, 1984 och 2004, det längsta spannet inom rodden."
+			}
+		},
+		"fieldDepth": {
+			"value": 75,
+			"rationale": {
+				"en": "A narrow field of European, North American and Australasian crews, thinned by the 1984 boycott.",
+				"sv": "Ett smalt startfält med besättningar från Europa, Nordamerika och Australien med omnejd, uttunnat av bojkotten 1984."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "A national hero in Romania, later sports minister, but known mainly to rowing fans elsewhere.",
+				"sv": "Nationalhjälte i Rumänien och senare idrottsminister, men i övriga världen mest känd bland roddintresserade."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five Olympic golds: double sculls 1984, single sculls 1992 and the eight in 1996, 2000 and 2004.",
+				"sv": "Fem OS-guld: dubbelsculler 1984, singelsculler 1992 och åtta med styrman 1996, 2000 och 2004."
+			},
+			"source": "https://en.wikipedia.org/wiki/Elisabeta_Lip%C4%83"
+		},
+		{
+			"text": {
+				"en": "Eight Olympic medals across six Games, the most of any rower.",
+				"sv": "Åtta OS-medaljer på sex OS, flest av alla roddare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Elisabeta_Lip%C4%83"
+		},
+		{
+			"text": {
+				"en": "World champion in single sculls in 1989, with 13 world championship medals in total.",
+				"sv": "Världsmästare i singelsculler 1989, med totalt 13 VM-medaljer."
+			},
+			"source": "https://en.wikipedia.org/wiki/Elisabeta_Lip%C4%83"
+		}
+	],
+	"wikipedia": {
+		"en": "Elisabeta Lipă",
+		"sv": "Elisabeta Lipă"
+	},
+	"image": {
+		"file": "Elisabeta Lipă 1992cr.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Elisabeta_Lip%C4%83_1992cr.jpg",
+		"author": "Unknown (Comitetul Olimpic si Sportiv Roman)",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Elisabeta Lipă 1992cr.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

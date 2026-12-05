@@ -1,0 +1,83 @@
+{
+	"id": "Q466589",
+	"slug": "galina-kulakova",
+	"name": "Galina Kulakova",
+	"summary": {
+		"en": "Swept all three women's events at the 1972 Olympics and won medals at four Games. Her sport is concentrated in a handful of snowy countries and pays modestly, which holds her back.",
+		"sv": "Vann alla tre damtävlingarna vid OS 1972 och tog medaljer i fyra olympiska spel. Hennes idrott är koncentrerad till en handfull snörika länder och ger blygsamt betalt, vilket håller henne tillbaka."
+	},
+	"sport": "cross-country-skiing",
+	"gender": "f",
+	"countries": ["URS"],
+	"career": {
+		"start": 1968,
+		"end": 1982
+	},
+	"scores": {
+		"peak": {
+			"value": 90,
+			"rationale": {
+				"en": "Won every women's event at the 1972 Olympics and three golds at the 1974 World Championships.",
+				"sv": "Vann samtliga damtävlingar vid OS 1972 och tog tre guld vid VM 1974."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "Olympic medals from 1968 to 1980 and Holmenkollen wins nine years apart.",
+				"sv": "OS-medaljer från 1968 till 1980 och segrar i Holmenkollen med nio års mellanrum."
+			}
+		},
+		"fieldDepth": {
+			"value": 68,
+			"rationale": {
+				"en": "A Cold War women's field led by the Soviet Union and the Nordic countries, thinner than in Smetanina's 1980s.",
+				"sv": "Ett damfält under kalla kriget med Sovjetunionen och de nordiska länderna i täten, tunnare än på Smetaninas 1980-tal."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "A Soviet sporting hero, known mainly to winter sports followers.",
+				"sv": "En sovjetisk idrottshjälte, känd främst bland vintersportintresserade."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four Olympic golds, three of them in 1972, and eight Olympic medals from 1968 to 1980.",
+				"sv": "Fyra OS-guld, varav tre 1972, och åtta OS-medaljer mellan 1968 och 1980."
+			},
+			"source": "https://en.wikipedia.org/wiki/Galina_Kulakova"
+		},
+		{
+			"text": {
+				"en": "Five World Championship gold medals (1970 and 1974).",
+				"sv": "Fem VM-guld (1970 och 1974)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Galina_Kulakova"
+		},
+		{
+			"text": {
+				"en": "Won the Holmenkollen 10 km in 1970 and 1979.",
+				"sv": "Vann 10 km i Holmenkollen 1970 och 1979."
+			},
+			"source": "https://en.wikipedia.org/wiki/Galina_Kulakova"
+		}
+	],
+	"wikipedia": {
+		"en": "Galina Kulakova",
+		"sv": "Galina Kulakova"
+	},
+	"image": {
+		"file": "Galina Kulakova Grenoble 1968 001.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Galina_Kulakova_Grenoble_1968_001.jpg",
+		"author": "SVT Bild",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Galina Kulakova Grenoble 1968 001.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q6399",
+	"slug": "anita-wlodarczyk",
+	"name": "Anita Włodarczyk",
+	"summary": {
+		"en": "Three Olympic and four world hammer titles, and the world record of 82.98 m. Athletics is contested by almost every nation, but modest prize money holds her back.",
+		"sv": "Tre OS-guld och fyra VM-guld i slägga samt världsrekordet 82,98 m. Friidrott utövas av nästan alla nationer, men blygsamma prispengar håller tillbaka henne."
+	},
+	"sport": "athletics",
+	"gender": "f",
+	"countries": ["POL"],
+	"career": {
+		"start": 2008,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "First woman past 80 m, holding a world record years beyond her rivals and years unbeaten at her best.",
+				"sv": "Första kvinnan över 80 m, med ett världsrekord som låg flera år före konkurrenterna och som bäst obesegrad i flera år."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Global titles from 2009 to 2021, twelve years at the top of her event.",
+				"sv": "Globala mästartitlar från 2009 till 2021, tolv år i toppen av sin gren."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "A global field, though women's hammer remains a narrower event than most.",
+				"sv": "Global konkurrens, även om damernas slägga fortfarande är en smalare gren än de flesta."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "A star in Poland, known mainly to athletics fans elsewhere.",
+				"sv": "Stjärna i Polen, i övriga världen främst känd bland friidrottsfans."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic hammer champion in 2012, 2016 and 2020.",
+				"sv": "Olympisk mästare i slägga 2012, 2016 och 2020."
+			},
+			"source": "https://en.wikipedia.org/wiki/Anita_W%C5%82odarczyk"
+		},
+		{
+			"text": {
+				"en": "World champion in 2009, 2013, 2015 and 2017, and European champion four times in a row (2012–2018).",
+				"sv": "Världsmästare 2009, 2013, 2015 och 2017 samt europamästare fyra gånger i rad (2012–2018)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Anita_W%C5%82odarczyk"
+		},
+		{
+			"text": {
+				"en": "Set the world record of 82.98 m in Warsaw in 2016.",
+				"sv": "Satte världsrekordet 82,98 m i Warszawa 2016."
+			},
+			"source": "https://en.wikipedia.org/wiki/Anita_W%C5%82odarczyk"
+		}
+	],
+	"wikipedia": {
+		"en": "Anita Włodarczyk",
+		"sv": "Anita Włodarczyk"
+	},
+	"image": {
+		"file": "Anita Włodarczyk Berlin 2009.JPG",
+		"page": "https://commons.wikimedia.org/wiki/File:Anita_W%C5%82odarczyk_Berlin_2009.JPG",
+		"author": "Erik van Leeuwen",
+		"authorUrl": null,
+		"license": "GFDL",
+		"licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+		"rendered": "Anita Włodarczyk Berlin 2009.JPG|auto"
+	},
+	"researched": "2026-12-05"
+}

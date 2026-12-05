@@ -1,0 +1,83 @@
+{
+	"id": "Q3311905",
+	"slug": "mickey-wright",
+	"name": "Mickey Wright",
+	"summary": {
+		"en": "82 LPGA wins and 13 majors, including 13 wins in 1963 alone. She played long before big prize money, and women's golf still pays modestly and reaches fewer nations.",
+		"sv": "82 segrar på LPGA-touren och 13 majortitlar, varav 13 segrar bara under 1963. Hon spelade långt före de stora prispengarnas tid, och damgolfen betalar fortfarande blygsamt och når färre nationer."
+	},
+	"sport": "golf",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1955,
+		"end": 1969
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Four straight money titles in 1961–64, three majors in 1961 and a record 13 LPGA wins in 1963.",
+				"sv": "Vann penningligan fyra år i rad 1961–64, tog tre majortitlar 1961 och rekordnoteringen 13 LPGA-segrar 1963."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "Won every season for 14 years, 1956 to 1969, with her 13 majors spread from 1958 to 1966.",
+				"sv": "Vann tävlingar varje säsong i 14 år, 1956–1969, med sina 13 majortitlar spridda från 1958 till 1966."
+			}
+		},
+		"fieldDepth": {
+			"value": 45,
+			"rationale": {
+				"en": "The early LPGA was a small, almost entirely American tour with few full-time professionals.",
+				"sv": "Den tidiga LPGA-touren var liten och nästan helt amerikansk, med få heltidsproffs."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "Revered within golf for her swing, but women's golf drew little attention beyond the sport in her era.",
+				"sv": "Vördad inom golfen för sin sving, men damgolfen väckte under hennes tid liten uppmärksamhet utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "82 LPGA Tour wins, second all-time, and 13 major championships between 1958 and 1966.",
+				"sv": "82 segrar på LPGA-touren, näst flest genom tiderna, och 13 majortitlar mellan 1958 och 1966."
+			},
+			"source": "https://en.wikipedia.org/wiki/Mickey_Wright"
+		},
+		{
+			"text": {
+				"en": "Four U.S. Women's Opens (1958, 1959, 1961, 1964) and three majors in 1961.",
+				"sv": "Fyra segrar i US Women's Open (1958, 1959, 1961, 1964) och tre majortitlar 1961."
+			},
+			"source": "https://en.wikipedia.org/wiki/Mickey_Wright"
+		},
+		{
+			"text": {
+				"en": "13 LPGA wins in 1963 and the money list title four years running, 1961–64.",
+				"sv": "13 LPGA-segrar 1963 och etta i penningligan fyra år i rad, 1961–64."
+			},
+			"source": "https://en.wikipedia.org/wiki/Mickey_Wright"
+		}
+	],
+	"wikipedia": {
+		"en": "Mickey Wright",
+		"sv": "Mickey Wright"
+	},
+	"image": {
+		"file": "Mickey Wright 1965.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Mickey_Wright_1965.jpg",
+		"author": "Unknown author (Associated Press)",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Mickey Wright 1965.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

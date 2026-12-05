@@ -1,0 +1,87 @@
+{
+	"id": "Q10490",
+	"slug": "ayrton-senna",
+	"name": "Ayrton Senna",
+	"summary": {
+		"en": "Three world titles, 41 wins and a then-record 65 poles before his death in 1994. Motorsport pays very well, but only a small pool of drivers can compete.",
+		"sv": "Tre VM-titlar, 41 segrar och dåvarande rekordet 65 pole positions före hans död 1994. Motorsporten betalar mycket bra, men bara en liten skara förare kan tävla."
+	},
+	"sport": "motorsport",
+	"discipline": {
+		"en": "Formula One",
+		"sv": "Formel 1"
+	},
+	"gender": "m",
+	"countries": ["BRA"],
+	"career": {
+		"start": 1984,
+		"end": 1994
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Three titles in four years (1988–1991) and widely rated the fastest qualifier ever, though he shared the top with Prost.",
+				"sv": "Tre titlar på fyra år (1988–1991) och av många ansedd som den snabbaste kvalföraren genom tiderna, även om han delade tronen med Prost."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "A race winner every season from 1985 to 1993, until his death cut his career short.",
+				"sv": "Vann lopp varje säsong 1985–1993, tills döden avbröt karriären i förtid."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "A professional F1 grid with great rivals like Prost, Piquet and Mansell, but narrower in nationalities than today.",
+				"sv": "Ett professionellt F1-fält med stora rivaler som Prost, Piquet och Mansell, men med mindre spridning av nationaliteter än i dag."
+			}
+		},
+		"culturalImpact": {
+			"value": 90,
+			"rationale": {
+				"en": "A Brazilian national hero whose death led to major safety reforms; arguably motorsport's most mythologised figure.",
+				"sv": "En brasiliansk nationalhjälte vars död ledde till stora säkerhetsreformer; kanske motorsportens mest mytomspunna gestalt."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Formula One World Champion in 1988, 1990 and 1991 with McLaren.",
+				"sv": "Världsmästare i Formel 1 1988, 1990 och 1991 med McLaren."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ayrton_Senna"
+		},
+		{
+			"text": {
+				"en": "41 Grand Prix wins and 65 pole positions, the pole record until 2006.",
+				"sv": "41 Grand Prix-segrar och 65 pole positions, rekord i pole positions fram till 2006."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ayrton_Senna"
+		},
+		{
+			"text": {
+				"en": "Won the Monaco Grand Prix a record six times, five of them in a row (1989–1993).",
+				"sv": "Vann Monacos Grand Prix rekordartade sex gånger, varav fem i rad (1989–1993)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ayrton_Senna"
+		}
+	],
+	"wikipedia": {
+		"en": "Ayrton Senna",
+		"sv": "Ayrton Senna"
+	},
+	"image": {
+		"file": "Ayrton Senna 9 - Cropped.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Ayrton_Senna_9_-_Cropped.jpg",
+		"author": "Instituto Ayrton Senna",
+		"authorUrl": null,
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Ayrton Senna 9 - Cropped.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

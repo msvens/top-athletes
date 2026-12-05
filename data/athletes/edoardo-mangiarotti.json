@@ -1,0 +1,87 @@
+{
+	"id": "Q352640",
+	"slug": "edoardo-mangiarotti",
+	"name": "Edoardo Mangiarotti",
+	"summary": {
+		"en": "Won 13 Olympic medals, six of them gold, the most of any fencer, from 1936 to 1960. Fencing is a small sport with modest prize money, and his field was mostly European, which holds him back.",
+		"sv": "Tog 13 OS-medaljer, varav sex guld, flest av alla fäktare, mellan 1936 och 1960. Fäktning är en liten idrott med blygsamma prispengar och hans konkurrenter var främst européer, vilket håller honom tillbaka."
+	},
+	"sport": "fencing",
+	"discipline": {
+		"en": "Épée and foil",
+		"sv": "Värja och florett"
+	},
+	"gender": "m",
+	"countries": ["ITA"],
+	"career": {
+		"start": 1935,
+		"end": 1961
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Won medals in both épée and foil, with individual Olympic épée gold in 1952 and 13 world titles.",
+				"sv": "Tog medaljer i både värja och florett, med individuellt OS-guld i värja 1952 och 13 VM-titlar."
+			}
+		},
+		"longevity": {
+			"value": 97,
+			"rationale": {
+				"en": "Olympic and world medals across 25 years, from 1935 to 1960.",
+				"sv": "OS- och VM-medaljer under 25 år, från 1935 till 1960."
+			}
+		},
+		"fieldDepth": {
+			"value": 55,
+			"rationale": {
+				"en": "A clearly thinner mid-century field dominated by a few European nations, with the war cancelling two Olympics.",
+				"sv": "En klart tunnare konkurrens kring mitten av seklet, dominerad av ett fåtal europeiska nationer, och med två OS inställda på grund av kriget."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "A legend in Italy and within fencing, but little known outside the sport.",
+				"sv": "En legend i Italien och inom fäktningen, men föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "13 Olympic medals (1936–1960): six golds, five silvers and two bronzes, the most of any fencer.",
+				"sv": "13 OS-medaljer (1936–1960): sex guld, fem silver och två brons, flest av alla fäktare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Edoardo_Mangiarotti"
+		},
+		{
+			"text": {
+				"en": "Olympic individual épée champion in 1952.",
+				"sv": "Individuell olympisk mästare i värja 1952."
+			},
+			"source": "https://en.wikipedia.org/wiki/Edoardo_Mangiarotti"
+		},
+		{
+			"text": {
+				"en": "39 Olympic and World Championship medals in all, including 13 world titles.",
+				"sv": "Totalt 39 medaljer i OS och VM, däribland 13 VM-titlar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Edoardo_Mangiarotti"
+		}
+	],
+	"wikipedia": {
+		"en": "Edoardo Mangiarotti",
+		"sv": "Edoardo Mangiarotti"
+	},
+	"image": {
+		"file": "Edoardo Mangiarotti.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Edoardo_Mangiarotti.jpg",
+		"author": "The original uploader was Caulfield at Italian Wikipedia .",
+		"authorUrl": "https://en.wikipedia.org/wiki/it:User:Caulfield",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Edoardo Mangiarotti.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

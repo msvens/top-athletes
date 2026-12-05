@@ -1,0 +1,83 @@
+{
+	"id": "Q716308",
+	"slug": "alistair-brownlee",
+	"name": "Alistair Brownlee",
+	"summary": {
+		"en": "The only man to win two Olympic triathlon golds, plus two world titles. Triathlon draws a fair spread of nations but has a small player pool and little prize money, which holds him back.",
+		"sv": "Den ende mannen med två OS-guld i triathlon, plus två VM-titlar. Triathlon lockar en hyfsad spridning av nationer men har få utövare och små prispengar, vilket håller honom tillbaka."
+	},
+	"sport": "triathlon",
+	"gender": "m",
+	"countries": ["GBR"],
+	"career": {
+		"start": 2007,
+		"end": 2024
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Back-to-back Olympic golds in 2012 and 2016 and world titles in 2009 and 2011; the best short-course racer of his era.",
+				"sv": "Två raka OS-guld, 2012 och 2016, och VM-titlar 2009 och 2011; sin tids bästa triathlet på de kortare distanserna."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "At the top of short-course racing from 2009 to 2016, then a contender at long distance until injuries took over.",
+				"sv": "I toppen på de kortare distanserna 2009–2016, därefter en utmanare på långdistans tills skadorna tog över."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "A professional, global Olympic-distance field with rivals such as Javier Gómez and his brother Jonathan.",
+				"sv": "Professionell och global konkurrens på olympisk distans, med rivaler som Javier Gómez och brodern Jonathan."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "Well known in Britain after London 2012, and a defining figure in triathlon, but little known beyond it.",
+				"sv": "Välkänd i Storbritannien efter OS i London 2012 och en förgrundsgestalt inom triathlon, men föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic triathlon gold medals at London 2012 and Rio 2016, the first man to win two.",
+				"sv": "OS-guld i triathlon i London 2012 och Rio 2016, som förste man att vinna två."
+			},
+			"source": "https://en.wikipedia.org/wiki/Alistair_Brownlee"
+		},
+		{
+			"text": {
+				"en": "ITU World Triathlon Champion in 2009 and 2011.",
+				"sv": "Världsmästare i triathlon (ITU) 2009 och 2011."
+			},
+			"source": "https://en.wikipedia.org/wiki/Alistair_Brownlee"
+		},
+		{
+			"text": {
+				"en": "European champion in 2010, 2011, 2014 and 2019.",
+				"sv": "Europamästare 2010, 2011, 2014 och 2019."
+			},
+			"source": "https://en.wikipedia.org/wiki/Alistair_Brownlee"
+		}
+	],
+	"wikipedia": {
+		"en": "Alistair Brownlee",
+		"sv": "Alistair Brownlee"
+	},
+	"image": {
+		"file": "Alistair Brownlee (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Alistair_Brownlee_(cropped).jpg",
+		"author": "Jim Thurston",
+		"authorUrl": "https://www.flickr.com/people/84128574@N00",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Alistair Brownlee (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,90 @@
+{
+	"id": "Q191492",
+	"slug": "bobby-moore",
+	"name": "Bobby Moore",
+	"summary": {
+		"en": "Captained England to the 1966 World Cup and won 108 caps, in the most widely played and richest sport. Few major club honours keep him below the very greatest.",
+		"sv": "Lagkapten när England vann VM 1966 och 108 landskamper, i världens mest spridda och rikaste idrott. Få stora klubbtitlar håller honom under de allra största."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["GBR"],
+	"career": {
+		"start": 1958,
+		"end": 1977
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "World Cup-winning captain and 1970 Ballon d'Or runner-up, widely seen as the finest defender of his era.",
+				"sv": "VM-vinnande lagkapten och tvåa i Ballon d'Or 1970, av många ansedd som sin tids främste försvarare."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "England's regular captain for a decade, earning 108 caps from 1962 to 1973.",
+				"sv": "Englands ordinarie lagkapten under ett decennium, med 108 landskamper från 1962 till 1973."
+			}
+		},
+		"fieldDepth": {
+			"value": 70,
+			"rationale": {
+				"en": "A strong 1960s field, but far less global and professional than modern football.",
+				"sv": "Stark konkurrens på 1960-talet, men långt mindre global och professionell än i dagens fotboll."
+			}
+		},
+		"culturalImpact": {
+			"value": 76,
+			"rationale": {
+				"en": "An enduring English national icon, honoured with a statue at Wembley, though less known globally than the game's superstars.",
+				"sv": "En bestående engelsk nationalikon, hedrad med en staty vid Wembley, men mindre känd globalt än fotbollens superstjärnor."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Captained England to victory at the 1966 World Cup.",
+				"sv": "Lagkapten när England vann VM 1966."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bobby_Moore"
+		},
+		{
+			"text": {
+				"en": "108 England caps, 90 as captain, from 1962 to 1973.",
+				"sv": "108 landskamper för England, varav 90 som lagkapten, från 1962 till 1973."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bobby_Moore"
+		},
+		{
+			"text": {
+				"en": "Captained West Ham to the 1964 FA Cup and the 1965 European Cup Winners' Cup.",
+				"sv": "Lagkapten när West Ham vann FA-cupen 1964 och Cupvinnarcupen 1965."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bobby_Moore"
+		},
+		{
+			"text": {
+				"en": "Runner-up for the 1970 Ballon d'Or and the first footballer to win BBC Sports Personality of the Year (1966).",
+				"sv": "Tvåa i Ballon d'Or 1970 och förste fotbollsspelaren att vinna BBC Sports Personality of the Year (1966)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bobby_Moore"
+		}
+	],
+	"wikipedia": {
+		"en": "Bobby Moore",
+		"sv": "Bobby Moore"
+	},
+	"image": {
+		"file": "Bobby moore elgrafico 1970.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Bobby_moore_elgrafico_1970.jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Bobby moore elgrafico 1970.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

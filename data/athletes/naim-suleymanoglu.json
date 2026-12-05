@@ -1,0 +1,87 @@
+{
+	"id": "Q311259",
+	"slug": "naim-suleymanoglu",
+	"name": "Naim Süleymanoğlu",
+	"summary": {
+		"en": "Three straight Olympic golds and 51 world records; pound for pound perhaps the strongest lifter ever. Weightlifting is a small sport that pays little, which holds him back.",
+		"sv": "Tre raka OS-guld och 51 världsrekord; kilo för kilo kanske den starkaste lyftaren genom tiderna. Tyngdlyftning är en liten idrott med små pengar, vilket håller honom tillbaka."
+	},
+	"sport": "weightlifting",
+	"discipline": {
+		"en": "Featherweight (60 kg)",
+		"sv": "Fjädervikt (60 kg)"
+	},
+	"gender": "m",
+	"countries": ["BUL", "TUR"],
+	"career": {
+		"start": 1982,
+		"end": 2000
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "Clean-and-jerked over three times his body weight at Seoul 1988, the highest ratio on record, and won by huge margins.",
+				"sv": "Stötte över tre gånger sin egen kroppsvikt i Seoul 1988, den högsta kvot som noterats, och vann med enorma marginaler."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Thirteen years at the top: world records from 1983 to 1996 and Olympic gold in 1988, 1992 and 1996.",
+				"sv": "Tretton år i toppen: världsrekord från 1983 till 1996 och OS-guld 1988, 1992 och 1996."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "Strong Eastern Bloc competition in the 1980s, though the 1984 boycott kept him out of one Olympics.",
+				"sv": "Hård konkurrens från östblocket på 1980-talet, även om bojkotten 1984 höll honom borta från ett OS."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "A Turkish national hero, the 'Pocket Hercules', whose 1986 defection from Bulgaria made world headlines.",
+				"sv": "En turkisk nationalhjälte, ”Fickherkules”, vars avhopp från Bulgarien 1986 gav rubriker världen över."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in 1988, 1992 and 1996.",
+				"sv": "Olympisk mästare 1988, 1992 och 1996."
+			},
+			"source": "https://en.wikipedia.org/wiki/Naim_Süleymanoğlu"
+		},
+		{
+			"text": {
+				"en": "Seven world titles and 51 world records between 1983 and 1996.",
+				"sv": "Sju VM-guld och 51 världsrekord mellan 1983 och 1996."
+			},
+			"source": "https://en.wikipedia.org/wiki/Naim_Süleymanoğlu"
+		},
+		{
+			"text": {
+				"en": "Clean-and-jerked 190 kg at Seoul 1988, about 3.15 times his body weight.",
+				"sv": "Stötte 190 kg i Seoul 1988, omkring 3,15 gånger sin kroppsvikt."
+			},
+			"source": "https://en.wikipedia.org/wiki/Naim_Süleymanoğlu"
+		}
+	],
+	"wikipedia": {
+		"en": "Naim Süleymanoğlu",
+		"sv": "Naim Süleymanoğlu"
+	},
+	"image": {
+		"file": "Naim Süleymanoğlu mezar.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Naim_S%C3%BCleymano%C4%9Flu_mezar.jpg",
+		"author": "Myrat",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Myrat",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Naim Süleymanoğlu mezar.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

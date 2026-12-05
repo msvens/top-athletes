@@ -1,26 +1,28 @@
 /**
- * `pnpm data:check <slug…> [--network]`: everything an unattended research run needs to know
+ * `pnpm data:check <slug…> [--network]` | `pnpm data:check --sport <id>`: everything an unattended research run needs to know
  * about the athlete files it just wrote. Schema and cross-file checks (as data:validate) plus
  * the rubric lints; with --network also the Wikidata identity (one lookup), and with --sources
  * whether every source URL answers (slow; not used by the pipeline).
+ * `--sport` instead checks peak scarcity across that sport's athletes (rubric "Scarcity").
  * Exits 1 with a list of problems, so a skill can fix them and run it again.
  */
 import { parseArgs } from 'node:util';
 import { crossCheck } from '../src/lib/model/validate';
 import { loadDatasetLenient } from './lib/data';
-import { lintAgainstWikidata, lintAthlete } from './lib/lint';
+import { lintAgainstWikidata, lintAthlete, lintPeakScarcity } from './lib/lint';
 import { lookupPeople } from './lib/wikidata';
 
 const { values: args, positionals: slugs } = parseArgs({
 	options: {
 		network: { type: 'boolean', default: false },
-		sources: { type: 'boolean', default: false }
+		sources: { type: 'boolean', default: false },
+		sport: { type: 'string' }
 	},
 	allowPositionals: true
 });
 
-if (slugs.length === 0) {
-	console.error('usage: pnpm data:check <slug…> [--network] [--sources]');
+if (slugs.length === 0 && !args.sport) {
+	console.error('usage: pnpm data:check <slug…> [--network] [--sources] | --sport <id>');
 	process.exit(2);
 }
 
@@ -50,6 +52,11 @@ try {
 const { data, invalid } = loaded;
 
 const problems: string[] = [];
+if (args.sport) {
+	const sport = data.athletes.map((a) => a.athlete).filter((a) => a.sport === args.sport);
+	if (sport.length === 0) problems.push(`no athletes in sport ${args.sport}`);
+	problems.push(...lintPeakScarcity(sport));
+}
 for (const slug of slugs) {
 	const where = `athletes/${slug}.json`;
 	const entry = data.athletes.find((a) => a.file === `${slug}.json`);
@@ -82,4 +89,6 @@ if (problems.length) {
 	console.error(`${problems.length} problem(s):\n` + problems.map((p) => `  - ${p}`).join('\n'));
 	process.exit(1);
 }
-console.log(`ok: ${slugs.join(', ')}${args.network ? ' (incl. network checks)' : ''}`);
+console.log(
+	`ok: ${args.sport ? `sport ${args.sport} ` : ''}${slugs.join(', ')}${args.network ? ' (incl. network checks)' : ''}`
+);

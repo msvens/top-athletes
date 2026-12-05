@@ -1,0 +1,87 @@
+{
+	"id": "Q234401",
+	"slug": "therese-johaug",
+	"name": "Therese Johaug",
+	"summary": {
+		"en": "14 world titles and four Olympic golds, the leading distance skier of her era. Cross-country skiing is strong in few nations and pays modest money, which holds her back.",
+		"sv": "14 VM-guld och fyra OS-guld, sin tids främsta distansåkare. Längdskidåkningen är stark i få nationer och ger blygsamma inkomster, vilket håller henne tillbaka."
+	},
+	"sport": "cross-country-skiing",
+	"discipline": {
+		"en": "Distance",
+		"sv": "Distans"
+	},
+	"gender": "f",
+	"countries": ["NOR"],
+	"career": {
+		"start": 2007,
+		"end": 2025
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Swept the distance races for years, with three overall World Cup titles and three individual golds in 2022.",
+				"sv": "Dominerade distansloppen totalt i flera år, med tre totalsegrar i världscupen och tre individuella guld 2022."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "Won world titles from 2011 to 2021 and Olympic golds in 2022, despite an 18-month doping ban in between.",
+				"sv": "Tog VM-guld från 2011 till 2021 och OS-guld 2022, trots en 18 månader lång dopningsavstängning däremellan."
+			}
+		},
+		"fieldDepth": {
+			"value": 94,
+			"rationale": {
+				"en": "The same modern field as Bjørgen's, though medals are concentrated in Norway, Sweden and a few other nations.",
+				"sv": "Samma moderna konkurrens som Bjørgen mötte, även om medaljerna är koncentrerade till Norge, Sverige och några få andra nationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A household name in Norway, also known for her clostebol ban; little followed beyond Nordic sports.",
+				"sv": "Ett namn som alla känner till i Norge, även känd för sin avstängning för klostebol; får lite uppmärksamhet utanför de nordiska grenarna."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four Olympic gold medals: relay in 2010, and 10 km, skiathlon and 30 km in 2022.",
+				"sv": "Fyra OS-guld: stafetten 2010 samt 10 km, skiathlon och 30 km 2022."
+			},
+			"source": "https://en.wikipedia.org/wiki/Therese_Johaug"
+		},
+		{
+			"text": {
+				"en": "14 world championship gold medals, ten of them individual.",
+				"sv": "14 VM-guld, varav tio individuella."
+			},
+			"source": "https://en.wikipedia.org/wiki/Therese_Johaug"
+		},
+		{
+			"text": {
+				"en": "Three World Cup overall titles (2014, 2016, 2020) and two Tour de Ski wins.",
+				"sv": "Tre totalsegrar i världscupen (2014, 2016, 2020) och två segrar i Tour de Ski."
+			},
+			"source": "https://en.wikipedia.org/wiki/Therese_Johaug"
+		}
+	],
+	"wikipedia": {
+		"en": "Therese Johaug",
+		"sv": "Therese Johaug"
+	},
+	"image": {
+		"file": "20190227 FIS NWSC Seefeld Medal Ceremony 850 5274 Therese Johaug.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:20190227_FIS_NWSC_Seefeld_Medal_Ceremony_850_5274_Therese_Johaug.jpg",
+		"author": "Granada",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Granada",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "20190227 FIS NWSC Seefeld Medal Ceremony 850 5274 Therese Johaug.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

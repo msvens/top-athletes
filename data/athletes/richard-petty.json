@@ -1,0 +1,87 @@
+{
+	"id": "Q355130",
+	"slug": "richard-petty",
+	"name": "Richard Petty",
+	"summary": {
+		"en": "A record 200 NASCAR wins, seven titles and seven Daytona 500s. Motorsport pays very well, but only a small pool of drivers from a few dozen nations can realistically compete.",
+		"sv": "Rekordet 200 NASCAR-segrar, sju titlar och sju segrar i Daytona 500. Motorsport betalar mycket bra, men bara en liten skara förare från några dussin nationer har en realistisk chans att tävla."
+	},
+	"sport": "motorsport",
+	"discipline": {
+		"en": "NASCAR",
+		"sv": "NASCAR"
+	},
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1958,
+		"end": 1992
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Won 27 of 48 races in 1967, including ten in a row, though often against thin fields and with superior equipment.",
+				"sv": "Vann 27 av 48 lopp 1967, varav tio i rad, om än ofta mot tunna startfält och med överlägset material."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "Won titles from 1964 to 1979 and the Daytona 500 as late as 1981.",
+				"sv": "Vann titlar från 1964 till 1979 och Daytona 500 så sent som 1981."
+			}
+		},
+		"fieldDepth": {
+			"value": 60,
+			"rationale": {
+				"en": "A US-only series with very uneven equipment and many small fields in the 1960s, when top teams won most races.",
+				"sv": "En rent amerikansk serie med mycket ojämnt material och många små startfält på 1960-talet, då toppstallen vann de flesta loppen."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "\"The King\" of stock car racing and an American household name, little known outside the US.",
+				"sv": "Stockcarracingens \"The King\" och ett välkänt namn i varje amerikanskt hem, men föga känd utanför USA."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven NASCAR Cup Series championships (1964, 1967, 1971, 1972, 1974, 1975, 1979), a joint record.",
+				"sv": "Sju mästerskapstitlar i NASCAR Cup Series (1964, 1967, 1971, 1972, 1974, 1975, 1979), delat rekord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Richard_Petty"
+		},
+		{
+			"text": {
+				"en": "A record 200 Cup Series wins, including seven Daytona 500s.",
+				"sv": "Rekordet 200 segrar i Cup Series, varav sju i Daytona 500."
+			},
+			"source": "https://en.wikipedia.org/wiki/Richard_Petty"
+		},
+		{
+			"text": {
+				"en": "27 wins in the 1967 season, including ten straight, both records.",
+				"sv": "27 segrar säsongen 1967, varav tio raka – båda är rekord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Richard_Petty"
+		}
+	],
+	"wikipedia": {
+		"en": "Richard Petty",
+		"sv": "Richard Petty"
+	},
+	"image": {
+		"file": "Richard Petty Las Vegas Fall 2024.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Richard_Petty_Las_Vegas_Fall_2024.jpg",
+		"author": "TaurusEmerald",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:TaurusEmerald",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Richard Petty Las Vegas Fall 2024.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

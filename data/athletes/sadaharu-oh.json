@@ -1,0 +1,74 @@
+{
+	"id": "Q732103",
+	"slug": "sadaharu-oh",
+	"name": "Sadaharu Oh",
+	"summary": {
+		"en": "868 home runs, a world professional record, with 15 home run titles and nine MVPs. Baseball is played seriously in few countries, and his career predates the sport's big money.",
+		"sv": "868 homeruns, världsrekord inom proffsbasebollen, 15 titlar som homerunkung och nio MVP-utmärkelser. Baseboll spelas på allvar i få länder, och hans karriär ligger före de stora pengarnas tid i sporten."
+	},
+	"sport": "baseball",
+	"gender": "m",
+	"countries": ["TPE"],
+	"career": {
+		"start": 1959,
+		"end": 1980
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Two Triple Crowns and 13 straight home run titles; utterly dominant in NPB, though never tested against MLB's best.",
+				"sv": "Två Triple Crown och 13 raka titlar som homerunkung; totalt dominant i NPB, men prövades aldrig mot de bästa i MLB."
+			}
+		},
+		"longevity": {
+			"value": 94,
+			"rationale": {
+				"en": "Led the Central League in home runs 15 times across nearly two decades with the Yomiuri Giants.",
+				"sv": "Slog flest homeruns i Central League 15 gånger under nästan två decennier i Yomiuri Giants."
+			}
+		},
+		"fieldDepth": {
+			"value": 45,
+			"rationale": {
+				"en": "Japan's league in the 1960s–70s was a domestic field clearly below MLB's depth.",
+				"sv": "Den japanska ligan på 1960- och 70-talen var en inhemsk konkurrens med klart mindre bredd än MLB."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "A national hero in Japan and Taiwan and the face of Japanese baseball for a generation.",
+				"sv": "Nationalhjälte i Japan och Taiwan och den japanska basebollens ansikte utåt för en hel generation."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "868 career home runs, the professional world record.",
+				"sv": "868 homeruns under karriären, världsrekord inom proffsbasebollen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sadaharu_Oh"
+		},
+		{
+			"text": {
+				"en": "Nine Central League MVP awards, 15 home run titles and Triple Crowns in 1973 and 1974.",
+				"sv": "Nio gånger MVP i Central League, 15 titlar som homerunkung och Triple Crown 1973 och 1974."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sadaharu_Oh"
+		},
+		{
+			"text": {
+				"en": "Eleven Japan Series titles with the Yomiuri Giants, including nine in a row (1965–1973).",
+				"sv": "Elva titlar i Japan Series med Yomiuri Giants, varav nio i rad (1965–1973)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sadaharu_Oh"
+		}
+	],
+	"wikipedia": {
+		"en": "Sadaharu Oh",
+		"sv": "Sadaharu Oh"
+	},
+	"researched": "2026-12-05"
+}

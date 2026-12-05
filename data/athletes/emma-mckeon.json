@@ -1,0 +1,87 @@
+{
+	"id": "Q14638241",
+	"slug": "emma-mckeon",
+	"name": "Emma McKeon",
+	"summary": {
+		"en": "14 Olympic medals, the most of any Australian, including seven at Tokyo 2020. Swimming is contested by almost every nation, but it pays its stars little, which holds her back.",
+		"sv": "14 OS-medaljer, flest av alla australier, varav sju i Tokyo 2020. Nästan alla nationer tävlar i simning, men idrotten betalar sina stjärnor dåligt, vilket håller henne tillbaka."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Freestyle and butterfly",
+		"sv": "Frisim och fjärilsim"
+	},
+	"gender": "f",
+	"countries": ["AUS"],
+	"career": {
+		"start": 2013,
+		"end": 2024
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "Won the 50 m and 100 m freestyle at Tokyo 2020 among seven medals, but shared the sprint crown with rivals.",
+				"sv": "Vann 50 och 100 meter frisim bland sina sju medaljer i Tokyo 2020, men fick dela sprinttronen med rivalerna."
+			}
+		},
+		"longevity": {
+			"value": 84,
+			"rationale": {
+				"en": "Medalled at three Olympics, from 2016 to 2024, and was world class for about a decade.",
+				"sv": "Tog medaljer i tre OS, från 2016 till 2024, och höll världsklass i omkring ett decennium."
+			}
+		},
+		"fieldDepth": {
+			"value": 93,
+			"rationale": {
+				"en": "A modern global sprint field, among the deepest in women's swimming.",
+				"sv": "Ett modernt, globalt sprintfält, bland de vassaste inom damsimningen."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "Well known in Australia and within swimming, but not a global name.",
+				"sv": "Välkänd i Australien och inom simningen, men inget globalt namn."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "14 Olympic medals (6 gold, 3 silver, 5 bronze) from 2016 to 2024.",
+				"sv": "14 OS-medaljer (6 guld, 3 silver, 5 brons) från 2016 till 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Emma_McKeon"
+		},
+		{
+			"text": {
+				"en": "Seven medals at Tokyo 2020, including four golds, among them the 50 m and 100 m freestyle.",
+				"sv": "Sju medaljer i Tokyo 2020, varav fyra guld, bland annat på 50 och 100 meter frisim."
+			},
+			"source": "https://en.wikipedia.org/wiki/Emma_McKeon"
+		},
+		{
+			"text": {
+				"en": "14 Commonwealth Games golds, an Australian record.",
+				"sv": "14 guld i samväldesspelen, australiskt rekord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Emma_McKeon"
+		}
+	],
+	"wikipedia": {
+		"en": "Emma McKeon",
+		"sv": "Emma McKeon"
+	},
+	"image": {
+		"file": "Emma McKeon - 2021 World Cup - 01.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Emma_McKeon_-_2021_World_Cup_-_01.jpg",
+		"author": "Министерство спорта Республики Татарстан",
+		"authorUrl": "https://minsport.tatarstan.ru",
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Emma McKeon - 2021 World Cup - 01.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

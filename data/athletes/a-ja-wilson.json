@@ -1,0 +1,83 @@
+{
+	"id": "Q21623331",
+	"slug": "a-ja-wilson",
+	"name": "A'ja Wilson",
+	"summary": {
+		"en": "Five WNBA MVPs, the league record, plus three titles and two Olympic golds. Women's basketball has a big player pool but modest pay, and her career is still young.",
+		"sv": "Fem MVP-utmärkelser i WNBA, ligarekord, samt tre mästartitlar och två OS-guld. Dambasketen har många utövare men blygsamma löner, och hennes karriär är fortfarande ung."
+	},
+	"sport": "basketball",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 2018,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Three straight MVPs in 2024–26, and in 2025 the first player to win MVP, Finals MVP, DPOY and scoring title together.",
+				"sv": "Tre raka MVP-utmärkelser 2024–26, och 2025 första spelaren att samtidigt vinna MVP, final-MVP, priset som bästa försvarsspelare och poängligan."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "League MVPs from 2020 to 2026, about seven years at the very top and still going.",
+				"sv": "MVP i ligan mellan 2020 och 2026, omkring sju år i absoluta toppen och det fortsätter."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A deeper, better-funded WNBA than ever, though the women's game is still narrower than the men's.",
+				"sv": "Ett bredare och mer välfinansierat WNBA än någonsin, även om damsidan fortfarande är smalare än herrsidan."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A leading face of the WNBA's recent boom and 2025 AP Female Athlete of the Year.",
+				"sv": "Ett av de främsta ansiktena för WNBA:s senaste uppsving och utsedd till årets kvinnliga idrottare 2025 av AP."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five WNBA MVP awards (2020, 2022, 2024, 2025, 2026), the most in league history.",
+				"sv": "Fem MVP-utmärkelser i WNBA (2020, 2022, 2024, 2025, 2026), flest i ligans historia."
+			},
+			"source": "https://en.wikipedia.org/wiki/A%27ja_Wilson"
+		},
+		{
+			"text": {
+				"en": "WNBA champion in 2022, 2023 and 2025, with Finals MVP in 2023 and 2025.",
+				"sv": "WNBA-mästare 2022, 2023 och 2025, samt final-MVP 2023 och 2025."
+			},
+			"source": "https://en.wikipedia.org/wiki/A%27ja_Wilson"
+		},
+		{
+			"text": {
+				"en": "Olympic gold medals in 2020 and 2024 and three Defensive Player of the Year awards.",
+				"sv": "OS-guld 2020 och 2024 och tre gånger utsedd till årets försvarsspelare."
+			},
+			"source": "https://en.wikipedia.org/wiki/A%27ja_Wilson"
+		}
+	],
+	"wikipedia": {
+		"en": "A'ja Wilson",
+		"sv": "A'ja Wilson"
+	},
+	"image": {
+		"file": "A'ja Wilson (53756794398) (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:A%27ja_Wilson_(53756794398)_(cropped).jpg",
+		"author": "John Mac",
+		"authorUrl": "https://www.flickr.com/people/124606295@N08",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "A'ja Wilson (53756794398) (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

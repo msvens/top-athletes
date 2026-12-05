@@ -1,0 +1,83 @@
+{
+	"id": "Q235029",
+	"slug": "hayley-wickenheiser",
+	"name": "Hayley Wickenheiser",
+	"summary": {
+		"en": "Four Olympic golds and seven world titles as Canada's leading scorer over two decades. Women's ice hockey has few players, few competitive nations and little money, which holds her far back.",
+		"sv": "Fyra OS-guld och sju VM-guld som Kanadas främsta poängspelare under två decennier. Damhockeyn har få utövare, få konkurrenskraftiga nationer och lite pengar, vilket håller henne långt tillbaka."
+	},
+	"sport": "ice-hockey",
+	"gender": "f",
+	"countries": ["CAN"],
+	"career": {
+		"start": 1994,
+		"end": 2017
+	},
+	"scores": {
+		"peak": {
+			"value": 90,
+			"rationale": {
+				"en": "The best player in the women's game in the 2000s, named Olympic MVP in 2002 and 2006.",
+				"sv": "Damhockeyns bästa spelare på 2000-talet, utsedd till OS-turneringens mest värdefulla spelare 2002 och 2006."
+			}
+		},
+		"longevity": {
+			"value": 96,
+			"rationale": {
+				"en": "A core player for Canada for two decades, from the 1994 Worlds to the 2014 Olympics.",
+				"sv": "En nyckelspelare i Kanadas landslag i två decennier, från VM 1994 till OS 2014."
+			}
+		},
+		"fieldDepth": {
+			"value": 50,
+			"rationale": {
+				"en": "International women's hockey was essentially a two-nation contest between Canada and the United States.",
+				"sv": "Internationell damhockey var i princip en kamp mellan två nationer, Kanada och USA."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A household name in Canada who broke ground playing professional men's hockey in Europe.",
+				"sv": "Ett välkänt namn i varje kanadensiskt hem, som bröt ny mark genom att spela professionell herrhockey i Europa."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four Olympic gold medals (2002, 2006, 2010, 2014) and a silver in 1998.",
+				"sv": "Fyra OS-guld (2002, 2006, 2010, 2014) och ett silver 1998."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hayley_Wickenheiser"
+		},
+		{
+			"text": {
+				"en": "Seven world championship gold medals between 1994 and 2012.",
+				"sv": "Sju VM-guld mellan 1994 och 2012."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hayley_Wickenheiser"
+		},
+		{
+			"text": {
+				"en": "First woman to play full-time professional men's hockey at a position other than goaltender.",
+				"sv": "Första kvinnan att spela professionell herrhockey på heltid på en annan position än målvakt."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hayley_Wickenheiser"
+		}
+	],
+	"wikipedia": {
+		"en": "Hayley Wickenheiser",
+		"sv": "Hayley Wickenheiser"
+	},
+	"image": {
+		"file": "Hayley Wickenheiser (17378332249).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Hayley_Wickenheiser_(17378332249).jpg",
+		"author": "Simon Fraser University - University Communications",
+		"authorUrl": "https://www.flickr.com/people/45160304@N02",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Hayley Wickenheiser (17378332249).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

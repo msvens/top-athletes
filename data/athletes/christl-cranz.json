@@ -1,0 +1,80 @@
+{
+	"id": "Q62335",
+	"slug": "christl-cranz",
+	"name": "Christl Cranz",
+	"summary": {
+		"en": "Twelve world titles, the most in alpine skiing, plus 1936 Olympic gold. Alpine skiing has a small racing pool, few serious nations and modest money, which holds her back.",
+		"sv": "Tolv VM-guld, flest inom alpin skidsport, och dessutom OS-guld 1936. Alpin skidåkning har få tävlande, få nationer som satsar på allvar och blygsamt med pengar, vilket håller henne tillbaka."
+	},
+	"sport": "alpine-skiing",
+	"discipline": {
+		"en": "Slalom, downhill and combined",
+		"sv": "Slalom, störtlopp och kombination"
+	},
+	"gender": "f",
+	"countries": ["GER"],
+	"career": {
+		"start": 1934,
+		"end": 1941
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Won twelve world titles in five championships from 1934 to 1939, including clean sweeps in 1937 and 1939.",
+				"sv": "Tog tolv VM-guld vid fem mästerskap 1934–1939, varav samtliga guld 1937 och 1939."
+			}
+		},
+		"longevity": {
+			"value": 70,
+			"rationale": {
+				"en": "Won gold at every championship she entered from 1934 to 1939, until the war ended international racing.",
+				"sv": "Vann guld i varje mästerskap hon ställde upp i 1934–1939, tills kriget satte stopp för det internationella tävlandet."
+			}
+		},
+		"fieldDepth": {
+			"value": 30,
+			"rationale": {
+				"en": "A pioneer-era field of a few dozen women from a handful of Alpine nations and Britain.",
+				"sv": "En konkurrens från pionjärtiden med några dussin kvinnor från en handfull alpländer och Storbritannien."
+			}
+		},
+		"culturalImpact": {
+			"value": 42,
+			"rationale": {
+				"en": "A celebrated figure in Germany in the 1930s, now remembered mainly by ski historians.",
+				"sv": "En hyllad profil i 1930-talets Tyskland, i dag ihågkommen främst av skidhistoriker."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Twelve World Championship titles (1934–1939), the most of any alpine skier.",
+				"sv": "Tolv VM-guld (1934–1939), flest av alla alpina skidåkare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Christl_Cranz"
+		},
+		{
+			"text": {
+				"en": "Olympic champion in the combined at the 1936 Winter Games, the first Olympic alpine skiing event.",
+				"sv": "Olympisk mästare i kombination vid vinter-OS 1936, den första alpina skidtävlingen i OS-historien."
+			},
+			"source": "https://en.wikipedia.org/wiki/Christl_Cranz"
+		}
+	],
+	"wikipedia": {
+		"en": "Christl Cranz",
+		"sv": "Christl Cranz"
+	},
+	"image": {
+		"file": "Christl Cranz 1936.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Christl_Cranz_1936.jpg",
+		"author": "Unknown (IOC Olympic Museum, Switzerland)",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Christl Cranz 1936.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,86 @@
+{
+	"id": "Q229491",
+	"slug": "inge-de-bruijn",
+	"name": "Inge de Bruijn",
+	"summary": {
+		"en": "Three golds and three world records at the 2000 Olympics, then ruled the 50 m freestyle through 2004. Swimming is contested by almost every nation, but it pays its stars little, which holds her back.",
+		"sv": "Tre OS-guld och tre världsrekord vid OS 2000, och därefter härskare på 50 m frisim till och med 2004. Simning utövas i nästan alla länder men ger sina stjärnor dåligt betalt, vilket håller henne tillbaka."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Sprint freestyle and butterfly",
+		"sv": "Sprint i frisim och fjärilsim"
+	},
+	"gender": "f",
+	"countries": ["NED"],
+	"career": {
+		"start": 1991,
+		"end": 2004
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Held the 50 and 100 m freestyle and butterfly world records from 1999 to 2003, a short sprint-only peak.",
+				"sv": "Innehade världsrekorden på 50 och 100 m frisim och fjärilsim från 1999 till 2003, en kort storhetstid enbart på sprintdistanserna."
+			}
+		},
+		"longevity": {
+			"value": 70,
+			"rationale": {
+				"en": "Internationally active from 1991, but at the top only from 1999 to 2004.",
+				"sv": "Aktiv på internationell nivå från 1991, men i toppen bara från 1999 till 2004."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "A global, modern sprint field with strong American, Australian, Chinese and European rivals.",
+				"sv": "En global och modern sprintkonkurrens med starka rivaler från USA, Australien, Kina och Europa."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A sporting star in the Netherlands, known mainly to swimming fans elsewhere.",
+				"sv": "En idrottsstjärna i Nederländerna, annars mest känd bland simintresserade."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic gold in the 50 m freestyle, 100 m freestyle and 100 m butterfly in 2000, and the 50 m freestyle again in 2004.",
+				"sv": "OS-guld på 50 m frisim, 100 m frisim och 100 m fjärilsim 2000, och på 50 m frisim igen 2004."
+			},
+			"source": "https://en.wikipedia.org/wiki/Inge_de_Bruijn"
+		},
+		{
+			"text": {
+				"en": "Five long-course world titles in 2001 and 2003.",
+				"sv": "Fem VM-guld i långbana 2001 och 2003."
+			},
+			"source": "https://en.wikipedia.org/wiki/Inge_de_Bruijn"
+		},
+		{
+			"text": {
+				"en": "Set world records in the 50 and 100 m freestyle and butterfly; her 50 m freestyle record stood until 2008.",
+				"sv": "Satte världsrekord på 50 och 100 m frisim och fjärilsim; rekordet på 50 m frisim stod sig till 2008."
+			},
+			"source": "https://en.wikipedia.org/wiki/Inge_de_Bruijn"
+		}
+	],
+	"wikipedia": {
+		"en": "Inge de Bruijn"
+	},
+	"image": {
+		"file": "Inge de Bruijn en Jacco Verhaeren 1a.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Inge_de_Bruijn_en_Jacco_Verhaeren_1a.jpg",
+		"author": "Inge_de_Bruijn_en_Jacco_Verhaeren_1.jpg : Miho NL derivative work: Materialscientist",
+		"authorUrl": "https://commons.wikimedia.org/wiki/File:Inge_de_Bruijn_en_Jacco_Verhaeren_1.jpg",
+		"license": "CC BY 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+		"rendered": "Inge de Bruijn en Jacco Verhaeren 1a.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

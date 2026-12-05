@@ -1,0 +1,76 @@
+{
+	"id": "Q53550",
+	"slug": "althea-gibson",
+	"name": "Althea Gibson",
+	"summary": {
+		"en": "Five Grand Slam singles titles, including back-to-back Wimbledon and US titles in 1957–58. Tennis is widely played and well paid, but her peak was brief, ending when she left amateur tennis after 1958.",
+		"sv": "Fem Grand Slam-titlar i singel, bland dem raka segrar i både Wimbledon och amerikanska mästerskapen 1957–58. Tennis har stor spridning och betalar bra, men hennes storhetstid blev kort och tog slut när hon lämnade amatörtennisen efter 1958."
+	},
+	"sport": "tennis",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1950,
+		"end": 1958
+	},
+	"scores": {
+		"peak": {
+			"value": 85,
+			"rationale": {
+				"en": "World No. 1 in 1957 and 1958, winning Wimbledon and the US Championships both years.",
+				"sv": "Världsetta 1957 och 1958, med segrar i Wimbledon och amerikanska mästerskapen båda åren."
+			}
+		},
+		"longevity": {
+			"value": 52,
+			"rationale": {
+				"en": "Her years at the top were essentially 1956 to 1958 before she left amateur tennis.",
+				"sv": "Hennes år på toppen var i huvudsak 1956–1958, innan hon lämnade amatörtennisen."
+			}
+		},
+		"fieldDepth": {
+			"value": 50,
+			"rationale": {
+				"en": "An amateur field of few nations, with Black players largely barred until she broke through.",
+				"sv": "Amatörkonkurrens från få nationer, där svarta spelare i stort sett var utestängda tills hon slog igenom."
+			}
+		},
+		"culturalImpact": {
+			"value": 88,
+			"rationale": {
+				"en": "Broke tennis's colour barrier as the first Black player to win a Grand Slam title.",
+				"sv": "Bröt tennisens rasbarriär som den första svarta spelaren att vinna en Grand Slam-titel."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five Grand Slam singles titles: the 1956 French Championships and Wimbledon and the US Championships in 1957 and 1958.",
+				"sv": "Fem Grand Slam-titlar i singel: franska mästerskapen 1956 samt Wimbledon och amerikanska mästerskapen 1957 och 1958."
+			},
+			"source": "https://en.wikipedia.org/wiki/Althea_Gibson"
+		},
+		{
+			"text": {
+				"en": "First Black player to win a Grand Slam title, at the 1956 French Championships.",
+				"sv": "Första svarta spelaren att vinna en Grand Slam-titel, i franska mästerskapen 1956."
+			},
+			"source": "https://en.wikipedia.org/wiki/Althea_Gibson"
+		}
+	],
+	"wikipedia": {
+		"en": "Althea Gibson",
+		"sv": "Althea Gibson"
+	},
+	"image": {
+		"file": "Althea Gibson in 1956 by Fred Palumbo (NYWTS).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Althea_Gibson_in_1956_by_Fred_Palumbo_(NYWTS).jpg",
+		"author": "Adam Cuerden",
+		"authorUrl": "https://en.wikipedia.org/wiki/User:Adam_Cuerden",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Althea Gibson in 1956 by Fred Palumbo (NYWTS).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

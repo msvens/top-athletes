@@ -1,0 +1,76 @@
+{
+	"id": "Q1337778",
+	"slug": "willie-pep",
+	"name": "Willie Pep",
+	"summary": {
+		"en": "Won 229 of 241 bouts, starting 62–0, and ruled the featherweights for most of 1942–1950. Boxing reaches many nations but has a smaller player pool than the big team sports.",
+		"sv": "Vann 229 av 241 matcher, inledde med 62–0 och härskade i fjädervikt under större delen av 1942–1950. Boxningen når många nationer men har färre utövare än de stora lagidrotterna."
+	},
+	"sport": "boxing",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1940,
+		"end": 1966
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Began 62–0 and lost once in his first 136 bouts; widely called the greatest defensive boxer ever.",
+				"sv": "Inledde med 62–0 och förlorade bara en gång på sina första 136 matcher; kallas ofta den bäste defensive boxaren genom tiderna."
+			}
+		},
+		"longevity": {
+			"value": 85,
+			"rationale": {
+				"en": "World featherweight champion for most of 1942 to 1950, and still winning regularly into the late 1950s.",
+				"sv": "Världsmästare i fjädervikt under större delen av 1942–1950 och vann fortfarande regelbundet i slutet av 1950-talet."
+			}
+		},
+		"fieldDepth": {
+			"value": 65,
+			"rationale": {
+				"en": "A busy but mostly American field in the 1940s, with modest international reach.",
+				"sv": "Ett tätt men mestadels amerikanskt startfält på 1940-talet, med blygsam internationell räckvidd."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A legend among boxing fans, but little known outside the sport.",
+				"sv": "En legend bland boxningsfans, men föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Professional record of 229 wins, 11 losses and 1 draw, starting with 62 straight wins.",
+				"sv": "Proffsfacit på 229 segrar, 11 förluster och 1 oavgjord, med 62 raka segrar i inledningen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Willie_Pep"
+		},
+		{
+			"text": {
+				"en": "Two-time world featherweight champion, 1942–1948 and 1949–1950, in a four-fight rivalry with Sandy Saddler.",
+				"sv": "Tvåfaldig världsmästare i fjädervikt, 1942–1948 och 1949–1950, med en rivalitet över fyra matcher mot Sandy Saddler."
+			},
+			"source": "https://en.wikipedia.org/wiki/Willie_Pep"
+		}
+	],
+	"wikipedia": {
+		"en": "Willie Pep",
+		"sv": "Willie Pep"
+	},
+	"image": {
+		"file": "Willie Pep 1950.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Willie_Pep_1950.jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Willie Pep 1950.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

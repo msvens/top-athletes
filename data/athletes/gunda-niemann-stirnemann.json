@@ -1,0 +1,87 @@
+{
+	"id": "Q60288",
+	"slug": "gunda-niemann-stirnemann",
+	"name": "Gunda Niemann-Stirnemann",
+	"summary": {
+		"en": "Eight world allround titles and a record 98 World Cup wins, plus three Olympic golds. Speed skating is a small, regional sport with few nations and little money, which holds her back.",
+		"sv": "Åtta VM-guld i allround och rekordmånga 98 världscupsegrar, plus tre OS-guld. Hastighetsåkning på skridskor är en liten, regional sport med få nationer och lite pengar, vilket håller henne tillbaka."
+	},
+	"sport": "speed-skating",
+	"discipline": {
+		"en": "Long distances and allround",
+		"sv": "Långdistans och allround"
+	},
+	"gender": "f",
+	"countries": ["GDR", "GER"],
+	"career": {
+		"start": 1987,
+		"end": 2005
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Won eight of nine world allround titles from 1991 to 1999 and ruled the 3000 and 5000 m by wide margins.",
+				"sv": "Vann åtta av nio VM-titlar i allround från 1991 till 1999 och härskade på 3 000 och 5 000 m med stora marginaler."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "World champion from 1991 to 2001, winning Olympic medals at three Games from 1992 to 1998.",
+				"sv": "Världsmästare från 1991 till 2001, med OS-medaljer i tre olympiska spel från 1992 till 1998."
+			}
+		},
+		"fieldDepth": {
+			"value": 80,
+			"rationale": {
+				"en": "A strong but narrow 1990s field, concentrated in Germany, the Netherlands, Japan and North America.",
+				"sv": "Stark men smal konkurrens på 1990-talet, koncentrerad till Tyskland, Nederländerna, Japan och Nordamerika."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "Well known in Germany and among skating fans, but little known beyond the sport.",
+				"sv": "Välkänd i Tyskland och bland skridskofans, men föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight World Allround Championship titles (1991–1993, 1995–1999) and 11 single-distance world titles.",
+				"sv": "Åtta VM-guld i allround (1991–1993, 1995–1999) och 11 VM-guld på enskilda distanser."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gunda_Niemann-Stirnemann"
+		},
+		{
+			"text": {
+				"en": "Eight Olympic medals, including gold in the 3000 m and 5000 m (1992) and the 3000 m (1998).",
+				"sv": "Åtta OS-medaljer, däribland guld på 3 000 m och 5 000 m (1992) och på 3 000 m (1998)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gunda_Niemann-Stirnemann"
+		},
+		{
+			"text": {
+				"en": "A record 98 World Cup race wins, 19 World Cup titles and 18 world records.",
+				"sv": "Rekordmånga 98 segrar i världscuplopp, 19 världscuptitlar och 18 världsrekord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gunda_Niemann-Stirnemann"
+		}
+	],
+	"wikipedia": {
+		"en": "Gunda Niemann-Stirnemann",
+		"sv": "Gunda Niemann-Stirnemann"
+	},
+	"image": {
+		"file": "Bundesarchiv Bild 183-1988-1211-006, Gunda Kleemann.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1988-1211-006,_Gunda_Kleemann.jpg",
+		"author": "Klaus Oberst",
+		"authorUrl": "https://www.wikidata.org/wiki/Q63478602",
+		"license": "CC BY-SA 3.0 de",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+		"rendered": "Bundesarchiv Bild 183-1988-1211-006, Gunda Kleemann.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

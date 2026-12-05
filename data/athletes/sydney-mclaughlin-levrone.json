@@ -1,0 +1,87 @@
+{
+	"id": "Q24955939",
+	"slug": "sydney-mclaughlin-levrone",
+	"name": "Sydney McLaughlin-Levrone",
+	"summary": {
+		"en": "Six world records and two Olympic golds in the 400 m hurdles, then the 2025 world 400 m title in 47.78. A global sport with a deep field, but athletics pays its stars modestly.",
+		"sv": "Sex världsrekord och två OS-guld på 400 m häck, följt av VM-guldet på 400 m 2025 på 47,78. En global idrott med stor bredd i toppen, men friidrotten betalar sina stjärnor blygsamt."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "400 m hurdles and 400 m",
+		"sv": "400 m häck och 400 m"
+	},
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 2016,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Cut the 400 m hurdles world record six times to 50.37 and ran the second-fastest flat 400 m, over a still-short peak.",
+				"sv": "Har sänkt världsrekordet på 400 m häck sex gånger, ner till 50,37, och gjort den näst snabbaste tiden någonsin på 400 m slätt, under en ännu kort storhetstid."
+			}
+		},
+		"longevity": {
+			"value": 74,
+			"rationale": {
+				"en": "World-class since 2019 and unbeaten in major individual finals from 2021 to 2025; still active.",
+				"sv": "I världsklass sedan 2019 och obesegrad i individuella mästerskapsfinaler från 2021 till 2025; fortfarande aktiv."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "A modern, fully global and professional field, including Femke Bol at her best.",
+				"sv": "Modern, helt global och professionell konkurrens, med bland andra Femke Bol i högform."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A defining figure in modern athletics and well known in the US, but not a mainstream global celebrity.",
+				"sv": "En portalfigur i den moderna friidrotten och välkänd i USA, men ingen global kändis för den breda publiken."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic 400 m hurdles champion in 2021 and 2024, plus 4 × 400 m relay gold at both Games.",
+				"sv": "Olympisk mästare på 400 m häck 2021 och 2024, plus guld i stafetten 4 × 400 m vid båda spelen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sydney_McLaughlin-Levrone"
+		},
+		{
+			"text": {
+				"en": "Set six 400 m hurdles world records, the latest 50.37 at the 2024 Paris Olympics.",
+				"sv": "Har satt sex världsrekord på 400 m häck, det senaste på 50,37 vid OS i Paris 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sydney_McLaughlin-Levrone"
+		},
+		{
+			"text": {
+				"en": "World champion in the 400 m hurdles in 2022 and in the 400 m in 2025, in a championship record of 47.78.",
+				"sv": "Världsmästare på 400 m häck 2022 och på 400 m 2025, på mästerskapsrekordet 47,78."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sydney_McLaughlin-Levrone"
+		}
+	],
+	"wikipedia": {
+		"en": "Sydney McLaughlin-Levrone",
+		"sv": "Sydney McLaughlin-Levrone"
+	},
+	"image": {
+		"file": "Sydney McLaughlin-Levrone Oregon 2022 4x400m final.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Sydney_McLaughlin-Levrone_Oregon_2022_4x400m_final.jpg",
+		"author": "Erik van Leeuwen, attribution: Erik van Leeuwen (bron: Wikipedia).",
+		"authorUrl": null,
+		"license": "GFDL",
+		"licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+		"rendered": "Sydney McLaughlin-Levrone Oregon 2022 4x400m final.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

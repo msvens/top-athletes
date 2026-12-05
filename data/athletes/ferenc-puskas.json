@@ -1,0 +1,83 @@
+{
+	"id": "Q482931",
+	"slug": "ferenc-puskas",
+	"name": "Ferenc Puskás",
+	"summary": {
+		"en": "84 goals in 85 games for Hungary's Mighty Magyars, then three European Cups with Real Madrid, in the sport with the most players, nations and money. He lost the 1954 World Cup final.",
+		"sv": "84 mål på 85 matcher i Ungerns mäktiga landslag, därefter tre Europacuptitlar med Real Madrid, i idrotten med flest utövare, nationer och mest pengar. Han förlorade VM-finalen 1954."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["HUN", "ESP"],
+	"career": {
+		"start": 1943,
+		"end": 1966
+	},
+	"scores": {
+		"peak": {
+			"value": 91,
+			"rationale": {
+				"en": "Led the era's best team to 1952 Olympic gold and scored four in the 1960 European Cup final, but lost the 1954 World Cup final.",
+				"sv": "Ledde erans bästa lag till OS-guld 1952 och gjorde fyra mål i Europacupfinalen 1960, men förlorade VM-finalen 1954."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "Elite for nearly two decades, from Honvéd in the late 1940s to four Pichichi trophies in Spain in his thirties.",
+				"sv": "I eliten i nästan två decennier, från Honvéd i slutet av 1940-talet till fyra Pichichi-troféer i Spanien efter fyllda 30."
+			}
+		},
+		"fieldDepth": {
+			"value": 65,
+			"rationale": {
+				"en": "A mid-century field centred on Europe and South America, with limited money and international club competition.",
+				"sv": "En konkurrens vid mitten av seklet, koncentrerad till Europa och Sydamerika, med begränsat med pengar och internationellt klubbspel."
+			}
+		},
+		"culturalImpact": {
+			"value": 78,
+			"rationale": {
+				"en": "Symbol of the Golden Team that beat England 6–3 at Wembley; FIFA's goal of the year award bears his name.",
+				"sv": "Symbol för det ungerska guldlaget som slog England med 6–3 på Wembley; FIFA:s pris för årets mål bär hans namn."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "84 goals in 85 internationals for Hungary, Olympic gold in 1952 and runner-up at the 1954 World Cup.",
+				"sv": "84 mål på 85 landskamper för Ungern, OS-guld 1952 och VM-silver 1954."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ferenc_Puskás"
+		},
+		{
+			"text": {
+				"en": "Three European Cups with Real Madrid (1959, 1960, 1966), scoring four goals in the 1960 final.",
+				"sv": "Tre Europacuptitlar med Real Madrid (1959, 1960, 1966), med fyra mål i finalen 1960."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ferenc_Puskás"
+		},
+		{
+			"text": {
+				"en": "Four Pichichi trophies as La Liga's top scorer and 536 goals in 544 league games for Honvéd and Real Madrid.",
+				"sv": "Fyra Pichichi-troféer som skyttekung i La Liga och 536 mål på 544 ligamatcher för Honvéd och Real Madrid."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ferenc_Puskás"
+		}
+	],
+	"wikipedia": {
+		"en": "Ferenc Puskás",
+		"sv": "Ferenc Puskás"
+	},
+	"image": {
+		"file": "Puskas (1971).tif",
+		"page": "https://commons.wikimedia.org/wiki/File:Puskas_(1971).tif",
+		"author": "Unknown",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Puskas (1971).tif|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,74 @@
+{
+	"id": "Q253223",
+	"slug": "sun-wen",
+	"name": "Sun Wen",
+	"summary": {
+		"en": "Best player and joint top scorer at the 1999 World Cup, with 106 goals for China. Women's football has a huge, global player pool but far less money than the men's game.",
+		"sv": "Bästa spelare och delad skyttedrottning i VM 1999, med 106 mål för Kina. Damfotbollen har en enorm, global bas av utövare men betydligt mindre pengar än herrfotbollen."
+	},
+	"sport": "football",
+	"gender": "f",
+	"countries": ["CHN"],
+	"career": {
+		"start": 1990,
+		"end": 2006
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "Won the 1999 World Cup Golden Ball and Golden Boot, but never a World Cup or Olympic title.",
+				"sv": "Vann Guldbollen och Guldskon i VM 1999, men aldrig något VM- eller OS-guld."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "A leading forward for China for well over a decade, from 1990 to 2006.",
+				"sv": "En ledande anfallare i Kinas landslag i gott och väl ett decennium, från 1990 till 2006."
+			}
+		},
+		"fieldDepth": {
+			"value": 66,
+			"rationale": {
+				"en": "1990s women's football was thin and semi-professional, with only a handful of strong nations.",
+				"sv": "1990-talets damfotboll hade tunn konkurrens och var halvprofessionell, med bara en handfull starka nationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "China's most famous female footballer and a figurehead of the women's game's first global boom.",
+				"sv": "Kinas mest berömda kvinnliga fotbollsspelare och en frontfigur under damfotbollens första globala uppsving."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Golden Ball and joint Golden Boot at the 1999 FIFA Women's World Cup.",
+				"sv": "Guldbollen och delad Guldsko vid VM 1999."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sun_Wen_(footballer)"
+		},
+		{
+			"text": {
+				"en": "106 goals in 163 internationals for China.",
+				"sv": "106 mål på 163 landskamper för Kina."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sun_Wen_(footballer)"
+		},
+		{
+			"text": {
+				"en": "Olympic silver medal in 1996 and four Asian Cup titles in the 1990s.",
+				"sv": "OS-silver 1996 och fyra titlar i asiatiska mästerskapen på 1990-talet."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sun_Wen_(footballer)"
+		}
+	],
+	"wikipedia": {
+		"en": "Sun Wen (footballer)",
+		"sv": "Sun Wen (fotbollsspelare)"
+	},
+	"researched": "2026-12-05"
+}

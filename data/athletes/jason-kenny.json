@@ -1,0 +1,87 @@
+{
+	"id": "Q460643",
+	"slug": "jason-kenny",
+	"name": "Jason Kenny",
+	"summary": {
+		"en": "Seven Olympic golds across four Games, a British record, peaking with three at Rio 2016. Track cycling's tiny player pool and few serious nations hold him back.",
+		"sv": "Sju OS-guld på fyra olympiska spel, brittiskt rekord, med tre guld i Rio 2016 som höjdpunkt. Bancyklingens mycket lilla skara utövare och få seriösa nationer håller honom tillbaka."
+	},
+	"sport": "track-cycling",
+	"discipline": {
+		"en": "Sprint events (sprint, keirin, team sprint)",
+		"sv": "Sprintgrenar (sprint, keirin, lagsprint)"
+	},
+	"gender": "m",
+	"countries": ["GBR"],
+	"career": {
+		"start": 2008,
+		"end": 2022
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Won the sprint, keirin and team sprint at Rio 2016, but took only three senior world titles between Olympics.",
+				"sv": "Vann sprint, keirin och lagsprint i Rio 2016, men tog bara tre VM-guld på seniornivå mellan olympiaderna."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "Won Olympic gold at four straight Games, from the 2008 team sprint to the 2021 keirin.",
+				"sv": "Tog OS-guld vid fyra spel i rad, från lagsprinten 2008 till keirin 2021."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A professionalised sprint field led by Britain, France, Germany, Australia and the Netherlands, though few nations compete seriously.",
+				"sv": "Ett professionaliserat sprintfält lett av Storbritannien, Frankrike, Tyskland, Australien och Nederländerna, även om få nationer satsar seriöst."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "Knighted and well known in Britain, but always less famous than his medal count suggests.",
+				"sv": "Adlad och välkänd i Storbritannien, men alltid mindre berömd än medaljskörden antyder."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven Olympic gold medals: team sprint (2008, 2012, 2016), sprint (2012, 2016) and keirin (2016, 2020).",
+				"sv": "Sju OS-guld: lagsprint (2008, 2012, 2016), sprint (2012, 2016) och keirin (2016, 2020)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jason_Kenny"
+		},
+		{
+			"text": {
+				"en": "Nine Olympic medals in total, more golds than any other British Olympian.",
+				"sv": "Totalt nio OS-medaljer, och fler guld än någon annan brittisk olympier."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jason_Kenny"
+		},
+		{
+			"text": {
+				"en": "Three UCI Track World Championship titles: sprint (2011, 2016) and keirin (2013).",
+				"sv": "Tre VM-guld i bancykling (UCI): sprint (2011, 2016) och keirin (2013)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jason_Kenny"
+		}
+	],
+	"wikipedia": {
+		"en": "Jason Kenny",
+		"sv": "Jason Kenny"
+	},
+	"image": {
+		"file": "Jason Kenny.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Jason_Kenny.jpg",
+		"author": "Nicola",
+		"authorUrl": "https://de.wikipedia.org/wiki/Benutzer:Nicola",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Jason Kenny.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

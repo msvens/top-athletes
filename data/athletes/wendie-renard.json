@@ -1,0 +1,87 @@
+{
+	"id": "Q437048",
+	"slug": "wendie-renard",
+	"name": "Wendie Renard",
+	"summary": {
+		"en": "Captain of the Lyon dynasty with eight Champions League titles and a record 19 French titles. Women's football has a huge, global field but far less money than the men's game.",
+		"sv": "Lagkapten i Lyondynastin med åtta Champions League-titlar och rekordmånga 19 franska titlar. Damfotbollen har en enorm, global konkurrens men betydligt mindre pengar än herrfotbollen."
+	},
+	"sport": "football",
+	"discipline": {
+		"en": "Centre-back",
+		"sv": "Mittback"
+	},
+	"gender": "f",
+	"countries": ["FRA"],
+	"career": {
+		"start": 2006,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 84,
+			"rationale": {
+				"en": "The best centre-back in women's football through Lyon's 2016–2020 run of five straight Champions League titles.",
+				"sv": "Damfotbollens bästa mittback under Lyons svit 2016–2020 med fem raka Champions League-titlar."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "A first-choice defender for Lyon and France for nearly two decades, still captaining Lyon.",
+				"sv": "Given i backlinjen för Lyon och Frankrike i närmare två decennier och fortfarande lagkapten i Lyon."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "Women's club football grew far more professional during her career but stayed thinner than today.",
+				"sv": "Damernas klubbfotboll blev långt mer professionell under hennes karriär men hade tunnare konkurrens än i dag."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A leading figure of French women's football; famous mainly within the sport's audience.",
+				"sv": "En ledande gestalt i fransk damfotboll; berömd främst bland idrottens egen publik."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight UEFA Women's Champions League titles with Lyon.",
+				"sv": "Åtta titlar i UEFA Women's Champions League med Lyon."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wendie_Renard"
+		},
+		{
+			"text": {
+				"en": "A record 19 French league titles, all with Lyon.",
+				"sv": "Rekordmånga 19 franska ligatitlar, alla med Lyon."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wendie_Renard"
+		},
+		{
+			"text": {
+				"en": "Over 160 caps for France.",
+				"sv": "Över 160 landskamper för Frankrike."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wendie_Renard"
+		}
+	],
+	"wikipedia": {
+		"en": "Wendie Renard",
+		"sv": "Wendie Renard"
+	},
+	"image": {
+		"file": "2019-05-18 Fußball, Frauen, UEFA Women's Champions League, Olympique Lyonnais - FC Barcelona StP 0143 LR10 by Stepro.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:2019-05-18_Fu%C3%9Fball,_Frauen,_UEFA_Women%27s_Champions_League,_Olympique_Lyonnais_-_FC_Barcelona_StP_0143_LR10_by_Stepro.jpg",
+		"author": "Steffen Prößdorf",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Stepro",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "2019-05-18 Fußball, Frauen, UEFA Women's Champions League, Olympique Lyonnais - FC Barcelona StP 0143 LR10 by Stepro.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

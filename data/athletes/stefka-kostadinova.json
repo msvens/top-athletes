@@ -1,0 +1,83 @@
+{
+	"id": "Q232008",
+	"slug": "stefka-kostadinova",
+	"name": "Stefka Kostadinova",
+	"summary": {
+		"en": "Her 2.09 m high jump world record stood for 37 years, backed by Olympic gold in 1996 and two world titles. Athletics is truly global, but its modest prize money holds her back.",
+		"sv": "Hennes världsrekord i höjdhopp på 2,09 m stod sig i 37 år, och till det kommer OS-guld 1996 och två VM-guld. Friidrotten är verkligt global, men de blygsamma prispengarna håller henne tillbaka."
+	},
+	"sport": "athletics",
+	"gender": "f",
+	"countries": ["BUL"],
+	"career": {
+		"start": 1985,
+		"end": 1997
+	},
+	"scores": {
+		"peak": {
+			"value": 91,
+			"rationale": {
+				"en": "Set a world record that lasted 37 years and dominated women's high jump in the late 1980s.",
+				"sv": "Satte ett världsrekord som stod sig i 37 år och dominerade damernas höjdhopp i slutet av 1980-talet."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "Won global titles from 1985 to 1997, including world gold eight years apart in 1987 and 1995.",
+				"sv": "Vann globala titlar från 1985 till 1997, bland annat VM-guld med åtta års mellanrum, 1987 och 1995."
+			}
+		},
+		"fieldDepth": {
+			"value": 80,
+			"rationale": {
+				"en": "A strong Cold War-era field, though the 1984 boycott and state doping programmes distorted it.",
+				"sv": "Ett starkt startfält under kalla kriget, även om bojkotten 1984 och statliga dopningsprogram snedvred konkurrensen."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "A sporting hero in Bulgaria, but known mainly to athletics followers elsewhere.",
+				"sv": "En idrottshjälte i Bulgarien, men på andra håll mest känd bland friidrottsföljare."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "High jump world record of 2.09 m at the 1987 World Championships, unbroken until 2024.",
+				"sv": "Världsrekord i höjdhopp på 2,09 m vid VM 1987, oslaget fram till 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Stefka_Kostadinova"
+		},
+		{
+			"text": {
+				"en": "Olympic champion in 1996 and silver medallist in 1988.",
+				"sv": "Olympisk mästare 1996 och silvermedaljör 1988."
+			},
+			"source": "https://en.wikipedia.org/wiki/Stefka_Kostadinova"
+		},
+		{
+			"text": {
+				"en": "World champion in 1987 and 1995 and five-time world indoor champion.",
+				"sv": "Världsmästare 1987 och 1995 samt femfaldig inomhusvärldsmästare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Stefka_Kostadinova"
+		}
+	],
+	"wikipedia": {
+		"en": "Stefka Kostadinova",
+		"sv": "Stefka Kostadinova"
+	},
+	"image": {
+		"file": "Stefka Kostadinova.JPG",
+		"page": "https://commons.wikimedia.org/wiki/File:Stefka_Kostadinova.JPG",
+		"author": "Mbx",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Mbx",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Stefka Kostadinova.JPG|auto"
+	},
+	"researched": "2026-12-05"
+}

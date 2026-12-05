@@ -1,0 +1,83 @@
+{
+	"id": "Q27194",
+	"slug": "lorena-ochoa",
+	"name": "Lorena Ochoa",
+	"summary": {
+		"en": "158 straight weeks as world No. 1 and four Player of the Year awards in a row, but only two majors before retiring at 28. Women's golf pays well for a women's sport but draws fewer nations.",
+		"sv": "158 raka veckor som världsetta och fyra raka utmärkelser som årets spelare, men bara två majorsegrar innan hon slutade vid 28. Damgolfen betalar bra för att vara damidrott men lockar färre nationer."
+	},
+	"sport": "golf",
+	"gender": "f",
+	"countries": ["MEX"],
+	"career": {
+		"start": 2003,
+		"end": 2010
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Clear world No. 1 from 2007 to 2010 with four straight Player of the Year awards, though she won only two majors.",
+				"sv": "Klar världsetta 2007–2010 och utsedd till årets spelare fyra år i rad, även om hon bara vann två majors."
+			}
+		},
+		"longevity": {
+			"value": 60,
+			"rationale": {
+				"en": "About four years at the very top before retiring at 28 in 2010.",
+				"sv": "Omkring fyra år i den absoluta toppen innan hon slutade 2010, 28 år gammal."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "A deep, increasingly global LPGA with a fast-rising Korean contingent, close to today's field.",
+				"sv": "En bred och alltmer global LPGA-tour med en snabbt växande koreansk skara, nära dagens konkurrens."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "Latin America's first golf superstar and a national hero in Mexico.",
+				"sv": "Latinamerikas första superstjärna i golf och nationalhjälte i Mexiko."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "27 LPGA Tour wins, including the 2007 Women's British Open and the 2008 Kraft Nabisco Championship.",
+				"sv": "27 segrar på LPGA-touren, däribland Women's British Open 2007 och Kraft Nabisco Championship 2008."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lorena_Ochoa"
+		},
+		{
+			"text": {
+				"en": "World No. 1 for 158 consecutive weeks, from April 2007 until her retirement in May 2010.",
+				"sv": "Världsetta i 158 raka veckor, från april 2007 tills hon avslutade karriären i maj 2010."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lorena_Ochoa"
+		},
+		{
+			"text": {
+				"en": "LPGA Player of the Year four years running, 2006–2009.",
+				"sv": "Årets spelare på LPGA-touren fyra år i rad, 2006–2009."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lorena_Ochoa"
+		}
+	],
+	"wikipedia": {
+		"en": "Lorena Ochoa",
+		"sv": "Lorena Ochoa"
+	},
+	"image": {
+		"file": "2009 Women's British Open - Lorena Ochoa (5).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:2009_Women%27s_British_Open_-_Lorena_Ochoa_(5).jpg",
+		"author": "Wojciech Migda ( wmigda )",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Wmigda",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "2009 Women's British Open - Lorena Ochoa (5).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

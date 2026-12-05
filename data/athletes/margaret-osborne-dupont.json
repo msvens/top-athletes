@@ -1,0 +1,83 @@
+{
+	"id": "Q53411",
+	"slug": "margaret-osborne-dupont",
+	"name": "Margaret Osborne duPont",
+	"summary": {
+		"en": "37 Grand Slam titles, six in singles, and world No. 1 from 1947 to 1950. Tennis reaches many nations and pays well, but she shared the top with Louise Brough, which holds her back.",
+		"sv": "37 Grand Slam-titlar, varav sex i singel, och världsetta från 1947 till 1950. Tennisen når många nationer och betalar bra, men hon delade toppen med Louise Brough, vilket håller henne tillbaka."
+	},
+	"sport": "tennis",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1938,
+		"end": 1962
+	},
+	"scores": {
+		"peak": {
+			"value": 84,
+			"rationale": {
+				"en": "World No. 1 from 1947 to 1950 with six singles majors, sharing the top with doubles partner Louise Brough.",
+				"sv": "Världsetta från 1947 till 1950 med sex Grand Slam-titlar i singel, men delade toppen med dubbelpartnern Louise Brough."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "Singles peak lasted about five years, but she won major doubles titles from 1941 to 1962.",
+				"sv": "Toppen i singel varade omkring fem år, men hon vann Grand Slam-titlar i dubbel från 1941 till 1962."
+			}
+		},
+		"fieldDepth": {
+			"value": 48,
+			"rationale": {
+				"en": "Amateur, war-disrupted women's tennis dominated by Americans and closed to professionals.",
+				"sv": "Amatörtennis på damsidan, störd av kriget, dominerad av amerikanskor och stängd för proffs."
+			}
+		},
+		"culturalImpact": {
+			"value": 40,
+			"rationale": {
+				"en": "Respected within tennis as a doubles great, little known outside the sport.",
+				"sv": "Respekterad inom tennisen som en av de stora i dubbel, föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "37 Grand Slam titles: 6 singles, 21 women's doubles and 10 mixed doubles.",
+				"sv": "37 Grand Slam-titlar: 6 i singel, 21 i damdubbel och 10 i mixeddubbel."
+			},
+			"source": "https://en.wikipedia.org/wiki/Margaret_Osborne_duPont"
+		},
+		{
+			"text": {
+				"en": "Singles titles at the French Championships (1946, 1949), Wimbledon (1947) and the U.S. Championships (1948–1950).",
+				"sv": "Singeltitlar i franska mästerskapen (1946, 1949), Wimbledon (1947) och amerikanska mästerskapen (1948–1950)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Margaret_Osborne_duPont"
+		},
+		{
+			"text": {
+				"en": "Unbeaten in ten Wightman Cup ties from 1938 to 1958.",
+				"sv": "Obesegrad i tio Wightman Cup-möten från 1938 till 1958."
+			},
+			"source": "https://en.wikipedia.org/wiki/Margaret_Osborne_duPont"
+		}
+	],
+	"wikipedia": {
+		"en": "Margaret Osborne duPont",
+		"sv": "Margaret Osborne duPont"
+	},
+	"image": {
+		"file": "Margaret Osborne y A. Louise Brough. - El Gráfico 1428.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Margaret_Osborne_y_A._Louise_Brough._-_El_Gr%C3%A1fico_1428.jpg",
+		"author": "El Gráfico",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Margaret Osborne y A. Louise Brough. - El Gráfico 1428.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

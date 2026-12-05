@@ -1,0 +1,87 @@
+{
+	"id": "Q272598",
+	"slug": "laura-kenny",
+	"name": "Laura Kenny",
+	"summary": {
+		"en": "Five Olympic golds, the most of any British woman, including omnium and team pursuit doubles in 2012 and 2016. Women's track cycling has a tiny player pool and few serious nations, which holds her back.",
+		"sv": "Fem OS-guld, flest av alla brittiska kvinnor, däribland dubbeln i omnium och lagförföljelse både 2012 och 2016. Damernas bancykling har få utövare och få seriösa nationer, vilket håller henne tillbaka."
+	},
+	"sport": "track-cycling",
+	"discipline": {
+		"en": "Endurance events (omnium, team pursuit, madison)",
+		"sv": "Uthållighetsgrenar (omnium, lagförföljelse, madison)"
+	},
+	"gender": "f",
+	"countries": ["GBR"],
+	"career": {
+		"start": 2010,
+		"end": 2024
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Won the omnium and team pursuit at both London 2012 and Rio 2016, the best endurance rider of that span.",
+				"sv": "Vann omnium och lagförföljelse både i London 2012 och i Rio 2016, periodens bästa uthållighetscyklist."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "Won world or Olympic titles from 2011 to 2021, ending with madison gold in Tokyo.",
+				"sv": "Vann VM- eller OS-titlar från 2011 till 2021, med guldet i madison i Tokyo som avslutning."
+			}
+		},
+		"fieldDepth": {
+			"value": 80,
+			"rationale": {
+				"en": "A strong but narrow women's endurance field, led by Britain, the USA, Australia, the Netherlands and Italy.",
+				"sv": "Stark men smal konkurrens i damernas uthållighetsgrenar, ledd av Storbritannien, USA, Australien, Nederländerna och Italien."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "Made a dame and a familiar face in Britain as half of its most decorated Olympic couple.",
+				"sv": "Adlad till Dame och ett välbekant ansikte i Storbritannien som ena halvan av landets mest meriterade OS-par."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five Olympic gold medals: team pursuit and omnium (2012, 2016) and madison (2020), plus a 2020 team pursuit silver.",
+				"sv": "Fem OS-guld: lagförföljelse och omnium (2012, 2016) och madison (2020), plus silver i lagförföljelse 2020."
+			},
+			"source": "https://en.wikipedia.org/wiki/Laura_Kenny"
+		},
+		{
+			"text": {
+				"en": "Seven world titles: team pursuit (2011–2014), omnium (2012, 2016) and scratch (2016).",
+				"sv": "Sju VM-titlar: lagförföljelse (2011–2014), omnium (2012, 2016) och scratch (2016)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Laura_Kenny"
+		},
+		{
+			"text": {
+				"en": "14 European Championship titles.",
+				"sv": "14 EM-titlar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Laura_Kenny"
+		}
+	],
+	"wikipedia": {
+		"en": "Laura Kenny",
+		"sv": "Laura Kenny"
+	},
+	"image": {
+		"file": "2015 UEC Track Elite European Championships 118.JPG",
+		"page": "https://commons.wikimedia.org/wiki/File:2015_UEC_Track_Elite_European_Championships_118.JPG",
+		"author": "Nicola",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Nicola",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "2015 UEC Track Elite European Championships 118.JPG|auto"
+	},
+	"researched": "2026-12-05"
+}

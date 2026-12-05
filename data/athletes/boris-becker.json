@@ -1,0 +1,83 @@
+{
+	"id": "Q76334",
+	"slug": "boris-becker",
+	"name": "Boris Becker",
+	"summary": {
+		"en": "Six Grand Slam titles, starting with Wimbledon at 17, the youngest men's champion. Tennis pays well and reaches many nations, but he shared his era with Lendl, Edberg and later Sampras.",
+		"sv": "Sex Grand Slam-titlar, med start i Wimbledon som 17-åring, den yngste mästaren på herrsidan. Tennisen betalar bra och når många länder, men han delade sin era med Lendl, Edberg och senare Sampras."
+	},
+	"sport": "tennis",
+	"gender": "m",
+	"countries": ["GER"],
+	"career": {
+		"start": 1984,
+		"end": 1999
+	},
+	"scores": {
+		"peak": {
+			"value": 84,
+			"rationale": {
+				"en": "Six majors and briefly world No. 1, but shared the top with Lendl, Edberg and Wilander.",
+				"sv": "Sex Grand Slam-titlar och en kort tid världsetta, men delade toppen med Lendl, Edberg och Wilander."
+			}
+		},
+		"longevity": {
+			"value": 85,
+			"rationale": {
+				"en": "A major winner from 1985 to 1996 and a top-ten player for most of those years.",
+				"sv": "Vann Grand Slam-titlar från 1985 till 1996 och tillhörde världens topp tio under större delen av den tiden."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "A fully professional Open-era field, slightly less global than today's.",
+				"sv": "Helt professionell konkurrens under den öppna eran, något mindre global än dagens."
+			}
+		},
+		"culturalImpact": {
+			"value": 78,
+			"rationale": {
+				"en": "His teenage Wimbledon win set off a tennis boom in Germany and made him a national icon.",
+				"sv": "Wimbledonsegern som tonåring satte igång en tennisboom i Tyskland och gjorde honom till en nationalikon."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Six Grand Slam singles titles: Wimbledon in 1985, 1986 and 1989, the 1989 US Open and the Australian Open in 1991 and 1996.",
+				"sv": "Sex Grand Slam-titlar i singel: Wimbledon 1985, 1986 och 1989, US Open 1989 och Australian Open 1991 och 1996."
+			},
+			"source": "https://en.wikipedia.org/wiki/Boris_Becker"
+		},
+		{
+			"text": {
+				"en": "Won Wimbledon at 17 in 1985, the youngest men's Grand Slam singles champion at the time.",
+				"sv": "Vann Wimbledon 1985 som 17-åring, då den yngste Grand Slam-mästaren i herrsingel."
+			},
+			"source": "https://en.wikipedia.org/wiki/Boris_Becker"
+		},
+		{
+			"text": {
+				"en": "World No. 1, three year-end championship titles and two Davis Cups with West Germany.",
+				"sv": "Världsetta, tre titlar i säsongsavslutande mästerskap och två Davis Cup-titlar med Västtyskland."
+			},
+			"source": "https://en.wikipedia.org/wiki/Boris_Becker"
+		}
+	],
+	"wikipedia": {
+		"en": "Boris Becker",
+		"sv": "Boris Becker"
+	},
+	"image": {
+		"file": "Boris Becker - 2019102190927 2019-04-12 Radio Regenbogen Award 2019 - Sven - 1D X MK II - 0283 - B70I6481-2.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Boris_Becker_-_2019102190927_2019-04-12_Radio_Regenbogen_Award_2019_-_Sven_-_1D_X_MK_II_-_0283_-_B70I6481-2.jpg",
+		"author": "Sven Mandel",
+		"authorUrl": null,
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Boris Becker - 2019102190927 2019-04-12 Radio Regenbogen Award 2019 - Sven - 1D X MK II - 0283 - B70I6481-2.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

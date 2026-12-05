@@ -1,0 +1,83 @@
+{
+	"id": "Q552828",
+	"slug": "ty-cobb",
+	"name": "Ty Cobb",
+	"summary": {
+		"en": "A record 12 batting titles and a .366 career average. Baseball is played seriously in few countries, and his career predates TV money, so MLB's later riches count for less.",
+		"sv": "Rekordet 12 slagtitlar och ett slaggenomsnitt på 0,366 under karriären. Baseboll spelas på allvar i få länder, och han spelade före tv-pengarnas tid, så MLB:s senare rikedomar väger mindre."
+	},
+	"sport": "baseball",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1905,
+		"end": 1928
+	},
+	"scores": {
+		"peak": {
+			"value": 91,
+			"rationale": {
+				"en": "Won nine straight batting titles from 1907 to 1915, the best hitter of the dead-ball era by a wide margin.",
+				"sv": "Vann nio raka slagtitlar 1907–1915 och var med bred marginal den bästa slagmannen under dead ball-eran."
+			}
+		},
+		"longevity": {
+			"value": 96,
+			"rationale": {
+				"en": "An elite hitter for about twenty seasons, still batting over .350 in his final years.",
+				"sv": "En slagman i eliten under omkring tjugo säsonger, som ännu under sina sista år hade över 0,350 i slaggenomsnitt."
+			}
+		},
+		"fieldDepth": {
+			"value": 40,
+			"rationale": {
+				"en": "A dead-ball-era MLB that excluded Black players and drew almost entirely on American talent.",
+				"sv": "Dead ball-erans MLB, som stängde ute svarta spelare och nästan uteslutande hämtade sina talanger från USA."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "The top vote-getter in the first Hall of Fame class, though famous within America and baseball rather than beyond.",
+				"sv": "Fick flest röster i den första omgången invalda i Hall of Fame, men var känd främst i USA och inom basebollen snarare än utanför."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "12 American League batting titles, the most of any player.",
+				"sv": "12 slagtitlar i American League, flest av alla spelare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ty_Cobb"
+		},
+		{
+			"text": {
+				"en": "A .366 career batting average and 4,189 hits, a record until 1985.",
+				"sv": "Slaggenomsnitt på 0,366 under karriären och 4 189 hits, ett rekord som stod sig till 1985."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ty_Cobb"
+		},
+		{
+			"text": {
+				"en": "Received the most votes in the inaugural 1936 Hall of Fame election (222 of 226).",
+				"sv": "Fick flest röster i det allra första valet till Hall of Fame 1936 (222 av 226)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ty_Cobb"
+		}
+	],
+	"wikipedia": {
+		"en": "Ty Cobb",
+		"sv": "Ty Cobb"
+	},
+	"image": {
+		"file": "1913 Ty Cobb portrait photo.png",
+		"page": "https://commons.wikimedia.org/wiki/File:1913_Ty_Cobb_portrait_photo.png",
+		"author": "International Film Service",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "1913 Ty Cobb portrait photo.png|auto"
+	},
+	"researched": "2026-12-05"
+}

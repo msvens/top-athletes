@@ -1,0 +1,83 @@
+{
+	"id": "Q7169410",
+	"slug": "pernille-harder",
+	"name": "Pernille Harder",
+	"summary": {
+		"en": "Twice UEFA Women's Player of the Year and Denmark's all-time top scorer, but without a Champions League or major international title. Women's football is widely played but pays far less than the men's game.",
+		"sv": "Två gånger utsedd till Uefas bästa kvinnliga spelare och Danmarks bästa målskytt genom tiderna, men utan någon Champions League-titel eller stor mästerskapstitel med landslaget. Damfotbollen har stor spridning men betalar långt sämre än herrfotbollen."
+	},
+	"sport": "football",
+	"gender": "f",
+	"countries": ["DEN"],
+	"career": {
+		"start": 2007,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 84,
+			"rationale": {
+				"en": "Among the world's best around 2017–2020 and Ballon d'Or runner-up in 2018, but never won the biggest trophies.",
+				"sv": "Bland världens bästa omkring 2017–2020 och tvåa i Ballon d'Or 2018, men vann aldrig de största titlarna."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "A top European forward for over a decade, from Linköping through Wolfsburg, Chelsea and Bayern.",
+				"sv": "En av Europas främsta anfallare i över ett decennium, från Linköping via Wolfsburg och Chelsea till Bayern."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "The modern, increasingly professional and global women's game.",
+				"sv": "Den moderna damfotbollen, alltmer professionell och global."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A national star in Denmark and a well-known figure among women's football fans.",
+				"sv": "En nationell stjärna i Danmark och ett välkänt namn bland damfotbollens supportrar."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "UEFA Women's Player of the Year in 2018 and 2020, the first to win it twice.",
+				"sv": "Utsedd till Uefas bästa kvinnliga spelare 2018 och 2020, som första spelare att få utmärkelsen två gånger."
+			},
+			"source": "https://en.wikipedia.org/wiki/Pernille_Harder"
+		},
+		{
+			"text": {
+				"en": "Denmark's all-time leading goalscorer, male or female; captained the team to the Euro 2017 final.",
+				"sv": "Danmarks bästa målskytt genom tiderna, herrar och damer inräknade; lagkapten när landslaget gick till final i EM 2017."
+			},
+			"source": "https://en.wikipedia.org/wiki/Pernille_Harder"
+		},
+		{
+			"text": {
+				"en": "Ballon d'Or runner-up in 2018; became the world's most expensive female footballer when she joined Chelsea in 2020.",
+				"sv": "Tvåa i Ballon d'Or 2018; blev världens dyraste kvinnliga fotbollsspelare vid övergången till Chelsea 2020."
+			},
+			"source": "https://en.wikipedia.org/wiki/Pernille_Harder"
+		}
+	],
+	"wikipedia": {
+		"en": "Pernille Harder",
+		"sv": "Pernille Harder"
+	},
+	"image": {
+		"file": "20170706 OEFB AUT-DEN Pernille Harder DSC 8228.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:20170706_OEFB_AUT-DEN_Pernille_Harder_DSC_8228.jpg",
+		"author": "Granada",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Granada",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "20170706 OEFB AUT-DEN Pernille Harder DSC 8228.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

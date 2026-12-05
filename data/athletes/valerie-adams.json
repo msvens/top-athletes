@@ -1,0 +1,87 @@
+{
+	"id": "Q6357",
+	"slug": "valerie-adams",
+	"name": "Valerie Adams",
+	"summary": {
+		"en": "Two Olympic and four straight world shot put titles, plus a 56-meet winning streak. Athletics reaches nearly every nation, but its modest prize money holds her back.",
+		"sv": "Två OS-guld och fyra raka VM-guld i kulstötning, plus en svit på 56 vunna tävlingar i rad. Friidrotten når nästan alla nationer, men de blygsamma prispengarna håller henne tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Shot put",
+		"sv": "Kulstötning"
+	},
+	"gender": "f",
+	"countries": ["NZL"],
+	"career": {
+		"start": 2002,
+		"end": 2021
+	},
+	"scores": {
+		"peak": {
+			"value": 91,
+			"rationale": {
+				"en": "Four straight world titles and 56 consecutive wins from 2010 to 2015, the clearest dominance in modern women's shot put.",
+				"sv": "Fyra raka VM-guld och 56 segrar i följd 2010–2015, den tydligaste dominansen i modern kulstötning för damer."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "Won Olympic medals at four Games, from gold in 2008 to bronze in 2021.",
+				"sv": "Tog OS-medaljer vid fyra olympiska spel, från guld 2008 till brons 2021."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A global event, though women's shot put is contested seriously by fewer nations than the running events.",
+				"sv": "En global gren, även om färre nationer satsar seriöst på kulstötning för damer än på löpgrenarna."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A household name and dame in New Zealand; famous within athletics elsewhere.",
+				"sv": "Ett välkänt namn i Nya Zeeland, där hon även adlats till dame; i övriga världen känd inom friidrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic shot put champion in 2008 and 2012, with silver in 2016 and bronze in 2021.",
+				"sv": "Olympisk mästare i kulstötning 2008 och 2012, samt OS-silver 2016 och OS-brons 2021."
+			},
+			"source": "https://en.wikipedia.org/wiki/Valerie_Adams"
+		},
+		{
+			"text": {
+				"en": "Four world outdoor titles (2007–2013) and four world indoor titles (2008–2014).",
+				"sv": "Fyra VM-guld utomhus (2007–2013) och fyra VM-guld inomhus (2008–2014)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Valerie_Adams"
+		},
+		{
+			"text": {
+				"en": "Won 56 consecutive elite competitions from 2010 to 2015.",
+				"sv": "Vann 56 elittävlingar i rad 2010–2015."
+			},
+			"source": "https://en.wikipedia.org/wiki/Valerie_Adams"
+		}
+	],
+	"wikipedia": {
+		"en": "Valerie Adams",
+		"sv": "Valerie Adams"
+	},
+	"image": {
+		"file": "Valerie Vili Berlin 2009-2.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Valerie_Vili_Berlin_2009-2.jpg",
+		"author": "Valerie_Vili_Berlin_2009.JPG : Erik van Leeuwen derivative work: MachoCarioca ( talk )",
+		"authorUrl": "https://commons.wikimedia.org/wiki/File:Valerie_Vili_Berlin_2009.JPG",
+		"license": "GFDL",
+		"licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+		"rendered": "Valerie Vili Berlin 2009-2.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

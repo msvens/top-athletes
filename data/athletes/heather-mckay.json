@@ -1,0 +1,82 @@
+{
+	"id": "Q538855",
+	"slug": "heather-mckay",
+	"name": "Heather McKay",
+	"summary": {
+		"en": "Lost only two matches in about two decades and won 16 straight British Opens. Squash's small player pool, few nations and modest prize money hold her back.",
+		"sv": "Förlorade bara två matcher på omkring två decennier och vann British Open 16 gånger i rad. Squashens begränsade antal utövare, få nationer och blygsamma prispengar håller henne tillbaka."
+	},
+	"sport": "squash",
+	"gender": "f",
+	"countries": ["AUS"],
+	"career": {
+		"start": 1960,
+		"end": 1979
+	},
+	"scores": {
+		"peak": {
+			"value": 99,
+			"rationale": {
+				"en": "Lost just two matches in her whole career and went unbeaten from 1962 until retiring in 1979.",
+				"sv": "Förlorade bara två matcher under hela karriären och var obesegrad från 1962 tills hon slutade 1979."
+			}
+		},
+		"longevity": {
+			"value": 96,
+			"rationale": {
+				"en": "Unbeatable for about 17 years, from 1962 to her second world title in 1979.",
+				"sv": "Oslagbar i omkring 17 år, från 1962 till den andra världsmästartiteln 1979."
+			}
+		},
+		"fieldDepth": {
+			"value": 45,
+			"rationale": {
+				"en": "A small, mostly amateur field drawn from Britain, Australia and a few Commonwealth nations.",
+				"sv": "Ett litet startfält, mest amatörer, från Storbritannien, Australien och några få andra samväldesländer."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A legend within squash and an Australian sporting great, little known beyond the sport.",
+				"sv": "En legend inom squashen och en av Australiens stora idrottare, men föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "16 consecutive British Open titles, 1962–1977.",
+				"sv": "16 raka titlar i British Open, 1962–1977."
+			},
+			"source": "https://en.wikipedia.org/wiki/Heather_McKay"
+		},
+		{
+			"text": {
+				"en": "World Open champion in 1976 and 1979, and 14 Australian championships.",
+				"sv": "Vinnare av World Open 1976 och 1979 samt 14 australiska mästerskapstitlar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Heather_McKay"
+		},
+		{
+			"text": {
+				"en": "Lost only two matches in her squash career; later a world No. 1 in professional racquetball.",
+				"sv": "Förlorade bara två matcher under squashkarriären; senare världsetta i professionell racquetball."
+			},
+			"source": "https://en.wikipedia.org/wiki/Heather_McKay"
+		}
+	],
+	"wikipedia": {
+		"en": "Heather McKay"
+	},
+	"image": {
+		"file": "Heather McKay playing racquetball (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Heather_McKay_playing_racquetball_(cropped).jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Heather McKay playing racquetball (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

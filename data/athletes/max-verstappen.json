@@ -1,0 +1,87 @@
+{
+	"id": "Q2239218",
+	"slug": "max-verstappen",
+	"name": "Max Verstappen",
+	"summary": {
+		"en": "Four straight world titles, including a record 19 wins in one season. Motorsport pays very well, but only a small pool of drivers from a few dozen nations can realistically compete.",
+		"sv": "Fyra raka VM-titlar, däribland rekordet 19 segrar under en säsong. Motorsporten betalar mycket bra, men bara en liten skara förare från några dussin nationer kan realistiskt sett vara med och konkurrera."
+	},
+	"sport": "motorsport",
+	"discipline": {
+		"en": "Formula One",
+		"sv": "Formel 1"
+	},
+	"gender": "m",
+	"countries": ["NED"],
+	"career": {
+		"start": 2015,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Four straight titles 2021–2024 and 19 wins from 22 races in 2023, but fewer titles than Schumacher or Hamilton.",
+				"sv": "Fyra raka titlar 2021–2024 och 19 segrar på 22 lopp 2023, men färre titlar än Schumacher och Hamilton."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "Has won races in every season from 2016 to 2026, finishing runner-up in 2025 and 2026.",
+				"sv": "Har vunnit lopp varje säsong från 2016 till 2026 och slutat tvåa i VM 2025 och 2026."
+			}
+		},
+		"fieldDepth": {
+			"value": 98,
+			"rationale": {
+				"en": "The modern F1 grid is the global elite of car racing.",
+				"sv": "Det moderna F1-startfältet är bilsportens globala elit."
+			}
+		},
+		"culturalImpact": {
+			"value": 75,
+			"rationale": {
+				"en": "A global star who drew huge Dutch crowds and new audiences to Formula One.",
+				"sv": "En global stjärna som lockat enorma holländska publikskaror och ny publik till Formel 1."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Formula One World Champion four years running, 2021–2024.",
+				"sv": "Världsmästare i Formel 1 fyra år i rad, 2021–2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Max_Verstappen"
+		},
+		{
+			"text": {
+				"en": "Record 19 Grand Prix wins in a single season (2023).",
+				"sv": "Rekordet 19 Grand Prix-segrar under en och samma säsong (2023)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Max_Verstappen"
+		},
+		{
+			"text": {
+				"en": "75 Grand Prix wins through 2026; the youngest Grand Prix winner, at 18 in 2016.",
+				"sv": "75 Grand Prix-segrar till och med 2026; den yngste segraren i ett Grand Prix, som 18-åring 2016."
+			},
+			"source": "https://en.wikipedia.org/wiki/Max_Verstappen"
+		}
+	],
+	"wikipedia": {
+		"en": "Max Verstappen",
+		"sv": "Max Verstappen"
+	},
+	"image": {
+		"file": "2024-08-25 Motorsport, Formel 1, Großer Preis der Niederlande 2024 STP 3973 by Stepro (portrait cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_(portrait_cropped).jpg",
+		"author": "Steffen Prößdorf",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Stepro",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "2024-08-25 Motorsport, Formel 1, Großer Preis der Niederlande 2024 STP 3973 by Stepro (portrait cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

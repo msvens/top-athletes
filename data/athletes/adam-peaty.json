@@ -1,0 +1,87 @@
+{
+	"id": "Q17465546",
+	"slug": "adam-peaty",
+	"name": "Adam Peaty",
+	"summary": {
+		"en": "Unbeaten in major 100 m breaststroke finals for eight years, with two Olympic golds and the first swims under 58 and 57 seconds. Swimming is global but pays little, which holds him back.",
+		"sv": "Obesegrad i stora finaler på 100 m bröstsim i åtta år, med två OS-guld och de första loppen under 58 och 57 sekunder. Simningen är global men betalar dåligt, vilket håller honom tillbaka."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Breaststroke",
+		"sv": "Bröstsim"
+	},
+	"gender": "m",
+	"countries": ["GBR"],
+	"career": {
+		"start": 2013,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Unbeaten in 100 m breaststroke finals from 2014 to 2022 with record margins, though dominant in only one event.",
+				"sv": "Obesegrad i finaler på 100 m bröstsim 2014–2022 med rekordstora marginaler, men dominant i bara en gren."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "World-class from 2014, and still an Olympic medallist in 2024, ten years later.",
+				"sv": "I världsklass från 2014, och fortfarande OS-medaljör 2024, tio år senare."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "A fully global, modern breaststroke field.",
+				"sv": "Modern, helt global konkurrens i bröstsim."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A well-known sports figure in Britain, open about mental health, but little known beyond swimming elsewhere.",
+				"sv": "En välkänd idrottsprofil i Storbritannien som talat öppet om psykisk hälsa, men föga känd utanför simningen i andra länder."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic 100 m breaststroke champion in 2016 and 2021, and silver medallist in 2024.",
+				"sv": "OS-guld på 100 m bröstsim 2016 och 2021 samt OS-silver 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Adam_Ramsay-Peaty"
+		},
+		{
+			"text": {
+				"en": "World champion in the 50 m and 100 m breaststroke in 2015, 2017 and 2019.",
+				"sv": "Världsmästare på 50 m och 100 m bröstsim 2015, 2017 och 2019."
+			},
+			"source": "https://en.wikipedia.org/wiki/Adam_Ramsay-Peaty"
+		},
+		{
+			"text": {
+				"en": "First man under 58 and 57 seconds in the 100 m breaststroke, setting 56.88 in 2019.",
+				"sv": "Förste man under 58 och 57 sekunder på 100 m bröstsim, med 56,88 år 2019."
+			},
+			"source": "https://en.wikipedia.org/wiki/Adam_Ramsay-Peaty"
+		}
+	],
+	"wikipedia": {
+		"en": "Adam Ramsay-Peaty",
+		"sv": "Adam Peaty"
+	},
+	"image": {
+		"file": "Adam Peaty Olympics 2016 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Adam_Peaty_Olympics_2016_(cropped).jpg",
+		"author": "Fernando Frazão/Agência Brasil",
+		"authorUrl": null,
+		"license": "CC BY 3.0 br",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+		"rendered": "Adam Peaty Olympics 2016 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

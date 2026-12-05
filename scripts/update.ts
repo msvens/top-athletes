@@ -15,6 +15,7 @@
  *   --target <n>        dataset size to aim for (default 500)
  *   --limit <n>         at most n new athletes this run (default: all that are needed)
  *   --concurrency <n>   parallel skill runs (default 8)
+ *   --recalibrate       calibrate every sport, not just those that gained athletes
  *   --refresh-active    also re-research active athletes not researched for six months
  *   --no-find           only work through what is already queued
  *   --model <m>         model for the skill runs (default: Claude Code's default)
@@ -74,6 +75,7 @@ const { values: opt } = parseArgs({
 		target: { type: 'string', default: '500' },
 		limit: { type: 'string' },
 		concurrency: { type: 'string', default: '8' },
+		recalibrate: { type: 'boolean', default: false },
 		'refresh-active': { type: 'boolean', default: false },
 		'no-find': { type: 'boolean', default: false },
 		model: { type: 'string' },
@@ -104,6 +106,15 @@ const saveQueue = () => writeJson(QUEUE, queue);
 const today = new Date().toISOString().slice(0, 10);
 
 const run = { started: new Date(), calls: 0, costUsd: 0, failures: [] as string[] };
+
+/**
+ * Set when the run should stop scheduling work: the usage limit was hit, or several runs in a row
+ * ended without a result (the Mac went to sleep, the network dropped). Items whose run was
+ * aborted stay as they were, so the next `pnpm update-athletes` picks them up again.
+ */
+let halted: string | undefined;
+let abortedInARow = 0;
+const MAX_ABORTED_IN_A_ROW = 3;
 
 function log(entry: Record<string, unknown>) {
 	writeFileSync(LOG, `${JSON.stringify({ at: new Date().toISOString(), ...entry })}\n`, {
@@ -136,7 +147,13 @@ async function skill(name: string, args: string, model = opt.model): Promise<Run
 	console.log(
 		`  ${res.ok ? '✓' : '✗'} ${name} ${args} (${seconds}s${res.error ? `: ${res.error}` : ''})`
 	);
-	if (res.error?.startsWith('stopped:')) {
+	if (res.aborted) {
+		abortedInARow++;
+		if (!halted && res.error?.startsWith('stopped:')) halted = res.error;
+		else if (!halted && abortedInARow >= MAX_ABORTED_IN_A_ROW)
+			halted = `stopped: ${abortedInARow} Claude runs in a row ended without a result (asleep or offline?)`;
+	} else abortedInARow = 0;
+	if (res.error?.startsWith('stopped:') && !res.aborted) {
 		// Never fall back to API billing: stop the whole run.
 		console.error(res.error);
 		process.exit(1);
@@ -148,7 +165,7 @@ async function skill(name: string, args: string, model = opt.model): Promise<Run
 async function pool<T>(items: T[], fn: (item: T) => Promise<void>) {
 	let next = 0;
 	const worker = async () => {
-		while (next < items.length) await fn(items[next++]);
+		while (!halted && next < items.length) await fn(items[next++]);
 	};
 	await Promise.all(Array.from({ length: Math.min(concurrency, items.length) }, worker));
 }
@@ -199,7 +216,7 @@ async function find() {
 			target
 		);
 		console.log(`find: round ${round}, ${count} candidates`);
-		if (dryRun) return;
+		if (dryRun || halted) return;
 		rmSync(CANDIDATES, { force: true });
 		const res = await skill('find-athletes', `${count} ${gaps}`);
 		const candidates = readJson<Candidate[]>(CANDIDATES, []);
@@ -260,6 +277,7 @@ async function research() {
 			)
 			.join(' ;; ');
 		const res = await skill('research-athlete', args);
+		if (res.aborted) return;
 		const byName = batchResults(parseResult(res.text), (e) => slugify(String(e.name ?? '')));
 		for (const item of batch) {
 			const next = update(item, afterResearch(item, byName.get(slugify(item.name)) ?? null));
@@ -277,6 +295,7 @@ async function verify() {
 	if (dryRun) return;
 	await pool(chunk(todo, BATCH), async (batch) => {
 		const res = await skill('verify-athlete', batch.map((item) => item.slug).join(' '));
+		if (res.aborted) return;
 		const bySlug = batchResults(parseResult(res.text), (e) => String(e.slug ?? ''));
 		for (const item of batch) {
 			const next = update(item, afterVerify(item, bySlug.get(item.slug!) ?? null));
@@ -348,15 +367,23 @@ if (queue.some((q) => q.status === 'blocked')) {
 await verify();
 
 const newlyVerified = queue.filter((q) => q.status === 'verified' && !verifiedBefore.has(q.slug));
-await calibrate([...new Set(newlyVerified.filter((q) => !q.refresh).map((q) => q.sport))]);
+await calibrate(
+	opt.recalibrate
+		? [...new Set(loadDataset().athletes.map((a) => a.athlete.sport))].sort()
+		: [...new Set(newlyVerified.filter((q) => !q.refresh).map((q) => q.sport))]
+);
 
 await translate();
 
 if (!dryRun) {
 	const slugs = newlyVerified.map((q) => q.slug!);
 	if (slugs.length && !pnpm('data:enrich', ...slugs)) run.failures.push('data:enrich');
+	// Agents write JSON in their own style; format it so `pnpm check` passes.
+	if (!pnpm('format')) run.failures.push('format');
 	if (!pnpm('data:validate')) run.failures.push('data:validate');
 }
+
+if (halted) run.failures.unshift(`${halted}. Rerun \`pnpm update-athletes\` to continue.`);
 
 // ---- summary ----------------------------------------------------------------------------
 

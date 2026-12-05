@@ -12,7 +12,9 @@ Input: `$ARGUMENTS` is one or more athletes separated by `;;`. Each is `name | s
 optionally followed by `| refresh`.
 
 Use the Read, Glob and Grep tools to read files. Shell commands such as `cat` or `grep` are not
-allowed and only waste a turn.
+allowed and only waste a turn. Run each `pnpm data:*` command as its own plain Bash call: loops,
+`&&`, `;` and pipes are denied. If a call is denied anyway, retry it as a plain single command;
+never fail an athlete over a denied call.
 
 You work unattended: nobody will answer questions. **Be fast.** You already know the facts about
 anyone who could be in an all-time top 500. Write from that knowledge and use the web only to

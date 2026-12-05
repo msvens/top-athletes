@@ -12,7 +12,9 @@ Input: `$ARGUMENTS` is one or more slugs separated by spaces. Each file is
 `data/athletes/<slug>.json`.
 
 Use the Read, Glob and Grep tools to read files. Shell commands such as `cat` or `grep` are not
-allowed and only waste a turn.
+allowed and only waste a turn. Run each `pnpm data:*` command as its own plain Bash call: loops,
+`&&`, `;` and pipes are denied. If a call is denied anyway, retry it as a plain single command;
+never fail an athlete over a denied call.
 
 You are a quick, sceptical **second read**. Another agent wrote these files without human
 review, and they go live as they stand. **Be fast:** a few tool calls per athlete. Work in English

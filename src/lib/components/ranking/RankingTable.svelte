@@ -1,0 +1,147 @@
+<script lang="ts">
+	import { goto } from '$app/navigation';
+	import AthletePhoto from '$lib/components/AthletePhoto.svelte';
+	import Flag from '$lib/components/Flag.svelte';
+	import Table from '$lib/components/ui/Table/Table.svelte';
+	import type { TableColumn } from '$lib/components/ui/Table/tableTypes';
+	import type { Language } from '$lib/i18n';
+	import { bandStarts } from '$lib/ranking/explain';
+	import type { RankingRow } from '$lib/ranking/ranking';
+	import type { Countries, SportInfo } from '$lib/ranking/types';
+	import { format, getTranslation } from '$lib/translations';
+
+	let {
+		rows,
+		filtered = false,
+		sports,
+		countries,
+		lang
+	}: {
+		rows: RankingRow[];
+		/** A filter narrows the list: show the overall rank in brackets after the filtered one. */
+		filtered?: boolean;
+		sports: Record<string, SportInfo>;
+		countries: Countries;
+		lang: Language;
+	} = $props();
+
+	const t = $derived(getTranslation(lang));
+
+	// A heavier rule at the end of each band (25, 50, 75, 100, 200…), explained in "How the
+	// ranking works".
+	const bandEnds = $derived(new Set(bandStarts(rows.length).map((s) => s - 1)));
+
+	const href = (r: RankingRow) => `/${lang}/athletes/${r.athlete.slug}/`;
+	const sportName = (id: string) => sports[id]?.name[lang] ?? id;
+	const countryName = (code: string) => countries[code]?.[lang] ?? code;
+	/** The country the athlete competed for last; the athlete page lists them all. */
+	const latest = (r: RankingRow) => r.athlete.countries[r.athlete.countries.length - 1];
+	const careerText = (r: RankingRow) => `${r.athlete.career.start}–${r.athlete.career.end ?? ''}`;
+
+	const columns: TableColumn<RankingRow>[] = $derived([
+		{ id: 'rank', header: t.list.columns.rank, cell: rankCell, align: 'right' },
+		{ id: 'photo', cell: photoCell },
+		{
+			id: 'name',
+			header: t.list.columns.name,
+			cell: nameCell
+		},
+		{
+			id: 'sport',
+			header: t.list.columns.sport,
+			cell: sportCell
+		},
+		{
+			id: 'country',
+			header: t.list.columns.country,
+			cell: countryCell,
+			noWrap: true
+		},
+		{
+			id: 'gender',
+			header: t.list.columns.gender,
+			accessor: (r) => t.list.genderShort[r.athlete.gender],
+			align: 'center'
+		},
+		{
+			id: 'career',
+			header: t.list.columns.career,
+			accessor: careerText,
+			noWrap: true,
+			cellClassName: 'tabular-nums'
+		},
+		{
+			id: 'score',
+			header: t.list.columns.score,
+			accessor: (r) => r.total.toFixed(1),
+			align: 'right',
+			cellClassName: 'tabular-nums'
+		}
+	]);
+</script>
+
+{#snippet rankCell(row: RankingRow)}
+	<div class="font-semibold whitespace-nowrap tabular-nums md:text-base">
+		{row.rank}
+		{#if filtered}
+			<!-- Filtered: the rank within the filter, then the overall rank in brackets. -->
+			<span class="text-[8px] font-normal text-neutral-500 md:text-xs dark:text-neutral-400">
+				({row.overallRank})
+			</span>
+		{/if}
+	</div>
+	{#if row.change !== 0}
+		{@const label = format(row.change > 0 ? t.list.up : t.list.down, {
+			n: Math.abs(row.change)
+		})}
+		<div class="text-[8px] text-neutral-500 tabular-nums md:text-[0.65rem]" title={label}>
+			<span aria-hidden="true">{row.change > 0 ? '▲' : '▼'}{Math.abs(row.change)}</span>
+			<span class="sr-only">{label}</span>
+		</div>
+	{/if}
+{/snippet}
+
+{#snippet photoCell(row: RankingRow)}
+	<AthletePhoto
+		slug={row.athlete.slug}
+		name={row.athlete.name}
+		photo={row.athlete.photo}
+		sizeClass="size-6 md:size-9"
+	/>
+{/snippet}
+
+{#snippet nameCell(row: RankingRow)}
+	<!-- Phones: long names are cut with an ellipsis so every column fits; the title has it all. -->
+	<a
+		href={href(row)}
+		title={row.athlete.name}
+		class="block max-w-[6.5rem] truncate font-semibold hover:underline sm:max-w-[10rem] md:max-w-none"
+	>
+		{row.athlete.name}
+	</a>
+{/snippet}
+
+{#snippet sportCell(row: RankingRow)}
+	{@const name = sportName(row.athlete.sport)}
+	<span title={name} class="block max-w-[4.5rem] truncate sm:max-w-[8rem] md:max-w-none">
+		{name}
+	</span>
+{/snippet}
+
+{#snippet countryCell(row: RankingRow)}
+	{@const code = latest(row)}
+	<span class="inline-flex items-center gap-1">
+		<Flag {code} name={countryName(code)} />
+		<span class="text-neutral-500 dark:text-neutral-400">{code}</span>
+	</span>
+{/snippet}
+
+<Table
+	data={rows}
+	{columns}
+	emptyMessage={t.list.empty}
+	getRowKey={(r) => r.athlete.slug}
+	onRowClick={(r) => goto(href(r))}
+	rowDivider={(r) => bandEnds.has(r.rank)}
+	class="mt-4"
+/>

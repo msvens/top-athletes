@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { rankingAthlete as athlete } from '$lib/model/fixtures';
 import type { Dimension } from '$lib/model/score';
 import { DEFAULT_SETTINGS } from '$lib/model/settings';
-import { bands, bandStarts, rowDrivers } from './explain';
+import { bands, bandStarts } from './explain';
 import type { RankingRow } from './ranking';
 
 function row(slug: string, rank: number, values: Partial<Record<Dimension, number>>, sport = 'x') {
@@ -10,32 +10,12 @@ function row(slug: string, rank: number, values: Partial<Record<Dimension, numbe
 	return {
 		athlete: athlete(slug, { sport }),
 		rank,
+		overallRank: rank,
 		change: 0,
 		total: 0,
 		values: v
 	} as RankingRow;
 }
-
-describe('rowDrivers', () => {
-	const rows = [
-		row('rich', 1, { E: 90, B: 20 }),
-		row('mid', 2, {}),
-		row('global', 3, { E: 10, B: 80 })
-	];
-
-	const withMoney = { ...DEFAULT_SETTINGS, weights: { ...DEFAULT_SETTINGS.weights, E: 20 } };
-
-	it('names the dimensions well above and below the shown average', () => {
-		const d = rowDrivers(rows, withMoney);
-		expect(d.get('rich')).toEqual({ lifted: ['E'], heldBack: ['B'] });
-		expect(d.get('mid')).toEqual({ lifted: [], heldBack: [] });
-		expect(d.get('global')).toEqual({ lifted: ['B'], heldBack: ['E'] });
-	});
-
-	it('ignores dimensions that are switched off (money is off by default)', () => {
-		expect(rowDrivers(rows, DEFAULT_SETTINGS).get('rich')).toEqual({ lifted: [], heldBack: ['B'] });
-	});
-});
 
 describe('bands', () => {
 	it('uses bands of 25 up to rank 100, then 100', () => {

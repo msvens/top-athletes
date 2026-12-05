@@ -38,11 +38,10 @@ export interface Translations {
 	};
 	explain: {
 		howHeading: string;
+		bandsHeading: string;
 		how: string[];
 		/** Dimension names as used mid-sentence. */
 		nouns: Record<Dimension, string>;
-		lifted: string;
-		heldBack: string;
 		band: string;
 		bandStrong: string;
 		bandWeak: string;
@@ -64,6 +63,47 @@ export interface Translations {
 		down: string;
 		empty: string;
 		count: string;
+		columns: {
+			rank: string;
+			name: string;
+			sport: string;
+			country: string;
+			gender: string;
+			career: string;
+			score: string;
+		};
+		/** Short gender labels for the table. */
+		genderShort: { m: string; f: string };
+	};
+	filters: {
+		decade: string;
+		allDecades: string;
+		/** `{decade}` is e.g. 1990. */
+		decadeItem: string;
+		country: string;
+		allCountries: string;
+		sport: string;
+		allSports: string;
+		search: string;
+		noResults: string;
+		resultCount: string;
+		/** Under the filters when any is set. */
+		rankNote: string;
+	};
+	athlete: {
+		back: string;
+		rank: string;
+		score: string;
+		career: string;
+		active: string;
+		scores: string;
+		sport: string;
+		sportHelp: string;
+		achievements: string;
+		source: string;
+		wikipedia: string;
+		photo: string;
+		researched: string;
 	};
 }
 
@@ -136,6 +176,7 @@ const en: Translations = {
 	},
 	explain: {
 		howHeading: 'How the ranking works',
+		bandsHeading: 'What each part of the list has in common',
 		how: [
 			'Dominance: how far above their rivals the athlete was, both at their peak and over their career. Always judged within their own sport.',
 			'Player pool and global reach: how many people play the sport and how many nations compete at world level. Being the best of many is harder than being the best of few.',
@@ -150,8 +191,6 @@ const en: Translations = {
 			E: 'money',
 			C: 'cultural impact'
 		},
-		lifted: 'Lifted by {list}',
-		heldBack: 'held back by {list}',
 		band: 'Ranks {from}–{to}',
 		bandStrong: 'Strongest on {list}.',
 		bandWeak: 'Weakest on {list}.',
@@ -173,7 +212,45 @@ const en: Translations = {
 		up: 'Up {n} from the default ranking',
 		down: 'Down {n} from the default ranking',
 		empty: 'No athletes match these filters.',
-		count: '{n} athletes'
+		count: '{n} athletes',
+		columns: {
+			rank: '#',
+			name: 'Athlete',
+			sport: 'Sport',
+			country: 'Country',
+			gender: 'Gender',
+			career: 'Career',
+			score: 'Score'
+		},
+		genderShort: { m: 'M', f: 'W' }
+	},
+	filters: {
+		decade: 'Active in',
+		allDecades: 'All decades',
+		decadeItem: '{decade}s',
+		country: 'Country',
+		allCountries: 'All countries',
+		sport: 'Sport',
+		allSports: 'All sports',
+		search: 'Search…',
+		noResults: 'No matches',
+		resultCount: '{shown} of {total}',
+		rankNote: 'In brackets: the overall rank.'
+	},
+	athlete: {
+		back: '← The ranking',
+		rank: '#{rank} of {n} in the default ranking',
+		score: 'Score {score}',
+		career: 'Career',
+		active: 'active',
+		scores: 'How dominant',
+		sport: 'How far the sport reaches',
+		sportHelp: 'Measured for the sport and gender, the same for every athlete in it.',
+		achievements: 'Achievements',
+		source: 'source',
+		wikipedia: 'Wikipedia',
+		photo: 'Photo: {author}, {license}',
+		researched: 'Researched {date}'
 	}
 };
 
@@ -247,6 +324,7 @@ const sv: Translations = {
 	},
 	explain: {
 		howHeading: 'Så fungerar rankningen',
+		bandsHeading: 'Vad som utmärker varje del av listan',
 		how: [
 			'Dominans: hur långt över sina rivaler idrottaren var, både på toppen och över karriären. Bedöms alltid inom den egna idrotten.',
 			'Antal utövare och global spridning: hur många som utövar idrotten och hur många nationer som tävlar på världsnivå. Att bli bäst bland många är svårare än bland få.',
@@ -261,8 +339,6 @@ const sv: Translations = {
 			E: 'pengar',
 			C: 'kulturell betydelse'
 		},
-		lifted: 'Lyfts av {list}',
-		heldBack: 'dras ned av {list}',
 		band: 'Plats {from}–{to}',
 		bandStrong: 'Starkast på {list}.',
 		bandWeak: 'Svagast på {list}.',
@@ -284,7 +360,45 @@ const sv: Translations = {
 		up: 'Upp {n} jämfört med standardrankningen',
 		down: 'Ned {n} jämfört med standardrankningen',
 		empty: 'Inga idrottare matchar filtren.',
-		count: '{n} idrottare'
+		count: '{n} idrottare',
+		columns: {
+			rank: '#',
+			name: 'Idrottare',
+			sport: 'Idrott',
+			country: 'Land',
+			gender: 'Kön',
+			career: 'Karriär',
+			score: 'Poäng'
+		},
+		genderShort: { m: 'M', f: 'K' }
+	},
+	filters: {
+		decade: 'Aktiv under',
+		allDecades: 'Alla decennier',
+		decadeItem: '{decade}-talet',
+		country: 'Land',
+		allCountries: 'Alla länder',
+		sport: 'Idrott',
+		allSports: 'Alla idrotter',
+		search: 'Sök…',
+		noResults: 'Inga träffar',
+		resultCount: '{shown} av {total}',
+		rankNote: 'Inom parentes: placeringen totalt.'
+	},
+	athlete: {
+		back: '← Rankningen',
+		rank: 'Nr {rank} av {n} i standardrankningen',
+		score: 'Poäng {score}',
+		career: 'Karriär',
+		active: 'aktiv',
+		scores: 'Hur dominant',
+		sport: 'Hur långt idrotten når',
+		sportHelp: 'Mäts för idrotten och könet, lika för alla idrottare i den.',
+		achievements: 'Meriter',
+		source: 'källa',
+		wikipedia: 'Wikipedia',
+		photo: 'Foto: {author}, {license}',
+		researched: 'Researchad {date}'
 	}
 };
 

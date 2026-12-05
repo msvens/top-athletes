@@ -3,9 +3,11 @@
 	import { afterNavigate, replaceState } from '$app/navigation';
 	import { page } from '$app/state';
 	import RankingControls from '$lib/components/ranking/RankingControls.svelte';
-	import RankingList from '$lib/components/ranking/RankingList.svelte';
+	import RankingBands from '$lib/components/ranking/RankingBands.svelte';
+	import RankingFilters from '$lib/components/ranking/RankingFilters.svelte';
+	import RankingTable from '$lib/components/ranking/RankingTable.svelte';
 	import { DEFAULT_SETTINGS, type Settings } from '$lib/model/settings';
-	import { buildRows } from '$lib/ranking/ranking';
+	import { buildRows, isFiltered } from '$lib/ranking/ranking';
 	import { DEFAULT_FILTERS, type Filters } from '$lib/ranking/types';
 	import { decodeState, encodeState } from '$lib/ranking/urlState';
 	import { format, getTranslation } from '$lib/translations';
@@ -51,7 +53,7 @@
 	const rows = $derived(buildRows(data.athletes, settings, filters, data.sports, data.ctx));
 </script>
 
-<main class="mx-auto max-w-3xl px-4 py-8">
+<main class="mx-auto max-w-5xl px-4 py-8">
 	<h1 class="text-3xl font-bold tracking-tight">{t.home.heading}</h1>
 	<p class="mt-3 text-neutral-600 dark:text-neutral-400">{t.home.intro}</p>
 
@@ -64,6 +66,12 @@
 				<li>{point}</li>
 			{/each}
 		</ul>
+		<h2 class="mt-4 font-medium text-neutral-800 dark:text-neutral-200">
+			{t.explain.bandsHeading}
+		</h2>
+		<div class="mt-2 text-neutral-600 dark:text-neutral-400">
+			<RankingBands {rows} {settings} sports={data.sports} lang={data.lang} />
+		</div>
 	</details>
 
 	<div class="mt-8 flex items-center justify-between gap-4 text-sm">
@@ -97,11 +105,21 @@
 		</div>
 	{/if}
 
-	<div>
-		<RankingList
+	<div class="mt-6">
+		<RankingFilters
+			bind:filters
+			athletes={data.athletes}
+			sports={data.sports}
+			countries={data.countries}
+			currentYear={data.ctx.currentYear}
+			lang={data.lang}
+		/>
+		{#if isFiltered(filters)}
+			<p class="mt-2 text-xs text-neutral-500 dark:text-neutral-400">{t.filters.rankNote}</p>
+		{/if}
+		<RankingTable
 			{rows}
-			{settings}
-			explainMoves={customised}
+			filtered={isFiltered(filters)}
 			sports={data.sports}
 			countries={data.countries}
 			lang={data.lang}

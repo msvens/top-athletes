@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { rankingAthlete as athlete, sport, sportValues } from '$lib/model/fixtures';
 import { buildContext } from '$lib/model/score';
 import { DEFAULT_SETTINGS } from '$lib/model/settings';
-import { buildRows } from './ranking';
+import { buildRows, isFiltered } from './ranking';
 import { DEFAULT_FILTERS, type SportInfo } from './types';
 
 const rich = sport('rich', sportValues(1e6, 20, 2e7), { regional: true });
@@ -14,9 +14,20 @@ const sports: Record<string, SportInfo> = {
 };
 
 const athletes = [
-	athlete('money', { sport: 'rich' }),
-	athlete('global', { sport: 'poor' }),
-	athlete('woman', { sport: 'poor', gender: 'f', peak: 70, longevity: 70 })
+	athlete('money', { sport: 'rich', countries: ['USA'], career: { start: 2005, end: 2020 } }),
+	athlete('global', {
+		sport: 'poor',
+		countries: ['URS', 'RUS'],
+		career: { start: 1985, end: 1999 }
+	}),
+	athlete('woman', {
+		sport: 'poor',
+		gender: 'f',
+		peak: 70,
+		longevity: 70,
+		countries: ['SWE'],
+		career: { start: 1990, end: null }
+	})
 ];
 
 describe('buildRows', () => {
@@ -55,5 +66,57 @@ describe('buildRows', () => {
 			ctx
 		);
 		expect(global.map((r) => r.athlete.slug)).not.toContain('money');
+	});
+
+	it('gives every row its overall rank as well as its rank within the filter', () => {
+		const women = buildRows(
+			athletes,
+			DEFAULT_SETTINGS,
+			{ ...DEFAULT_FILTERS, gender: 'f' },
+			sports,
+			ctx
+		);
+		expect(women[0].rank).toBe(1);
+		expect(women[0].overallRank).toBe(3);
+	});
+
+	it('filters by country, matching any country the athlete competed for', () => {
+		const slugs = (country: string) =>
+			buildRows(athletes, DEFAULT_SETTINGS, { ...DEFAULT_FILTERS, country }, sports, ctx).map(
+				(r) => r.athlete.slug
+			);
+		expect(slugs('URS')).toEqual(['global']);
+		expect(slugs('RUS')).toEqual(['global']);
+		expect(slugs('SWE')).toEqual(['woman']);
+	});
+
+	it('filters by sport', () => {
+		const rows = buildRows(
+			athletes,
+			DEFAULT_SETTINGS,
+			{ ...DEFAULT_FILTERS, sport: 'rich' },
+			sports,
+			ctx
+		);
+		expect(rows.map((r) => r.athlete.slug)).toEqual(['money']);
+	});
+
+	it('filters by decade on any overlap with the career; active careers run to now', () => {
+		const slugs = (decade: number) =>
+			buildRows(athletes, DEFAULT_SETTINGS, { ...DEFAULT_FILTERS, decade }, sports, ctx)
+				.map((r) => r.athlete.slug)
+				.sort();
+		expect(slugs(1980)).toEqual(['global']);
+		expect(slugs(1990)).toEqual(['global', 'woman']);
+		expect(slugs(2020)).toEqual(['money', 'woman']);
+		expect(slugs(1970)).toEqual([]);
+	});
+});
+
+describe('isFiltered', () => {
+	it('is false for the defaults and true once anything narrows the list', () => {
+		expect(isFiltered(DEFAULT_FILTERS)).toBe(false);
+		expect(isFiltered({ ...DEFAULT_FILTERS, sport: 'x' })).toBe(true);
+		expect(isFiltered({ ...DEFAULT_FILTERS, regional: false })).toBe(true);
 	});
 });

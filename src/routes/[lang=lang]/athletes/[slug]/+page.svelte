@@ -1,0 +1,181 @@
+<script lang="ts">
+	import AthletePhoto from '$lib/components/AthletePhoto.svelte';
+	import Flag from '$lib/components/Flag.svelte';
+	import { localeOf } from '$lib/i18n';
+	import { localize } from '$lib/model/text';
+	import { format, getTranslation } from '$lib/translations';
+
+	let { data } = $props();
+
+	const t = $derived(getTranslation(data.lang));
+	const a = $derived(data.athlete);
+	const countryName = (code: string) => data.countries[code]?.[data.lang] ?? code;
+
+	const scoreRows = $derived([
+		{ label: t.controls.peakBalance.peak, score: a.scores.peak },
+		{ label: t.controls.peakBalance.longevity, score: a.scores.longevity },
+		{ label: t.controls.fieldDepth.label, score: a.scores.fieldDepth },
+		{ label: t.controls.dimensions.C.label, score: a.scores.culturalImpact }
+	]);
+	const sportRows = $derived([
+		{
+			label: t.controls.dimensions.P.label,
+			help: t.controls.dimensions.P.help,
+			value: data.sport.scores.P
+		},
+		{
+			label: t.controls.dimensions.B.label,
+			help: t.controls.dimensions.B.help,
+			value: data.sport.scores.B
+		},
+		{
+			label: t.controls.dimensions.E.label,
+			help: t.controls.dimensions.E.help,
+			value: data.sport.scores.E
+		}
+	]);
+	const researched = $derived(
+		new Date(a.researched).toLocaleDateString(localeOf(data.lang), { dateStyle: 'medium' })
+	);
+</script>
+
+<svelte:head>
+	<title>{a.name} · {t.meta.title}</title>
+	<meta name="description" content={localize(a.summary, data.lang)} />
+</svelte:head>
+
+{#snippet bar(value: number)}
+	<div class="h-1.5 w-full rounded bg-neutral-200 dark:bg-neutral-800">
+		<div class="h-1.5 rounded bg-neutral-500 dark:bg-neutral-400" style="width: {value}%"></div>
+	</div>
+{/snippet}
+
+<main class="mx-auto max-w-3xl px-4 py-8">
+	<a href="/{data.lang}/" class="text-sm text-neutral-500 hover:underline dark:text-neutral-400">
+		{t.athlete.back}
+	</a>
+
+	<header class="mt-4 flex gap-4 sm:gap-6">
+		{#if a.image}
+			<img
+				src="/athletes/{a.slug}/portrait.webp"
+				alt={a.name}
+				width="480"
+				height="600"
+				class="h-40 w-32 shrink-0 rounded object-cover sm:h-60 sm:w-48"
+			/>
+		{:else}
+			<AthletePhoto slug={a.slug} name={a.name} photo={false} size={96} />
+		{/if}
+		<div class="min-w-0">
+			<h1 class="text-2xl font-bold tracking-tight sm:text-3xl">{a.name}</h1>
+			<p class="mt-1 text-neutral-600 dark:text-neutral-400">
+				{data.sport.name[data.lang]}{#if a.discipline}
+					· {localize(a.discipline, data.lang)}{/if}
+			</p>
+			<p
+				class="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-neutral-600 dark:text-neutral-400"
+			>
+				{#each a.countries as code (code)}
+					<span class="inline-flex items-center gap-1">
+						<Flag {code} name={countryName(code)} />{countryName(code)}
+					</span>
+				{/each}
+				<span>· {t.athlete.career} {a.career.start}–{a.career.end ?? t.athlete.active}</span>
+			</p>
+			<p class="mt-3 text-lg font-semibold">
+				{format(t.athlete.rank, { rank: data.rank, n: data.of })}
+			</p>
+			<p class="text-sm text-neutral-500 tabular-nums dark:text-neutral-400">
+				{format(t.athlete.score, { score: data.total.toFixed(1) })}
+			</p>
+		</div>
+	</header>
+
+	<p class="mt-6 text-neutral-800 dark:text-neutral-200">{localize(a.summary, data.lang)}</p>
+
+	<section class="mt-8">
+		<h2 class="font-semibold">{t.athlete.scores}</h2>
+		<dl class="mt-3 space-y-4">
+			{#each scoreRows as row (row.label)}
+				<div>
+					<div class="flex items-baseline justify-between gap-4 text-sm">
+						<dt class="font-medium">{row.label}</dt>
+						<dd class="tabular-nums">{row.score.value}</dd>
+					</div>
+					{@render bar(row.score.value)}
+					<dd class="mt-1 text-sm text-neutral-600 dark:text-neutral-400">
+						{localize(row.score.rationale, data.lang)}
+					</dd>
+				</div>
+			{/each}
+		</dl>
+	</section>
+
+	<section class="mt-8">
+		<h2 class="font-semibold">{t.athlete.sport}</h2>
+		<p class="mt-1 text-sm text-neutral-500 dark:text-neutral-400">{t.athlete.sportHelp}</p>
+		<dl class="mt-3 space-y-4">
+			{#each sportRows as row (row.label)}
+				<div>
+					<div class="flex items-baseline justify-between gap-4 text-sm">
+						<dt class="font-medium">{row.label}</dt>
+						<dd class="tabular-nums">{Math.round(row.value)}</dd>
+					</div>
+					{@render bar(row.value)}
+					<dd class="mt-1 text-sm text-neutral-600 dark:text-neutral-400">{row.help}</dd>
+				</div>
+			{/each}
+		</dl>
+	</section>
+
+	<section class="mt-8">
+		<h2 class="font-semibold">{t.athlete.achievements}</h2>
+		<ul class="mt-2 list-disc space-y-1 pl-5 text-sm">
+			{#each a.achievements as item, i (i)}
+				<li>
+					{localize(item.text, data.lang)}
+					<a
+						href={item.source}
+						rel="external noopener"
+						class="text-neutral-500 hover:underline dark:text-neutral-400"
+					>
+						({t.athlete.source})
+					</a>
+				</li>
+			{/each}
+		</ul>
+	</section>
+
+	<footer
+		class="mt-8 space-y-1 border-t border-neutral-200 pt-4 text-xs text-neutral-500 dark:border-neutral-800 dark:text-neutral-400"
+	>
+		<p>
+			{t.athlete.wikipedia}:
+			<a
+				href="https://en.wikipedia.org/wiki/{encodeURIComponent(a.wikipedia.en)}"
+				rel="external noopener"
+				class="hover:underline"
+			>
+				English
+			</a>
+			{#if a.wikipedia.sv}
+				· <a
+					href="https://sv.wikipedia.org/wiki/{encodeURIComponent(a.wikipedia.sv)}"
+					rel="external noopener"
+					class="hover:underline"
+				>
+					Svenska
+				</a>
+			{/if}
+		</p>
+		{#if a.image}
+			<p>
+				<a href={a.image.page} rel="external noopener" class="hover:underline">
+					{format(t.athlete.photo, { author: a.image.author, license: a.image.license })}
+				</a>
+			</p>
+		{/if}
+		<p>{format(t.athlete.researched, { date: researched })}</p>
+	</footer>
+</main>

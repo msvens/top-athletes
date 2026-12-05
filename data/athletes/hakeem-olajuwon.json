@@ -8,7 +8,7 @@
 	},
 	"sport": "basketball",
 	"gender": "m",
-	"countries": ["USA", "NGR"],
+	"countries": ["NGR", "USA"],
 	"career": {
 		"start": 1984,
 		"end": 2002

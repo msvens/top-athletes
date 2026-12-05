@@ -34,12 +34,18 @@ For each score (`peak`, `longevity`, `fieldDepth`, `culturalImpact`):
 2. **Bands:** does each value sit in the rubric band its rationale describes? A sport should not
    have five athletes at 98–100 peak, because that band means "the undisputed best ever".
 3. **Field depth:** same era, same sport and similar exclusions should give similar values.
-4. **Anchors are fixed points.** Never change an anchor athlete's file; move the others around
+4. **Scarcity:** run `pnpm data:check --sport $ARGUMENTS` first. It lists every band with too
+   many athletes for each gender. Bring each band within its cap by lowering the athletes with
+   the weakest claim to it (titles relative to opportunities, margin over rivals), until the
+   command passes. Rank peak by standing among the sport's all-time greats, not by how good the
+   athlete was in absolute terms.
+5. **Anchors are fixed points.** Never change an anchor athlete's file; move the others around
    them.
 
 When you change a value, update its English rationale to match and **delete its `sv`**, so the
 translate step redoes it. Keep the changes minimal:
-calibrate, don't re-research. Run `pnpm data:check <slug>` for every file you changed.
+calibrate, don't re-research. Run `pnpm data:check <slug>` for every file you changed, and
+`pnpm data:check --sport $ARGUMENTS` again at the end: it must pass.
 
 ## Result
 

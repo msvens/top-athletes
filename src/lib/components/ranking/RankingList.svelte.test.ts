@@ -11,8 +11,7 @@ const row = (slug: string, rank: number, change: number): RankingRow => ({
 	rank,
 	change,
 	total: 90 - rank,
-	values: zero,
-	contributions: zero
+	values: zero
 });
 
 const props = {
@@ -46,7 +45,15 @@ describe('RankingList', () => {
 	it('explains what lifts and holds back an athlete, in words', () => {
 		const rich = { ...row('rich', 1, 0), values: { D: 50, P: 50, B: 20, E: 90, C: 0 } };
 		const global = { ...row('global', 2, 0), values: { D: 50, P: 50, B: 80, E: 10, C: 0 } };
-		render(RankingList, { ...props, rows: [rich, global], lang: 'en', explainMoves: true });
+		// Money is off by default; switch it on so it can be named.
+		const settings = { ...DEFAULT_SETTINGS, weights: { ...DEFAULT_SETTINGS.weights, E: 20 } };
+		render(RankingList, {
+			...props,
+			settings,
+			rows: [rich, global],
+			lang: 'en',
+			explainMoves: true
+		});
 		expect(screen.getByText('Lifted by money · held back by global reach')).toBeInTheDocument();
 		expect(screen.getByText('Lifted by global reach · held back by money')).toBeInTheDocument();
 	});

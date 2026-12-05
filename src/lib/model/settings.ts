@@ -24,8 +24,8 @@ export interface Settings {
 }
 
 export const DEFAULT_SETTINGS: Settings = {
-	weights: { D: 45, P: 20, B: 15, E: 20, C: 0 },
-	peakBalance: 0.6,
+	weights: { D: 50, P: 25, B: 25, E: 0, C: 0 },
+	peakBalance: 0.75,
 	eraCorrection: 1,
 	fieldDepth: 0
 };

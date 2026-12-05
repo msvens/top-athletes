@@ -12,8 +12,7 @@ function row(slug: string, rank: number, values: Partial<Record<Dimension, numbe
 		rank,
 		change: 0,
 		total: 0,
-		values: v,
-		contributions: v
+		values: v
 	} as RankingRow;
 }
 
@@ -24,16 +23,17 @@ describe('rowDrivers', () => {
 		row('global', 3, { E: 10, B: 80 })
 	];
 
+	const withMoney = { ...DEFAULT_SETTINGS, weights: { ...DEFAULT_SETTINGS.weights, E: 20 } };
+
 	it('names the dimensions well above and below the shown average', () => {
-		const d = rowDrivers(rows, DEFAULT_SETTINGS);
+		const d = rowDrivers(rows, withMoney);
 		expect(d.get('rich')).toEqual({ lifted: ['E'], heldBack: ['B'] });
 		expect(d.get('mid')).toEqual({ lifted: [], heldBack: [] });
 		expect(d.get('global')).toEqual({ lifted: ['B'], heldBack: ['E'] });
 	});
 
-	it('ignores dimensions that are switched off', () => {
-		const noMoney = { ...DEFAULT_SETTINGS, weights: { ...DEFAULT_SETTINGS.weights, E: 0 } };
-		expect(rowDrivers(rows, noMoney).get('rich')).toEqual({ lifted: [], heldBack: ['B'] });
+	it('ignores dimensions that are switched off (money is off by default)', () => {
+		expect(rowDrivers(rows, DEFAULT_SETTINGS).get('rich')).toEqual({ lifted: [], heldBack: ['B'] });
 	});
 });
 

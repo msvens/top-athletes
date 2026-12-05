@@ -8,7 +8,7 @@ import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { coverage, coverageText, ERAS } from './lib/coverage';
 import { loadDataset } from './lib/data';
-import { untranslated } from './lib/lint';
+import { lintPeakScarcity, untranslated } from './lib/lint';
 
 const { values: opt } = parseArgs({ options: { target: { type: 'string', default: '500' } } });
 const ROOT = join(import.meta.dirname, '..');
@@ -27,6 +27,7 @@ const estimates = data.sports.flatMap((s) =>
 	)
 );
 const noPhoto = athletes.filter((a) => !a.image).map((a) => a.slug);
+const scarcity = lintPeakScarcity(athletes);
 const noSwedish = athletes.filter((a) => untranslated(a).length > 0).map((a) => a.slug);
 
 console.log(
@@ -40,6 +41,7 @@ console.log(
 		'',
 		`Sport values still estimates: ${estimates.length}${estimates.length ? ` (${estimates.slice(0, 8).join(', ')}${estimates.length > 8 ? ', …' : ''})` : ''}`,
 		`Without a photo: ${noPhoto.length}${noPhoto.length ? ` (${noPhoto.join(', ')})` : ''}`,
+		`Peak scarcity problems: ${scarcity.length}${scarcity.length ? `\n${scarcity.map((p) => `  - ${p.slice(0, 140)}`).join('\n')}` : ''}`,
 		`Missing Swedish: ${noSwedish.length}${noSwedish.length ? ` (${noSwedish.slice(0, 10).join(', ')}${noSwedish.length > 10 ? ', …' : ''})` : ''}`
 	].join('\n')
 );

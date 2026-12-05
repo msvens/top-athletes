@@ -72,10 +72,24 @@ Supremacy at their best, typically over the best 3–5 seasons.
 **Sports with many events** (athletics, swimming, gymnastics, wrestling…): judge peak within the
 athlete's event, **but keep the bands scarce across the sport.**
 
-- The best ever in one event is typically 92–96.
+- The best ever in one event is typically 90–95, within the scarcity caps below.
 - 97+ is for the handful whose dominance stands out across the whole sport (Bolt, Phelps, Biles,
   Karelin).
 - A sport with a dozen athletes at 95+ has been scored too generously.
+
+**Scarcity (checked by `pnpm data:check --sport <id>`).** Peak is the athlete's standing among
+the sport's **all-time** greats, so the top bands stay rare however many of the sport's athletes
+are in the dataset. Per sport × gender with _n_ athletes:
+
+| Peak | At most                  |
+| ---- | ------------------------ |
+| 97+  | 2                        |
+| 94+  | 3, or 15% of _n_ if more |
+| 90+  | 5, or 30% of _n_ if more |
+
+Everyone else is below 90, however good. A Ballon d'Or winner who shared his era with greater
+players is in the 80s. The ranking model stretches the top of the scale, so one point of peak
+near the top matters far more than one point lower down: be stingy.
 
 Evidence, in order of weight:
 

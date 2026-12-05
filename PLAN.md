@@ -33,7 +33,7 @@ This file is the source of truth for decisions and progress. Tick boxes as phase
 | Sport granularity | Sport level only; the discipline is a display label                                                                                                                      | Talent flows to an event (sprint, pole vault) from the same athletics pool. The within-discipline comparison is what the athlete scores capture.                                                                                                                                                                                         |
 | Countries         | IOC codes (`data/countries.json`), plus football home nations if needed                                                                                                  | Cover historical states (URS, GDR, TCH, YUG) that ISO 3166-1 lacks.                                                                                                                                                                                                                                                                      |
 | Images            | Wikimedia Commons only (Wikidata P18 or a manual override), **downloaded, cropped and self-hosted**                                                                      | Commons images are freely licensed; Wikipedia lead images are often non-free. Self-hosting avoids leaking visitor IPs to a third party (GDPR), avoids depending on Wikimedia's URLs and thumbnail rules, and allows square face crops. See "Images" below.                                                                               |
-| Weight sliders    | Weights are relative (0 disables a factor); score = weighted mean                                                                                                        | Simple, explainable, and "turn off money" is just weight 0.                                                                                                                                                                                                                                                                              |
+| Weight sliders    | Weights are relative (0 disables a factor); the sport factors scale the athlete score                                                                                    | Simple, explainable, and "turn off money" is just weight 0.                                                                                                                                                                                                                                                                              |
 | State in URL      | Slider/toggle state is encoded in query params                                                                                                                           | Shareable custom rankings without any backend.                                                                                                                                                                                                                                                                                           |
 | Explanations      | **Computed, not hand-written**: band headings (1–25, 26–50, … then per 100) and a per-athlete "lifted by / held back by" line, plus a hand-written `summary` per athlete | The ranking changes with every slider move, so fixed tier narratives (as in the Gemini list) would go stale. Computed text is always true for the current settings. Planned for phase 5 (owner wants it): curated band texts for the **default** ranking only, written once the 500 exist and shown only while the settings are default. |
 | P and B sliders   | **Two separate sliders** (player pool, global reach)                                                                                                                     | They answer different objections: "few people play it" vs "only a few countries play it" (the Babe Ruth question). One slider would hide the second.                                                                                                                                                                                     |
@@ -65,7 +65,10 @@ P_eff  = P·depth,  B_eff = B·depth
 h      = clamp((careerMid − 1960)/(1990 − 1960), 0, 1) // careerMid uses current year if active
 h'     = 1 − s_e·(1 − h)                               // s_e = era correction
 E_eff  = E_base + h'·(E − E_base)                      // E_base = median E over sport×gender rows
-score  = Σ wᵢ·xᵢ / Σ wᵢ  over {D, P_eff, B_eff, E_eff, C}
+A      = stretch(weighted mean of D, C)                // stretch(x) = 100·((x−50)/50)², 0 below 50
+S      = weighted mean of P_eff, B_eff, E_eff
+k      = (wP + wB + wE) / Σ wᵢ                         // the sport factors' share of the weights
+score  = A · (1 − k + k·S/100)
 ```
 
 - **Era correction** (not "protection"): before TV money, money didn't concentrate talent, so a
@@ -73,8 +76,19 @@ score  = Σ wᵢ·xᵢ / Σ wᵢ  over {D, P_eff, B_eff, E_eff, C}
   (Babe Ruth, Pelé) and raises old athletes from poor ones (Nurmi). It never multiplies E down.
 - **Field depth:** a thin historical field (segregation, few nations, amateur rules) discounts
   P and B. Default off, because it pushes against the era correction; visitors can switch it on.
-- **Defaults** (`settings.ts`, calibrated on the 22 anchors): wD .45, wP .2, wB .15, wE .2,
-  wC 0, b .6, era correction 1, field depth 0.
+- **Multiplicative, not additive** (changed at 500 athletes): the sport sets a ceiling instead
+  of handing every athlete in it the same bonus. With a weighted mean, all 52 footballers got the
+  same ~18-point lead over Bolt and filled the top 13 (Modrić #5, Bolt #54, Biles #349).
+- **Stretch:** greatness is about outliers, so the athlete score is squared above 50. Power 2
+  keeps the sport's reach meaningful; power 3 let darts' Phil Taylor into the top 25.
+- **Money is 0 by default** (owner's call): almost nobody picks a sport as a child for the prize
+  money, so E is a lever to pull, not part of the published ranking. The era correction only acts
+  on E, so it has no effect at the default.
+- **Peak scarcity** per sport × gender (rubric "Scarcity", `pnpm data:check --sport`): at most 2
+  at 97+, and capped counts at 94+ and 90+. Independently researched files drifted to 332 of 500
+  at 90+.
+- **Defaults** (`settings.ts`): wD 50, wP 25, wB 25, wE 0, wC 0, b .75, era correction 1, field
+  depth 0.
 
 UI controls: weight sliders (D, P, B, E, C), peak/longevity balance, era correction, field depth.
 Toggles: regional sports (the sport-level `regional` flag), gender, era, active/retired, sport
@@ -233,6 +247,11 @@ The owner wants new criteria raised proactively. Add them here with a one-line c
   settings, which is when the written summary can go stale.
 
 ## Open questions
+
+- **Longevity is partly sport-dependent** (normal career length differs: gymnastics vs golf, team
+  sports with long careers). The rubric only says to adjust by one band. Revisit after the sport
+  values are sourced. (LeBron #7 above Jordan #15 comes from longevity 100 vs 82; Jordan's 82 is
+  an anchor and stays unless changed on purpose.)
 
 - The era correction works within a sport, so Pelé (#7) lands below Cruyff and football holds 5 of
   the top 7. Revisit once the 500 exist.

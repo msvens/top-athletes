@@ -3,8 +3,18 @@
 		slug,
 		name,
 		photo,
-		size = 48
-	}: { slug: string; name: string; photo: boolean; size?: number } = $props();
+		size = 48,
+		sizeClass
+	}: {
+		slug: string;
+		name: string;
+		photo: boolean;
+		size?: number;
+		/** Responsive size as Tailwind classes (e.g. `size-6 md:size-9`); replaces `size`. */
+		sizeClass?: string;
+	} = $props();
+
+	const style = $derived(sizeClass ? undefined : `width: ${size}px; height: ${size}px`);
 
 	// Initials as the fallback: first and last word, so "Babe Ruth" → "BR" and "Pelé" → "P".
 	const initials = $derived(
@@ -26,14 +36,16 @@
 		height={size}
 		loading="lazy"
 		decoding="async"
-		class="shrink-0 rounded-full bg-neutral-100 object-cover dark:bg-neutral-800"
-		style="width: {size}px; height: {size}px"
+		class="shrink-0 rounded-full bg-neutral-100 object-cover dark:bg-neutral-800 {sizeClass ?? ''}"
+		{style}
 	/>
 {:else}
 	<span
 		aria-hidden="true"
-		class="grid shrink-0 place-items-center rounded-full bg-neutral-200 text-sm font-medium text-neutral-600 dark:bg-neutral-800 dark:text-neutral-300"
-		style="width: {size}px; height: {size}px"
+		class="grid shrink-0 place-items-center rounded-full bg-neutral-200 font-medium text-neutral-600 dark:bg-neutral-800 dark:text-neutral-300 {sizeClass
+			? 'text-[0.6rem] md:text-xs'
+			: 'text-sm'} {sizeClass ?? ''}"
+		{style}
 	>
 		{initials}
 	</span>

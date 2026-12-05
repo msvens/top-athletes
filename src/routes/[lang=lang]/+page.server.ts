@@ -12,7 +12,6 @@ export const load: PageServerLoad = () => {
 	const slim: RankingAthlete[] = athletes.map((a) => ({
 		slug: a.slug,
 		name: a.name,
-		summary: a.summary,
 		photo: !!a.image,
 		sport: a.sport,
 		gender: a.gender,

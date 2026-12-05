@@ -1,10 +1,10 @@
 /**
- * Computed explanations for a ranking: why an athlete sits where they do, and what characterises
- * each band of the list. Computed rather than hand-written, because the ranking changes with
- * every slider move and a fixed narrative would go stale.
+ * Computed explanations for a ranking: what characterises each band of the list. Computed
+ * rather than hand-written, because the ranking changes with every slider move and a fixed
+ * narrative would go stale.
  *
- * "Lifted by" / "held back by" compare an athlete's effective dimension values with the average
- * of the athletes currently shown; only dimensions with a non-zero weight count.
+ * A band is "strong" or "weak" on a dimension when its average sits well above or below the
+ * average of the athletes currently shown; only dimensions with a non-zero weight count.
  */
 import type { Dimension } from '$lib/model/score';
 import type { Settings } from '$lib/model/settings';
@@ -49,12 +49,6 @@ function standouts(
 			.slice(0, max)
 			.map((x) => x.d)
 	};
-}
-
-/** Per-athlete drivers, keyed by slug. */
-export function rowDrivers(rows: RankingRow[], settings: Settings): Map<string, Drivers> {
-	const avg = averages(rows);
-	return new Map(rows.map((r) => [r.athlete.slug, standouts(r.values, avg, settings, 2)]));
 }
 
 export interface Band extends Drivers {

@@ -12,7 +12,7 @@
 		"sv": "Spjutkastning"
 	},
 	"gender": "m",
-	"countries": ["CZE", "TCH"],
+	"countries": ["TCH", "CZE"],
 	"career": {
 		"start": 1986,
 		"end": 2006

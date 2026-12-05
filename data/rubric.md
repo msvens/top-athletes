@@ -19,6 +19,8 @@ every batch. When the rubric changes, re-check the anchor athletes first.
   ASCII: é→e, ö/ø→o, å→a, æ→ae, ß→ss. Never just drop a letter: `marit-bjorgen`, not
   `marit-bjrgen`.
 - Mononyms keep their single name (`pele`, `marta`).
+- `countries`: the IOC codes the athlete competed for, **oldest first**. The ranking shows only the
+  last one; the athlete page shows them all (`URS`, `RUS`; `NGR`, `USA`).
 
 ## Summary
 

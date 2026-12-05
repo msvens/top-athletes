@@ -1,7 +1,7 @@
 <script lang="ts">
 	import type { Language } from '$lib/i18n';
 	import type { Settings } from '$lib/model/settings';
-	import type { Filters, GenderFilter } from '$lib/ranking/types';
+	import type { Filters } from '$lib/ranking/types';
 	import { getTranslation } from '$lib/translations';
 	import { DIMENSIONS } from './dimensions';
 
@@ -27,7 +27,6 @@
 
 	// The 0–1 settings are edited as percentages.
 	const fractions = ['eraCorrection', 'fieldDepth'] as const;
-	const genders: GenderFilter[] = ['all', 'm', 'f'];
 
 	const muted = 'text-xs text-neutral-500 dark:text-neutral-400';
 </script>
@@ -104,22 +103,6 @@
 
 		<fieldset class="space-y-3">
 			<legend class="mb-1 font-medium">{t.filters}</legend>
-			<div class="flex gap-1" role="radiogroup" aria-label={t.gender.label}>
-				{#each genders as g (g)}
-					<label
-						class="flex-1 cursor-pointer rounded border border-neutral-300 px-2 py-1 text-center has-checked:border-neutral-900 has-checked:font-medium dark:border-neutral-700 dark:has-checked:border-neutral-100"
-					>
-						<input
-							type="radio"
-							name="gender"
-							value={g}
-							bind:group={filters.gender}
-							class="sr-only"
-						/>
-						{t.gender[g]}
-					</label>
-				{/each}
-			</div>
 			<label class="flex items-start gap-2">
 				<input type="checkbox" bind:checked={filters.regional} class="mt-0.5" />
 				<span>

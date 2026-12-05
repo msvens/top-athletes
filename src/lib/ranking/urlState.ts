@@ -37,9 +37,16 @@ export function decodeState(params: URLSearchParams): { settings: Settings; filt
 	}
 
 	const g = params.get('g');
+	const decade = params.get('dec');
+	const country = params.get('cty');
+	const sport = params.get('sp');
 	const filters: Filters = {
 		gender: g === 'm' || g === 'f' ? g : DEFAULT_FILTERS.gender,
-		regional: params.get('reg') === '0' ? false : DEFAULT_FILTERS.regional
+		regional: params.get('reg') === '0' ? false : DEFAULT_FILTERS.regional,
+		decade: decade && /^\d{3}0$/.test(decade) ? Number(decade) : DEFAULT_FILTERS.decade,
+		// Format checks only: an unknown code or id simply matches nobody.
+		country: country && /^[A-Z]{3}$/.test(country) ? country : DEFAULT_FILTERS.country,
+		sport: sport && /^[a-z][a-z-]*$/.test(sport) ? sport : DEFAULT_FILTERS.sport
 	};
 	return { settings, filters };
 }
@@ -59,5 +66,8 @@ export function encodeState(settings: Settings, filters: Filters): URLSearchPara
 	}
 	if (filters.gender !== DEFAULT_FILTERS.gender) params.set('g', filters.gender);
 	if (filters.regional !== DEFAULT_FILTERS.regional) params.set('reg', '0');
+	if (filters.decade !== null) params.set('dec', String(filters.decade));
+	if (filters.country !== null) params.set('cty', filters.country);
+	if (filters.sport !== null) params.set('sp', filters.sport);
 	return params;
 }

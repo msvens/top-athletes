@@ -1,0 +1,83 @@
+{
+	"id": "Q2073655",
+	"slug": "marie-philip-poulin",
+	"name": "Marie-Philip Poulin",
+	"summary": {
+		"en": "Three Olympic golds, scoring in all three gold-medal games, plus four world titles and a PWHL MVP. Women's ice hockey has few players, few competitive nations and little money, which holds her far back.",
+		"sv": "Tre OS-guld, med mål i alla tre guldfinalerna, plus fyra VM-titlar och en MVP-utmärkelse i PWHL. Damhockeyn har få utövare, få konkurrenskraftiga nationer och lite pengar, vilket håller henne långt tillbaka."
+	},
+	"sport": "ice-hockey",
+	"gender": "f",
+	"countries": ["CAN"],
+	"career": {
+		"start": 2009,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 90,
+			"rationale": {
+				"en": "The best player of her era, decisive in Olympic finals and PWHL MVP in 2025.",
+				"sv": "Sin generations bästa spelare, avgörande i OS-finaler och MVP i PWHL 2025."
+			}
+		},
+		"longevity": {
+			"value": 94,
+			"rationale": {
+				"en": "A core player for Canada from 2009 to the 2026 Olympics, across five Olympic tournaments.",
+				"sv": "Nyckelspelare i Kanadas landslag från 2009 till OS 2026, med fem OS-turneringar."
+			}
+		},
+		"fieldDepth": {
+			"value": 52,
+			"rationale": {
+				"en": "International women's hockey remains largely a Canada–United States contest, with few deep nations.",
+				"sv": "Den internationella damhockeyn är fortfarande till stor del en kamp mellan Kanada och USA, med få nationer med någon bredd."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A household name in Canada as 'Captain Clutch' and a face of the professional PWHL.",
+				"sv": "Ett välkänt namn i Kanada som ”Captain Clutch” och ett av ansiktena utåt för proffsligan PWHL."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic gold in 2010, 2014 and 2022, scoring twice in each gold-medal game.",
+				"sv": "OS-guld 2010, 2014 och 2022, med två mål i varje guldfinal."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marie-Philip_Poulin"
+		},
+		{
+			"text": {
+				"en": "Four world championship gold medals (2012, 2021, 2022, 2024).",
+				"sv": "Fyra VM-guld (2012, 2021, 2022, 2024)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marie-Philip_Poulin"
+		},
+		{
+			"text": {
+				"en": "PWHL Most Valuable Player and top goal scorer in 2024–25, and Walter Cup winner in 2026.",
+				"sv": "Utsedd till PWHL:s mest värdefulla spelare och ligans främsta målskytt 2024–25, samt vinnare av Walter Cup 2026."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marie-Philip_Poulin"
+		}
+	],
+	"wikipedia": {
+		"en": "Marie-Philip Poulin",
+		"sv": "Marie-Philip Poulin"
+	},
+	"image": {
+		"file": "Marie-Philip Poulin Montreal Victoire 2026 Takeover Tour (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Marie-Philip_Poulin_Montreal_Victoire_2026_Takeover_Tour_(cropped).jpg",
+		"author": "Rh723",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Rh723",
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Marie-Philip Poulin Montreal Victoire 2026 Takeover Tour (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

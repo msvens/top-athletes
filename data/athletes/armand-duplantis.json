@@ -1,0 +1,87 @@
+{
+	"id": "Q20740797",
+	"slug": "armand-duplantis",
+	"name": "Armand Duplantis",
+	"summary": {
+		"en": "Two Olympic and three world pole vault titles, raising the world record 15 times to 6.31 m. Athletics reaches nearly every nation, but its modest prize money holds him back.",
+		"sv": "Två OS-guld och tre VM-guld i stavhopp, och 15 höjningar av världsrekordet, upp till 6,31 m. Friidrotten når nästan alla nationer, men de blygsamma prispengarna håller honom tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Pole vault",
+		"sv": "Stavhopp"
+	},
+	"gender": "m",
+	"countries": ["SWE"],
+	"career": {
+		"start": 2018,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "Has won nearly every major since 2020 and keeps raising his own world record, often by margins rivals can't approach.",
+				"sv": "Har vunnit nästan alla stora mästerskap sedan 2020 och fortsätter att höja sitt eget världsrekord, ofta med marginaler som rivalerna inte kommer i närheten av."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "World-class since 2018 and dominant since 2020, still active and at his peak.",
+				"sv": "I världsklass sedan 2018 och dominant sedan 2020, fortfarande aktiv och på toppen av sin förmåga."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "A modern global, professional field, though pole vault has fewer serious contenders than running events.",
+				"sv": "Modern, global och professionell konkurrens, även om stavhoppet har färre seriösa utmanare än löpgrenarna."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "A star in Sweden and one of athletics' biggest global draws of his era.",
+				"sv": "Stjärna i Sverige och ett av sin tids största globala dragplåster inom friidrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic pole vault champion in 2020 and 2024.",
+				"sv": "Olympisk mästare i stavhopp 2020 och 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Armand_Duplantis"
+		},
+		{
+			"text": {
+				"en": "World champion outdoors in 2022, 2023 and 2025, and four times indoors.",
+				"sv": "Världsmästare utomhus 2022, 2023 och 2025 samt fyra gånger inomhus."
+			},
+			"source": "https://en.wikipedia.org/wiki/Armand_Duplantis"
+		},
+		{
+			"text": {
+				"en": "Has set 15 world records, most recently 6.31 m in Uppsala in 2026.",
+				"sv": "Har satt 15 världsrekord, senast 6,31 m i Uppsala 2026."
+			},
+			"source": "https://en.wikipedia.org/wiki/Armand_Duplantis"
+		}
+	],
+	"wikipedia": {
+		"en": "Armand Duplantis",
+		"sv": "Armand Duplantis"
+	},
+	"image": {
+		"file": "Armand Duplantis DSC02363.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Armand_Duplantis_DSC02363.jpg",
+		"author": "Peter Arnold",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Skyscraper2010",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Armand Duplantis DSC02363.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

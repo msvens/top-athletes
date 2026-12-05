@@ -1,0 +1,87 @@
+{
+	"id": "Q151284",
+	"slug": "johnny-weissmuller",
+	"name": "Johnny Weissmuller",
+	"summary": {
+		"en": "Five Olympic golds and reportedly never lost a freestyle race in his amateur career. Swimming reaches almost every nation but pays little, and his 1920s field was small, which holds him back.",
+		"sv": "Fem OS-guld och enligt uppgift aldrig besegrad i ett frisimslopp under sin amatörkarriär. Simningen når nästan alla nationer men ger lite pengar, och konkurrensen på 1920-talet var liten, vilket håller honom tillbaka."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Freestyle",
+		"sv": "Frisim"
+	},
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1921,
+		"end": 1928
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Unbeaten as an amateur and first under a minute for 100 m freestyle, but against a small 1920s field.",
+				"sv": "Obesegrad som amatör och först under en minut på 100 m frisim, men mot ett litet startfält på 1920-talet."
+			}
+		},
+		"longevity": {
+			"value": 74,
+			"rationale": {
+				"en": "The world's best freestyler from 1921 to 1928, across two Olympics, before turning to film.",
+				"sv": "Världens bästa frisimmare från 1921 till 1928, över två OS, innan han övergick till filmen."
+			}
+		},
+		"fieldDepth": {
+			"value": 40,
+			"rationale": {
+				"en": "1920s swimming was an amateur sport with a small international field dominated by a few nations.",
+				"sv": "På 1920-talet var simningen en amatöridrott med ett litet internationellt startfält som dominerades av ett fåtal nationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 85,
+			"rationale": {
+				"en": "Became world-famous as Hollywood's Tarzan, one of the first athletes to become a global film star.",
+				"sv": "Blev världsberömd som Hollywoods Tarzan, en av de första idrottarna att bli global filmstjärna."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five Olympic gold medals: 100 m, 400 m and relay in 1924, 100 m and relay in 1928.",
+				"sv": "Fem OS-guld: 100 m, 400 m och lagkapp 1924 samt 100 m och lagkapp 1928."
+			},
+			"source": "https://en.wikipedia.org/wiki/Johnny_Weissmuller"
+		},
+		{
+			"text": {
+				"en": "First man to swim 100 m freestyle in under a minute, breaking Duke Kahanamoku's record in 1922.",
+				"sv": "Förste man att simma 100 m frisim under en minut, när han slog Duke Kahanamokus rekord 1922."
+			},
+			"source": "https://en.wikipedia.org/wiki/Johnny_Weissmuller"
+		},
+		{
+			"text": {
+				"en": "Set 67 world records and won 52 U.S. national titles, reportedly without losing a race.",
+				"sv": "Satte 67 världsrekord och vann 52 amerikanska mästerskapstitlar, enligt uppgift utan att förlora ett enda lopp."
+			},
+			"source": "https://en.wikipedia.org/wiki/Johnny_Weissmuller"
+		}
+	],
+	"wikipedia": {
+		"en": "Johnny Weissmuller",
+		"sv": "Johnny Weissmuller"
+	},
+	"image": {
+		"file": "Johny Weissmuller-publicity.JPG",
+		"page": "https://commons.wikimedia.org/wiki/File:Johny_Weissmuller-publicity.JPG",
+		"author": "MGM studio",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Johny Weissmuller-publicity.JPG|auto"
+	},
+	"researched": "2026-12-05"
+}

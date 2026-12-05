@@ -1,0 +1,83 @@
+{
+	"id": "Q16849",
+	"slug": "matti-nykanen",
+	"name": "Matti Nykänen",
+	"summary": {
+		"en": "Four Olympic golds, including all three at Calgary 1988, and four World Cup titles. Ski jumping has very few practitioners and nations, which holds him back.",
+		"sv": "Fyra OS-guld, varav alla tre i Calgary 1988, och fyra totalsegrar i världscupen. Backhoppningen har mycket få utövare och nationer, vilket håller honom tillbaka."
+	},
+	"sport": "ski-jumping",
+	"gender": "m",
+	"countries": ["FIN"],
+	"career": {
+		"start": 1981,
+		"end": 1991
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "Swept every Calgary 1988 jumping event and won 46 World Cup events, often by huge margins; widely rated the greatest ski jumper.",
+				"sv": "Vann samtliga backhoppningstävlingar i Calgary 1988 och 46 världscuptävlingar, ofta med enorma marginaler; räknas av många som tidernas störste backhoppare."
+			}
+		},
+		"longevity": {
+			"value": 72,
+			"rationale": {
+				"en": "Dominant from 1982 to 1988, then faded quickly after the V-style arrived.",
+				"sv": "Dominerade 1982–1988 och tappade sedan snabbt efter V-stilens intåg."
+			}
+		},
+		"fieldDepth": {
+			"value": 75,
+			"rationale": {
+				"en": "A strong field from Central Europe, the Nordic countries and the Eastern Bloc, but few nations overall.",
+				"sv": "Stark konkurrens från Centraleuropa, Norden och östblocket, men få nationer totalt sett."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A huge celebrity in Finland, famous as much for his turbulent life off the hill as for his jumping.",
+				"sv": "En enorm kändis i Finland, lika berömd för sitt stormiga liv utanför backen som för sina hopp."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic gold on the large hill in 1984, and on the normal hill, large hill and team event in 1988.",
+				"sv": "OS-guld i stora backen 1984 samt i normalbacken, stora backen och lagtävlingen 1988."
+			},
+			"source": "https://en.wikipedia.org/wiki/Matti_Nykänen"
+		},
+		{
+			"text": {
+				"en": "Four overall World Cup titles (1983, 1985, 1986, 1988) and 46 World Cup wins.",
+				"sv": "Fyra totalsegrar i världscupen (1983, 1985, 1986, 1988) och 46 segrar i världscuptävlingar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Matti_Nykänen"
+		},
+		{
+			"text": {
+				"en": "World champion on the large hill in 1982 and in ski flying in 1985; set five ski-flying world records.",
+				"sv": "Världsmästare i stora backen 1982 och i skidflygning 1985; satte fem världsrekord i skidflygning."
+			},
+			"source": "https://en.wikipedia.org/wiki/Matti_Nykänen"
+		}
+	],
+	"wikipedia": {
+		"en": "Matti Nykänen",
+		"sv": "Matti Nykänen"
+	},
+	"image": {
+		"file": "Matti Nykänen 2014-01-30 001 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Matti_Nyk%C3%A4nen_2014-01-30_001_(cropped).jpg",
+		"author": "Jakke Nikkarinen / Suomen Moneta",
+		"authorUrl": null,
+		"license": "CC BY 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+		"rendered": "Matti Nykänen 2014-01-30 001 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

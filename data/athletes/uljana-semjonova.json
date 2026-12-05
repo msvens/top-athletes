@@ -1,0 +1,83 @@
+{
+	"id": "Q433045",
+	"slug": "uljana-semjonova",
+	"name": "Uļjana Semjonova",
+	"summary": {
+		"en": "Never lost an official international game, winning two Olympic golds, three world titles and fifteen European Cups. Women's basketball has a big player pool but modest pay.",
+		"sv": "Förlorade aldrig en officiell landskamp och vann två OS-guld, tre VM-guld och femton Europacuptitlar. Dambasketen har många utövare men blygsamma löner."
+	},
+	"sport": "basketball",
+	"gender": "f",
+	"countries": ["URS", "LAT"],
+	"career": {
+		"start": 1968,
+		"end": 1989
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "A 2.13 m centre who was unbeaten in official international play through two Olympics and three World Championships.",
+				"sv": "En 2,13 m lång center som var obesegrad i officiella landskamper genom två OS och tre VM."
+			}
+		},
+		"longevity": {
+			"value": 93,
+			"rationale": {
+				"en": "Won European titles from 1968 to 1985 and fifteen European Cups with TTT Riga.",
+				"sv": "Vann Europatitlar från 1968 till 1985 och femton Europacuptitlar med TTT Riga."
+			}
+		},
+		"fieldDepth": {
+			"value": 55,
+			"rationale": {
+				"en": "Women's basketball in the 1970s was contested seriously by few nations, with no professional leagues.",
+				"sv": "På 1970-talet satsade få länder på allvar på dambasket, och det fanns inga proffsligor."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A Latvian sporting icon and the first non-American woman in the Basketball Hall of Fame.",
+				"sv": "En lettisk idrottsikon och den första icke-amerikanska kvinnan i Basketball Hall of Fame."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic gold with the Soviet Union in 1976 and 1980, never losing an official international game.",
+				"sv": "OS-guld med Sovjetunionen 1976 och 1980, utan att någonsin förlora en officiell landskamp."
+			},
+			"source": "https://en.wikipedia.org/wiki/Uljana_Semjonova"
+		},
+		{
+			"text": {
+				"en": "World champion in 1971, 1975 and 1983 and ten-time European champion.",
+				"sv": "Världsmästare 1971, 1975 och 1983 samt tiofaldig europamästare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Uljana_Semjonova"
+		},
+		{
+			"text": {
+				"en": "Fifteen European Cup titles with TTT Riga.",
+				"sv": "Femton Europacuptitlar med TTT Riga."
+			},
+			"source": "https://en.wikipedia.org/wiki/Uljana_Semjonova"
+		}
+	],
+	"wikipedia": {
+		"en": "Uljana Semjonova",
+		"sv": "Uljana Semjonova"
+	},
+	"image": {
+		"file": "Stefania Passaro taglia fuori Uljana Semjonova.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Stefania_Passaro_taglia_fuori_Uljana_Semjonova.jpg",
+		"author": "Stefania Passaro",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Stefania Passaro taglia fuori Uljana Semjonova.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

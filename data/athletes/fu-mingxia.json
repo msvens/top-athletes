@@ -1,0 +1,78 @@
+{
+	"id": "Q234415",
+	"slug": "fu-mingxia",
+	"name": "Fu Mingxia",
+	"summary": {
+		"en": "Four Olympic diving golds on both platform and springboard, the first at 13. Diving is a tiny sport with few nations and almost no money, which holds her back.",
+		"sv": "Fyra OS-guld i simhopp, från både höga hopp och svikt, det första vid 13 års ålder. Simhopp är en liten idrott med få nationer och nästan inga pengar, vilket håller henne tillbaka."
+	},
+	"sport": "diving",
+	"discipline": {
+		"en": "Platform and springboard",
+		"sv": "Höga hopp och svikt"
+	},
+	"gender": "f",
+	"countries": ["CHN"],
+	"career": {
+		"start": 1990,
+		"end": 2000
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Won the platform and springboard double at the 1996 Olympics, one of only three divers to win individual golds in both.",
+				"sv": "Tog dubbeln i höga hopp och svikt vid OS 1996 och är en av bara tre simhoppare med individuella guld i båda."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "World champion in 1991 and Olympic champion in 2000, despite a two-year retirement after 1996.",
+				"sv": "Världsmästare 1991 och olympisk mästare 2000, trots att hon lade av i två år efter 1996."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "A competitive 1990s field led by China, Russia and North America, but diving is narrow.",
+				"sv": "Hård konkurrens på 1990-talet med Kina, Ryssland och Nordamerika i täten, men simhopp är en smal idrott."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A famous child prodigy in China and a defining name in diving, little known beyond it.",
+				"sv": "Ett berömt underbarn i Kina och ett av simhoppets stora namn, men föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four Olympic gold medals: 10 m platform in 1992 and 1996, 3 m springboard in 1996 and 2000.",
+				"sv": "Fyra OS-guld: höga hopp 10 m 1992 och 1996, svikt 3 m 1996 och 2000."
+			},
+			"source": "https://en.wikipedia.org/wiki/Fu_Mingxia"
+		},
+		{
+			"text": {
+				"en": "World platform champion at 12 in 1991, and the youngest Olympic diving champion at 13 in 1992.",
+				"sv": "Världsmästare i höga hopp som 12-åring 1991 och den yngsta olympiska mästaren i simhopp som 13-åring 1992."
+			},
+			"source": "https://en.wikipedia.org/wiki/Fu_Mingxia"
+		},
+		{
+			"text": {
+				"en": "Olympic silver in synchronized 3 m springboard in 2000, with Guo Jingjing.",
+				"sv": "OS-silver i parhoppning från 3 m svikt 2000, tillsammans med Guo Jingjing."
+			},
+			"source": "https://en.wikipedia.org/wiki/Fu_Mingxia"
+		}
+	],
+	"wikipedia": {
+		"en": "Fu Mingxia",
+		"sv": "Fu Mingxia"
+	},
+	"researched": "2026-12-05"
+}

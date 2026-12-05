@@ -1,0 +1,83 @@
+{
+	"id": "Q325374",
+	"slug": "phil-mickelson",
+	"name": "Phil Mickelson",
+	"summary": {
+		"en": "Six majors and 45 PGA Tour wins, capped by the 2021 PGA Championship at 50, the oldest major winner. Golf pays richly, but fewer nations take it seriously, and Tiger Woods kept him second.",
+		"sv": "Sex majorsegrar och 45 segrar på PGA-touren, krönta av PGA Championship 2021 vid 50 års ålder, som äldste majorvinnare. Golfen betalar rikligt, men färre nationer satsar på allvar på den, och Tiger Woods höll honom kvar som tvåa."
+	},
+	"sport": "golf",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1992,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 80,
+			"rationale": {
+				"en": "Won three majors from 2004 to 2006 but never reached world No. 1, overshadowed by Tiger Woods.",
+				"sv": "Vann tre majors 2004–2006 men blev aldrig världsetta, i skuggan av Tiger Woods."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "Over 700 weeks in the world top ten, with majors spanning 2004 to 2021.",
+				"sv": "Över 700 veckor bland de tio bästa på världsrankingen, med majorsegrar från 2004 till 2021."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "The same deep, global, fully professional field as Tiger Woods, with the richest prize money in golf history.",
+				"sv": "Samma breda, globala och helt professionella konkurrens som Tiger Woods, med de största prispengarna i golfens historia."
+			}
+		},
+		"culturalImpact": {
+			"value": 70,
+			"rationale": {
+				"en": "A hugely popular American star and a leading figure in the LIV Golf split.",
+				"sv": "En enormt populär amerikansk stjärna och en förgrundsfigur i splittringen kring LIV Golf."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Six major championships: the Masters in 2004, 2006 and 2010, the PGA Championship in 2005 and 2021 and the 2013 Open Championship.",
+				"sv": "Sex majortitlar: The Masters 2004, 2006 och 2010, PGA Championship 2005 och 2021 samt The Open Championship 2013."
+			},
+			"source": "https://en.wikipedia.org/wiki/Phil_Mickelson"
+		},
+		{
+			"text": {
+				"en": "Won the 2021 PGA Championship at 50, the oldest major champion in history.",
+				"sv": "Vann PGA Championship 2021 vid 50 års ålder och blev därmed den äldsta majormästaren i historien."
+			},
+			"source": "https://en.wikipedia.org/wiki/Phil_Mickelson"
+		},
+		{
+			"text": {
+				"en": "45 PGA Tour wins and more than 700 weeks in the world top ten.",
+				"sv": "45 segrar på PGA-touren och mer än 700 veckor bland världens tio bästa."
+			},
+			"source": "https://en.wikipedia.org/wiki/Phil_Mickelson"
+		}
+	],
+	"wikipedia": {
+		"en": "Phil Mickelson",
+		"sv": "Phil Mickelson"
+	},
+	"image": {
+		"file": "Phil Mickelson 14.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Phil_Mickelson_14.jpg",
+		"author": "Peetlesnumber1",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Peetlesnumber1",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Phil Mickelson 14.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

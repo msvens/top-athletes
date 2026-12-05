@@ -1,0 +1,73 @@
+{
+	"id": "Q360658",
+	"slug": "viktor-chukarin",
+	"name": "Viktor Chukarin",
+	"summary": {
+		"en": "Olympic all-around champion in 1952 and 1956 and world champion in 1954, with seven Olympic golds after surviving Nazi prison camps. Gymnastics has a small player pool and pays little, which holds him back.",
+		"sv": "OS-mästare i mångkamp 1952 och 1956 och världsmästare 1954, med sju OS-guld efter att ha överlevt nazistiska fångläger. Gymnastiken har få utövare och betalar dåligt, vilket håller honom tillbaka."
+	},
+	"sport": "gymnastics",
+	"gender": "m",
+	"countries": ["URS"],
+	"career": {
+		"start": 1946,
+		"end": 1956
+	},
+	"scores": {
+		"peak": {
+			"value": 91,
+			"rationale": {
+				"en": "Won the Olympic all-around twice and the 1954 world all-around, the best gymnast in the world for most of the 1950s.",
+				"sv": "Vann mångkampen i OS två gånger och på VM 1954, världens bästa gymnast under större delen av 1950-talet."
+			}
+		},
+		"longevity": {
+			"value": 76,
+			"rationale": {
+				"en": "At the world level only from 1952 to 1956, his early prime lost to war and captivity.",
+				"sv": "På världsnivå bara från 1952 till 1956, eftersom kriget och fångenskapen tog hans tidiga toppår."
+			}
+		},
+		"fieldDepth": {
+			"value": 64,
+			"rationale": {
+				"en": "An early-1950s field contested seriously by the Soviet Union, Japan and a few European nations, slightly thinner than the 1960s.",
+				"sv": "Det tidiga 1950-talets konkurrens, där Sovjetunionen, Japan och några europeiska nationer satsade på allvar, något tunnare än på 1960-talet."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "A Soviet hero whose prisoner-of-war survival story is well known, but famous mainly among gymnastics followers.",
+				"sv": "En sovjetisk hjälte vars berättelse om att överleva krigsfångenskapen är välkänd, men känd främst bland gymnastikföljare."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "11 Olympic medals (7 gold, 3 silver, 1 bronze) at the 1952 and 1956 Games.",
+				"sv": "11 OS-medaljer (7 guld, 3 silver, 1 brons) vid OS 1952 och 1956."
+			},
+			"source": "https://en.wikipedia.org/wiki/Viktor_Chukarin"
+		},
+		{
+			"text": {
+				"en": "Olympic all-around champion in 1952 and 1956.",
+				"sv": "OS-mästare i mångkamp 1952 och 1956."
+			},
+			"source": "https://en.wikipedia.org/wiki/Viktor_Chukarin"
+		},
+		{
+			"text": {
+				"en": "World all-around and team champion in 1954.",
+				"sv": "Världsmästare i mångkamp och lag 1954."
+			},
+			"source": "https://en.wikipedia.org/wiki/Viktor_Chukarin"
+		}
+	],
+	"wikipedia": {
+		"en": "Viktor Chukarin"
+	},
+	"researched": "2026-12-05"
+}

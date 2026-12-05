@@ -1,0 +1,87 @@
+{
+	"id": "Q2072",
+	"slug": "marcel-hirscher",
+	"name": "Marcel Hirscher",
+	"summary": {
+		"en": "Eight straight overall World Cup titles, the men's record, plus 67 race wins. Alpine skiing has a small racing pool, few serious nations and modest money, which holds him back.",
+		"sv": "Åtta raka totalsegrar i världscupen, rekord på herrsidan, och dessutom 67 tävlingssegrar. Alpin skidåkning har få tävlande, få seriösa nationer och blygsamma pengar, vilket håller honom tillbaka."
+	},
+	"sport": "alpine-skiing",
+	"discipline": {
+		"en": "Slalom and giant slalom",
+		"sv": "Slalom och storslalom"
+	},
+	"gender": "m",
+	"countries": ["AUT", "NED"],
+	"career": {
+		"start": 2007,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "Won the overall World Cup every season from 2012 to 2019, dominating slalom and giant slalom against a deep field.",
+				"sv": "Vann den totala världscupen varje säsong från 2012 till 2019 och dominerade slalom och storslalom mot ett brett motstånd."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "At the top from about 2010 to 2019, then retired at 30; his 2024 comeback for the Netherlands added little.",
+				"sv": "I toppen från omkring 2010 till 2019 och slutade sedan vid 30 års ålder; comebacken för Nederländerna 2024 tillförde inte mycket."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "A modern professional field, though medals are concentrated in a handful of Alpine and Nordic nations.",
+				"sv": "Modern professionell konkurrens, men medaljerna är koncentrerade till en handfull alpländer och nordiska länder."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A superstar in Austria and the face of ski racing in the 2010s; little known outside winter sports.",
+				"sv": "Superstjärna i Österrike och den alpina sportens ansikte utåt under 2010-talet; föga känd utanför vintersporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight consecutive World Cup overall titles (2012–2019), the men's record.",
+				"sv": "Åtta raka totalsegrar i världscupen (2012–2019), rekord på herrsidan."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marcel_Hirscher"
+		},
+		{
+			"text": {
+				"en": "67 World Cup race wins, mostly in slalom and giant slalom.",
+				"sv": "67 segrar i världscupen, de flesta i slalom och storslalom."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marcel_Hirscher"
+		},
+		{
+			"text": {
+				"en": "Olympic champion in combined and giant slalom in 2018 and seven-time world champion.",
+				"sv": "OS-guld i kombination och storslalom 2018 och sjufaldig världsmästare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marcel_Hirscher"
+		}
+	],
+	"wikipedia": {
+		"en": "Marcel Hirscher",
+		"sv": "Marcel Hirscher"
+	},
+	"image": {
+		"file": "Hirscher-001.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Hirscher-001.jpg",
+		"author": "Andreas Tröster",
+		"authorUrl": null,
+		"license": "CC BY-SA 3.0 de",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+		"rendered": "Hirscher-001.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

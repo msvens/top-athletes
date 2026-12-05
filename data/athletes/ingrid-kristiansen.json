@@ -1,0 +1,87 @@
+{
+	"id": "Q256770",
+	"slug": "ingrid-kristiansen",
+	"name": "Ingrid Kristiansen",
+	"summary": {
+		"en": "Held the 5000 m, 10,000 m and marathon world records at once and won world titles on track, road and cross-country. A thinner 1980s women's distance field and modest pay hold her back.",
+		"sv": "Innehade världsrekorden på 5 000 m, 10 000 m och maraton samtidigt och vann VM-guld på bana, landsväg och i terräng. En tunnare konkurrens på damernas långdistanser på 1980-talet och måttliga inkomster håller henne tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Long-distance running and marathon",
+		"sv": "Långdistanslöpning och maraton"
+	},
+	"gender": "f",
+	"countries": ["NOR"],
+	"career": {
+		"start": 1980,
+		"end": 1993
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Held three distance world records at once in 1986 and won world 10,000 m and cross-country titles, but no Olympic medal.",
+				"sv": "Innehade tre världsrekord på långdistans samtidigt 1986 och vann VM-guld på 10 000 m och i terräng, men tog ingen OS-medalj."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "World-class from the early 1980s to 1989, with her best years from 1984 to 1989.",
+				"sv": "I världsklass från början av 1980-talet till 1989, med de bästa åren 1984–1989."
+			}
+		},
+		"fieldDepth": {
+			"value": 72,
+			"rationale": {
+				"en": "Women's distance running was young, before East African women entered the field in numbers.",
+				"sv": "Damernas långdistanslöpning var ung, innan östafrikanska kvinnor kom in i konkurrensen i större antal."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "A household name in Norway and a pioneer of women's marathon running.",
+				"sv": "Ett känt namn i varje norskt hem och en pionjär inom damernas maratonlöpning."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Set the marathon world record of 2:21:06 in London in 1985, which stood for 13 years.",
+				"sv": "Satte världsrekord i maraton med 2.21.06 i London 1985, ett rekord som stod sig i 13 år."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ingrid_Kristiansen"
+		},
+		{
+			"text": {
+				"en": "First athlete to win world titles on track (10,000 m, 1987), road (15 km, 1987 and 1988) and cross-country (1988).",
+				"sv": "Först av alla att vinna VM-guld på bana (10 000 m, 1987), landsväg (15 km, 1987 och 1988) och i terräng (1988)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ingrid_Kristiansen"
+		},
+		{
+			"text": {
+				"en": "Won the London Marathon four times, the Boston Marathon twice and the New York City Marathon in 1989.",
+				"sv": "Vann London Marathon fyra gånger, Boston Marathon två gånger och New York City Marathon 1989."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ingrid_Kristiansen"
+		}
+	],
+	"wikipedia": {
+		"en": "Ingrid Kristiansen",
+		"sv": "Ingrid Kristiansen"
+	},
+	"image": {
+		"file": "Ingrid Kristiansen.JPG",
+		"page": "https://commons.wikimedia.org/wiki/File:Ingrid_Kristiansen.JPG",
+		"author": "Chell Hill",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Chell_Hill",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Ingrid Kristiansen.JPG|auto"
+	},
+	"researched": "2026-12-05"
+}

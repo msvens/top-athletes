@@ -1,0 +1,83 @@
+{
+	"id": "Q314712",
+	"slug": "barry-bonds",
+	"name": "Barry Bonds",
+	"summary": {
+		"en": "Record 762 home runs and seven MVP awards, both the most ever. Big MLB salaries lift him, but baseball is played seriously in few countries; steroid allegations cloud his records.",
+		"sv": "Rekordet 762 homeruns och sju MVP-utmärkelser, båda flest genom tiderna. Höga löner i MLB lyfter honom, men baseboll spelas seriöst i få länder; anklagelser om steroider kastar en skugga över rekorden."
+	},
+	"sport": "baseball",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1986,
+		"end": 2007
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "Four straight MVPs from 2001 to 2004 with 73 homers and a .609 on-base mark, though steroid suspicion surrounds it.",
+				"sv": "Fyra raka MVP-utmärkelser 2001–2004, med 73 homeruns och en on-base-procent på ,609, om än omgärdat av steroidmisstankar."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "An elite player from 1990 to 2004, winning MVPs fourteen years apart.",
+				"sv": "En elitspelare 1990–2004, med MVP-utmärkelser vunna med fjorton års mellanrum."
+			}
+		},
+		"fieldDepth": {
+			"value": 92,
+			"rationale": {
+				"en": "A fully integrated league drawing talent from Latin America and Asia.",
+				"sv": "En helt integrerad liga som lockar talanger från Latinamerika och Asien."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "A household name in America, as famous for the steroid controversy as for his records.",
+				"sv": "Ett välkänt namn i USA, lika berömd för steroidkontroversen som för sina rekord."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "762 career home runs and 73 in 2001, both MLB records.",
+				"sv": "762 homeruns under karriären och 73 under 2001, båda MLB-rekord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Barry_Bonds"
+		},
+		{
+			"text": {
+				"en": "Seven MVP awards, including four in a row from 2001 to 2004, the most of any player.",
+				"sv": "Sju MVP-utmärkelser, däribland fyra i rad 2001–2004, flest av alla spelare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Barry_Bonds"
+		},
+		{
+			"text": {
+				"en": "Record 2,558 career walks and 688 intentional walks.",
+				"sv": "Rekordet 2 558 walks under karriären, och 688 avsiktliga walks."
+			},
+			"source": "https://en.wikipedia.org/wiki/Barry_Bonds"
+		}
+	],
+	"wikipedia": {
+		"en": "Barry Bonds",
+		"sv": "Barry Bonds"
+	},
+	"image": {
+		"file": "BarryBonds1993.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:BarryBonds1993.jpg",
+		"author": "Jim Accordino at https://www.flickr.com/photos/jimmyack205/",
+		"authorUrl": "https://www.flickr.com/photos/jimmyack205/",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "BarryBonds1993.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

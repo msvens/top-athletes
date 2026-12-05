@@ -1,0 +1,80 @@
+{
+	"id": "Q231374",
+	"slug": "shane-gould",
+	"name": "Shane Gould",
+	"summary": {
+		"en": "Held every freestyle world record at once and won three individual golds at the 1972 Olympics, then retired at 16. Swimming is contested by almost every nation but pays little, and her career was very short.",
+		"sv": "Innehade samtidigt alla världsrekord i frisim och tog tre individuella guld vid OS 1972, för att sedan sluta vid 16 års ålder. Nästan alla nationer tävlar i simning, men den ger lite pengar, och hennes karriär var mycket kort."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Freestyle and medley",
+		"sv": "Frisim och medley"
+	},
+	"gender": "f",
+	"countries": ["AUS"],
+	"career": {
+		"start": 1971,
+		"end": 1972
+	},
+	"scores": {
+		"peak": {
+			"value": 91,
+			"rationale": {
+				"en": "Held every freestyle world record from 100 m to 1500 m at once, though her peak lasted under two years.",
+				"sv": "Innehade samtidigt alla världsrekord i frisim från 100 till 1 500 meter, även om hennes storhetstid varade i mindre än två år."
+			}
+		},
+		"longevity": {
+			"value": 42,
+			"rationale": {
+				"en": "Her elite career lasted barely two years before she retired at 16.",
+				"sv": "Hennes elitkarriär varade i knappt två år innan hon slutade vid 16 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 65,
+			"rationale": {
+				"en": "Early-1970s women's swimming was strong in only a handful of nations, mainly the US, Australia and East Germany.",
+				"sv": "I början av 1970-talet var damsimningen stark i bara en handfull nationer, främst USA, Australien och Östtyskland."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "A teenage national sensation in Australia whose sudden retirement became part of swimming folklore.",
+				"sv": "En nationell tonårssensation i Australien, vars plötsliga sorti blev en del av simningens folklore."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Three Olympic golds at Munich 1972 (200 m and 400 m freestyle, 200 m medley), plus silver and bronze.",
+				"sv": "Tre OS-guld i München 1972 (200 och 400 meter frisim, 200 meter medley), plus ett silver och ett brons."
+			},
+			"source": "https://en.wikipedia.org/wiki/Shane_Gould"
+		},
+		{
+			"text": {
+				"en": "Held five long-course world records at the same time, a feat no other swimmer has matched.",
+				"sv": "Innehade fem världsrekord i långbana samtidigt, en bedrift som ingen annan simmare har matchat."
+			},
+			"source": "https://en.wikipedia.org/wiki/Shane_Gould"
+		}
+	],
+	"wikipedia": {
+		"en": "Shane Gould",
+		"sv": "Shane Gould"
+	},
+	"image": {
+		"file": "Shane Gould (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Shane_Gould_(cropped).jpg",
+		"author": "Panini",
+		"authorUrl": "https://en.wikipedia.org/wiki/Panini_Group",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Shane Gould (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

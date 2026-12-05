@@ -1,0 +1,83 @@
+{
+	"id": "Q438933",
+	"slug": "nancy-lopez",
+	"name": "Nancy Lopez",
+	"summary": {
+		"en": "48 LPGA wins, four Player of the Year awards and a record five straight wins as a rookie, but only three majors. Women's golf pays well for a women's sport but reaches fewer nations than the men's game.",
+		"sv": "48 segrar på LPGA-touren, fyra utmärkelser som årets spelare och rekordet fem raka segrar som rookie, men bara tre majors. Damgolfen betalar bra för att vara damidrott men når färre länder än herrgolfen."
+	},
+	"sport": "golf",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1977,
+		"end": 2002
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "Nine wins as a 1978 rookie and the money title in 1978, 1979 and 1985, though she won just three majors.",
+				"sv": "Nio segrar som rookie 1978 och etta i penningligan 1978, 1979 och 1985, men bara tre majorsegrar."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "A regular winner from 1978 to the early 1990s, with Player of the Year awards spanning a decade.",
+				"sv": "Vann regelbundet från 1978 till början av 1990-talet, med utmärkelser som årets spelare utspridda över ett decennium."
+			}
+		},
+		"fieldDepth": {
+			"value": 62,
+			"rationale": {
+				"en": "A largely American LPGA field before the international influx of the 1990s and 2000s.",
+				"sv": "Ett till största delen amerikanskt startfält på LPGA-touren, före det internationella inflödet på 1990- och 2000-talen."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "A crossover star who drew new fans and sponsors to the LPGA and became a Mexican-American role model.",
+				"sv": "En stjärna med genomslag utanför golfen som lockade ny publik och nya sponsorer till LPGA och blev en förebild för mexikanska amerikaner."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "48 LPGA Tour wins, including three LPGA Championships (1978, 1985, 1989).",
+				"sv": "48 segrar på LPGA-touren, däribland tre LPGA Championship (1978, 1985, 1989)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nancy_Lopez"
+		},
+		{
+			"text": {
+				"en": "Nine wins as a rookie in 1978, five of them in a row, and both Rookie and Player of the Year.",
+				"sv": "Nio segrar som rookie 1978, varav fem i rad, och utsedd till både årets rookie och årets spelare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nancy_Lopez"
+		},
+		{
+			"text": {
+				"en": "Four LPGA Player of the Year awards, three Vare Trophies and three money titles; World Golf Hall of Fame in 1987.",
+				"sv": "Fyra gånger årets spelare på LPGA-touren, tre Vare Trophy och tre gånger etta i penningligan; invald i World Golf Hall of Fame 1987."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nancy_Lopez"
+		}
+	],
+	"wikipedia": {
+		"en": "Nancy Lopez",
+		"sv": "Nancy Lopez"
+	},
+	"image": {
+		"file": "NancyLopezGolfer.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:NancyLopezGolfer.jpg",
+		"author": "Ted Van Pelt",
+		"authorUrl": "https://www.flickr.com/photos/28914673@N02",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "NancyLopezGolfer.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,87 @@
+{
+	"id": "Q238782",
+	"slug": "tracy-caulkins",
+	"name": "Tracy Caulkins",
+	"summary": {
+		"en": "Five world titles in 1978, three Olympic golds in 1984 and 63 American records. Swimming is contested by almost every nation but pays little, and the 1980 boycott cost her a Games.",
+		"sv": "Fem VM-guld 1978, tre OS-guld 1984 och 63 amerikanska rekord. Simning utövas i nästan alla länder men ger små inkomster, och bojkotten 1980 kostade henne ett OS."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Individual medley and all strokes",
+		"sv": "Individuell medley och alla simsätt"
+	},
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1976,
+		"end": 1984
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "World-class in every stroke with five golds at the 1978 Worlds, but the 1980 boycott cost her an Olympic peak.",
+				"sv": "I världsklass i alla simsätt med fem guld vid VM 1978, men bojkotten 1980 berövade henne ett OS när hon var som bäst."
+			}
+		},
+		"longevity": {
+			"value": 74,
+			"rationale": {
+				"en": "At the top from 1977 to 1984, spanning two world championships and the Olympics.",
+				"sv": "I toppen från 1977 till 1984, en period som omfattade två VM och OS."
+			}
+		},
+		"fieldDepth": {
+			"value": 72,
+			"rationale": {
+				"en": "A Cold War field led by East Germany and the US, thinned by the 1980 and 1984 boycotts.",
+				"sv": "Kalla krigets konkurrens, ledd av Östtyskland och USA och uttunnad av bojkotterna 1980 och 1984."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A celebrated American swimmer and Sullivan Award winner, famous mainly within the sport.",
+				"sv": "En hyllad amerikansk simmare och vinnare av Sullivan Award, känd främst inom sin idrott."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five golds and one silver at the 1978 World Championships, aged 15.",
+				"sv": "Fem guld och ett silver vid VM 1978, 15 år gammal."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tracy_Caulkins"
+		},
+		{
+			"text": {
+				"en": "Three Olympic golds at Los Angeles 1984: the 200 m and 400 m medley and the medley relay.",
+				"sv": "Tre OS-guld i Los Angeles 1984: 200 m och 400 m medley samt medleylagkappen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tracy_Caulkins"
+		},
+		{
+			"text": {
+				"en": "Set 63 American records and five world records, and won 48 US national titles.",
+				"sv": "Satte 63 amerikanska rekord och fem världsrekord och vann 48 amerikanska mästerskapstitlar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tracy_Caulkins"
+		}
+	],
+	"wikipedia": {
+		"en": "Tracy Caulkins",
+		"sv": "Tracy Caulkins"
+	},
+	"image": {
+		"file": "Tracy Caulkins 1981.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Tracy_Caulkins_1981.jpg",
+		"author": "Anefo / Antonisse, Marcel",
+		"authorUrl": null,
+		"license": "CC BY-SA 3.0 nl",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+		"rendered": "Tracy Caulkins 1981.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

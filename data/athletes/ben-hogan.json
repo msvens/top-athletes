@@ -1,0 +1,83 @@
+{
+	"id": "Q365626",
+	"slug": "ben-hogan",
+	"name": "Ben Hogan",
+	"summary": {
+		"en": "Nine majors, six of them after a near-fatal 1949 car crash, including three in 1953. Golf pays richly and has many players, but fewer nations take it seriously, and he played before big prize money.",
+		"sv": "Nio majortitlar, sex av dem efter en nära nog dödlig bilolycka 1949, varav tre 1953. Golfen betalar rikligt och har många utövare, men färre nationer satsar seriöst på den, och han spelade före de stora prispengarnas tid."
+	},
+	"sport": "golf",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1930,
+		"end": 1971
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Won six majors from 1950 to 1953 on a limited schedule, including the Masters, U.S. Open and Open in 1953.",
+				"sv": "Vann sex majors 1950–1953 med ett begränsat tävlingsprogram, däribland Masters, US Open och The Open 1953."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "At the top from about 1940 to the mid-1950s, interrupted by war service and the 1949 crash.",
+				"sv": "I toppen från omkring 1940 till mitten av 1950-talet, med avbrott för krigstjänst och olyckan 1949."
+			}
+		},
+		"fieldDepth": {
+			"value": 55,
+			"rationale": {
+				"en": "A largely American field that barred Black players, with few international contenders and modest money.",
+				"sv": "Ett till stor del amerikanskt startfält som stängde ute svarta spelare, med få internationella utmanare och blygsamma pengar."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "His comeback became a Hollywood film, and his swing remains golf's technical benchmark.",
+				"sv": "Hans comeback blev Hollywoodfilm, och hans sving är fortfarande golfens tekniska måttstock."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Nine major championships: four U.S. Opens, two Masters, two PGA Championships and one Open Championship.",
+				"sv": "Nio majortitlar: fyra i US Open, två i Masters, två i PGA Championship och en i The Open Championship."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ben_Hogan"
+		},
+		{
+			"text": {
+				"en": "Won the Masters, U.S. Open and Open Championship in 1953, the first to take three majors in one year.",
+				"sv": "Vann Masters, US Open och The Open Championship 1953, som förste spelare att ta tre majors under ett och samma år."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ben_Hogan"
+		},
+		{
+			"text": {
+				"en": "64 PGA Tour wins, fourth all-time.",
+				"sv": "64 segrar på PGA-touren, fyra genom tiderna."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ben_Hogan"
+		}
+	],
+	"wikipedia": {
+		"en": "Ben Hogan",
+		"sv": "Ben Hogan"
+	},
+	"image": {
+		"file": "Ben Hogan NYWTS.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Ben_Hogan_NYWTS.jpg",
+		"author": "Dick DeMarsico",
+		"authorUrl": "https://www.wikidata.org/wiki/Q121781832",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Ben Hogan NYWTS.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

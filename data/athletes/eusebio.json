@@ -1,0 +1,83 @@
+{
+	"id": "Q162043",
+	"slug": "eusebio",
+	"name": "Eusébio",
+	"summary": {
+		"en": "473 goals in 440 games for Benfica, the 1962 European Cup and the 1965 Ballon d'Or, in the sport with the most players, nations and money. He never won a World Cup, and played before TV money.",
+		"sv": "473 mål på 440 matcher för Benfica, Europacupen 1962 och Ballon d'Or 1965, i idrotten med flest utövare, nationer och mest pengar. Han vann aldrig VM och spelade före tv-pengarnas tid."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["POR"],
+	"career": {
+		"start": 1957,
+		"end": 1980
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Ballon d'Or 1965, twice runner-up and 1966 World Cup Golden Boot, but never won a World Cup.",
+				"sv": "Ballon d'Or 1965, två andraplatser i samma omröstning och Guldskon som skyttekung i VM 1966, men vann aldrig VM."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "Elite from 1961 to the early 1970s, winning Europe's Golden Shoe in 1968 and again in 1973.",
+				"sv": "I eliten från 1961 till början av 1970-talet, med Guldskon som Europas bästa målskytt 1968 och igen 1973."
+			}
+		},
+		"fieldDepth": {
+			"value": 70,
+			"rationale": {
+				"en": "A 1960s field centred on Europe and South America, with limited player movement and money.",
+				"sv": "1960-talets konkurrens, koncentrerad till Europa och Sydamerika, med begränsad rörlighet för spelarna och begränsat med pengar."
+			}
+		},
+		"culturalImpact": {
+			"value": 80,
+			"rationale": {
+				"en": "Portugal's first global football star and a symbol for African-born players in Europe.",
+				"sv": "Portugals första globala fotbollsstjärna och en symbol för afrikanskfödda spelare i Europa."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "European Cup winner in 1962, scoring twice in the final, and 11 Portuguese league titles with Benfica.",
+				"sv": "Vinnare av Europacupen 1962, med två mål i finalen, och 11 portugisiska ligatitlar med Benfica."
+			},
+			"source": "https://en.wikipedia.org/wiki/Eusébio"
+		},
+		{
+			"text": {
+				"en": "Ballon d'Or 1965 and the first European Golden Shoe (1968), won again in 1973.",
+				"sv": "Ballon d'Or 1965 och den första europeiska Guldskon (1968), som han vann igen 1973."
+			},
+			"source": "https://en.wikipedia.org/wiki/Eusébio"
+		},
+		{
+			"text": {
+				"en": "Top scorer of the 1966 World Cup with nine goals, leading Portugal to third place.",
+				"sv": "Skyttekung i VM 1966 med nio mål och förde Portugal till tredjeplatsen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Eusébio"
+		}
+	],
+	"wikipedia": {
+		"en": "Eusébio",
+		"sv": "Eusébio"
+	},
+	"image": {
+		"file": "Eusebio en 1973.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Eusebio_en_1973.jpg",
+		"author": "Panini",
+		"authorUrl": "https://en.wikipedia.org/wiki/Panini_Group",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Eusebio en 1973.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

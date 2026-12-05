@@ -1,0 +1,83 @@
+{
+	"id": "Q4721366",
+	"slug": "alexia-putellas",
+	"name": "Alexia Putellas",
+	"summary": {
+		"en": "Ballon d'Or winner in 2021 and 2022 and a World Cup and Champions League winner, leading Barcelona's dynasty. Women's football has a huge global field but far less money than the men's game.",
+		"sv": "Vinnare av Ballon d'Or 2021 och 2022, världsmästare och Champions League-vinnare i spetsen för Barcelonas dynasti. Damfotbollen har en enorm global konkurrens men betydligt mindre pengar än herrfotbollen."
+	},
+	"sport": "football",
+	"gender": "f",
+	"countries": ["ESP"],
+	"career": {
+		"start": 2010,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Back-to-back Ballon d'Or and FIFA Best awards in 2021 and 2022, though she shared the top with teammate Aitana Bonmatí.",
+				"sv": "Ballon d'Or och FIFA:s The Best två år i rad, 2021 och 2022, även om hon delade toppen med lagkamraten Aitana Bonmatí."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "A world-class player from about 2017, though an ACL injury cost her most of a season.",
+				"sv": "Spelare i världsklass från omkring 2017, även om en korsbandsskada kostade henne större delen av en säsong."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "A largely professional, global women's game, though still thinner than the men's.",
+				"sv": "En till stor del professionell och global damfotboll, men fortfarande med tunnare konkurrens än på herrsidan."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A national star in Spain and a face of the women's football boom in Europe.",
+				"sv": "En nationell stjärna i Spanien och ett av ansiktena för damfotbollens uppsving i Europa."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Ballon d'Or Féminin and The Best FIFA Women's Player in both 2021 and 2022.",
+				"sv": "Ballon d'Or Féminin och The Best FIFA Women's Player både 2021 och 2022."
+			},
+			"source": "https://en.wikipedia.org/wiki/Alexia_Putellas"
+		},
+		{
+			"text": {
+				"en": "Won the 2023 Women's World Cup with Spain.",
+				"sv": "Vann VM 2023 med Spanien."
+			},
+			"source": "https://en.wikipedia.org/wiki/Alexia_Putellas"
+		},
+		{
+			"text": {
+				"en": "Four UEFA Women's Champions League titles with Barcelona (2021, 2023, 2024, 2026).",
+				"sv": "Fyra titlar i UEFA Women's Champions League med Barcelona (2021, 2023, 2024, 2026)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Alexia_Putellas"
+		}
+	],
+	"wikipedia": {
+		"en": "Alexia Putellas",
+		"sv": "Alèxia Putellas"
+	},
+	"image": {
+		"file": "Premios Goya 2026 - Alexia Putellas (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Premios_Goya_2026_-_Alexia_Putellas_(cropped).jpg",
+		"author": "Pedro J Pacheco",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Pedro_J_Pacheco",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Premios Goya 2026 - Alexia Putellas (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

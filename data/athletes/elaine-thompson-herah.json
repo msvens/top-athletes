@@ -1,0 +1,87 @@
+{
+	"id": "Q20035636",
+	"slug": "elaine-thompson-herah",
+	"name": "Elaine Thompson-Herah",
+	"summary": {
+		"en": "The only woman to win the Olympic 100 m and 200 m at two straight Games, in athletics, a global sport. Injuries cut her peak short, and athletics pays modestly, which holds her back.",
+		"sv": "Den enda kvinnan som vunnit både 100 och 200 meter i två raka OS, i friidrott, en global idrott. Skador förkortade hennes topperiod, och friidrotten betalar blygsamt, vilket håller henne tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Sprint",
+		"sv": "Sprint"
+	},
+	"gender": "f",
+	"countries": ["JAM"],
+	"career": {
+		"start": 2013,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Olympic 100 m and 200 m champion in 2016 and 2021 with the second-fastest 100 m ever, but inconsistent between those peaks.",
+				"sv": "Olympisk mästare på 100 och 200 meter 2016 och 2021, med historiens näst snabbaste tid på 100 meter, men ojämn mellan dessa toppar."
+			}
+		},
+		"longevity": {
+			"value": 66,
+			"rationale": {
+				"en": "At the top from 2015 to 2022; injuries have limited her since, with no individual world title.",
+				"sv": "I toppen från 2015 till 2022; skador har sedan dess begränsat henne, och hon saknar individuellt VM-guld."
+			}
+		},
+		"fieldDepth": {
+			"value": 96,
+			"rationale": {
+				"en": "A deep modern global sprint field, including Shelly-Ann Fraser-Pryce and Shericka Jackson.",
+				"sv": "Ett modernt, globalt och mycket vasst sprintfält, med bland andra Shelly-Ann Fraser-Pryce och Shericka Jackson."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A star in Jamaica and within athletics, less of a global household name.",
+				"sv": "En stjärna i Jamaica och inom friidrotten, men inte lika känd för den breda publiken i världen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in the 100 m and 200 m at both Rio 2016 and Tokyo 2020.",
+				"sv": "Olympisk mästare på 100 och 200 meter både i Rio 2016 och i Tokyo 2020."
+			},
+			"source": "https://en.wikipedia.org/wiki/Elaine_Thompson-Herah"
+		},
+		{
+			"text": {
+				"en": "Ran 10.54 s in the 100 m in 2021, the second-fastest time in history.",
+				"sv": "Sprang 100 meter på 10,54 år 2021, den näst snabbaste tiden i historien."
+			},
+			"source": "https://en.wikipedia.org/wiki/Elaine_Thompson-Herah"
+		},
+		{
+			"text": {
+				"en": "Five Olympic golds in total, including the 4 × 100 m relay at Tokyo 2020.",
+				"sv": "Totalt fem OS-guld, bland annat i stafetten 4 × 100 meter i Tokyo 2020."
+			},
+			"source": "https://en.wikipedia.org/wiki/Elaine_Thompson-Herah"
+		}
+	],
+	"wikipedia": {
+		"en": "Elaine Thompson-Herah",
+		"sv": "Elaine Thompson-Herah"
+	},
+	"image": {
+		"file": "Elaine Thompson Beijing 2015.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Elaine_Thompson_Beijing_2015.jpg",
+		"author": "Erik van Leeuwen, attribution: Erik van Leeuwen (bron: Wikipedia).",
+		"authorUrl": null,
+		"license": "GFDL",
+		"licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+		"rendered": "Elaine Thompson Beijing 2015.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

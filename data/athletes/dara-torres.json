@@ -1,0 +1,87 @@
+{
+	"id": "Q229926",
+	"slug": "dara-torres",
+	"name": "Dara Torres",
+	"summary": {
+		"en": "Twelve Olympic medals across five Games and 24 years, winning silver at 41, in a sport contested by almost every nation. Her golds came in relays, and swimming pays its stars little.",
+		"sv": "Tolv OS-medaljer från fem olympiska spel under 24 år, med silver vid 41 års ålder, i en idrott där nästan alla nationer tävlar. Hennes guld kom i lagkapper, och simning betalar sina stjärnor lite."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Freestyle",
+		"sv": "Frisim"
+	},
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1983,
+		"end": 2008
+	},
+	"scores": {
+		"peak": {
+			"value": 80,
+			"rationale": {
+				"en": "A world-record sprinter and relay gold medallist, but never Olympic or world champion in an individual event.",
+				"sv": "Sprinter med världsrekord och guld i lagkapp, men aldrig OS- eller världsmästare individuellt."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "Olympic medals from 1984 to 2008, including three silvers at 41, an exceptional span for a sprinter despite long breaks.",
+				"sv": "OS-medaljer från 1984 till 2008, däribland tre silver vid 41 års ålder, ett exceptionellt spann för en sprinter trots långa uppehåll."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "Her early years were shaped by the 1984 boycott and doped East German rivals; later Games were fully global.",
+				"sv": "Hennes tidiga år präglades av bojkotten 1984 och dopade östtyska rivaler; senare OS var helt globala."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "Became a US household name for her comeback at 41 and a symbol of competing at an older age.",
+				"sv": "Blev ett välkänt namn i USA tack vare comebacken vid 41 års ålder och en symbol för att tävla högre upp i åren."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Twelve Olympic medals, four of them gold, at five Games from 1984 to 2008.",
+				"sv": "Tolv OS-medaljer, varav fyra guld, vid fem olympiska spel från 1984 till 2008."
+			},
+			"source": "https://en.wikipedia.org/wiki/Dara_Torres"
+		},
+		{
+			"text": {
+				"en": "Won three silver medals at the 2008 Olympics aged 41, including the 50 m freestyle by 0.01 seconds.",
+				"sv": "Tog tre silver vid OS 2008 vid 41 års ålder, däribland på 50 m frisim med 0,01 sekunders marginal till guldet."
+			},
+			"source": "https://en.wikipedia.org/wiki/Dara_Torres"
+		},
+		{
+			"text": {
+				"en": "Set the 50 m freestyle world record in 1983, aged 15, and held it until 1986.",
+				"sv": "Satte världsrekord på 50 m frisim 1983, 15 år gammal, och behöll det till 1986."
+			},
+			"source": "https://en.wikipedia.org/wiki/Dara_Torres"
+		}
+	],
+	"wikipedia": {
+		"en": "Dara Torres",
+		"sv": "Dara Torres"
+	},
+	"image": {
+		"file": "Dara Torres 2crop.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Dara_Torres_2crop.jpg",
+		"author": "Original image: Bryan Allison",
+		"authorUrl": "https://www.flickr.com/photos/37996647372@N01",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Dara Torres 2crop.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

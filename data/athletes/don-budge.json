@@ -1,0 +1,83 @@
+{
+	"id": "Q53343",
+	"slug": "don-budge",
+	"name": "Don Budge",
+	"summary": {
+		"en": "Won the first calendar Grand Slam in 1938 and six majors in a row, in a sport played in many countries with rich prize money. Pre-war split amateur and pro fields hold him back.",
+		"sv": "Vann den första Grand Slam under ett kalenderår 1938 och sex major-titlar i rad, i en idrott som spelas i många länder och har stora prispengar. Förkrigstidens uppdelning i amatörer och proffs håller honom tillbaka."
+	},
+	"sport": "tennis",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1932,
+		"end": 1961
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Six straight major titles in 1937–1938, then the best professional, but his dominance lasted only a few seasons.",
+				"sv": "Sex raka major-titlar 1937–1938 och därefter bäst bland proffsen, men hans dominans varade bara några få säsonger."
+			}
+		},
+		"longevity": {
+			"value": 70,
+			"rationale": {
+				"en": "World No. 1 from 1937 to about 1942, before war service and injury ended his prime.",
+				"sv": "Världsetta från 1937 till omkring 1942, innan krigstjänst och skada satte punkt för hans glansperiod."
+			}
+		},
+		"fieldDepth": {
+			"value": 50,
+			"rationale": {
+				"en": "A small pre-war field dominated by a few nations and split between amateurs and professionals.",
+				"sv": "Ett litet startfält före kriget, dominerat av ett fåtal nationer och delat mellan amatörer och proffs."
+			}
+		},
+		"culturalImpact": {
+			"value": 58,
+			"rationale": {
+				"en": "Tennis's first Grand Slam winner and a famous figure of 1930s sport, now known mainly within tennis.",
+				"sv": "Tennisens förste Grand Slam-vinnare och en berömd profil i 1930-talets idrott, i dag känd främst inom tennisen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "First player to win the calendar-year Grand Slam, in 1938.",
+				"sv": "Förste spelaren att vinna Grand Slam under ett kalenderår, 1938."
+			},
+			"source": "https://en.wikipedia.org/wiki/Don_Budge"
+		},
+		{
+			"text": {
+				"en": "Six consecutive Grand Slam singles titles, from Wimbledon 1937 to the 1938 U.S. Championships.",
+				"sv": "Sex raka Grand Slam-titlar i singel, från Wimbledon 1937 till amerikanska mästerskapen 1938."
+			},
+			"source": "https://en.wikipedia.org/wiki/Don_Budge"
+		},
+		{
+			"text": {
+				"en": "Four Pro Slam titles and world No. 1 as a professional in 1939, 1940 and 1942.",
+				"sv": "Fyra Pro Slam-titlar och världsetta som proffs 1939, 1940 och 1942."
+			},
+			"source": "https://en.wikipedia.org/wiki/Don_Budge"
+		}
+	],
+	"wikipedia": {
+		"en": "Don Budge",
+		"sv": "Donald Budge"
+	},
+	"image": {
+		"file": "Don Budge2.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Don_Budge2.jpg",
+		"author": "PublicDomainFootage Original author unknown",
+		"authorUrl": "https://www.youtube.com/user/PublicDomainFootage",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Don Budge2.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

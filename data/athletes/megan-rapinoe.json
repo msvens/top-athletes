@@ -1,0 +1,83 @@
+{
+	"id": "Q260725",
+	"slug": "megan-rapinoe",
+	"name": "Megan Rapinoe",
+	"summary": {
+		"en": "Two World Cups and Olympic gold, and in 2019 the tournament's best player and top scorer. Women's football has a huge, global player pool but far less money than the men's game.",
+		"sv": "Två VM-guld och ett OS-guld, och 2019 var hon VM-turneringens bästa spelare och skyttedrottning. Damfotbollen har en enorm, global bredd av utövare men långt mindre pengar än herrfotbollen."
+	},
+	"sport": "football",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 2006,
+		"end": 2023
+	},
+	"scores": {
+		"peak": {
+			"value": 80,
+			"rationale": {
+				"en": "The world's best player in 2019, winning the World Cup Golden Ball and Boot, but rarely the clear number one otherwise.",
+				"sv": "Världens bästa spelare 2019, då hon vann både Guldbollen och Guldskon i VM, men annars sällan den klara ettan."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "A key US attacker from 2011 to 2021, winning major titles across about a decade.",
+				"sv": "En nyckelspelare i USA:s anfall från 2011 till 2021, med stora titlar under omkring ett decennium."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A fast-professionalising global field, deeper than earlier eras but short of today's game.",
+				"sv": "En global konkurrens som snabbt professionaliserades, bredare än under tidigare epoker men inte i nivå med dagens fotboll."
+			}
+		},
+		"culturalImpact": {
+			"value": 82,
+			"rationale": {
+				"en": "Globally famous for equal-pay and LGBTQ activism; awarded the Presidential Medal of Freedom.",
+				"sv": "Världsberömd för sin kamp för lika lön och hbtq-rättigheter; tilldelad Presidential Medal of Freedom."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "FIFA Women's World Cup winner in 2015 and 2019, and Olympic gold medallist in 2012.",
+				"sv": "Världsmästare 2015 och 2019 samt OS-guld 2012."
+			},
+			"source": "https://en.wikipedia.org/wiki/Megan_Rapinoe"
+		},
+		{
+			"text": {
+				"en": "Golden Ball and Golden Boot at the 2019 World Cup, then the Ballon d'Or Féminin and The Best FIFA Women's Player.",
+				"sv": "Guldbollen och Guldskon i VM 2019, följt av Ballon d'Or Féminin och The Best FIFA Women's Player."
+			},
+			"source": "https://en.wikipedia.org/wiki/Megan_Rapinoe"
+		},
+		{
+			"text": {
+				"en": "63 goals in 203 internationals for the United States from 2006 to 2023.",
+				"sv": "63 mål på 203 landskamper för USA från 2006 till 2023."
+			},
+			"source": "https://en.wikipedia.org/wiki/Megan_Rapinoe"
+		}
+	],
+	"wikipedia": {
+		"en": "Megan Rapinoe",
+		"sv": "Megan Rapinoe"
+	},
+	"image": {
+		"file": "Megan Rapinoe Stat Sports 2.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Megan_Rapinoe_Stat_Sports_2.jpg",
+		"author": "Daniel Nickson",
+		"authorUrl": "https://vimeo.com/danielnickson",
+		"license": "CC BY 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+		"rendered": "Megan Rapinoe Stat Sports 2.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

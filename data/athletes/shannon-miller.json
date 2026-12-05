@@ -1,0 +1,76 @@
+{
+	"id": "Q257672",
+	"slug": "shannon-miller",
+	"name": "Shannon Miller",
+	"summary": {
+		"en": "Two world all-around titles and seven Olympic medals, including 1996 team and beam gold, though she shared the top with rivals. Gymnastics is global but pays almost nothing, which holds her back.",
+		"sv": "Två VM-guld i mångkamp och sju OS-medaljer, däribland guld i lag och på bom 1996, även om hon delade toppen med sina rivaler. Gymnastiken är global men ger nästan ingen betalning, vilket håller henne tillbaka."
+	},
+	"sport": "gymnastics",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1989,
+		"end": 1997
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "World all-around champion in 1993 and 1994 and five 1992 Olympic medals, but never the Olympic all-around champion.",
+				"sv": "Världsmästare i mångkamp 1993 och 1994 och fem OS-medaljer 1992, men aldrig olympisk mästare i mångkamp."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "Olympic medals at two Games four years apart, a long span at the top for a gymnast.",
+				"sv": "OS-medaljer vid två spel med fyra års mellanrum, en lång tid i toppen för en gymnast."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A strong 1990s field led by Romania, the former Soviet states, China and the United States.",
+				"sv": "Stark konkurrens på 1990-talet, med Rumänien, de forna sovjetstaterna, Kina och USA i täten."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "A household name in America and a member of the celebrated 'Magnificent Seven' 1996 team.",
+				"sv": "Ett välkänt namn i USA och medlem i det hyllade laget \"Magnificent Seven\" från 1996."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven Olympic medals: five in 1992, and team and balance beam gold in 1996.",
+				"sv": "Sju OS-medaljer: fem 1992 samt guld i lag och på bom 1996."
+			},
+			"source": "https://en.wikipedia.org/wiki/Shannon_Miller"
+		},
+		{
+			"text": {
+				"en": "World all-around champion in 1993 and 1994, with five world titles in total.",
+				"sv": "Världsmästare i mångkamp 1993 och 1994, med totalt fem VM-guld."
+			},
+			"source": "https://en.wikipedia.org/wiki/Shannon_Miller"
+		}
+	],
+	"wikipedia": {
+		"en": "Shannon Miller",
+		"sv": "Shannon Miller"
+	},
+	"image": {
+		"file": "7-time Olympic medalist Shannon Miller.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:7-time_Olympic_medalist_Shannon_Miller.jpg",
+		"author": "Shannon Miller",
+		"authorUrl": null,
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "7-time Olympic medalist Shannon Miller.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

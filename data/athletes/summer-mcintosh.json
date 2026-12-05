@@ -1,0 +1,78 @@
+{
+	"id": "Q107323240",
+	"slug": "summer-mcintosh",
+	"name": "Summer McIntosh",
+	"summary": {
+		"en": "Three Paris 2024 golds and four world titles in 2025, with world records in freestyle and medley, by age 18. Swimming is raced worldwide but pays little, and her career is still short.",
+		"sv": "Tre OS-guld i Paris 2024 och fyra VM-guld 2025, med världsrekord i frisim och medley, vid 18 års ålder. Simning utövas över hela världen men ger lite pengar, och hennes karriär är ännu kort."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Medley, butterfly and middle-distance freestyle",
+		"sv": "Medley, fjärilsim och medeldistans i frisim"
+	},
+	"gender": "f",
+	"countries": ["CAN"],
+	"career": {
+		"start": 2020,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Three Olympic golds in 2024 and four individual world titles in 2025 with world records, over a peak still only a few years long.",
+				"sv": "Tre OS-guld 2024 och fyra individuella VM-guld 2025 med världsrekord, under en storhetstid som ännu bara omfattar några få år."
+			}
+		},
+		"longevity": {
+			"value": 66,
+			"rationale": {
+				"en": "Long-course world champion in 2022, 2023 and 2025, but only about five seasons at the top so far.",
+				"sv": "Världsmästare i långbana 2022, 2023 och 2025, men hittills bara omkring fem säsonger i toppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 92,
+			"rationale": {
+				"en": "A modern global field with strong American, Australian and Chinese rivals.",
+				"sv": "Modern, global konkurrens med starka rivaler från USA, Australien och Kina."
+			}
+		},
+		"culturalImpact": {
+			"value": 52,
+			"rationale": {
+				"en": "A national star in Canada and a big name in swimming, but little known outside the sport.",
+				"sv": "Nationell stjärna i Kanada och ett stort namn inom simningen, men föga känd utanför idrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in the 200 m butterfly, 200 m medley and 400 m medley at Paris 2024, plus silver in the 400 m freestyle.",
+				"sv": "Olympisk mästare på 200 m fjärilsim, 200 m medley och 400 m medley i Paris 2024, samt silver på 400 m frisim."
+			},
+			"source": "https://en.wikipedia.org/wiki/Summer_McIntosh"
+		},
+		{
+			"text": {
+				"en": "Four individual gold medals at the 2025 World Championships, after world titles in 2022 and 2023.",
+				"sv": "Fyra individuella guld vid VM 2025, efter VM-titlar 2022 och 2023."
+			},
+			"source": "https://en.wikipedia.org/wiki/Summer_McIntosh"
+		},
+		{
+			"text": {
+				"en": "Set long-course world records in the 400 m freestyle, 200 m medley and 400 m medley in June 2025.",
+				"sv": "Satte världsrekord i långbana på 400 m frisim, 200 m medley och 400 m medley i juni 2025."
+			},
+			"source": "https://en.wikipedia.org/wiki/Summer_McIntosh"
+		}
+	],
+	"wikipedia": {
+		"en": "Summer McIntosh",
+		"sv": "Summer McIntosh"
+	},
+	"researched": "2026-12-05"
+}

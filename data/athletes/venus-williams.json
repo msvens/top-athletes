@@ -1,0 +1,83 @@
+{
+	"id": "Q11578",
+	"slug": "venus-williams",
+	"name": "Venus Williams",
+	"summary": {
+		"en": "Seven Grand Slam singles titles, five at Wimbledon, and four Olympic golds in women's tennis, the best-paid women's sport. She often shared the top with her sister Serena rather than ruling it.",
+		"sv": "Sju Grand Slam-titlar i singel, varav fem i Wimbledon, och fyra OS-guld i damtennisen, den bäst betalda damidrotten. Hon delade ofta toppen med systern Serena snarare än att härska där själv."
+	},
+	"sport": "tennis",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1994,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "Won four of six majors in 2000–2001 and reached world No. 1, but shared the era with Serena, Hingis and Davenport.",
+				"sv": "Vann fyra av sex Grand Slam-turneringar 2000–2001 och nådde förstaplatsen på världsrankingen, men delade epoken med Serena, Hingis och Davenport."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Won majors from 2000 to 2008 and still reached two Grand Slam finals in 2017.",
+				"sv": "Vann Grand Slam-titlar från 2000 till 2008 och spelade så sent som 2017 två Grand Slam-finaler."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "Modern, global professional women's tennis.",
+				"sv": "Modern, global och professionell damtennis."
+			}
+		},
+		"culturalImpact": {
+			"value": 82,
+			"rationale": {
+				"en": "With Serena broke barriers for Black players and led the fight that won equal prize money at Wimbledon.",
+				"sv": "Bröt tillsammans med Serena barriärer för svarta spelare och ledde kampen som gav lika prispengar i Wimbledon."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven Grand Slam singles titles: five Wimbledons (2000, 2001, 2005, 2007, 2008) and two US Opens (2000, 2001).",
+				"sv": "Sju Grand Slam-titlar i singel: fem i Wimbledon (2000, 2001, 2005, 2007, 2008) och två i US Open (2000, 2001)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Venus_Williams"
+		},
+		{
+			"text": {
+				"en": "14 Grand Slam women's doubles titles, all with Serena Williams.",
+				"sv": "14 Grand Slam-titlar i damdubbel, alla tillsammans med Serena Williams."
+			},
+			"source": "https://en.wikipedia.org/wiki/Venus_Williams"
+		},
+		{
+			"text": {
+				"en": "Four Olympic gold medals: singles in 2000 and doubles in 2000, 2008 and 2012.",
+				"sv": "Fyra OS-guld: i singel 2000 och i dubbel 2000, 2008 och 2012."
+			},
+			"source": "https://en.wikipedia.org/wiki/Venus_Williams"
+		}
+	],
+	"wikipedia": {
+		"en": "Venus Williams",
+		"sv": "Venus Williams"
+	},
+	"image": {
+		"file": "Venus Williams (14948553428).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Venus_Williams_(14948553428).jpg",
+		"author": "Tatiana from Moscow, Russia",
+		"authorUrl": "https://www.flickr.com/people/94741637@N02",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Venus Williams (14948553428).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

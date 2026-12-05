@@ -1,0 +1,83 @@
+{
+	"id": "Q182455",
+	"slug": "wilt-chamberlain",
+	"name": "Wilt Chamberlain",
+	"summary": {
+		"en": "Averaged 50.4 points a game in 1961–62 and once scored 100, unmatched records, but won only two titles. Basketball's huge player pool and rich league lift him; its narrower international reach holds him back.",
+		"sv": "Snittade 50,4 poäng per match 1961–62 och gjorde en gång 100, oöverträffade rekord, men vann bara två titlar. Basketens enorma antal utövare och rika liga lyfter honom; den smalare internationella räckvidden håller honom tillbaka."
+	},
+	"sport": "basketball",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1959,
+		"end": 1973
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Statistical numbers never matched, including 50.4 points and 25.7 rebounds a game in 1961–62, but only two titles and four MVPs.",
+				"sv": "Statistik som aldrig matchats, bland annat 50,4 poäng och 25,7 returer per match 1961–62, men bara två titlar och fyra MVP-utmärkelser."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "Fourteen seasons as a dominant force, leading the league in rebounding as late as his final season.",
+				"sv": "Fjorton säsonger som dominant kraft, och bäst i ligan på returer så sent som den sista säsongen."
+			}
+		},
+		"fieldDepth": {
+			"value": 60,
+			"rationale": {
+				"en": "A small, almost entirely American league of eight to seventeen teams in the 1960s.",
+				"sv": "En liten, nästan helt amerikansk liga med åtta till sjutton lag på 1960-talet."
+			}
+		},
+		"culturalImpact": {
+			"value": 82,
+			"rationale": {
+				"en": "A larger-than-life figure whose dominance forced rule changes and made him famous far beyond basketball.",
+				"sv": "En större-än-livet-gestalt vars dominans tvingade fram regeländringar och gjorde honom berömd långt utanför basketen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Scored 100 points in a single NBA game on March 2, 1962, the only player ever to do so.",
+				"sv": "Gjorde 100 poäng i en enda NBA-match den 2 mars 1962, som ende spelare någonsin."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wilt_Chamberlain"
+		},
+		{
+			"text": {
+				"en": "Four NBA MVP awards and two NBA championships (1967, 1972).",
+				"sv": "Fyra MVP-utmärkelser i NBA och två NBA-titlar (1967, 1972)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wilt_Chamberlain"
+		},
+		{
+			"text": {
+				"en": "Seven scoring titles and eleven rebounding titles.",
+				"sv": "Vann poängligan sju gånger och returligan elva gånger."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wilt_Chamberlain"
+		}
+	],
+	"wikipedia": {
+		"en": "Wilt Chamberlain",
+		"sv": "Wilt Chamberlain"
+	},
+	"image": {
+		"file": "Wilt Chamberlain3.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Wilt_Chamberlain3.jpg",
+		"author": "Wilt_Chamberlain2.jpg : Fred Palumbo, World Telegram staff photographer derivative work: JoeJohnson2 ( talk )",
+		"authorUrl": "https://commons.wikimedia.org/wiki/File:Wilt_Chamberlain2.jpg",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Wilt Chamberlain3.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

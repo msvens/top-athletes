@@ -1,0 +1,80 @@
+{
+	"id": "Q313452",
+	"slug": "buvaisar-saitiev",
+	"name": "Buvaisar Saitiev",
+	"summary": {
+		"en": "Three Olympic and six world titles in freestyle wrestling across 13 years. Wrestling reaches many nations but offers almost no money to draw talent, which is what holds him back.",
+		"sv": "Tre OS-guld och sex VM-guld i fristilsbrottning under 13 år. Brottningen når många nationer men erbjuder nästan inga pengar som lockar talanger, och det är det som håller honom tillbaka."
+	},
+	"sport": "wrestling",
+	"discipline": {
+		"en": "Freestyle",
+		"sv": "Fristil"
+	},
+	"gender": "m",
+	"countries": ["RUS"],
+	"career": {
+		"start": 1995,
+		"end": 2008
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Nine Olympic and world titles at 74–76 kg with a dominant technical style, but with off years and fewer titles than Medved.",
+				"sv": "Nio OS- och VM-guld i 74–76 kg med en dominant teknisk stil, men med svagare år och färre titlar än Medved."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Olympic golds twelve years apart (1996, 2008), though with gaps; a span comparable to Karelin's 13 years.",
+				"sv": "OS-guld med tolv års mellanrum (1996, 2008), om än med uppehåll; en period jämförbar med Karelins 13 år."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "A deep global freestyle field, strongest in Russia's own Caucasus programmes, Iran, the US and Turkey.",
+				"sv": "En bred global konkurrens i fristil, starkast i Rysslands egna satsningar i Kaukasus, Iran, USA och Turkiet."
+			}
+		},
+		"culturalImpact": {
+			"value": 48,
+			"rationale": {
+				"en": "A legend within wrestling and in Chechnya and Russia, little known beyond the sport.",
+				"sv": "En legend inom brottningen och i Tjetjenien och Ryssland, men föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic gold medals in 1996, 2004 and 2008.",
+				"sv": "OS-guld 1996, 2004 och 2008."
+			},
+			"source": "https://en.wikipedia.org/wiki/Buvaisar_Saitiev"
+		},
+		{
+			"text": {
+				"en": "Six world titles (1995, 1997, 1998, 2001, 2003, 2005) and six European titles.",
+				"sv": "Sex VM-guld (1995, 1997, 1998, 2001, 2003, 2005) och sex EM-guld."
+			},
+			"source": "https://en.wikipedia.org/wiki/Buvaisar_Saitiev"
+		}
+	],
+	"wikipedia": {
+		"en": "Buvaisar Saitiev",
+		"sv": "Buvajsar Sajtijev"
+	},
+	"image": {
+		"file": "Buwaisar Saytiev.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Buwaisar_Saytiev.jpg",
+		"author": "Photo of press-service of Russian President",
+		"authorUrl": null,
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Buwaisar Saytiev.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

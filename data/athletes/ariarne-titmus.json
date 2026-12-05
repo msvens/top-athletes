@@ -1,0 +1,78 @@
+{
+	"id": "Q33320896",
+	"slug": "ariarne-titmus",
+	"name": "Ariarne Titmus",
+	"summary": {
+		"en": "Beat Ledecky for Olympic 400 m freestyle gold twice and set world records at 200 m and 400 m. Swimming is contested by almost every nation but pays little, and her peak was short.",
+		"sv": "Besegrade Ledecky två gånger i kampen om OS-guldet på 400 m frisim och satte världsrekord på 200 m och 400 m. I simning tävlar nästan alla nationer, men sporten betalar lite, och hennes storhetstid var kort."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Freestyle",
+		"sv": "Frisim"
+	},
+	"gender": "f",
+	"countries": ["AUS"],
+	"career": {
+		"start": 2016,
+		"end": 2025
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Won Olympic 400 m gold in 2021 and 2024 over Ledecky and McIntosh, with world records at 200 m and 400 m.",
+				"sv": "Tog OS-guld på 400 m 2021 och 2024 före Ledecky och McIntosh, och satte världsrekord på 200 m och 400 m."
+			}
+		},
+		"longevity": {
+			"value": 72,
+			"rationale": {
+				"en": "Among the world's best middle-distance freestylers from 2018 until retiring in 2025.",
+				"sv": "Bland världens bästa frisimmare på medeldistans från 2018 tills karriären avslutades 2025."
+			}
+		},
+		"fieldDepth": {
+			"value": 92,
+			"rationale": {
+				"en": "A deep global field, with the 2024 Olympic 400 m called one of swimming's strongest races ever.",
+				"sv": "Bred global konkurrens; OS-finalen på 400 m 2024 har kallats ett av de starkaste loppen i simningens historia."
+			}
+		},
+		"culturalImpact": {
+			"value": 48,
+			"rationale": {
+				"en": "A star in Australia and well known among swimming fans, but not a global name.",
+				"sv": "Stjärna i Australien och välkänd bland simintresserade, men inget globalt namn."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four Olympic gold medals: 200 m and 400 m freestyle in Tokyo, and 400 m freestyle and 4×200 m relay in Paris.",
+				"sv": "Fyra OS-guld: 200 m och 400 m frisim i Tokyo samt 400 m frisim och lagkappen 4×200 m i Paris."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ariarne_Titmus"
+		},
+		{
+			"text": {
+				"en": "Set world records in the 200 m (1:52.23, 2024) and 400 m freestyle (3:55.38, 2023).",
+				"sv": "Satte världsrekord på 200 m (1.52,23, 2024) och 400 m frisim (3.55,38, 2023)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ariarne_Titmus"
+		},
+		{
+			"text": {
+				"en": "400 m freestyle world champion in 2019 and 2023.",
+				"sv": "Världsmästare på 400 m frisim 2019 och 2023."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ariarne_Titmus"
+		}
+	],
+	"wikipedia": {
+		"en": "Ariarne Titmus",
+		"sv": "Ariarne Titmus"
+	},
+	"researched": "2026-12-05"
+}

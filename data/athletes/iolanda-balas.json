@@ -1,0 +1,87 @@
+{
+	"id": "Q229710",
+	"slug": "iolanda-balas",
+	"name": "Iolanda Balaș",
+	"summary": {
+		"en": "Unbeaten in 154 straight competitions and improved the high jump world record 14 times. Athletics is global, but her 1950s–60s field was thin and the sport paid nothing.",
+		"sv": "Obesegrad i 154 tävlingar i följd och förbättrade världsrekordet i höjdhopp 14 gånger. Friidrotten är global, men konkurrensen på 1950- och 60-talen var tunn och sporten gav inga pengar."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "High jump",
+		"sv": "Höjdhopp"
+	},
+	"gender": "f",
+	"countries": ["ROU"],
+	"career": {
+		"start": 1953,
+		"end": 1967
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Won 154 competitions in a row from 1957 to 1966 and two Olympic golds, jumping far higher than any rival.",
+				"sv": "Vann 154 tävlingar i rad från 1957 till 1966 och två OS-guld, och hoppade långt högre än alla rivaler."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "World's best high jumper for about a decade, with Olympic golds in 1960 and 1964.",
+				"sv": "Världens bästa höjdhopperska i omkring ett decennium, med OS-guld 1960 och 1964."
+			}
+		},
+		"fieldDepth": {
+			"value": 55,
+			"rationale": {
+				"en": "A small women's field from few nations, in the strictly amateur era.",
+				"sv": "En liten damkonkurrens från få nationer, under den strikta amatörepoken."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A sporting legend in Romania, famous mainly within athletics elsewhere.",
+				"sv": "En idrottslegend i Rumänien, annars berömd främst inom friidrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic high jump champion in 1960 and 1964.",
+				"sv": "OS-guld i höjdhopp 1960 och 1964."
+			},
+			"source": "https://en.wikipedia.org/wiki/Iolanda_Bala%C8%99"
+		},
+		{
+			"text": {
+				"en": "Won 154 consecutive competitions from 1957 to 1966.",
+				"sv": "Vann 154 tävlingar i följd från 1957 till 1966."
+			},
+			"source": "https://en.wikipedia.org/wiki/Iolanda_Bala%C8%99"
+		},
+		{
+			"text": {
+				"en": "Improved the world record 14 times, from 1.75 m to 1.91 m (1961).",
+				"sv": "Förbättrade världsrekordet 14 gånger, från 1,75 m till 1,91 m (1961)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Iolanda_Bala%C8%99"
+		}
+	],
+	"wikipedia": {
+		"en": "Iolanda Balaș",
+		"sv": "Iolanda Balaș"
+	},
+	"image": {
+		"file": "Iolanda Balaș 1967.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Iolanda_Bala%C8%99_1967.jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Iolanda Balaș 1967.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

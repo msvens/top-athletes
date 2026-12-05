@@ -1,0 +1,83 @@
+{
+	"id": "Q464868",
+	"slug": "raisa-smetanina",
+	"name": "Raisa Smetanina",
+	"summary": {
+		"en": "Ten Olympic medals over five Games, from 1976 to a relay gold at 39 in 1992. Cross-country skiing is concentrated in a handful of snowy countries and pays modest money, which holds her back.",
+		"sv": "Tio OS-medaljer över fem olympiska spel, från 1976 till ett stafettguld vid 39 års ålder 1992. Längdskidåkningen är koncentrerad till en handfull snörika länder och ger blygsamma pengar, vilket håller henne tillbaka."
+	},
+	"sport": "cross-country-skiing",
+	"gender": "f",
+	"countries": ["URS"],
+	"career": {
+		"start": 1974,
+		"end": 1992
+	},
+	"scores": {
+		"peak": {
+			"value": 83,
+			"rationale": {
+				"en": "Two individual Olympic golds and a world title, but never a World Cup overall winner and often behind her rivals.",
+				"sv": "Två individuella OS-guld och ett VM-guld, men hon vann aldrig den totala världscupen och var ofta slagen av sina rivaler."
+			}
+		},
+		"longevity": {
+			"value": 96,
+			"rationale": {
+				"en": "Won world or Olympic medals from 1974 to 1992, eighteen years at or near the top.",
+				"sv": "Tog VM- eller OS-medaljer från 1974 till 1992, arton år i eller nära världstoppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 75,
+			"rationale": {
+				"en": "A Cold War field dominated by Soviet, Nordic and East German skiers, with few other nations competitive.",
+				"sv": "Ett startfält under kalla kriget som dominerades av sovjetiska, nordiska och östtyska åkare, där få andra nationer kunde hävda sig."
+			}
+		},
+		"culturalImpact": {
+			"value": 40,
+			"rationale": {
+				"en": "Celebrated in the Soviet Union and Russia, but known mainly to cross-country skiing followers.",
+				"sv": "Hyllad i Sovjetunionen och Ryssland, men känd främst bland dem som följer längdskidåkning."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Ten Olympic medals (four gold, five silver, one bronze) at five Games, the first woman to win ten Winter Olympic medals.",
+				"sv": "Tio OS-medaljer (fyra guld, fem silver, ett brons) vid fem olympiska spel, den första kvinnan att ta tio medaljer i vinter-OS."
+			},
+			"source": "https://en.wikipedia.org/wiki/Raisa_Smetanina"
+		},
+		{
+			"text": {
+				"en": "Olympic relay gold in 1992 at 39, then the oldest woman to win a Winter Olympic gold.",
+				"sv": "OS-guld i stafett 1992 vid 39 års ålder, då den äldsta kvinnan som vunnit ett guld i vinter-OS."
+			},
+			"source": "https://en.wikipedia.org/wiki/Raisa_Smetanina"
+		},
+		{
+			"text": {
+				"en": "Four world championship golds, including the 20 km in 1982, among eleven world championship medals.",
+				"sv": "Fyra VM-guld, bland annat på 20 km 1982, av totalt elva VM-medaljer."
+			},
+			"source": "https://en.wikipedia.org/wiki/Raisa_Smetanina"
+		}
+	],
+	"wikipedia": {
+		"en": "Raisa Smetanina",
+		"sv": "Raisa Smetanina"
+	},
+	"image": {
+		"file": "RR5110-0128R.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:RR5110-0128R.jpg",
+		"author": "Банк России",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "RR5110-0128R.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

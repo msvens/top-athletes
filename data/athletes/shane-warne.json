@@ -1,0 +1,87 @@
+{
+	"id": "Q555240",
+	"slug": "shane-warne",
+	"name": "Shane Warne",
+	"summary": {
+		"en": "708 Test wickets and the leg-spinner who revived a dying art. Cricket has a large player pool and good pay, but is played seriously in few nations.",
+		"sv": "708 wickets i testcricket och leg-spinnern som gav en döende konst nytt liv. Cricket har många utövare och bra betalt, men spelas på allvar i få länder."
+	},
+	"sport": "cricket",
+	"discipline": {
+		"en": "Bowling",
+		"sv": "Kastare"
+	},
+	"gender": "m",
+	"countries": ["AUS"],
+	"career": {
+		"start": 1992,
+		"end": 2007
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "The world's most feared bowler through the 1990s, a status he shared with Muttiah Muralitharan, whose wicket rate was higher.",
+				"sv": "Världens mest fruktade kastare under 1990-talet, en status han delade med Muttiah Muralitharan, som tog wickets i högre takt."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "Match-winning Test bowler for 15 years, still among the best when he retired in 2007.",
+				"sv": "Matchvinnande kastare i testcricket i 15 år, fortfarande bland de bästa när han slutade 2007."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "A professional, televised era, but Test cricket was contested by about ten nations.",
+				"sv": "En professionell era med tv-sändningar, men testcricket spelades av omkring tio nationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 80,
+			"rationale": {
+				"en": "Made leg-spin glamorous again; a Wisden Cricketer of the Century and a tabloid celebrity well beyond the cricket world.",
+				"sv": "Gjorde leg-spin glamoröst igen; en av Wisdens främsta cricketspelare under århundradet och en kändis i kvällspressen långt utanför cricketvärlden."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "708 Test wickets, the first bowler to reach 700.",
+				"sv": "708 wickets i testcricket, den första kastaren att nå 700."
+			},
+			"source": "https://en.wikipedia.org/wiki/Shane_Warne"
+		},
+		{
+			"text": {
+				"en": "Won the 1999 Cricket World Cup with Australia, player of the match in the semi-final and final.",
+				"sv": "Vann VM i cricket 1999 med Australien och utsågs till matchens spelare i både semifinalen och finalen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Shane_Warne"
+		},
+		{
+			"text": {
+				"en": "Named one of Wisden's five Cricketers of the Century (2000).",
+				"sv": "Utsedd till en av Wisdens fem främsta cricketspelare under århundradet (2000)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Shane_Warne"
+		}
+	],
+	"wikipedia": {
+		"en": "Shane Warne",
+		"sv": "Shane Warne"
+	},
+	"image": {
+		"file": "Shane Warne February 2015.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Shane_Warne_February_2015.jpg",
+		"author": "Tourism Victoria from Australia",
+		"authorUrl": "https://www.flickr.com/people/49768282@N04",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Shane Warne February 2015.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

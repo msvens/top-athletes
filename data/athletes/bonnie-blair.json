@@ -1,0 +1,83 @@
+{
+	"id": "Q231513",
+	"slug": "bonnie-blair",
+	"name": "Bonnie Blair",
+	"summary": {
+		"en": "Won the Olympic 500 m three Games running, five golds in all, and set four 500 m world records. Speed skating is raced in few nations for little money, which holds her back.",
+		"sv": "Vann OS-guld på 500 meter tre spel i rad, fem guld totalt, och satte fyra världsrekord på 500 meter. Hastighetsåkning på skridskor utövas i få länder och ger lite pengar, vilket håller henne tillbaka."
+	},
+	"sport": "speed-skating",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1984,
+		"end": 1995
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Olympic 500 m champion in 1988, 1992 and 1994 and 1000 m champion twice, the best female sprinter of her era.",
+				"sv": "Olympisk mästare på 500 meter 1988, 1992 och 1994 och två gånger på 1 000 meter, sin tids bästa kvinnliga sprinter."
+			}
+		},
+		"longevity": {
+			"value": 84,
+			"rationale": {
+				"en": "Won World Sprint medals from 1986 to 1995 and Olympic golds across three Games.",
+				"sv": "Tog medaljer vid sprint-VM från 1986 till 1995 och OS-guld vid tre olika spel."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "A narrow field led by East Germany, the Netherlands and the US, broadening slightly after 1990.",
+				"sv": "Smal konkurrens med Östtyskland, Nederländerna och USA i täten, något bredare efter 1990."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "One of America's most decorated Winter Olympians and a household name in the US during the early 1990s.",
+				"sv": "En av USA:s mest framgångsrika vinterolympier och ett välkänt namn i hemlandet i början av 1990-talet."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five Olympic gold medals and one bronze, including the 500 m in 1988, 1992 and 1994.",
+				"sv": "Fem OS-guld och ett brons, däribland guld på 500 meter 1988, 1992 och 1994."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bonnie_Blair"
+		},
+		{
+			"text": {
+				"en": "World Sprint champion in 1989, 1994 and 1995.",
+				"sv": "Världsmästare i sprint 1989, 1994 och 1995."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bonnie_Blair"
+		},
+		{
+			"text": {
+				"en": "Set four 500 m world records, including the first women's time under 39 seconds.",
+				"sv": "Satte fyra världsrekord på 500 meter, däribland den första damtiden under 39 sekunder."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bonnie_Blair"
+		}
+	],
+	"wikipedia": {
+		"en": "Bonnie Blair",
+		"sv": "Bonnie Blair"
+	},
+	"image": {
+		"file": "Bonnie Blair.JPG",
+		"page": "https://commons.wikimedia.org/wiki/File:Bonnie_Blair.JPG",
+		"author": "UweFan",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:UweFan&amp;action=edit&amp;redlink=1",
+		"license": "CC BY 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+		"rendered": "Bonnie Blair.JPG|auto"
+	},
+	"researched": "2026-12-05"
+}

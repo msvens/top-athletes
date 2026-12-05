@@ -1,0 +1,83 @@
+{
+	"id": "Q927916",
+	"slug": "jim-brown",
+	"name": "Jim Brown",
+	"summary": {
+		"en": "Led the NFL in rushing in eight of his nine seasons, then retired at 30. American football is played seriously in barely one country, and his career predates its money.",
+		"sv": "Vann NFL:s löpliga i åtta av sina nio säsonger och slutade sedan vid 30. Amerikansk fotboll spelas på allvar i knappt ett enda land, och hans karriär kom före de stora pengarna."
+	},
+	"sport": "american-football",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1957,
+		"end": 1965
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Eight rushing titles in nine seasons and the NFL's best career yards per carry among players with 1,500+ carries.",
+				"sv": "Åtta segrar i löpligan på nio säsonger och NFL:s bästa snitt i yards per löpförsök under en karriär bland spelare med minst 1 500 försök."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "Nine seasons, all at the top, a long run for a running back, ended by retirement at 30.",
+				"sv": "Nio säsonger, alla i toppen, en lång period för en running back, som tog slut när han lade av vid 30."
+			}
+		},
+		"fieldDepth": {
+			"value": 65,
+			"rationale": {
+				"en": "A twelve- to fourteen-team NFL, with a rival AFL splitting talent from 1960.",
+				"sv": "Ett NFL med tolv till fjorton lag, där konkurrentligan AFL delade på talangerna från 1960."
+			}
+		},
+		"culturalImpact": {
+			"value": 82,
+			"rationale": {
+				"en": "A civil rights activist and Hollywood actor, prominent well beyond football.",
+				"sv": "Medborgarrättsaktivist och Hollywoodskådespelare, framträdande långt utanför den amerikanska fotbollen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Led the NFL in rushing yards eight times (1957–1961, 1963–1965).",
+				"sv": "Flest löpyards i NFL åtta gånger (1957–1961, 1963–1965)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jim_Brown"
+		},
+		{
+			"text": {
+				"en": "Three NFL MVP awards (1957, 1958, 1965) and the 1964 NFL championship with Cleveland.",
+				"sv": "Utsedd till NFL:s MVP tre gånger (1957, 1958, 1965) och NFL-mästare med Cleveland 1964."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jim_Brown"
+		},
+		{
+			"text": {
+				"en": "5.2 yards per carry, the NFL record among players with at least 1,500 carries, and a Pro Bowl in every season.",
+				"sv": "5,2 yards per löpförsök, NFL-rekord bland spelare med minst 1 500 försök, och uttagen till Pro Bowl varje säsong."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jim_Brown"
+		}
+	],
+	"wikipedia": {
+		"en": "Jim Brown",
+		"sv": "Jim Brown (amerikansk fotbollsspelare)"
+	},
+	"image": {
+		"file": "JimBrownByPhilKonstantin.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:JimBrownByPhilKonstantin.jpg",
+		"author": "Phil Konstantin",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "JimBrownByPhilKonstantin.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,87 @@
+{
+	"id": "Q156021",
+	"slug": "kristin-otto",
+	"name": "Kristin Otto",
+	"summary": {
+		"en": "Six golds at the 1988 Olympics, a women's record, across three strokes, in a sport contested by almost every nation. Swimming pays little, which holds her back; East German state doping shadows her record.",
+		"sv": "Sex guld vid OS 1988, rekord för en kvinna, i tre simsätt och i en idrott där nästan alla nationer tävlar. Simningen betalar dåligt, vilket håller henne tillbaka; den östtyska statsdopningen kastar en skugga över hennes meriter."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Freestyle, backstroke and butterfly",
+		"sv": "Frisim, ryggsim och fjärilsim"
+	},
+	"gender": "f",
+	"countries": ["GDR"],
+	"career": {
+		"start": 1982,
+		"end": 1989
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Won six golds at Seoul 1988 across three strokes and relays, within East Germany's state doping programme.",
+				"sv": "Vann sex guld i Seoul 1988 i tre simsätt och lagkapper, inom ramen för Östtysklands statliga dopningsprogram."
+			}
+		},
+		"longevity": {
+			"value": 70,
+			"rationale": {
+				"en": "World champion in 1982 and 1986 and Olympic champion in 1988, with a fractured vertebra in 1985 in between.",
+				"sv": "Världsmästare 1982 och 1986 och olympisk mästare 1988, med en kotfraktur 1985 däremellan."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "A Cold War field narrowed by state-doped East German dominance, though her 1988 Olympic peak came at fully attended Games.",
+				"sv": "Kalla krigets konkurrens, begränsad av den statsdopade östtyska dominansen, även om hennes olympiska höjdpunkt 1988 kom vid ett OS med fullt deltagande."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "Famous within swimming, though her legacy is clouded by the East German doping programme.",
+				"sv": "Känd inom simningen, men eftermälet grumlas av det östtyska dopningsprogrammet."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Six Olympic golds at Seoul 1988: 50 m and 100 m freestyle, 100 m backstroke, 100 m butterfly and two relays.",
+				"sv": "Sex OS-guld i Seoul 1988: 50 m och 100 m frisim, 100 m ryggsim, 100 m fjärilsim och två lagkapper."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kristin_Otto"
+		},
+		{
+			"text": {
+				"en": "Seven world championship golds in 1982 and 1986, including the 100 m freestyle and 200 m individual medley.",
+				"sv": "Sju VM-guld 1982 och 1986, bland annat på 100 m frisim och 200 m individuell medley."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kristin_Otto"
+		},
+		{
+			"text": {
+				"en": "Held the 100 m freestyle world record from 1986 to 1992.",
+				"sv": "Innehade världsrekordet på 100 m frisim från 1986 till 1992."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kristin_Otto"
+		}
+	],
+	"wikipedia": {
+		"en": "Kristin Otto",
+		"sv": "Kristin Otto"
+	},
+	"image": {
+		"file": "2018-11-24 Women's World Cup at 2018-19 Luge World Cup in Igls by Sandro Halank–192.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:2018-11-24_Women%27s_World_Cup_at_2018-19_Luge_World_Cup_in_Igls_by_Sandro_Halank%E2%80%93192.jpg",
+		"author": "Sandro Halank , Wikimedia Commons",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Sandro_Halank",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "2018-11-24 Women's World Cup at 2018-19 Luge World Cup in Igls by Sandro Halank–192.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

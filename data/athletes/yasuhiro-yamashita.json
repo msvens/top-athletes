@@ -1,0 +1,87 @@
+{
+	"id": "Q272469",
+	"slug": "yasuhiro-yamashita",
+	"name": "Yasuhiro Yamashita",
+	"summary": {
+		"en": "Unbeaten in 203 straight contests, with four world titles and 1984 Olympic gold. Judo draws many nations, but its modest player pool and little money hold him back.",
+		"sv": "Obesegrad i 203 raka matcher, med fyra VM-titlar och OS-guld 1984. Judon lockar många nationer, men den måttliga mängden utövare och de små pengarna håller honom tillbaka."
+	},
+	"sport": "judo",
+	"discipline": {
+		"en": "Heavyweight (+95 kg) and openweight",
+		"sv": "Tungvikt (+95 kg) och öppen viktklass"
+	},
+	"gender": "m",
+	"countries": ["JPN"],
+	"career": {
+		"start": 1977,
+		"end": 1985
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Never lost from 1977 until retiring in 1985: 203 straight wins, four world titles and Olympic gold.",
+				"sv": "Förlorade aldrig från 1977 tills han slutade 1985: 203 raka segrar, fyra VM-titlar och OS-guld."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "Eight years unbeaten at the top, ending with an early retirement at 28.",
+				"sv": "Åtta år obesegrad i toppen, fram till att han slutade tidigt, vid 28 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "A strong Cold War field, but the 1980 boycott and the 1984 Eastern bloc boycott removed key rivals.",
+				"sv": "Stark konkurrens under kalla kriget, men bojkotten 1980 och östblockets bojkott 1984 tog bort viktiga rivaler."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "A national hero in Japan, given the People's Honour Award, who later led the Japanese Olympic Committee.",
+				"sv": "Nationalhjälte i Japan, belönad med People's Honour Award, och senare ledare för Japans olympiska kommitté."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Won 203 consecutive contests (with seven draws) from 1977 to 1985.",
+				"sv": "203 matcher i följd utan förlust (varav sju oavgjorda) från 1977 till 1985."
+			},
+			"source": "https://en.wikipedia.org/wiki/Yasuhiro_Yamashita"
+		},
+		{
+			"text": {
+				"en": "Olympic openweight champion in 1984 and four-time world champion (1979, 1981 twice, 1983).",
+				"sv": "OS-guld i öppen viktklass 1984 och fyrfaldig världsmästare (1979, två gånger 1981, 1983)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Yasuhiro_Yamashita"
+		},
+		{
+			"text": {
+				"en": "Won nine consecutive All-Japan Championships (1977–1985).",
+				"sv": "Vann de alljapanska mästerskapen nio år i rad (1977–1985)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Yasuhiro_Yamashita"
+		}
+	],
+	"wikipedia": {
+		"en": "Yasuhiro Yamashita",
+		"sv": "Yasuhiro Yamashita"
+	},
+	"image": {
+		"file": "Yasuhiro Yamashita 2.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Yasuhiro_Yamashita_2.jpg",
+		"author": "Russian Presidential Press Service; crop by User:Pruneau",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Pruneau",
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Yasuhiro Yamashita 2.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

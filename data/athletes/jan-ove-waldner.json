@@ -1,0 +1,83 @@
+{
+	"id": "Q345360",
+	"slug": "jan-ove-waldner",
+	"name": "Jan-Ove Waldner",
+	"summary": {
+		"en": "World champion in 1989 and 1997 and Olympic champion in 1992, beating China's best through their strongest years. A big player pool, but moderate reach and little money outside Asia's leagues.",
+		"sv": "Världsmästare 1989 och 1997 och olympisk mästare 1992, med segrar över Kinas bästa under deras starkaste år. Många utövare, men måttlig räckvidd och små pengar utanför de asiatiska ligorna."
+	},
+	"sport": "table-tennis",
+	"gender": "m",
+	"countries": ["SWE"],
+	"career": {
+		"start": 1982,
+		"end": 2016
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "The only non-Chinese player to win world, Olympic and World Cup singles titles in China's dominant era.",
+				"sv": "Den ende icke-kinesiske spelaren som vunnit singeltitlar i VM, OS och World Cup under Kinas dominanta era."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "Medalled at major championships from 1982 to 2000 and reached an Olympic semi-final at 38 in 2004.",
+				"sv": "Tog medaljer i stora mästerskap från 1982 till 2000 och gick till OS-semifinal som 38-åring 2004."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A strong global field led by China, with European professionals at their peak.",
+				"sv": "Stark global konkurrens med Kina i spetsen och europeiska proffs på sin höjdpunkt."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "A national icon in Sweden and famously revered in China as 'the evergreen tree'.",
+				"sv": "En nationalikon i Sverige och i Kina omtalat vördad som ”det evigt gröna trädet”."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "World singles champion in 1989 and 1997, and Olympic singles gold in 1992 and silver in 2000.",
+				"sv": "Världsmästare i singel 1989 och 1997 samt OS-guld i singel 1992 och OS-silver 2000."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jan-Ove_Waldner"
+		},
+		{
+			"text": {
+				"en": "Four world team titles with Sweden (1989, 1991, 1993, 2000) and the 1990 World Cup.",
+				"sv": "Fyra VM-guld i lag med Sverige (1989, 1991, 1993, 2000) och seger i World Cup 1990."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jan-Ove_Waldner"
+		},
+		{
+			"text": {
+				"en": "Eleven European Championship golds, including the 1996 singles title.",
+				"sv": "Elva EM-guld, däribland singeltiteln 1996."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jan-Ove_Waldner"
+		}
+	],
+	"wikipedia": {
+		"en": "Jan-Ove Waldner",
+		"sv": "Jan-Ove Waldner"
+	},
+	"image": {
+		"file": "Jan-Ove Waldner.JPG",
+		"page": "https://commons.wikimedia.org/wiki/File:Jan-Ove_Waldner.JPG",
+		"author": "Kanjitard",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Kanjitard",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Jan-Ove Waldner.JPG|auto"
+	},
+	"researched": "2026-12-05"
+}

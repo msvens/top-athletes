@@ -1,0 +1,87 @@
+{
+	"id": "Q457099",
+	"slug": "genzebe-dibaba",
+	"name": "Genzebe Dibaba",
+	"summary": {
+		"en": "Set the 1500 m world record and a string of indoor world records, with one world and five world indoor titles. Athletics is contested by almost every nation, though it pays modestly.",
+		"sv": "Satte världsrekord på 1 500 meter och en rad världsrekord inomhus, och tog ett VM-guld och fem inomhus-VM-guld. Nästan alla nationer tävlar i friidrott, även om sporten betalar blygsamt."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Middle- and long-distance running",
+		"sv": "Medel- och långdistanslöpning"
+	},
+	"gender": "f",
+	"countries": ["ETH"],
+	"career": {
+		"start": 2010,
+		"end": 2022
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Her 3:50.07 1500 m world record stood eight years, alongside indoor world records from 1500 m to 5000 m in 2014–16.",
+				"sv": "Hennes världsrekord på 1 500 meter, 3.50,07, stod sig i åtta år, och 2014–16 satte hon dessutom världsrekord inomhus på distanser från 1 500 till 5 000 meter."
+			}
+		},
+		"longevity": {
+			"value": 72,
+			"rationale": {
+				"en": "Won global titles from 2012 to 2018, about seven seasons at the top.",
+				"sv": "Vann globala titlar från 2012 till 2018, omkring sju säsonger på toppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 93,
+			"rationale": {
+				"en": "Raced the deep Ethiopian and Kenyan women's fields of a fully professional era.",
+				"sv": "Tävlade mot den breda etiopiska och kenyanska dameliten under en helt professionell era."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A star in Ethiopia from a famous running family, known mainly within athletics elsewhere.",
+				"sv": "Stjärna i Etiopien från en berömd löparfamilj, på andra håll känd främst inom friidrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "World 1500 m champion in 2015 and Olympic 1500 m silver medallist in 2016.",
+				"sv": "Världsmästare på 1 500 meter 2015 och OS-silver på 1 500 meter 2016."
+			},
+			"source": "https://en.wikipedia.org/wiki/Genzebe_Dibaba"
+		},
+		{
+			"text": {
+				"en": "Set the 1500 m world record of 3:50.07 in Monaco in 2015.",
+				"sv": "Satte världsrekord på 1 500 meter med 3.50,07 i Monaco 2015."
+			},
+			"source": "https://en.wikipedia.org/wiki/Genzebe_Dibaba"
+		},
+		{
+			"text": {
+				"en": "Five world indoor titles (2012–2018) and indoor world records at 1500 m, 3000 m, 5000 m and the mile.",
+				"sv": "Fem inomhus-VM-guld (2012–2018) och världsrekord inomhus på 1 500, 3 000 och 5 000 meter samt en engelsk mil."
+			},
+			"source": "https://en.wikipedia.org/wiki/Genzebe_Dibaba"
+		}
+	],
+	"wikipedia": {
+		"en": "Genzebe Dibaba",
+		"sv": "Genzebe Dibaba"
+	},
+	"image": {
+		"file": "Recepció a l'atleta Genzebe Dibaba (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Recepci%C3%B3_a_l%27atleta_Genzebe_Dibaba_(cropped).jpg",
+		"author": "Ajuntament de Sabadell",
+		"authorUrl": null,
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Recepció a l'atleta Genzebe Dibaba (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

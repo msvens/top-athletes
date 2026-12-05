@@ -1,0 +1,83 @@
+{
+	"id": "Q240731",
+	"slug": "magdalena-forsberg",
+	"name": "Magdalena Forsberg",
+	"summary": {
+		"en": "Six straight World Cup overall titles and 42 World Cup wins, dominating women's biathlon around 2000. Biathlon is raced seriously in few nations, mostly in Europe, for modest money, which holds her back.",
+		"sv": "Sex raka totalsegrar i världscupen och 42 världscupsegrar, en total dominans i damernas skidskytte kring millennieskiftet. Skidskytte utövas på allvar i få nationer, främst i Europa, och för blygsamma pengar, vilket håller henne tillbaka."
+	},
+	"sport": "biathlon",
+	"gender": "f",
+	"countries": ["SWE"],
+	"career": {
+		"start": 1993,
+		"end": 2002
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Won six consecutive World Cup overall titles from 1997 to 2002 and six world championship golds.",
+				"sv": "Vann världscupen totalt sex år i rad från 1997 till 2002 och tog sex VM-guld."
+			}
+		},
+		"longevity": {
+			"value": 76,
+			"rationale": {
+				"en": "At the top for about seven seasons after switching from cross-country skiing, retiring while still world No. 1.",
+				"sv": "I toppen under omkring sju säsonger efter bytet från längdskidåkning och slutade medan hon fortfarande var världsetta."
+			}
+		},
+		"fieldDepth": {
+			"value": 82,
+			"rationale": {
+				"en": "A strong European field led by Germany, Russia and Norway, though women's biathlon was younger and narrower than today.",
+				"sv": "Stark europeisk konkurrens med Tyskland, Ryssland och Norge i spetsen, även om damernas skidskytte var yngre och smalare än i dag."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "A household name in Sweden and a biathlon great, little known outside winter sports.",
+				"sv": "Ett välkänt namn i Sverige och en av skidskyttets stora, men föga känd utanför vintersporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Six consecutive World Cup overall titles, 1996–97 to 2001–02.",
+				"sv": "Sex raka totalsegrar i världscupen, 1996/97 till 2001/02."
+			},
+			"source": "https://en.wikipedia.org/wiki/Magdalena_Forsberg"
+		},
+		{
+			"text": {
+				"en": "Six world championship gold medals (1997–2001) and 42 individual World Cup wins.",
+				"sv": "Sex VM-guld (1997–2001) och 42 individuella världscupsegrar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Magdalena_Forsberg"
+		},
+		{
+			"text": {
+				"en": "Two Olympic bronze medals at Salt Lake City 2002.",
+				"sv": "Två OS-brons i Salt Lake City 2002."
+			},
+			"source": "https://en.wikipedia.org/wiki/Magdalena_Forsberg"
+		}
+	],
+	"wikipedia": {
+		"en": "Magdalena Forsberg",
+		"sv": "Magdalena Forsberg"
+	},
+	"image": {
+		"file": "Magdalena Forsberg in Jan 2014.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Magdalena_Forsberg_in_Jan_2014.jpg",
+		"author": "Frankie Fouganthin",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:FrankieF",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Magdalena Forsberg in Jan 2014.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

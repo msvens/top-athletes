@@ -1,0 +1,83 @@
+{
+	"id": "Q314170",
+	"slug": "felix-savon",
+	"name": "Félix Savón",
+	"summary": {
+		"en": "Three Olympic heavyweight golds and six world titles, all as an amateur who never turned pro. Boxing pays well at the top, but its small player pool holds him back.",
+		"sv": "Tre OS-guld i tungvikt och sex VM-titlar, allt som amatör som aldrig blev proffs. Boxningen betalar bra i toppen, men dess lilla utövarbas håller honom tillbaka."
+	},
+	"sport": "boxing",
+	"gender": "m",
+	"countries": ["CUB"],
+	"career": {
+		"start": 1986,
+		"end": 2000
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Dominated amateur heavyweights for a decade, but never tested against professional champions.",
+				"sv": "Dominerade amatörernas tungvikt i ett decennium, men prövades aldrig mot proffsmästare."
+			}
+		},
+		"longevity": {
+			"value": 91,
+			"rationale": {
+				"en": "World champion from 1986 to 1997 and Olympic champion from 1992 to 2000.",
+				"sv": "Världsmästare från 1986 till 1997 och olympisk mästare från 1992 till 2000."
+			}
+		},
+		"fieldDepth": {
+			"value": 62,
+			"rationale": {
+				"en": "Amateur-only fields without the professionals, and Cuba's 1988 boycott removed an Olympic chance.",
+				"sv": "Fält med enbart amatörer utan proffsen, och Kubas bojkott 1988 tog ifrån honom en OS-chans."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A Cuban hero who refused offers to fight Mike Tyson, but little known beyond amateur boxing.",
+				"sv": "En kubansk hjälte som tackade nej till erbjudanden om att möta Mike Tyson, men föga känd utanför amatörboxningen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic heavyweight champion in 1992, 1996 and 2000.",
+				"sv": "Olympisk mästare i tungvikt 1992, 1996 och 2000."
+			},
+			"source": "https://en.wikipedia.org/wiki/F%C3%A9lix_Sav%C3%B3n"
+		},
+		{
+			"text": {
+				"en": "World amateur heavyweight champion six times, from 1986 to 1997.",
+				"sv": "Sexfaldig världsmästare i tungvikt för amatörer, från 1986 till 1997."
+			},
+			"source": "https://en.wikipedia.org/wiki/F%C3%A9lix_Sav%C3%B3n"
+		},
+		{
+			"text": {
+				"en": "Pan American Games champion in 1987, 1991 and 1995.",
+				"sv": "Mästare vid Panamerikanska spelen 1987, 1991 och 1995."
+			},
+			"source": "https://en.wikipedia.org/wiki/F%C3%A9lix_Sav%C3%B3n"
+		}
+	],
+	"wikipedia": {
+		"en": "Félix Savón",
+		"sv": "Félix Savón"
+	},
+	"image": {
+		"file": "Bundesarchiv Bild 183-1987-0319-022, Michael Ernsz, Felix Savon.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0319-022,_Michael_Ernsz,_Felix_Savon.jpg",
+		"author": "Thomas Lehmann",
+		"authorUrl": "https://www.wikidata.org/wiki/Q110761628",
+		"license": "CC BY-SA 3.0 de",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+		"rendered": "Bundesarchiv Bild 183-1987-0319-022, Michael Ernsz, Felix Savon.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

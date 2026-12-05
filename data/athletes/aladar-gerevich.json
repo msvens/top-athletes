@@ -1,0 +1,80 @@
+{
+	"id": "Q312971",
+	"slug": "aladar-gerevich",
+	"name": "Aladár Gerevich",
+	"summary": {
+		"en": "Won team sabre gold at six straight Olympics, 1932 to 1960, plus the 1948 individual title. Fencing is a small sport with modest prize money, and his field was mostly European, which holds him back.",
+		"sv": "Vann OS-guld i lagsabel vid sex raka OS, 1932 till 1960, plus det individuella guldet 1948. Fäktning är en liten idrott med blygsamma prispengar, och konkurrensen var mest europeisk, vilket håller honom tillbaka."
+	},
+	"sport": "fencing",
+	"discipline": {
+		"en": "Sabre",
+		"sv": "Sabel"
+	},
+	"gender": "m",
+	"countries": ["HUN"],
+	"career": {
+		"start": 1932,
+		"end": 1960
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Olympic individual sabre champion in 1948 and world champion in 1951 and 1955, anchoring Hungary's dominant sabre team.",
+				"sv": "Individuell olympisk mästare i sabel 1948 och världsmästare 1951 och 1955, en bärande kraft i Ungerns dominanta sabellag."
+			}
+		},
+		"longevity": {
+			"value": 100,
+			"rationale": {
+				"en": "Olympic gold medals 28 years apart, from 1932 to 1960, a record span until Isabell Werth.",
+				"sv": "OS-guld med 28 års mellanrum, från 1932 till 1960, ett rekordspann som stod sig fram till Isabell Werth."
+			}
+		},
+		"fieldDepth": {
+			"value": 55,
+			"rationale": {
+				"en": "A clearly thinner mid-century field dominated by a few European nations, with the war cancelling two Olympics.",
+				"sv": "En klart tunnare konkurrens i mitten av seklet, dominerad av några få europeiska nationer, och kriget gjorde att två OS ställdes in."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "A legend in Hungary and within fencing, but little known outside the sport.",
+				"sv": "En legend i Ungern och inom fäktningen, men föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven Olympic sabre golds: team sabre at six straight Games (1932–1960) and individual sabre in 1948.",
+				"sv": "Sju OS-guld i sabel: i lag vid sex raka OS (1932–1960) och individuellt 1948."
+			},
+			"source": "https://en.wikipedia.org/wiki/Aladár_Gerevich"
+		},
+		{
+			"text": {
+				"en": "Individual sabre world champion in 1951 and 1955.",
+				"sv": "Individuell världsmästare i sabel 1951 och 1955."
+			},
+			"source": "https://en.wikipedia.org/wiki/Aladár_Gerevich"
+		}
+	],
+	"wikipedia": {
+		"en": "Aladár Gerevich",
+		"sv": "Aladár Gerevich"
+	},
+	"image": {
+		"file": "Aladár Gerevich (1960).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Alad%C3%A1r_Gerevich_(1960).jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Aladár Gerevich (1960).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

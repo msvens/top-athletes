@@ -1,0 +1,87 @@
+{
+	"id": "Q57415",
+	"slug": "claudia-pechstein",
+	"name": "Claudia Pechstein",
+	"summary": {
+		"en": "Five Olympic golds and nine medals across eight Winter Games, the last at 49. Speed skating is a small, regional sport with few nations and little money, which holds her back.",
+		"sv": "Fem OS-guld och nio medaljer på åtta vinter-OS, den sista vid 49 års ålder. Hastighetsåkning på skridskor är en liten, regional idrott med få nationer och lite pengar, vilket håller henne tillbaka."
+	},
+	"sport": "speed-skating",
+	"discipline": {
+		"en": "Long distances",
+		"sv": "Långdistans"
+	},
+	"gender": "f",
+	"countries": ["GER"],
+	"career": {
+		"start": 1988,
+		"end": 2022
+	},
+	"scores": {
+		"peak": {
+			"value": 85,
+			"rationale": {
+				"en": "Olympic 5000 m champion three times running, but shared the top with Gunda Niemann-Stirnemann and won one allround world title.",
+				"sv": "Olympisk mästare på 5 000 m tre gånger i rad, men delade toppen med Gunda Niemann-Stirnemann och vann ett VM-guld i allround."
+			}
+		},
+		"longevity": {
+			"value": 97,
+			"rationale": {
+				"en": "Won Olympic medals from 1992 to 2006 and kept skating at Olympic level until 2022.",
+				"sv": "Tog OS-medaljer från 1992 till 2006 och fortsatte att åka på OS-nivå till 2022."
+			}
+		},
+		"fieldDepth": {
+			"value": 82,
+			"rationale": {
+				"en": "A strong but narrow 1990s–2000s field led by Germany, the Netherlands, Canada and Japan, narrower than today's.",
+				"sv": "En stark men smal konkurrens på 1990- och 2000-talen, ledd av Tyskland, Nederländerna, Kanada och Japan, smalare än dagens."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A German sporting fixture, also known for her long legal fight against a 2009 blood-doping ban.",
+				"sv": "En institution i tysk idrott, även känd för sin långa juridiska kamp mot en avstängning för bloddopning 2009."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five Olympic gold medals: 5000 m in 1994, 1998 and 2002, 3000 m in 2002 and team pursuit in 2006.",
+				"sv": "Fem OS-guld: 5 000 m 1994, 1998 och 2002, 3 000 m 2002 och lagtempo 2006."
+			},
+			"source": "https://en.wikipedia.org/wiki/Claudia_Pechstein"
+		},
+		{
+			"text": {
+				"en": "Competed at eight Winter Olympics, from 1992 to 2022.",
+				"sv": "Tävlade i åtta olympiska vinterspel, från 1992 till 2022."
+			},
+			"source": "https://en.wikipedia.org/wiki/Claudia_Pechstein"
+		},
+		{
+			"text": {
+				"en": "World allround champion in 2000 and five-time world single-distance champion.",
+				"sv": "Världsmästare i allround 2000 och femfaldig världsmästare på enskilda distanser."
+			},
+			"source": "https://en.wikipedia.org/wiki/Claudia_Pechstein"
+		}
+	],
+	"wikipedia": {
+		"en": "Claudia Pechstein",
+		"sv": "Claudia Pechstein"
+	},
+	"image": {
+		"file": "2022-02-23 Empfang der Berliner Teilnehmenden der Olympischen Winterspiele 2022 by Sandro Halank–039.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:2022-02-23_Empfang_der_Berliner_Teilnehmenden_der_Olympischen_Winterspiele_2022_by_Sandro_Halank%E2%80%93039.jpg",
+		"author": "Sandro Halank , Wikimedia Commons",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Sandro_Halank",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "2022-02-23 Empfang der Berliner Teilnehmenden der Olympischen Winterspiele 2022 by Sandro Halank–039.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,76 @@
+{
+	"id": "Q241995",
+	"slug": "polina-astakhova",
+	"name": "Polina Astakhova",
+	"summary": {
+		"en": "Olympic uneven bars champion in 1960 and 1964 and ten Olympic medals, mostly in Latynina's shadow. Gymnastics of her era was led by a few nations and paid almost nothing, which holds her back.",
+		"sv": "OS-guld i barr 1960 och 1964 och tio OS-medaljer, oftast i skuggan av Latynina. Gymnastiken under hennes tid leddes av ett fåtal nationer och gav nästan ingen ersättning, vilket håller henne tillbaka."
+	},
+	"sport": "gymnastics",
+	"gender": "f",
+	"countries": ["URS"],
+	"career": {
+		"start": 1956,
+		"end": 1966
+	},
+	"scores": {
+		"peak": {
+			"value": 84,
+			"rationale": {
+				"en": "The best on uneven bars at two Olympics, but behind Latynina and Čáslavská in the all-around.",
+				"sv": "Bäst i barr vid två OS, men bakom Latynina och Čáslavská i mångkampen."
+			}
+		},
+		"longevity": {
+			"value": 84,
+			"rationale": {
+				"en": "Olympic medals at three Games from 1956 to 1964, a long span for a gymnast.",
+				"sv": "OS-medaljer vid tre olympiska spel 1956–1964, en lång period för en gymnast."
+			}
+		},
+		"fieldDepth": {
+			"value": 70,
+			"rationale": {
+				"en": "Women's gymnastics was dominated by the Soviet Union and a few Eastern Bloc nations, as in Latynina's era.",
+				"sv": "Damgymnastiken dominerades av Sovjetunionen och några få nationer i östblocket, precis som under Latyninas tid."
+			}
+		},
+		"culturalImpact": {
+			"value": 40,
+			"rationale": {
+				"en": "Respected within gymnastics and in Ukraine; little known beyond the sport.",
+				"sv": "Respekterad inom gymnastiken och i Ukraina; föga känd utanför idrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic uneven bars champion in 1960 and 1964.",
+				"sv": "Olympisk mästare i barr 1960 och 1964."
+			},
+			"source": "https://en.wikipedia.org/wiki/Polina_Astakhova"
+		},
+		{
+			"text": {
+				"en": "Ten Olympic medals (five gold), including three team golds from 1956 to 1964.",
+				"sv": "Tio OS-medaljer (varav fem guld), däribland tre lagguld 1956–1964."
+			},
+			"source": "https://en.wikipedia.org/wiki/Polina_Astakhova"
+		}
+	],
+	"wikipedia": {
+		"en": "Polina Astakhova",
+		"sv": "Polina Astachova"
+	},
+	"image": {
+		"file": "Polina Astakhova 1964c.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Polina_Astakhova_1964c.jpg",
+		"author": "Unknown (Asahi Shinbun)",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Polina Astakhova 1964c.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

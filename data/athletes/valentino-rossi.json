@@ -1,0 +1,76 @@
+{
+	"id": "Q169814",
+	"slug": "valentino-rossi",
+	"name": "Valentino Rossi",
+	"summary": {
+		"en": "Nine world titles, seven in the premier class, and 89 premier-class wins. Motorcycle racing pays reasonably well but has a small player pool and few nations, which holds him back.",
+		"sv": "Nio VM-titlar, sju av dem i kungaklassen, och 89 segrar i kungaklassen. Roadracing betalar hyfsat bra men har få utövare och få nationer, vilket håller honom tillbaka."
+	},
+	"sport": "motorcycle-racing",
+	"gender": "m",
+	"countries": ["ITA"],
+	"career": {
+		"start": 1996,
+		"end": 2021
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Five straight premier-class titles from 2001 to 2005 across two manufacturers; the clear best rider of his era.",
+				"sv": "Fem raka titlar i kungaklassen 2001–2005 med två olika tillverkare; sin epoks klart bästa förare."
+			}
+		},
+		"longevity": {
+			"value": 96,
+			"rationale": {
+				"en": "Won titles from 1997 to 2009 and still won races and contended for the title until 2017.",
+				"sv": "Vann VM-titlar från 1997 till 2009 och fortsatte att vinna lopp och slåss om titeln fram till 2017."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "A fully professional modern grid with rivals such as Biaggi, Gibernau, Stoner, Lorenzo and Márquez.",
+				"sv": "Ett modernt, helt professionellt startfält med rivaler som Biaggi, Gibernau, Stoner, Lorenzo och Márquez."
+			}
+		},
+		"culturalImpact": {
+			"value": 86,
+			"rationale": {
+				"en": "The face of MotoGP who took the sport to a global mainstream audience; a huge celebrity in Italy and beyond.",
+				"sv": "MotoGP:s ansikte utåt, som lyfte sporten till en global masspublik; en superkändis i Italien och långt utanför landets gränser."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Nine Grand Prix world titles: 125cc (1997), 250cc (1999) and the premier class seven times (2001–2005, 2008, 2009).",
+				"sv": "Nio VM-titlar i Grand Prix: 125cc (1997), 250cc (1999) och sju i kungaklassen (2001–2005, 2008, 2009)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Valentino_Rossi"
+		},
+		{
+			"text": {
+				"en": "89 premier-class race wins and 115 Grand Prix wins in total.",
+				"sv": "89 segrar i kungaklassen och totalt 115 Grand Prix-segrar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Valentino_Rossi"
+		}
+	],
+	"wikipedia": {
+		"en": "Valentino Rossi",
+		"sv": "Valentino Rossi"
+	},
+	"image": {
+		"file": "Valentino Rossi 2017.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Valentino_Rossi_2017.jpg",
+		"author": "RaúlBlancoRueda",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Ra%C3%BAlBlancoRueda&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Valentino Rossi 2017.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

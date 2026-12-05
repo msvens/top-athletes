@@ -1,0 +1,83 @@
+{
+	"id": "Q561852",
+	"slug": "willie-mays",
+	"name": "Willie Mays",
+	"summary": {
+		"en": "660 home runs, 12 Gold Gloves and two MVPs: perhaps the most complete player in baseball history. MLB pays enormously, but baseball is played seriously in few countries.",
+		"sv": "660 homeruns, 12 Gold Gloves och två MVP-utmärkelser: kanske den mest kompletta spelaren i basebollens historia. MLB betalar enormt, men baseboll spelas på allvar i få länder."
+	},
+	"sport": "baseball",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1951,
+		"end": 1973
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Elite at hitting, power, speed and defence at once, though only two MVPs; his mid-1950s and 1960s seasons were era-defining.",
+				"sv": "I eliten som slagman, i slagstyrka, snabbhet och försvarsspel på en och samma gång, men bara två gånger MVP; säsongerna i mitten av 1950-talet och under 1960-talet satte sin prägel på epoken."
+			}
+		},
+		"longevity": {
+			"value": 93,
+			"rationale": {
+				"en": "An All-Star in 20 straight seasons, from 1954 to 1973, and a star for nearly two decades.",
+				"sv": "All-Star 20 säsonger i rad, från 1954 till 1973, och stjärna i närmare två decennier."
+			}
+		},
+		"fieldDepth": {
+			"value": 68,
+			"rationale": {
+				"en": "Integrated MLB, but still drawn mainly from the US and a few Caribbean countries, as in Aaron's era.",
+				"sv": "Ett integrerat MLB, men fortfarande med spelare främst från USA och några få karibiska länder, som under Aarons epok."
+			}
+		},
+		"culturalImpact": {
+			"value": 82,
+			"rationale": {
+				"en": "An icon of post-integration baseball whose 1954 World Series catch is among the sport's most famous moments.",
+				"sv": "En ikon för basebollen efter integrationen, vars lyra i World Series 1954 hör till idrottens mest berömda ögonblick."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "660 career home runs and over 3,000 hits.",
+				"sv": "660 homeruns och över 3 000 hits under karriären."
+			},
+			"source": "https://en.wikipedia.org/wiki/Willie_Mays"
+		},
+		{
+			"text": {
+				"en": "Two National League MVP awards (1954, 1965) and 12 Gold Glove Awards.",
+				"sv": "Två gånger MVP i National League (1954, 1965) och 12 Gold Glove Awards."
+			},
+			"source": "https://en.wikipedia.org/wiki/Willie_Mays"
+		},
+		{
+			"text": {
+				"en": "1954 World Series champion with the New York Giants.",
+				"sv": "Vann World Series 1954 med New York Giants."
+			},
+			"source": "https://en.wikipedia.org/wiki/Willie_Mays"
+		}
+	],
+	"wikipedia": {
+		"en": "Willie Mays",
+		"sv": "Willie Mays"
+	},
+	"image": {
+		"file": "Willie Mays cropped.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Willie_Mays_cropped.jpg",
+		"author": "New York World-Telegram and the Sun staff photographer, William C. Greene",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Willie Mays cropped.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

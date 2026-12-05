@@ -1,0 +1,83 @@
+{
+	"id": "Q316249",
+	"slug": "mario-lemieux",
+	"name": "Mario Lemieux",
+	"summary": {
+		"en": "Six scoring titles and the second-best points-per-game rate in NHL history, in a well-paid league. Ice hockey is played seriously in few countries, and cancer and back injuries cost him years.",
+		"sv": "Sex poängligasegrar och näst bästa poängsnittet per match i NHL:s historia, i en välbetald liga. Ishockey spelas på allvar i få länder, och cancer och ryggskador kostade honom flera år."
+	},
+	"sport": "ice-hockey",
+	"gender": "m",
+	"countries": ["CAN"],
+	"career": {
+		"start": 1984,
+		"end": 2006
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "A 199-point season, six Art Ross and three Hart Trophies; only Gretzky ever scored at a higher rate.",
+				"sv": "En säsong på 199 poäng, sex Art Ross Trophy och tre Hart Trophy; bara Gretzky har någonsin haft ett högre poängsnitt."
+			}
+		},
+		"longevity": {
+			"value": 72,
+			"rationale": {
+				"en": "Dominant from 1987 to 1997 when healthy, but cancer, back surgery and a three-year retirement cut many seasons.",
+				"sv": "Dominant från 1987 till 1997 när han var frisk, men cancer, ryggoperation och ett tre år långt uppehåll efter att han lagt av kortade många säsonger."
+			}
+		},
+		"fieldDepth": {
+			"value": 86,
+			"rationale": {
+				"en": "A strong NHL that opened to Europeans and Soviets during his prime, though still narrower than today.",
+				"sv": "Ett starkt NHL som öppnades för européer och sovjetiska spelare under hans bästa år, men ändå smalare än i dag."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "A Canadian hockey icon whose comeback from Hodgkin's lymphoma and rescue of the Penguins as owner became legend.",
+				"sv": "En kanadensisk hockeyikon vars comeback efter Hodgkins lymfom och räddning av Penguins som ägare har blivit legendariska."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Two Stanley Cups with Pittsburgh (1991, 1992), winning the Conn Smythe Trophy both times.",
+				"sv": "Två Stanley Cup-titlar med Pittsburgh (1991, 1992), med Conn Smythe Trophy båda gångerna."
+			},
+			"source": "https://en.wikipedia.org/wiki/Mario_Lemieux"
+		},
+		{
+			"text": {
+				"en": "Six Art Ross Trophies and three Hart Trophies as NHL MVP (1988, 1993, 1996).",
+				"sv": "Sex Art Ross Trophy och tre Hart Trophy som NHL:s mest värdefulla spelare (1988, 1993, 1996)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Mario_Lemieux"
+		},
+		{
+			"text": {
+				"en": "199 points in 1988–89 and 1.883 points per game for his career, second only to Gretzky.",
+				"sv": "199 poäng säsongen 1988–89 och 1,883 poäng per match under karriären, bara slagen av Gretzky."
+			},
+			"source": "https://en.wikipedia.org/wiki/Mario_Lemieux"
+		}
+	],
+	"wikipedia": {
+		"en": "Mario Lemieux",
+		"sv": "Mario Lemieux"
+	},
+	"image": {
+		"file": "Mario Lemieux 2001.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Mario_Lemieux_2001.jpg",
+		"author": "Rick Dikeman",
+		"authorUrl": "https://en.wikipedia.org/wiki/user:Rdikeman",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+		"rendered": "Mario Lemieux 2001.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

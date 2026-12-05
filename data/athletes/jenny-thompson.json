@@ -1,0 +1,70 @@
+{
+	"id": "Q231011",
+	"slug": "jenny-thompson",
+	"name": "Jenny Thompson",
+	"summary": {
+		"en": "Eight Olympic relay golds across three Games and 12 medals in all, but no individual Olympic title. Swimming is contested by almost every nation but pays its stars little, which holds her back.",
+		"sv": "Åtta OS-guld i lagkapp över tre olympiska spel och totalt 12 medaljer, men inget individuellt OS-guld. Simning utövas av nästan alla nationer men ger stjärnorna små inkomster, vilket håller henne tillbaka."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Freestyle and butterfly",
+		"sv": "Frisim och fjärilsim"
+	},
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1987,
+		"end": 2004
+	},
+	"scores": {
+		"peak": {
+			"value": 82,
+			"rationale": {
+				"en": "World champion and world record holder in sprint freestyle and butterfly, but never won an individual Olympic gold.",
+				"sv": "Världsmästare och världsrekordhållare i sprintdistanserna i frisim och fjärilsim, men vann aldrig ett individuellt OS-guld."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "Internationally successful from 1987 to 2004, medalling at four Olympics, very long for a swimmer.",
+				"sv": "Internationellt framgångsrik från 1987 till 2004, med medaljer i fyra OS, en mycket lång karriär för en simmare."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A broad 1990s field, though Chinese and late East German doping distorted women's sprinting.",
+				"sv": "Bred konkurrens på 1990-talet, även om kinesisk och sen östtysk dopning snedvred damernas sprintsimning."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "Respected within American swimming; little known beyond it.",
+				"sv": "Respekterad inom amerikansk simning; föga känd utanför den."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "12 Olympic medals (8 gold, 3 silver, 1 bronze) from 1992 to 2004, all golds in relays.",
+				"sv": "12 OS-medaljer (8 guld, 3 silver, 1 brons) från 1992 till 2004, samtliga guld i lagkapp."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jenny_Thompson"
+		},
+		{
+			"text": {
+				"en": "World record holder in the 100 m freestyle (1992) and 100 m butterfly (1999).",
+				"sv": "Världsrekordhållare på 100 m frisim (1992) och 100 m fjärilsim (1999)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jenny_Thompson"
+		}
+	],
+	"wikipedia": {
+		"en": "Jenny Thompson"
+	},
+	"researched": "2026-12-05"
+}

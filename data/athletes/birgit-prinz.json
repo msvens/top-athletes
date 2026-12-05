@@ -1,0 +1,83 @@
+{
+	"id": "Q109868",
+	"slug": "birgit-prinz",
+	"name": "Birgit Prinz",
+	"summary": {
+		"en": "Two World Cups, five European titles and three straight FIFA World Player awards with Germany. Women's football has a huge, global player pool but far less money than the men's game.",
+		"sv": "Två VM-guld och fem EM-guld med Tyskland samt tre raka utmärkelser som FIFA:s bästa spelare i världen. Damfotbollen har en enorm, global spelarbas men betydligt mindre pengar än herrfotbollen."
+	},
+	"sport": "football",
+	"gender": "f",
+	"countries": ["GER"],
+	"career": {
+		"start": 1994,
+		"end": 2011
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "FIFA World Player of the Year 2003–05 and top scorer as Germany won the 2003 World Cup.",
+				"sv": "FIFA:s bästa spelare i världen 2003–05 och skyttedrottning när Tyskland vann VM 2003."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "Seventeen years in the national team, winning European titles from 1995 to 2009 and World Cups in 2003 and 2007.",
+				"sv": "Sjutton år i landslaget, med EM-titlar från 1995 till 2009 och VM-guld 2003 och 2007."
+			}
+		},
+		"fieldDepth": {
+			"value": 76,
+			"rationale": {
+				"en": "Women's football grew fast in the 2000s but few nations were professional, a little thinner than in Marta's era.",
+				"sv": "Damfotbollen växte snabbt under 2000-talet men få nationer var professionella, så konkurrensen var något tunnare än under Martas epok."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A defining figure of German and European women's football, though little known outside the sport.",
+				"sv": "En förgrundsgestalt i tysk och europeisk damfotboll, men föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "FIFA Women's World Cup winner in 2003 and 2007, with 14 World Cup goals.",
+				"sv": "Världsmästare 2003 och 2007, med totalt 14 VM-mål."
+			},
+			"source": "https://en.wikipedia.org/wiki/Birgit_Prinz"
+		},
+		{
+			"text": {
+				"en": "FIFA Women's World Player of the Year three years running, 2003–05.",
+				"sv": "Utsedd till FIFA:s bästa spelare i världen på damsidan tre år i rad, 2003–05."
+			},
+			"source": "https://en.wikipedia.org/wiki/Birgit_Prinz"
+		},
+		{
+			"text": {
+				"en": "Five European Championships, three Olympic bronzes and 128 goals in 214 internationals.",
+				"sv": "Fem EM-guld, tre OS-brons och 128 mål på 214 landskamper."
+			},
+			"source": "https://en.wikipedia.org/wiki/Birgit_Prinz"
+		}
+	],
+	"wikipedia": {
+		"en": "Birgit Prinz",
+		"sv": "Birgit Prinz"
+	},
+	"image": {
+		"file": "Birgit Prinz 20180519 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Birgit_Prinz_20180519_(cropped).jpg",
+		"author": "El Loko",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Lokomotive74",
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Birgit Prinz 20180519 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

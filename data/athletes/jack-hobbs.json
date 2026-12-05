@@ -1,0 +1,75 @@
+{
+	"id": "Q967556",
+	"slug": "jack-hobbs",
+	"name": "Jack Hobbs",
+	"summary": {
+		"en": "The most first-class runs (61,760) and centuries in history, and a Test average of 56.94. Cricket is played seriously in few nations, and his pre-war era offered little money.",
+		"sv": "Flest runs (61 760) och centuries i first class-cricket genom tiderna, och ett Test-snitt på 56,94. Cricket spelas på allvar i få länder, och hans förkrigsepok gav lite pengar."
+	},
+	"sport": "cricket",
+	"gender": "m",
+	"countries": ["ENG"],
+	"career": {
+		"start": 1905,
+		"end": 1934
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "The world's leading batsman for much of 1908–1930, though his Test average sits well short of Bradman's.",
+				"sv": "Världens ledande slagman under stora delar av 1908–1930, även om hans Test-snitt ligger långt under Bradmans."
+			}
+		},
+		"longevity": {
+			"value": 96,
+			"rationale": {
+				"en": "World-class for nearly thirty years, scoring 98 of his centuries after turning forty.",
+				"sv": "I världsklass i nästan trettio år, med 98 av sina centuries efter att han fyllt fyrtio."
+			}
+		},
+		"fieldDepth": {
+			"value": 48,
+			"rationale": {
+				"en": "Test cricket involved only England, Australia and South Africa for most of his career.",
+				"sv": "Test-cricket omfattade bara England, Australien och Sydafrika under större delen av hans karriär."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "The first professional cricketer knighted and a revered figure in England, known as \"The Master\".",
+				"sv": "Den första professionella cricketspelaren som adlades och en vördad gestalt i England, känd som \"The Master\"."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Record 61,760 first-class runs and 199 centuries (197 by Wisden's count).",
+				"sv": "Rekordet 61 760 runs och 199 centuries i first class-cricket (197 enligt Wisdens räkning)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jack_Hobbs"
+		},
+		{
+			"text": {
+				"en": "5,410 Test runs at an average of 56.94 with 15 centuries, from 1908 to 1930.",
+				"sv": "5 410 runs i Test-cricket med ett snitt på 56,94 och 15 centuries, från 1908 till 1930."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jack_Hobbs"
+		}
+	],
+	"wikipedia": {
+		"en": "Jack Hobbs"
+	},
+	"image": {
+		"file": "Jack Hobbs c1920.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Jack_Hobbs_c1920.jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Jack Hobbs c1920.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q105550",
+	"slug": "rod-laver",
+	"name": "Rod Laver",
+	"summary": {
+		"en": "The only player to win two calendar Grand Slams, in 1962 and 1969, in a sport played in many countries with rich prize money. A five-year ban from the majors as a professional cut his title count.",
+		"sv": "Den ende som har tagit två äkta Grand Slam, 1962 och 1969, i en idrott som utövas i många länder och har stora prispengar. Fem års avstängning från Grand Slam-turneringarna som proffs minskade hans titelskörd."
+	},
+	"sport": "tennis",
+	"gender": "m",
+	"countries": ["AUS"],
+	"career": {
+		"start": 1956,
+		"end": 1979
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Won the Grand Slam as an amateur and again in the Open Era, and was the best professional from 1965 to 1969.",
+				"sv": "Tog Grand Slam som amatör och på nytt under den öppna eran, och var den bäste proffsspelaren 1965–1969."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "At or near the top from 1960 to about 1971, including years barred from the majors as a professional.",
+				"sv": "I eller nära toppen från 1960 till omkring 1971, inräknat åren då han som proffs var utestängd från Grand Slam-turneringarna."
+			}
+		},
+		"fieldDepth": {
+			"value": 62,
+			"rationale": {
+				"en": "Amateur and professional tennis were split for most of his prime, with a small field dominated by Australians and Americans.",
+				"sv": "Amatör- och proffstennisen var åtskilda under större delen av hans glansdagar, med ett litet startfält dominerat av australier och amerikaner."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A defining figure of tennis, honoured by the Laver Cup and Rod Laver Arena, but little known beyond the sport.",
+				"sv": "En av tennisens stora förgrundsgestalter, hedrad genom Laver Cup och Rod Laver Arena, men föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Calendar-year Grand Slams in 1962 and 1969, the only player to win two.",
+				"sv": "Grand Slam under ett och samma kalenderår 1962 och 1969, som ende spelare att lyckas två gånger."
+			},
+			"source": "https://en.wikipedia.org/wiki/Rod_Laver"
+		},
+		{
+			"text": {
+				"en": "11 Grand Slam singles titles despite being barred from the majors from 1963 to 1967.",
+				"sv": "11 Grand Slam-titlar i singel, trots att han var utestängd från Grand Slam-turneringarna 1963–1967."
+			},
+			"source": "https://en.wikipedia.org/wiki/Rod_Laver"
+		},
+		{
+			"text": {
+				"en": "Five Davis Cup titles with Australia (1959–1962 and 1973).",
+				"sv": "Fem Davis Cup-titlar med Australien (1959–1962 och 1973)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Rod_Laver"
+		}
+	],
+	"wikipedia": {
+		"en": "Rod Laver",
+		"sv": "Rod Laver"
+	},
+	"image": {
+		"file": "Rodney George Laver.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Rodney_George_Laver.jpg",
+		"author": "Evers, Joost / Anefo",
+		"authorUrl": null,
+		"license": "CC0",
+		"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+		"rendered": "Rodney George Laver.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

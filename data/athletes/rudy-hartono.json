@@ -1,0 +1,75 @@
+{
+	"id": "Q2145886",
+	"slug": "rudy-hartono",
+	"name": "Rudy Hartono",
+	"summary": {
+		"en": "Eight All England titles, seven in a row, plus the 1980 world title. Badminton has a large player pool but modest money, which holds him back.",
+		"sv": "Åtta titlar i All England, sju av dem i följd, plus VM-guldet 1980. Badminton har många utövare men blygsamt med pengar, vilket håller honom tillbaka."
+	},
+	"sport": "badminton",
+	"gender": "m",
+	"countries": ["INA"],
+	"career": {
+		"start": 1967,
+		"end": 1982
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Won the All England, then the sport's top event, seven straight times from 1968 to 1974, though in a thinner field than Lin Dan's.",
+				"sv": "Vann All England, då sportens största tävling, sju gånger i rad 1968–1974, om än i tunnare konkurrens än den Lin Dan mötte."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Elite from his 1967 Thomas Cup debut to the 1980 world title, over a decade at the top.",
+				"sv": "I eliten från debuten i Thomas Cup 1967 till VM-titeln 1980, över ett decennium på toppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 60,
+			"rationale": {
+				"en": "A small field led by Indonesia, Denmark and Malaysia, with China outside the international federation.",
+				"sv": "Ett litet startfält lett av Indonesien, Danmark och Malaysia, med Kina utanför det internationella förbundet."
+			}
+		},
+		"culturalImpact": {
+			"value": 70,
+			"rationale": {
+				"en": "A national hero in Indonesia and the defining badminton player of his era.",
+				"sv": "Nationalhjälte i Indonesien och sin epoks tongivande badmintonspelare."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight All England singles titles (1968–1974 and 1976), seven of them in a row.",
+				"sv": "Åtta singeltitlar i All England (1968–1974 och 1976), sju av dem i följd."
+			},
+			"source": "https://en.wikipedia.org/wiki/Rudy_Hartono"
+		},
+		{
+			"text": {
+				"en": "World champion in 1980, and four Thomas Cup wins with Indonesia (1970, 1973, 1976, 1979).",
+				"sv": "Världsmästare 1980 och fyrfaldig vinnare av Thomas Cup med Indonesien (1970, 1973, 1976, 1979)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Rudy_Hartono"
+		}
+	],
+	"wikipedia": {
+		"en": "Rudy Hartono"
+	},
+	"image": {
+		"file": "Rudy Hartono.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Rudy_Hartono.jpg",
+		"author": "Rocketeer83",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Rocketeer83&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Rudy Hartono.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

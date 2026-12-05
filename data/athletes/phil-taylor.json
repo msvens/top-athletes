@@ -1,0 +1,82 @@
+{
+	"id": "Q550313",
+	"slug": "phil-taylor",
+	"name": "Phil Taylor",
+	"summary": {
+		"en": "Sixteen world titles, three times anyone else's, and 16 World Matchplays. Darts has a fair player pool but few nations and modest prize money, which holds him back.",
+		"sv": "Sexton VM-titlar, tre gånger fler än någon annan, och 16 titlar i World Matchplay. Dart har ganska många utövare men få nationer och blygsamma prispengar, vilket håller honom tillbaka."
+	},
+	"sport": "darts",
+	"gender": "m",
+	"countries": ["GBR"],
+	"career": {
+		"start": 1987,
+		"end": 2018
+	},
+	"scores": {
+		"peak": {
+			"value": 99,
+			"rationale": {
+				"en": "Won eight straight world titles from 1995 to 2002, a dominance no other darts player has approached.",
+				"sv": "Vann åtta raka VM-titlar 1995–2002, en dominans som ingen annan dartspelare har varit i närheten av."
+			}
+		},
+		"longevity": {
+			"value": 96,
+			"rationale": {
+				"en": "World champion from 1990 to 2013 and a World Matchplay winner as late as 2017.",
+				"sv": "Världsmästare från 1990 till 2013 och vinnare av World Matchplay så sent som 2017."
+			}
+		},
+		"fieldDepth": {
+			"value": 72,
+			"rationale": {
+				"en": "Much of his reign came in a split, mostly British field before darts grew more professional and international.",
+				"sv": "Stora delar av hans regeringstid utspelades i ett splittrat och mestadels brittiskt startfält, innan darten blev mer professionell och internationell."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "The face of the PDC's boom and a household name in Britain and the Netherlands.",
+				"sv": "Ansiktet utåt för PDC:s uppsving och ett välkänt namn för gemene man i Storbritannien och Nederländerna."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Sixteen world titles: two BDO (1990, 1992) and 14 PDC (1995–2013).",
+				"sv": "Sexton VM-titlar: två i BDO (1990, 1992) och 14 i PDC (1995–2013)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Phil_Taylor_(darts_player)"
+		},
+		{
+			"text": {
+				"en": "Sixteen World Matchplay titles and six Premier League titles.",
+				"sv": "Sexton titlar i World Matchplay och sex titlar i Premier League."
+			},
+			"source": "https://en.wikipedia.org/wiki/Phil_Taylor_(darts_player)"
+		},
+		{
+			"text": {
+				"en": "A record 11 televised nine-dart finishes.",
+				"sv": "Rekordmånga 11 niodartare i tv-sända matcher."
+			},
+			"source": "https://en.wikipedia.org/wiki/Phil_Taylor_(darts_player)"
+		}
+	],
+	"wikipedia": {
+		"en": "Phil Taylor (darts player)"
+	},
+	"image": {
+		"file": "Phil Taylor 2026.png",
+		"page": "https://commons.wikimedia.org/wiki/File:Phil_Taylor_2026.png",
+		"author": "Oche180",
+		"authorUrl": null,
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Phil Taylor 2026.png|auto"
+	},
+	"researched": "2026-12-05"
+}

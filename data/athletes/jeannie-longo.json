@@ -1,0 +1,83 @@
+{
+	"id": "Q233834",
+	"slug": "jeannie-longo",
+	"name": "Jeannie Longo",
+	"summary": {
+		"en": "Nine road world titles and Olympic road-race gold, winning at the top level from 1985 to 2001. Women's road cycling has a small player pool, few nations and modest pay.",
+		"sv": "Nio VM-guld på landsväg och OS-guld i linjeloppet, med segrar på högsta nivå från 1985 till 2001. Damernas landsvägscykling har få utövare, få nationer och blygsamma inkomster."
+	},
+	"sport": "cycling",
+	"gender": "f",
+	"countries": ["FRA"],
+	"career": {
+		"start": 1975,
+		"end": 2012
+	},
+	"scores": {
+		"peak": {
+			"value": 91,
+			"rationale": {
+				"en": "The clear best in the world in the late 1980s: four road world titles in five years and three straight Grande Boucles.",
+				"sv": "Klart bäst i världen under slutet av 1980-talet: fyra VM-guld på landsväg på fem år och tre raka segrar i Grande Boucle."
+			}
+		},
+		"longevity": {
+			"value": 98,
+			"rationale": {
+				"en": "World champion across 16 years and still an Olympic contender at 49 in 2008.",
+				"sv": "Världsmästare under ett spann på 16 år och fortfarande med i striden i OS 2008 vid 49 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 62,
+			"rationale": {
+				"en": "Women's road cycling in the 1980s and 90s was small, amateur and dominated by a few European nations.",
+				"sv": "Damernas landsvägscykling på 1980- och 90-talen var liten, amatörmässig och dominerad av några få europeiska nationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A long-running French sporting figure, though her reputation is clouded by doping suspicions.",
+				"sv": "En långvarig profil i fransk idrott, även om dopningsmisstankar kastar en skugga över hennes rykte."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Thirteen world titles: five road races, four time trials and four on the track.",
+				"sv": "Tretton VM-guld: fem i linjelopp, fyra i tempolopp och fyra på bana."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jeannie_Longo"
+		},
+		{
+			"text": {
+				"en": "Olympic road race gold in 1996, among four Olympic medals from 1992 to 2000.",
+				"sv": "OS-guld i linjeloppet 1996, en av fyra OS-medaljer mellan 1992 och 2000."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jeannie_Longo"
+		},
+		{
+			"text": {
+				"en": "Won the Grande Boucle, the women's Tour de France, three years running (1987–1989).",
+				"sv": "Vann Grande Boucle, damernas Tour de France, tre år i rad (1987–1989)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jeannie_Longo"
+		}
+	],
+	"wikipedia": {
+		"en": "Jeannie Longo",
+		"sv": "Jeannie Longo"
+	},
+	"image": {
+		"file": "Longo0106 751.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Longo0106_751.jpg",
+		"author": "© James F. Perry",
+		"authorUrl": null,
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Longo0106 751.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

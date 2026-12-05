@@ -1,0 +1,87 @@
+{
+	"id": "Q5793",
+	"slug": "shelly-ann-fraser-pryce",
+	"name": "Shelly-Ann Fraser-Pryce",
+	"summary": {
+		"en": "Two Olympic and five world 100 m titles across 14 years, the most decorated woman in the event. Athletics is contested by nearly every nation, though prize money is modest.",
+		"sv": "Två OS-guld och fem VM-guld på 100 meter under 14 år, den mest meriterade kvinnan på distansen. Nästan alla nationer tävlar i friidrott, men prispengarna är blygsamma."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Sprints (100 m)",
+		"sv": "Sprint (100 m)"
+	},
+	"gender": "f",
+	"countries": ["JAM"],
+	"career": {
+		"start": 2007,
+		"end": 2025
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Olympic 100 m champion in 2008 and 2012 and world champion five times, though rivals like Thompson-Herah often matched her.",
+				"sv": "Olympisk mästare på 100 meter 2008 och 2012 och världsmästare fem gånger, även om rivaler som Thompson-Herah ofta var jämbördiga."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "Won global 100 m titles from 2008 to 2022, ran 10.60 at 34 and stayed elite until 2025.",
+				"sv": "Vann globala titlar på 100 meter från 2008 till 2022, sprang på 10,60 som 34-åring och höll världsklass fram till 2025."
+			}
+		},
+		"fieldDepth": {
+			"value": 96,
+			"rationale": {
+				"en": "A modern, global women's sprint field with deep Jamaican and American rivals.",
+				"sv": "Modern, global sprintkonkurrens på damsidan med en bred skara rivaler från Jamaica och USA."
+			}
+		},
+		"culturalImpact": {
+			"value": 68,
+			"rationale": {
+				"en": "A national hero in Jamaica, known as the \"Pocket Rocket\", and a role model as a champion mother.",
+				"sv": "Nationalhjälte på Jamaica, känd som \"Pocket Rocket\", och en förebild som mästare och mamma."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic 100 m gold in 2008 and 2012 and 4 × 100 m relay gold in 2021, among eight Olympic medals.",
+				"sv": "OS-guld på 100 meter 2008 och 2012 och i stafetten 4 × 100 meter 2021, bland totalt åtta OS-medaljer."
+			},
+			"source": "https://en.wikipedia.org/wiki/Shelly-Ann_Fraser-Pryce"
+		},
+		{
+			"text": {
+				"en": "Five world 100 m titles (2009, 2013, 2015, 2019, 2022), a record for the event, and ten world titles in all.",
+				"sv": "Fem VM-guld på 100 meter (2009, 2013, 2015, 2019, 2022), rekord på distansen, och totalt tio VM-guld."
+			},
+			"source": "https://en.wikipedia.org/wiki/Shelly-Ann_Fraser-Pryce"
+		},
+		{
+			"text": {
+				"en": "Ran a personal best of 10.60 s in 2021, aged 34.",
+				"sv": "Satte personligt rekord med 10,60 s 2021, 34 år gammal."
+			},
+			"source": "https://en.wikipedia.org/wiki/Shelly-Ann_Fraser-Pryce"
+		}
+	],
+	"wikipedia": {
+		"en": "Shelly-Ann Fraser-Pryce",
+		"sv": "Shelly-Ann Fraser-Pryce"
+	},
+	"image": {
+		"file": "Shelly Fraser Oregon 22.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Shelly_Fraser_Oregon_22.jpg",
+		"author": "Erik van Leeuwen, attribution: Erik van Leeuwen (bron: Wikipedia).",
+		"authorUrl": null,
+		"license": "GFDL",
+		"licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+		"rendered": "Shelly Fraser Oregon 22.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

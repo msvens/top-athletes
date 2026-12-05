@@ -1,0 +1,83 @@
+{
+	"id": "Q295201",
+	"slug": "stephen-hendry",
+	"name": "Stephen Hendry",
+	"summary": {
+		"en": "Seven world titles, five of them in a row in the 1990s, and nine seasons as world number one. Snooker has a fair player pool but modest prize money and reach, which holds him back.",
+		"sv": "Sju VM-titlar, varav fem i rad på 1990-talet, och nio säsonger som världsetta. Snooker har en hyfsad spelarbas men blygsamma prispengar och begränsad räckvidd, vilket håller honom tillbaka."
+	},
+	"sport": "snooker",
+	"gender": "m",
+	"countries": ["GBR"],
+	"career": {
+		"start": 1985,
+		"end": 2012
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Won six world titles in seven years (1990–1996) and five straight Masters; snooker's most dominant peak.",
+				"sv": "Vann sex VM-titlar på sju år (1990–1996) och Masters fem gånger i rad; snookerns mest dominanta storhetstid."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "A major winner from 1987 to the early 2000s, then a top player until retiring in 2012.",
+				"sv": "Vann stora titlar från 1987 till början av 2000-talet och var sedan en toppspelare tills han slutade 2012."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A fully professional field, but drawn mainly from Britain and Ireland before Asia's rise.",
+				"sv": "Helt professionell konkurrens, men med spelare främst från Storbritannien och Irland före Asiens genombrott."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "A household name in Britain who set the attacking, break-building style of modern snooker.",
+				"sv": "Ett välkänt namn i alla brittiska hem, som satte den moderna snookerns offensiva stil med fokus på stora serier."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven-time world champion (1990, 1992–1996, 1999).",
+				"sv": "Sjufaldig världsmästare (1990, 1992–1996, 1999)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Stephen_Hendry"
+		},
+		{
+			"text": {
+				"en": "36 ranking titles and 18 Triple Crown titles, including six Masters and five UK Championships.",
+				"sv": "36 rankingtitlar och 18 Triple Crown-titlar, däribland sex i Masters och fem i UK Championship."
+			},
+			"source": "https://en.wikipedia.org/wiki/Stephen_Hendry"
+		},
+		{
+			"text": {
+				"en": "World number one for nine seasons; 777 century breaks and 11 maximums.",
+				"sv": "Världsetta under nio säsonger; 777 centurybreaks och 11 maximumserier."
+			},
+			"source": "https://en.wikipedia.org/wiki/Stephen_Hendry"
+		}
+	],
+	"wikipedia": {
+		"en": "Stephen Hendry",
+		"sv": "Stephen Hendry"
+	},
+	"image": {
+		"file": "Stephen Hendry PHC 2011.png",
+		"page": "https://commons.wikimedia.org/wiki/File:Stephen_Hendry_PHC_2011.png",
+		"author": "Benutzer:Bill da Flute",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=Benutzer:Bill_da_Flute&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Stephen Hendry PHC 2011.png|auto"
+	},
+	"researched": "2026-12-05"
+}

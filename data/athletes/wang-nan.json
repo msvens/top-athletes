@@ -1,0 +1,83 @@
+{
+	"id": "Q230693",
+	"slug": "wang-nan",
+	"name": "Wang Nan",
+	"summary": {
+		"en": "Four Olympic golds and 15 world titles, winning the career Grand Slam against China's own deep squad. Table tennis has a big player pool, but its modest money holds her back.",
+		"sv": "Fyra OS-guld och 15 VM-titlar, och en karriär-Grand Slam i konkurrens med Kinas egen breda trupp. Bordtennisen har många utövare, men de blygsamma pengarna håller henne tillbaka."
+	},
+	"sport": "table-tennis",
+	"gender": "f",
+	"countries": ["CHN"],
+	"career": {
+		"start": 1994,
+		"end": 2008
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "World singles champion 1999, 2001 and 2003 and Olympic singles champion 2000, the best player in the world for several years.",
+				"sv": "Världsmästare i singel 1999, 2001 och 2003 och OS-guld i singel 2000; världens bästa spelare i flera år."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "World titles from 1997 to 2008 and Olympic golds at three Games.",
+				"sv": "VM-titlar från 1997 till 2008 och OS-guld vid tre olympiska spel."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A global sport, but the women's top was overwhelmingly Chinese, narrowing real competition.",
+				"sv": "En global idrott, men damtoppen var överväldigande kinesisk, vilket begränsade den verkliga konkurrensen."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "Well known in China and among table tennis fans; little known elsewhere.",
+				"sv": "Välkänd i Kina och bland bordtennisfans; föga känd i övrigt."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four Olympic gold medals: singles and doubles in 2000, doubles in 2004 and team in 2008.",
+				"sv": "Fyra OS-guld: singel och dubbel 2000, dubbel 2004 och lag 2008."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wang_Nan_(table_tennis)"
+		},
+		{
+			"text": {
+				"en": "15 World Championship titles, including singles in 1999, 2001 and 2003.",
+				"sv": "15 VM-guld, däribland i singel 1999, 2001 och 2003."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wang_Nan_(table_tennis)"
+		},
+		{
+			"text": {
+				"en": "Four World Cup singles titles (1997, 1998, 2003, 2007), completing the career Grand Slam.",
+				"sv": "Fyra World Cup-titlar i singel (1997, 1998, 2003, 2007), vilket fullbordade en karriär-Grand Slam."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wang_Nan_(table_tennis)"
+		}
+	],
+	"wikipedia": {
+		"en": "Wang Nan (table tennis)",
+		"sv": "Wang Nan"
+	},
+	"image": {
+		"file": "Wangnan 2001.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Wangnan_2001.jpg",
+		"author": "MIchel https://www.flickr.com/photos/mfi/",
+		"authorUrl": "https://www.flickr.com/photos/mfi/",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Wangnan 2001.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

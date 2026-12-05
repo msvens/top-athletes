@@ -1,0 +1,83 @@
+{
+	"id": "Q452598",
+	"slug": "claressa-shields",
+	"name": "Claressa Shields",
+	"summary": {
+		"en": "Two Olympic golds, an unbeaten pro record and undisputed titles in three weight classes. Women's boxing has a small player pool, few nations and little money, which holds her back.",
+		"sv": "Två OS-guld, obesegrad som proffs och obestridd mästare i tre viktklasser. Damboxningen har få utövare, få nationer och lite pengar, vilket håller henne tillbaka."
+	},
+	"sport": "boxing",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 2012,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Unbeaten as a pro and undisputed champion at light middleweight, middleweight and heavyweight.",
+				"sv": "Obesegrad som proffs och obestridd mästare i lätt mellanvikt, mellanvikt och tungvikt."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "On top from her 2012 Olympic gold to world titles in 2026, losing once in fourteen years of boxing.",
+				"sv": "I toppen från OS-guldet 2012 till världsmästartitlar 2026, med en enda förlust under fjorton års boxning."
+			}
+		},
+		"fieldDepth": {
+			"value": 55,
+			"rationale": {
+				"en": "Women's pro boxing is thin, with few genuine contenders in each division and small purses.",
+				"sv": "Konkurrensen i damernas proffsboxning är tunn, med få verkliga utmanare i varje viktklass och små prispengar."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "The face of modern women's boxing, subject of a feature film and a vocal campaigner for equal pay.",
+				"sv": "Den moderna damboxningens ansikte utåt, porträtterad i en långfilm och en högljudd förkämpe för lika ersättning."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic middleweight gold at London 2012 and Rio 2016, the first American boxer to win two straight Olympic golds.",
+				"sv": "OS-guld i mellanvikt i London 2012 och Rio 2016, som första amerikanska boxare med två raka OS-guld."
+			},
+			"source": "https://en.wikipedia.org/wiki/Claressa_Shields"
+		},
+		{
+			"text": {
+				"en": "Undisputed world champion at middleweight (2019, 2022), light middleweight (2021) and heavyweight (2025).",
+				"sv": "Obestridd världsmästare i mellanvikt (2019, 2022), lätt mellanvikt (2021) och tungvikt (2025)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Claressa_Shields"
+		},
+		{
+			"text": {
+				"en": "Unbeaten professional record of 19–0, after a 77–1 amateur record.",
+				"sv": "Obesegrad som proffs med facit 19–0, efter 77–1 som amatör."
+			},
+			"source": "https://en.wikipedia.org/wiki/Claressa_Shields"
+		}
+	],
+	"wikipedia": {
+		"en": "Claressa Shields",
+		"sv": "Claressa Shields"
+	},
+	"image": {
+		"file": "Claressa GWOAT Shields.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Claressa_GWOAT_Shields.jpg",
+		"author": "Collision Conf",
+		"authorUrl": "https://www.flickr.com/people/126482574@N02",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Claressa GWOAT Shields.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

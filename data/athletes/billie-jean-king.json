@@ -1,0 +1,83 @@
+{
+	"id": "Q54527",
+	"slug": "billie-jean-king",
+	"name": "Billie Jean King",
+	"summary": {
+		"en": "12 Grand Slam singles titles and a record 20 Wimbledon titles. Women's tennis is widely played and the best-paid women's sport; sharing her era's top with Margaret Court holds her back.",
+		"sv": "12 Grand Slam-titlar i singel och rekordmånga 20 Wimbledontitlar. Damtennisen har stor utbredning och är den bäst betalda damidrotten, men att hon delade sin tids topp med Margaret Court håller henne tillbaka."
+	},
+	"sport": "tennis",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1959,
+		"end": 1990
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Year-end No. 1 six times between 1966 and 1975, but shared the era's top with Margaret Court.",
+				"sv": "Etta vid årets slut sex gånger mellan 1966 och 1975, men delade epokens topp med Margaret Court."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Won major singles titles from 1966 to 1975 and stayed near the top into the early 1980s.",
+				"sv": "Vann stora singeltitlar från 1966 till 1975 och höll sig nära toppen in på början av 1980-talet."
+			}
+		},
+		"fieldDepth": {
+			"value": 70,
+			"rationale": {
+				"en": "Spanned the amateur era and the early Open Era, with fields far thinner than today.",
+				"sv": "Karriären sträckte sig över amatöreran och den tidiga öppna eran, med betydligt tunnare startfält än i dag."
+			}
+		},
+		"culturalImpact": {
+			"value": 95,
+			"rationale": {
+				"en": "Beat Bobby Riggs in the Battle of the Sexes, founded the WTA, and became a global symbol of equality.",
+				"sv": "Besegrade Bobby Riggs i ”Battle of the Sexes”, grundade WTA och blev en global symbol för jämställdhet."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "12 Grand Slam singles titles and 39 Grand Slam titles in all.",
+				"sv": "12 Grand Slam-titlar i singel och totalt 39 Grand Slam-titlar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Billie_Jean_King"
+		},
+		{
+			"text": {
+				"en": "20 Wimbledon titles across singles, doubles and mixed doubles, including six in singles.",
+				"sv": "20 Wimbledontitlar i singel, dubbel och mixed dubbel, varav sex i singel."
+			},
+			"source": "https://en.wikipedia.org/wiki/Billie_Jean_King"
+		},
+		{
+			"text": {
+				"en": "Beat Bobby Riggs in the 1973 Battle of the Sexes at the Houston Astrodome.",
+				"sv": "Besegrade Bobby Riggs i ”Battle of the Sexes” 1973 i Houston Astrodome."
+			},
+			"source": "https://en.wikipedia.org/wiki/Billie_Jean_King"
+		}
+	],
+	"wikipedia": {
+		"en": "Billie Jean King",
+		"sv": "Billie Jean King"
+	},
+	"image": {
+		"file": "Billie Jean King at the 2026 Sundance Film Festival 02 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Billie_Jean_King_at_the_2026_Sundance_Film_Festival_02_(cropped).jpg",
+		"author": "Claire Fridkin",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Veggiegalaxy",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Billie Jean King at the 2026 Sundance Film Festival 02 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

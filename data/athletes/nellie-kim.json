@@ -1,0 +1,82 @@
+{
+	"id": "Q234785",
+	"slug": "nellie-kim",
+	"name": "Nellie Kim",
+	"summary": {
+		"en": "Five Olympic golds and the 1979 world all-around title, with the first Olympic perfect 10s on vault and floor. Gymnastics has a modest pool, limited reach and little money, which holds her back.",
+		"sv": "Fem OS-guld och VM-guldet i mångkamp 1979, och de första perfekta tiorna i OS i hopp och fristående. Gymnastiken har ett blygsamt antal utövare, begränsad räckvidd och lite pengar, vilket håller henne tillbaka."
+	},
+	"sport": "gymnastics",
+	"gender": "f",
+	"countries": ["URS"],
+	"career": {
+		"start": 1974,
+		"end": 1980
+	},
+	"scores": {
+		"peak": {
+			"value": 85,
+			"rationale": {
+				"en": "Olympic and world champion on vault and floor and 1979 world all-around champion, but shared the top with Comăneci.",
+				"sv": "Olympisk mästare och världsmästare i hopp och fristående samt världsmästare i mångkamp 1979, men delade toppen med Comăneci."
+			}
+		},
+		"longevity": {
+			"value": 76,
+			"rationale": {
+				"en": "World-class from 1974 to 1980, across two Olympic cycles, a long span for gymnastics.",
+				"sv": "I världsklass från 1974 till 1980, under två olympiska cykler, en lång period för gymnastiken."
+			}
+		},
+		"fieldDepth": {
+			"value": 75,
+			"rationale": {
+				"en": "Late-1970s gymnastics was led by a few Eastern Bloc nations, and the 1980 Olympics were hit by the Western boycott.",
+				"sv": "Det sena 1970-talets gymnastik dominerades av ett fåtal östblocksländer, och OS 1980 drabbades av västvärldens bojkott."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "Well known in gymnastics and later president of its women's technical committee, but overshadowed by Comăneci.",
+				"sv": "Välkänd inom gymnastiken och senare ordförande för den tekniska kommittén för damgymnastik, men i skuggan av Comăneci."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five Olympic golds: team, vault and floor in 1976; team and floor in 1980.",
+				"sv": "Fem OS-guld: lag, hopp och fristående 1976; lag och fristående 1980."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nellie_Kim"
+		},
+		{
+			"text": {
+				"en": "Five world titles, including the 1979 all-around and vault and floor in 1978.",
+				"sv": "Fem VM-guld, däribland i mångkamp 1979 samt i hopp och fristående 1978."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nellie_Kim"
+		},
+		{
+			"text": {
+				"en": "The first woman to score a perfect 10 at the Olympics on vault and on floor exercise (1976).",
+				"sv": "Första kvinnan att få den perfekta poängen 10 i OS i hopp och i fristående (1976)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nellie_Kim"
+		}
+	],
+	"wikipedia": {
+		"en": "Nellie Kim"
+	},
+	"image": {
+		"file": "RIAN archive 497574 Soviet gymnast Nelli Kim.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:RIAN_archive_497574_Soviet_gymnast_Nelli_Kim.jpg",
+		"author": "Vladimir Fedorenko / Владимир Федоренко",
+		"authorUrl": null,
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "RIAN archive 497574 Soviet gymnast Nelli Kim.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

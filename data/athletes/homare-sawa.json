@@ -1,0 +1,83 @@
+{
+	"id": "Q230865",
+	"slug": "homare-sawa",
+	"name": "Homare Sawa",
+	"summary": {
+		"en": "Led Japan to the 2011 World Cup as its best player and top scorer, and played at six World Cups. Women's football has a huge global field but far less money than the men's game.",
+		"sv": "Ledde Japan till VM-guldet 2011 som turneringens bästa spelare och skyttedrottning, och spelade sex VM. Damfotbollen har en enorm global konkurrens men betydligt mindre pengar än herrfotbollen."
+	},
+	"sport": "football",
+	"gender": "f",
+	"countries": ["JPN"],
+	"career": {
+		"start": 1993,
+		"end": 2015
+	},
+	"scores": {
+		"peak": {
+			"value": 84,
+			"rationale": {
+				"en": "2011 World Player of the Year and World Cup Golden Ball and Golden Boot, but rarely the world's best outside that run.",
+				"sv": "Årets spelare i världen 2011 samt Guldbollen och Guldskon i VM, men sällan bäst i världen utöver den perioden."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "An international for 22 years, playing six World Cups from 1995 to 2015.",
+				"sv": "Landslagsspelare i 22 år, med sex VM från 1995 till 2015."
+			}
+		},
+		"fieldDepth": {
+			"value": 75,
+			"rationale": {
+				"en": "Much of her career came when women's football was thin and largely amateur.",
+				"sv": "Stora delar av karriären inföll när damfotbollen hade tunn konkurrens och till stor del var på amatörnivå."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A national hero in Japan after the 2011 title, which lifted the country after the tsunami.",
+				"sv": "Nationalhjälte i Japan efter VM-guldet 2011, som lyfte landet efter tsunamin."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "2011 Women's World Cup champion, winning the Golden Ball and Golden Boot.",
+				"sv": "Världsmästare 2011 och vinnare av både Guldbollen och Guldskon i VM."
+			},
+			"source": "https://en.wikipedia.org/wiki/Homare_Sawa"
+		},
+		{
+			"text": {
+				"en": "2011 FIFA Women's World Player of the Year, the first Asian winner of the award.",
+				"sv": "Utsedd till årets bästa kvinnliga spelare i världen av FIFA 2011, som första asiat att få priset."
+			},
+			"source": "https://en.wikipedia.org/wiki/Homare_Sawa"
+		},
+		{
+			"text": {
+				"en": "Japan's record holder with 205 caps and 83 goals, and an Olympic silver medal in 2012.",
+				"sv": "Japans rekordhållare med 205 landskamper och 83 mål, samt OS-silver 2012."
+			},
+			"source": "https://en.wikipedia.org/wiki/Homare_Sawa"
+		}
+	],
+	"wikipedia": {
+		"en": "Homare Sawa",
+		"sv": "Homare Sawa"
+	},
+	"image": {
+		"file": "Homare Sawa in 2011.JPG",
+		"page": "https://commons.wikimedia.org/wiki/File:Homare_Sawa_in_2011.JPG",
+		"author": "The original uploader was Thewomensgame at English Wikipedia .",
+		"authorUrl": "https://en.wikipedia.org/wiki/User:Thewomensgame",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Homare Sawa in 2011.JPG|auto"
+	},
+	"researched": "2026-12-05"
+}

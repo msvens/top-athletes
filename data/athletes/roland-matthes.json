@@ -1,0 +1,87 @@
+{
+	"id": "Q163055",
+	"slug": "roland-matthes",
+	"name": "Roland Matthes",
+	"summary": {
+		"en": "Unbeaten in backstroke for seven years, with the 100–200 m double at two Olympics, in a sport contested by almost every nation. Swimming pays its stars little, which holds him back.",
+		"sv": "Obesegrad i ryggsim i sju år, med dubbeln på 100 och 200 m i två OS, i en idrott där nästan alla nationer tävlar. Simningen ger sina stjärnor små inkomster, vilket håller honom tillbaka."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Backstroke",
+		"sv": "Ryggsim"
+	},
+	"gender": "m",
+	"countries": ["GDR"],
+	"career": {
+		"start": 1967,
+		"end": 1976
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Unbeaten in backstroke from 1967 to 1974 with both Olympic doubles, but confined to one stroke in a narrower field.",
+				"sv": "Obesegrad i ryggsim 1967–1974 med dubbla guld i båda OS, men begränsad till ett enda simsätt och i en smalare konkurrens."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "World-class for about nine years, from his 1967 records to Olympic bronze in 1976.",
+				"sv": "I världsklass i omkring nio år, från rekorden 1967 till OS-bronset 1976."
+			}
+		},
+		"fieldDepth": {
+			"value": 75,
+			"rationale": {
+				"en": "An amateur, Cold War-era field dominated by a few nations, narrower than modern global swimming.",
+				"sv": "Amatörkonkurrens under kalla kriget, dominerad av ett fåtal nationer och smalare än dagens globala simning."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "A star in East Germany and a backstroke legend, but little known beyond swimming.",
+				"sv": "Stjärna i Östtyskland och legendar inom ryggsimmet, men föga känd utanför simningen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in the 100 m and 200 m backstroke in both 1968 and 1972; eight Olympic medals in total.",
+				"sv": "Olympisk mästare på 100 och 200 m ryggsim både 1968 och 1972; totalt åtta OS-medaljer."
+			},
+			"source": "https://en.wikipedia.org/wiki/Roland_Matthes"
+		},
+		{
+			"text": {
+				"en": "Three world titles (1973, 1975) and five European titles (1970, 1974).",
+				"sv": "Tre VM-guld (1973, 1975) och fem EM-guld (1970, 1974)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Roland_Matthes"
+		},
+		{
+			"text": {
+				"en": "Unbeaten in backstroke from April 1967 to August 1974, setting 19 world records.",
+				"sv": "Obesegrad i ryggsim från april 1967 till augusti 1974 och satte 19 världsrekord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Roland_Matthes"
+		}
+	],
+	"wikipedia": {
+		"en": "Roland Matthes",
+		"sv": "Roland Matthes"
+	},
+	"image": {
+		"file": "Bundesarchiv Bild 183-J0411-0003-001, Roland Matthes.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-J0411-0003-001,_Roland_Matthes.jpg",
+		"author": "Wolfgang Kluge",
+		"authorUrl": "https://www.wikidata.org/wiki/Q109559331",
+		"license": "CC BY-SA 3.0 de",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+		"rendered": "Bundesarchiv Bild 183-J0411-0003-001, Roland Matthes.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

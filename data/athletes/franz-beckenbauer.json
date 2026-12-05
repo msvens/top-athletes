@@ -1,0 +1,83 @@
+{
+	"id": "Q4457",
+	"slug": "franz-beckenbauer",
+	"name": "Franz Beckenbauer",
+	"summary": {
+		"en": "Captained West Germany to the 1974 World Cup and Bayern to three straight European Cups, in the sport with the most players, nations and money. As a defender he dominated less visibly than great forwards.",
+		"sv": "Lagkapten när Västtyskland vann VM 1974 och när Bayern tog tre raka Europacuptitlar, i idrotten med flest utövare, flest nationer och mest pengar. Som försvarare dominerade han mindre synligt än de stora anfallarna."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["FRG"],
+	"career": {
+		"start": 1964,
+		"end": 1983
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Won the 1972 Euro, the 1974 World Cup, three European Cups and two Ballons d'Or as football's defining sweeper.",
+				"sv": "Vann EM 1972, VM 1974, tre Europacuptitlar och två Ballon d'Or som fotbollens tongivande libero."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "World-class from the 1966 World Cup to Bayern's 1976 European Cup, then won titles in America and Germany.",
+				"sv": "I världsklass från VM 1966 till Bayerns Europacuptitel 1976, och vann sedan titlar i USA och Tyskland."
+			}
+		},
+		"fieldDepth": {
+			"value": 80,
+			"rationale": {
+				"en": "A strong 1970s field, but less global and professional than today's game, centred on Europe and South America.",
+				"sv": "Stark konkurrens på 1970-talet, men mindre global och professionell än dagens fotboll, med tyngdpunkten i Europa och Sydamerika."
+			}
+		},
+		"culturalImpact": {
+			"value": 82,
+			"rationale": {
+				"en": "'Der Kaiser' invented the attacking libero role and became Germany's football figurehead, later also as a World Cup-winning coach.",
+				"sv": "”Der Kaiser” uppfann rollen som offensiv libero och blev den tyska fotbollens frontfigur, senare även som VM-vinnande förbundskapten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Captained West Germany to Euro 1972 and the 1974 World Cup.",
+				"sv": "Lagkapten när Västtyskland vann EM 1972 och VM 1974."
+			},
+			"source": "https://en.wikipedia.org/wiki/Franz_Beckenbauer"
+		},
+		{
+			"text": {
+				"en": "Three consecutive European Cups with Bayern Munich (1974–1976).",
+				"sv": "Tre raka Europacuptitlar med Bayern München (1974–1976)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Franz_Beckenbauer"
+		},
+		{
+			"text": {
+				"en": "Ballon d'Or in 1972 and 1976.",
+				"sv": "Ballon d'Or 1972 och 1976."
+			},
+			"source": "https://en.wikipedia.org/wiki/Franz_Beckenbauer"
+		}
+	],
+	"wikipedia": {
+		"en": "Franz Beckenbauer",
+		"sv": "Franz Beckenbauer"
+	},
+	"image": {
+		"file": "Franz Beckenbauer (1975).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Franz_Beckenbauer_(1975).jpg",
+		"author": "Panini Group",
+		"authorUrl": "https://en.wikipedia.org/wiki/en:Panini_Group",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Franz Beckenbauer (1975).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

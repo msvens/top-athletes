@@ -1,0 +1,83 @@
+{
+	"id": "Q19376368",
+	"slug": "johannes-hosflot-klaebo",
+	"name": "Johannes Høsflot Klæbo",
+	"summary": {
+		"en": "11 Olympic golds, six of them at Milano Cortina 2026, and 15 world titles, the most by any man in the sport. Cross-country skiing is concentrated in a handful of snowy countries and pays modestly, which holds him back.",
+		"sv": "11 OS-guld, varav sex i Milano Cortina 2026, och 15 VM-guld, flest av alla herrar i sporten. Längdskidåkningen är koncentrerad till en handfull snörika länder och ger blygsamt betalt, vilket håller honom tillbaka."
+	},
+	"sport": "cross-country-skiing",
+	"gender": "m",
+	"countries": ["NOR"],
+	"career": {
+		"start": 2016,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 97,
+			"rationale": {
+				"en": "Swept all six golds at the 2025 World Championships and the 2026 Olympics, an unmatched peak.",
+				"sv": "Vann alla sex gulden både vid VM 2025 och vid OS 2026, en toppnivå utan motstycke."
+			}
+		},
+		"longevity": {
+			"value": 85,
+			"rationale": {
+				"en": "The world's leading skier for about a decade, 2018 to 2026, with six overall World Cup titles, and still active.",
+				"sv": "Världens ledande skidåkare i omkring ett decennium, 2018 till 2026, med sex totalsegrar i världscupen, och fortfarande aktiv."
+			}
+		},
+		"fieldDepth": {
+			"value": 93,
+			"rationale": {
+				"en": "A modern professional field, though narrow and without Russia since 2022.",
+				"sv": "Modern professionell konkurrens, men smal och utan Ryssland sedan 2022."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A superstar in Norway with a large social following, but little known outside winter sports.",
+				"sv": "En superstjärna i Norge med många följare i sociala medier, men föga känd utanför vintersporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "11 Olympic gold medals (2018, 2022, 2026), including all six men's events at Milano Cortina 2026.",
+				"sv": "11 OS-guld (2018, 2022, 2026), däribland i samtliga sex herrgrenar i Milano Cortina 2026."
+			},
+			"source": "https://en.wikipedia.org/wiki/Johannes_Høsflot_Klæbo"
+		},
+		{
+			"text": {
+				"en": "15 World Championship golds, including a clean sweep of six at Trondheim 2025.",
+				"sv": "15 VM-guld, däribland sex av sex möjliga i Trondheim 2025."
+			},
+			"source": "https://en.wikipedia.org/wiki/Johannes_Høsflot_Klæbo"
+		},
+		{
+			"text": {
+				"en": "Six overall World Cup titles and five Tour de Ski wins.",
+				"sv": "Sex totalsegrar i världscupen och fem segrar i Tour de Ski."
+			},
+			"source": "https://en.wikipedia.org/wiki/Johannes_Høsflot_Klæbo"
+		}
+	],
+	"wikipedia": {
+		"en": "Johannes Høsflot Klæbo",
+		"sv": "Johannes Høsflot Klæbo"
+	},
+	"image": {
+		"file": "20190301 FIS NWSC Seefeld Medal Ceremony 850 6079 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:20190301_FIS_NWSC_Seefeld_Medal_Ceremony_850_6079_(cropped).jpg",
+		"author": "Granada",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Granada",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "20190301 FIS NWSC Seefeld Medal Ceremony 850 6079 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q104506",
+	"slug": "bjorn-borg",
+	"name": "Björn Borg",
+	"summary": {
+		"en": "11 Grand Slam titles by 25, including five straight Wimbledons and six French Opens, in a sport played in many countries with rich prize money. Retiring at 26 cut his record short.",
+		"sv": "11 Grand Slam-titlar vid 25 års ålder, däribland fem raka Wimbledonsegrar och sex i Franska öppna, i en sport som spelas i många länder och har stora prispengar. Att han slutade vid 26 satte stopp för meritlistan i förtid."
+	},
+	"sport": "tennis",
+	"gender": "m",
+	"countries": ["SWE"],
+	"career": {
+		"start": 1973,
+		"end": 1983
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Won the French Open and Wimbledon back to back three years running (1978–1980), with 41 straight Wimbledon match wins.",
+				"sv": "Vann dubbeln Franska öppna och Wimbledon tre år i rad (1978–1980) och hade en svit på 41 raka matchsegrar i Wimbledon."
+			}
+		},
+		"longevity": {
+			"value": 76,
+			"rationale": {
+				"en": "Won majors from 1974 to 1981, then retired at 26; his 1990s comeback brought no wins.",
+				"sv": "Vann Grand Slam-turneringar från 1974 till 1981 och slutade sedan vid 26; comebacken på 1990-talet gav inga segrar."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A strong early Open Era field with Connors and McEnroe, though many top players skipped the Australian Open.",
+				"sv": "Stark konkurrens under den tidiga open-eran med Connors och McEnroe, även om många toppspelare hoppade över Australiska öppna."
+			}
+		},
+		"culturalImpact": {
+			"value": 85,
+			"rationale": {
+				"en": "Tennis's first rock-star celebrity, who drove the 1970s tennis boom and made Sweden a tennis nation.",
+				"sv": "Tennisens första kändis med rockstjärnestatus, som drev på 1970-talets tennisboom och gjorde Sverige till en tennisnation."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "11 Grand Slam singles titles: six French Opens (1974–75, 1978–81) and five consecutive Wimbledons (1976–80).",
+				"sv": "11 Grand Slam-titlar i singel: sex i Franska öppna (1974–75, 1978–81) och fem raka i Wimbledon (1976–80)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg"
+		},
+		{
+			"text": {
+				"en": "A record 41 consecutive match wins at Wimbledon, ended by John McEnroe in the 1981 final.",
+				"sv": "Rekordsvit på 41 raka matchsegrar i Wimbledon, bruten av John McEnroe i finalen 1981."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg"
+		},
+		{
+			"text": {
+				"en": "109 weeks as world No. 1 and year-end No. 1 in 1979 and 1980.",
+				"sv": "109 veckor som världsetta och etta vid årets slut 1979 och 1980."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bj%C3%B6rn_Borg"
+		}
+	],
+	"wikipedia": {
+		"en": "Björn Borg",
+		"sv": "Björn Borg"
+	},
+	"image": {
+		"file": "Bjorn Borg en 2014.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Bjorn_Borg_en_2014.jpg",
+		"author": "Michaël Bemelmans",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Micha%C3%ABl_Bemelmans&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Bjorn Borg en 2014.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

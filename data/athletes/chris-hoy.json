@@ -1,0 +1,87 @@
+{
+	"id": "Q310383",
+	"slug": "chris-hoy",
+	"name": "Chris Hoy",
+	"summary": {
+		"en": "Six Olympic golds, including three at Beijing 2008, and eleven world titles across the sprint events. Track cycling's tiny player pool and few serious nations hold him back.",
+		"sv": "Sex OS-guld, varav tre i Peking 2008, och elva VM-guld i sprintgrenarna. Bancyklingens mycket få utövare och få seriösa nationer håller honom tillbaka."
+	},
+	"sport": "track-cycling",
+	"discipline": {
+		"en": "Sprint events (kilo, sprint, keirin, team sprint)",
+		"sv": "Sprintgrenar (kilometerlopp, sprint, keirin, lagsprint)"
+	},
+	"gender": "m",
+	"countries": ["GBR"],
+	"career": {
+		"start": 1999,
+		"end": 2013
+	},
+	"scores": {
+		"peak": {
+			"value": 90,
+			"rationale": {
+				"en": "Won the sprint, keirin and team sprint at Beijing 2008, the first British man in a century to take three golds at one Games.",
+				"sv": "Vann sprint, keirin och lagsprint i Peking 2008, som förste brittiske man på hundra år att ta tre guld i ett och samma OS."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "Won world or Olympic medals from 1999 to 2012, switching from the kilo to sprint events when the kilo was dropped.",
+				"sv": "Tog VM- eller OS-medaljer från 1999 till 2012 och bytte från kilometerloppet till sprintgrenarna när kilometerloppet ströks."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A professionalised track field led by France, Germany and Australia, though only a few dozen nations compete seriously.",
+				"sv": "Professionaliserad konkurrens på banan med Frankrike, Tyskland och Australien i täten, men bara några tiotal nationer tävlar på allvar."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "Knighted in 2009 and a household name in Britain; the face of British track cycling's rise.",
+				"sv": "Adlad 2009 och ett välkänt namn för alla i Storbritannien; ansiktet utåt för den brittiska bancyklingens uppgång."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Six Olympic gold medals: kilo (2004), sprint, keirin and team sprint (2008), keirin and team sprint (2012).",
+				"sv": "Sex OS-guld: kilometerlopp (2004), sprint, keirin och lagsprint (2008), keirin och lagsprint (2012)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Chris_Hoy"
+		},
+		{
+			"text": {
+				"en": "Eleven UCI Track World Championship titles across four disciplines.",
+				"sv": "Elva VM-guld i bancykling (UCI) fördelade på fyra grenar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Chris_Hoy"
+		},
+		{
+			"text": {
+				"en": "Set the sea-level kilo world record (1:00.711) at the 2004 Olympics and the 500 m flying-start record in 2007.",
+				"sv": "Satte världsrekordet på havsnivå på kilometerloppet (1.00,711) vid OS 2004 och rekordet på 500 m med flygande start 2007."
+			},
+			"source": "https://en.wikipedia.org/wiki/Chris_Hoy"
+		}
+	],
+	"wikipedia": {
+		"en": "Chris Hoy",
+		"sv": "Chris Hoy"
+	},
+	"image": {
+		"file": "UCI Track World Championships 2020 110.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:UCI_Track_World_Championships_2020_110.jpg",
+		"author": "Nicola",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Nicola",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "UCI Track World Championships 2020 110.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

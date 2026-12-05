@@ -1,0 +1,83 @@
+{
+	"id": "Q4391858",
+	"slug": "shohei-ohtani",
+	"name": "Shohei Ohtani",
+	"summary": {
+		"en": "Four MVPs as a true two-way star, hitting and pitching at an elite level unseen since Ruth. MLB pays huge salaries, but baseball is played seriously in few countries, which holds him back.",
+		"sv": "Fyra MVP-priser som äkta tvåvägsstjärna, med slagspel och kastspel på en elitnivå som inte setts sedan Ruth. MLB betalar enorma löner, men baseboll spelas på allvar i få länder, vilket håller honom tillbaka."
+	},
+	"sport": "baseball",
+	"gender": "m",
+	"countries": ["JPN"],
+	"career": {
+		"start": 2013,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "An MVP-level hitter and frontline pitcher at once, a unique peak, though his hitting alone trails Bonds's and Ruth's.",
+				"sv": "Slagman på MVP-nivå och toppkastare på samma gång, en unik toppnivå, även om enbart hans slagspel står sig sämre än Bonds och Ruths."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "Elite since 2016 in Japan and from 2021 in MLB, despite elbow surgeries that paused his pitching.",
+				"sv": "I eliten sedan 2016 i Japan och från 2021 i MLB, trots armbågsoperationer som satte stopp för kastandet i perioder."
+			}
+		},
+		"fieldDepth": {
+			"value": 98,
+			"rationale": {
+				"en": "Modern MLB draws the best players from the Americas and East Asia.",
+				"sv": "Dagens MLB lockar de bästa spelarna från Nord- och Sydamerika och Östasien."
+			}
+		},
+		"culturalImpact": {
+			"value": 88,
+			"rationale": {
+				"en": "A national icon in Japan and baseball's biggest global star, reviving the two-way player.",
+				"sv": "En nationalikon i Japan och basebollens största globala stjärna, som har gett tvåvägsspelaren nytt liv."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four MVP awards: American League in 2021 and 2023, National League in 2024 and 2025.",
+				"sv": "Fyra MVP-priser: i American League 2021 och 2023, i National League 2024 och 2025."
+			},
+			"source": "https://en.wikipedia.org/wiki/Shohei_Ohtani"
+		},
+		{
+			"text": {
+				"en": "First player in MLB history with 50 home runs and 50 stolen bases in a season (2024).",
+				"sv": "Förste spelaren i MLB:s historia med 50 homeruns och 50 stulna baser under en säsong (2024)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Shohei_Ohtani"
+		},
+		{
+			"text": {
+				"en": "World Series champion with the Dodgers in 2024 and 2025, and World Baseball Classic MVP for Japan in 2023.",
+				"sv": "Vann World Series med Dodgers 2024 och 2025 och utsågs till MVP i World Baseball Classic med Japan 2023."
+			},
+			"source": "https://en.wikipedia.org/wiki/Shohei_Ohtani"
+		}
+	],
+	"wikipedia": {
+		"en": "Shohei Ohtani",
+		"sv": "Shohei Ohtani"
+	},
+	"image": {
+		"file": "2026 Shohei Ohtani (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:2026_Shohei_Ohtani_(cropped).jpg",
+		"author": "The White House",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "2026 Shohei Ohtani (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

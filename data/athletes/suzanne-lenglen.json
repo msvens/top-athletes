@@ -1,0 +1,83 @@
+{
+	"id": "Q232831",
+	"slug": "suzanne-lenglen",
+	"name": "Suzanne Lenglen",
+	"summary": {
+		"en": "Six Wimbledon titles and a 179-match winning streak, near-total dominance of 1920s tennis. Women's tennis is the best-paid women's sport, but her short amateur career holds her back.",
+		"sv": "Sex Wimbledontitlar och en segersvit på 179 matcher, en nästan total dominans i 1920-talets tennis. Damtennisen är den bäst betalda damidrotten, men hennes korta amatörkarriär håller henne tillbaka."
+	},
+	"sport": "tennis",
+	"gender": "f",
+	"countries": ["FRA"],
+	"career": {
+		"start": 1919,
+		"end": 1926
+	},
+	"scores": {
+		"peak": {
+			"value": 97,
+			"rationale": {
+				"en": "Lost only one singles match from 1919 to 1926, by retirement, and won 179 in a row.",
+				"sv": "Förlorade bara en singelmatch från 1919 till 1926, efter att ha brutit, och vann 179 i rad."
+			}
+		},
+		"longevity": {
+			"value": 74,
+			"rationale": {
+				"en": "Dominant for about seven years before turning professional, which ended her major-title career.",
+				"sv": "Dominerade i omkring sju år innan hon blev proffs, vilket satte punkt för hennes jakt på de stora titlarna."
+			}
+		},
+		"fieldDepth": {
+			"value": 30,
+			"rationale": {
+				"en": "A pioneer-era women's game with a tiny international field, mostly from a few European countries and the US.",
+				"sv": "Damtennis från pionjärtiden med mycket liten internationell konkurrens, främst från några få europeiska länder och USA."
+			}
+		},
+		"culturalImpact": {
+			"value": 82,
+			"rationale": {
+				"en": "Women's sport's first global celebrity; her style and dress changed how women played and were seen.",
+				"sv": "Damidrottens första världskändis; hennes stil och klädsel förändrade hur kvinnor spelade och uppfattades."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Six Wimbledon singles titles (1919–1923, 1925).",
+				"sv": "Sex singeltitlar i Wimbledon (1919–1923, 1925)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Suzanne_Lenglen"
+		},
+		{
+			"text": {
+				"en": "Olympic gold in singles and mixed doubles at Antwerp 1920.",
+				"sv": "OS-guld i singel och mixeddubbel i Antwerpen 1920."
+			},
+			"source": "https://en.wikipedia.org/wiki/Suzanne_Lenglen"
+		},
+		{
+			"text": {
+				"en": "A 179-match singles winning streak from 1922 to the end of her amateur career.",
+				"sv": "En segersvit på 179 singelmatcher från 1922 till slutet av amatörkarriären."
+			},
+			"source": "https://en.wikipedia.org/wiki/Suzanne_Lenglen"
+		}
+	],
+	"wikipedia": {
+		"en": "Suzanne Lenglen",
+		"sv": "Suzanne Lenglen"
+	},
+	"image": {
+		"file": "Suzanne Lenglen 02.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Suzanne_Lenglen_02.jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Suzanne Lenglen 02.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

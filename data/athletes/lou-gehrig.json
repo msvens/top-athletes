@@ -1,0 +1,83 @@
+{
+	"id": "Q357444",
+	"slug": "lou-gehrig",
+	"name": "Lou Gehrig",
+	"summary": {
+		"en": "A .340 hitter with 1,995 RBIs, a Triple Crown and six World Series. Baseball is played seriously in few countries, and his career predates TV money.",
+		"sv": "Ett slaggenomsnitt på ,340, 1 995 inslagna poäng, en Triple Crown och sex World Series-titlar. Baseboll spelas på allvar i få länder, och hans karriär låg före tv-pengarnas tid."
+	},
+	"sport": "baseball",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1923,
+		"end": 1939
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Two MVPs and the 1934 Triple Crown; among the most productive run producers ever, though hitting in Ruth's shadow.",
+				"sv": "Två MVP-priser och Triple Crown 1934; en av de mest produktiva någonsin på att slå in poäng, trots att han slog i skuggan av Ruth."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "Elite from 1926 to 1938 and played 2,130 consecutive games, until ALS ended his career.",
+				"sv": "I eliten 1926–1938 och spelade 2 130 matcher i följd, tills ALS satte stopp för karriären."
+			}
+		},
+		"fieldDepth": {
+			"value": 45,
+			"rationale": {
+				"en": "MLB excluded Black players until 1947, and international players were rare.",
+				"sv": "MLB stängde ute svarta spelare fram till 1947, och utländska spelare var sällsynta."
+			}
+		},
+		"culturalImpact": {
+			"value": 85,
+			"rationale": {
+				"en": "His \"luckiest man\" farewell and the disease named after him made him an American icon.",
+				"sv": "Avskedstalet om att vara ”den lyckligaste mannen” och sjukdomen som fick hans namn gjorde honom till en amerikansk ikon."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "2,130 consecutive games played, a record that stood for 56 years.",
+				"sv": "2 130 spelade matcher i följd, ett rekord som stod sig i 56 år."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lou_Gehrig"
+		},
+		{
+			"text": {
+				"en": "493 home runs, 1,995 RBIs and a .340 career batting average.",
+				"sv": "493 homeruns, 1 995 inslagna poäng och ett slaggenomsnitt på ,340 under karriären."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lou_Gehrig"
+		},
+		{
+			"text": {
+				"en": "Six World Series titles, two AL MVP awards and the 1934 Triple Crown.",
+				"sv": "Sex World Series-titlar, två MVP-priser i American League och Triple Crown 1934."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lou_Gehrig"
+		}
+	],
+	"wikipedia": {
+		"en": "Lou Gehrig",
+		"sv": "Lou Gehrig"
+	},
+	"image": {
+		"file": "Lou Gehrig in 1923 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Lou_Gehrig_in_1923_(cropped).jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Lou Gehrig in 1923 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

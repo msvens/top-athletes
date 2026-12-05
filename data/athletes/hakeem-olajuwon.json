@@ -1,0 +1,83 @@
+{
+	"id": "Q273256",
+	"slug": "hakeem-olajuwon",
+	"name": "Hakeem Olajuwon",
+	"summary": {
+		"en": "Back-to-back titles and Finals MVPs in 1994–95, plus the NBA's career blocks record. Basketball has a huge player pool and the best-paid league; its narrower international reach holds him back.",
+		"sv": "Två raka mästartitlar och Finals MVP 1994–95, plus NBA-rekordet i blockerade skott under en karriär. Basket har enormt många utövare och den bäst betalande ligan; den smalare internationella spridningen håller honom tillbaka."
+	},
+	"sport": "basketball",
+	"gender": "m",
+	"countries": ["USA", "NGR"],
+	"career": {
+		"start": 1984,
+		"end": 2002
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "In 1994 he won MVP, Finals MVP and Defensive Player of the Year in one season, then repeated as champion.",
+				"sv": "1994 blev han MVP, Finals MVP och Defensive Player of the Year under en och samma säsong, och försvarade sedan mästartiteln."
+			}
+		},
+		"longevity": {
+			"value": 85,
+			"rationale": {
+				"en": "Made 12 All-NBA teams between 1986 and 1999.",
+				"sv": "Uttagen i All-NBA Team 12 gånger mellan 1986 och 1999."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "The NBA was the world's best league, though less international than today.",
+				"sv": "NBA var världens bästa liga, om än mindre internationell än i dag."
+			}
+		},
+		"culturalImpact": {
+			"value": 70,
+			"rationale": {
+				"en": "A pioneer for African-born players whose 'Dream Shake' footwork is still taught to big men.",
+				"sv": "En pionjär för Afrikafödda spelare, vars fotarbete i 'Dream Shake' fortfarande lärs ut till storväxta spelare."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Two NBA championships and two NBA Finals MVP awards with Houston (1994, 1995).",
+				"sv": "Två NBA-titlar och två utmärkelser som NBA Finals MVP med Houston (1994, 1995)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hakeem_Olajuwon"
+		},
+		{
+			"text": {
+				"en": "NBA MVP in 1994 and Defensive Player of the Year in 1993 and 1994.",
+				"sv": "NBA:s MVP 1994 och Defensive Player of the Year 1993 och 1994."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hakeem_Olajuwon"
+		},
+		{
+			"text": {
+				"en": "Retired as the NBA's all-time leader in blocked shots with 3,830.",
+				"sv": "Slutade som den som blockerat flest skott i NBA:s historia, med 3 830."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hakeem_Olajuwon"
+		}
+	],
+	"wikipedia": {
+		"en": "Hakeem Olajuwon",
+		"sv": "Hakeem Olajuwon"
+	},
+	"image": {
+		"file": "Nigerian President Buhari Stands With Secretary Kerry, U.S. Delegation After They Attended His Inauguration Ceremony (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Nigerian_President_Buhari_Stands_With_Secretary_Kerry,_U.S._Delegation_After_They_Attended_His_Inauguration_Ceremony_(cropped).jpg",
+		"author": "U.S. Department of State",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Nigerian President Buhari Stands With Secretary Kerry, U.S. Delegation After They Attended His Inauguration Ceremony (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

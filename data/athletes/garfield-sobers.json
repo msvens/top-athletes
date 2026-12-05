@@ -1,0 +1,86 @@
+{
+	"id": "Q981485",
+	"slug": "garfield-sobers",
+	"name": "Garfield Sobers",
+	"summary": {
+		"en": "Cricket's greatest all-rounder: 8,032 Test runs at 57.78 plus 235 wickets. Cricket has a large player pool and good pay, but few nations play it seriously.",
+		"sv": "Crickethistoriens främsta allroundspelare: 8 032 poäng i testmatcher med snittet 57,78 och dessutom 235 wickets. Cricket har många utövare och bra betalt, men få nationer spelar sporten på allvar."
+	},
+	"sport": "cricket",
+	"discipline": {
+		"en": "All-rounder",
+		"sv": "Allroundspelare"
+	},
+	"gender": "m",
+	"countries": ["BAR"],
+	"career": {
+		"start": 1954,
+		"end": 1974
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "A world-class batsman, bowler in three styles and fielder at once; Wisden's leading cricketer a record eight times.",
+				"sv": "I världsklass som slagman, kastare i tre olika stilar och utespelare på en och samma gång; utsedd till Wisdens främsta cricketspelare rekordmånga åtta gånger."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "Twenty years of Test cricket, from 1954 to 1974, most of them as the game's best player.",
+				"sv": "Tjugo år av testcricket, 1954–1974, de flesta av dem som sportens bäste spelare."
+			}
+		},
+		"fieldDepth": {
+			"value": 61,
+			"rationale": {
+				"en": "More Test nations than in Bradman's day, but still only about seven, semi-professional pay, and South Africa isolated from 1970.",
+				"sv": "Fler testnationer än på Bradmans tid, men fortfarande bara omkring sju, halvprofessionella löner och ett Sydafrika som var isolerat från 1970."
+			}
+		},
+		"culturalImpact": {
+			"value": 78,
+			"rationale": {
+				"en": "A National Hero of Barbados and a Caribbean icon, knighted for services to cricket.",
+				"sv": "Nationalhjälte i Barbados och ikon i Karibien, adlad för sina insatser för cricketsporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "8,032 runs at 57.78 with 26 centuries and 235 wickets in 93 Tests for the West Indies.",
+				"sv": "8 032 poäng med snittet 57,78, 26 centuries och 235 wickets på 93 testmatcher för Västindien."
+			},
+			"source": "https://en.wikipedia.org/wiki/Garfield_Sobers"
+		},
+		{
+			"text": {
+				"en": "A world-record Test score of 365 not out against Pakistan in 1958, standing until 1994.",
+				"sv": "Världsrekord i testcricket med 365 poäng, obesegrad, mot Pakistan 1958 – ett rekord som stod sig till 1994."
+			},
+			"source": "https://en.wikipedia.org/wiki/Garfield_Sobers"
+		},
+		{
+			"text": {
+				"en": "The first to hit six sixes in an over in first-class cricket (1968), and one of Wisden's five Cricketers of the Century.",
+				"sv": "Först att slå sex sexor i en och samma over i förstaklasscricket (1968) och en av Wisdens fem Cricketers of the Century."
+			},
+			"source": "https://en.wikipedia.org/wiki/Garfield_Sobers"
+		}
+	],
+	"wikipedia": {
+		"en": "Garfield Sobers"
+	},
+	"image": {
+		"file": "Sir Garry Sobers 2012.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Sir_Garry_Sobers_2012.jpg",
+		"author": "The Madras",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:The_Madras&amp;action=edit&amp;redlink=1",
+		"license": "CC BY 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+		"rendered": "Sir Garry Sobers 2012.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

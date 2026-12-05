@@ -1,0 +1,83 @@
+{
+	"id": "Q486359",
+	"slug": "manny-pacquiao",
+	"name": "Manny Pacquiao",
+	"summary": {
+		"en": "The only boxer with world titles in eight weight divisions, across four decades. Boxing reaches many nations and pays its stars well, though its player pool is smaller than the big team sports.",
+		"sv": "Den ende boxaren med världsmästartitlar i åtta viktklasser, under fyra decennier. Boxningen når många nationer och betalar sina stjärnor väl, även om utövarbasen är mindre än i de stora lagidrotterna."
+	},
+	"sport": "boxing",
+	"gender": "m",
+	"countries": ["PHI"],
+	"career": {
+		"start": 1995,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Pound-for-pound best from 2008 to 2010, beating De La Hoya, Hatton and Cotto, but lost to Mayweather and Márquez.",
+				"sv": "Bäst pound-for-pound 2008–2010, med segrar mot De La Hoya, Hatton och Cotto, men förlorade mot Mayweather och Márquez."
+			}
+		},
+		"longevity": {
+			"value": 97,
+			"rationale": {
+				"en": "World champion from 1998 to 2019, still winning a welterweight title at 40.",
+				"sv": "Världsmästare från 1998 till 2019 och vann en titel i weltervikt så sent som vid 40 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "A modern global professional field, though split across rival sanctioning bodies with frequent matchmaking avoidance.",
+				"sv": "Modern, global och professionell konkurrens, men splittrad mellan rivaliserande förbund och med toppmöten som ofta undviks."
+			}
+		},
+		"culturalImpact": {
+			"value": 88,
+			"rationale": {
+				"en": "A national hero in the Philippines who became a senator and presidential candidate; a global pay-per-view star.",
+				"sv": "Nationalhjälte i Filippinerna som blev senator och presidentkandidat; en global pay-per-view-stjärna."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "First boxer to win major world titles in eight weight divisions, from flyweight to light middleweight.",
+				"sv": "Förste boxaren att vinna stora världsmästartitlar i åtta viktklasser, från flugvikt till lätt mellanvikt."
+			},
+			"source": "https://en.wikipedia.org/wiki/Manny_Pacquiao"
+		},
+		{
+			"text": {
+				"en": "Oldest welterweight world champion, winning a title at 40 in 2019.",
+				"sv": "Äldste världsmästaren i weltervikt, med en titel vid 40 års ålder 2019."
+			},
+			"source": "https://en.wikipedia.org/wiki/Manny_Pacquiao"
+		},
+		{
+			"text": {
+				"en": "Lineal champion in four weight classes.",
+				"sv": "Linjär mästare i fyra viktklasser."
+			},
+			"source": "https://en.wikipedia.org/wiki/Manny_Pacquiao"
+		}
+	],
+	"wikipedia": {
+		"en": "Manny Pacquiao",
+		"sv": "Manny Pacquiao"
+	},
+	"image": {
+		"file": "Manny Pacman Pacquiao 1.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Manny_Pacman_Pacquiao_1.jpg",
+		"author": "SC Ryan A on Picasa Web Albums",
+		"authorUrl": "http://picasaweb.google.com/SCRyanA",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Manny Pacman Pacquiao 1.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

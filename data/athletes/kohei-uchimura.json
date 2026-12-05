@@ -1,0 +1,76 @@
+{
+	"id": "Q316664",
+	"slug": "kohei-uchimura",
+	"name": "Kōhei Uchimura",
+	"summary": {
+		"en": "Won every world and Olympic all-around title from 2009 to 2016, the greatest men's gymnast ever. Gymnastics is a small sport with little money, which holds him back.",
+		"sv": "Vann varje VM- och OS-titel i mångkamp från 2009 till 2016 och är den störste manlige gymnasten genom tiderna. Gymnastiken är en liten idrott med lite pengar, och det håller honom tillbaka."
+	},
+	"sport": "gymnastics",
+	"gender": "m",
+	"countries": ["JPN"],
+	"career": {
+		"start": 2007,
+		"end": 2021
+	},
+	"scores": {
+		"peak": {
+			"value": 96,
+			"rationale": {
+				"en": "Eight straight global all-around titles, six Worlds and two Olympics, a run no male gymnast has approached.",
+				"sv": "Åtta raka globala mångkampstitlar, sex VM och två OS, en svit som ingen manlig gymnast har varit i närheten av."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "On the world all-around podium from 2008 to 2016, a very long reign for a gymnast.",
+				"sv": "På den globala prispallen i mångkamp från 2008 till 2016, en mycket lång regeringstid för en gymnast."
+			}
+		},
+		"fieldDepth": {
+			"value": 92,
+			"rationale": {
+				"en": "A modern global field, with strong Chinese, Japanese, Russian and American rivals.",
+				"sv": "Modern global konkurrens, med starka rivaler från Kina, Japan, Ryssland och USA."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "A national hero in Japan and the defining figure of men's gymnastics in his era.",
+				"sv": "Nationalhjälte i Japan och den tongivande gestalten i herrgymnastiken under sin era."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic all-around champion in 2012 and 2016, and team gold in 2016.",
+				"sv": "OS-guld i mångkamp 2012 och 2016 samt lagguld 2016."
+			},
+			"source": "https://en.wikipedia.org/wiki/K%C5%8Dhei_Uchimura"
+		},
+		{
+			"text": {
+				"en": "Six consecutive world all-around titles (2009–2011, 2013–2015).",
+				"sv": "Sex raka VM-guld i mångkamp (2009–2011, 2013–2015)."
+			},
+			"source": "https://en.wikipedia.org/wiki/K%C5%8Dhei_Uchimura"
+		}
+	],
+	"wikipedia": {
+		"en": "Kōhei Uchimura",
+		"sv": "Kōhei Uchimura"
+	},
+	"image": {
+		"file": "Kohei Uchimura (2011).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Kohei_Uchimura_(2011).jpg",
+		"author": "Rick McCharles from Calgary, Canada",
+		"authorUrl": "https://www.flickr.com/people/71035721@N00",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Kohei Uchimura (2011).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

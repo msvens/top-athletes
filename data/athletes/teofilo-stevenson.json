@@ -1,0 +1,83 @@
+{
+	"id": "Q508514",
+	"slug": "teofilo-stevenson",
+	"name": "Teófilo Stevenson",
+	"summary": {
+		"en": "Three Olympic heavyweight golds and three world titles, all as an amateur who never turned pro. Boxing pays well at the top, but its small player pool holds him back.",
+		"sv": "Tre OS-guld i tungvikt och tre VM-guld, alla som amatör som aldrig blev proffs. Boxningen betalar bra i toppen, men det lilla antalet utövare håller honom tillbaka."
+	},
+	"sport": "boxing",
+	"gender": "m",
+	"countries": ["CUB"],
+	"career": {
+		"start": 1966,
+		"end": 1986
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "Unbeaten at major amateur events for a decade, but never tested against professional champions.",
+				"sv": "Obesegrad i de stora amatörmästerskapen under ett decennium, men prövades aldrig mot proffsmästare."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "World-class from 1972 to 1986, winning his last world title at 34.",
+				"sv": "I världsklass från 1972 till 1986 och tog sitt sista VM-guld vid 34 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 60,
+			"rationale": {
+				"en": "Amateur-only fields without the professionals, and Cuba's 1984 boycott removed an Olympic chance.",
+				"sv": "Enbart amatörkonkurrens utan proffsen, och Kubas bojkott 1984 tog ifrån honom en OS-chans."
+			}
+		},
+		"culturalImpact": {
+			"value": 75,
+			"rationale": {
+				"en": "A Cuban national hero famed for refusing millions to fight Muhammad Ali.",
+				"sv": "Kubansk nationalhjälte, berömd för att ha tackat nej till miljoner för att möta Muhammad Ali."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic heavyweight champion in 1972, 1976 and 1980.",
+				"sv": "Olympisk mästare i tungvikt 1972, 1976 och 1980."
+			},
+			"source": "https://en.wikipedia.org/wiki/Te%C3%B3filo_Stevenson"
+		},
+		{
+			"text": {
+				"en": "World amateur champion in 1974, 1978 and 1986.",
+				"sv": "Världsmästare för amatörer 1974, 1978 och 1986."
+			},
+			"source": "https://en.wikipedia.org/wiki/Te%C3%B3filo_Stevenson"
+		},
+		{
+			"text": {
+				"en": "Turned down a reported multimillion-dollar offer to turn professional and fight Muhammad Ali.",
+				"sv": "Tackade nej till ett erbjudande, enligt uppgift värt flera miljoner dollar, att bli proffs och möta Muhammad Ali."
+			},
+			"source": "https://en.wikipedia.org/wiki/Te%C3%B3filo_Stevenson"
+		}
+	],
+	"wikipedia": {
+		"en": "Teófilo Stevenson",
+		"sv": "Teófilo Stevenson"
+	},
+	"image": {
+		"file": "Bundesarchiv Bild 183-1985-1004-023, Teofilo Stevenson cropped.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-1004-023,_Teofilo_Stevenson_cropped.jpg",
+		"author": "_Bundesarchiv_Bild_183-1985-1004-023,_Teofilo_Stevenson.jpg : Settnik, Bernd derivative work: MachoCarioca",
+		"authorUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-1004-023,_Teofilo_Stevenson.jpg",
+		"license": "CC BY-SA 3.0 de",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+		"rendered": "Bundesarchiv Bild 183-1985-1004-023, Teofilo Stevenson cropped.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

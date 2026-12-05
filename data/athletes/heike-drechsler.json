@@ -1,0 +1,87 @@
+{
+	"id": "Q57243",
+	"slug": "heike-drechsler",
+	"name": "Heike Drechsler",
+	"summary": {
+		"en": "Two Olympic and two world long jump titles 17 years apart, plus world-record sprinting. Athletics reaches nearly every nation, but its modest prize money holds her back.",
+		"sv": "Två OS-guld och två VM-guld i längdhopp med 17 år mellan första och sista titeln, plus sprint på världsrekordnivå. Friidrotten når nästan alla nationer, men de blygsamma prispengarna håller henne tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Long jump",
+		"sv": "Längdhopp"
+	},
+	"gender": "f",
+	"countries": ["GDR", "GER"],
+	"career": {
+		"start": 1983,
+		"end": 2000
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "World long jump record holder who also equalled the 200 m world record, but shared her era with Jackie Joyner-Kersee.",
+				"sv": "Världsrekordhållare i längdhopp som även tangerade världsrekordet på 200 m, men delade sin epok med Jackie Joyner-Kersee."
+			}
+		},
+		"longevity": {
+			"value": 93,
+			"rationale": {
+				"en": "World champion in 1983 and Olympic champion in 2000, elite for nearly two decades.",
+				"sv": "Världsmästare 1983 och olympisk mästare 2000, i eliten i nästan två decennier."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "A strong Cold War-era field, narrowed by the 1984 boycott and state doping programmes.",
+				"sv": "Stark konkurrens under kalla kriget, men begränsad av bojkotten 1984 och statliga dopningsprogram."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "Famous in Germany and among athletics fans, with her East German past shadowed by doping.",
+				"sv": "Berömd i Tyskland och bland friidrottsfans, men hennes östtyska förflutna överskuggas av dopning."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic long jump champion in 1992 and 2000, plus three medals at the 1988 Games.",
+				"sv": "Olympisk mästare i längdhopp 1992 och 2000, plus tre medaljer vid OS 1988."
+			},
+			"source": "https://en.wikipedia.org/wiki/Heike_Drechsler"
+		},
+		{
+			"text": {
+				"en": "World long jump champion in 1983 and 1993, and five-time European champion (four in long jump).",
+				"sv": "Världsmästare i längdhopp 1983 och 1993 samt femfaldig europamästare (fyra gånger i längdhopp)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Heike_Drechsler"
+		},
+		{
+			"text": {
+				"en": "Held the long jump world record from 1985 to 1988 and twice equalled the 200 m world record in 1986.",
+				"sv": "Innehade världsrekordet i längdhopp från 1985 till 1988 och tangerade världsrekordet på 200 m två gånger 1986."
+			},
+			"source": "https://en.wikipedia.org/wiki/Heike_Drechsler"
+		}
+	],
+	"wikipedia": {
+		"en": "Heike Drechsler",
+		"sv": "Heike Drechsler"
+	},
+	"image": {
+		"file": "Heike-Drechsler-01.JPG",
+		"page": "https://commons.wikimedia.org/wiki/File:Heike-Drechsler-01.JPG",
+		"author": "Sigismund von Dobschütz",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Seeteufel",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Heike-Drechsler-01.JPG|auto"
+	},
+	"researched": "2026-12-05"
+}

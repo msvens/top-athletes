@@ -1,0 +1,87 @@
+{
+	"id": "Q14855644",
+	"slug": "sifan-hassan",
+	"name": "Sifan Hassan",
+	"summary": {
+		"en": "Olympic champion at 5000 m, 10,000 m and the marathon, with global medals from 1500 m up, in a sport contested by almost every nation. Athletics offers modest prize money, which holds her back.",
+		"sv": "Olympisk mästare på 5 000 meter, 10 000 meter och maraton, med internationella mästerskapsmedaljer från 1 500 meter och uppåt, i en idrott där nästan alla nationer tävlar. Friidrotten erbjuder blygsamma prispengar, vilket håller henne tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Middle- and long-distance running",
+		"sv": "Medel- och långdistanslöpning"
+	},
+	"gender": "f",
+	"countries": ["NED"],
+	"career": {
+		"start": 2013,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Won world titles from 1500 m to 10,000 m and Olympic golds up to the marathon, but rarely held any one event's top spot for long.",
+				"sv": "Tog VM-guld från 1 500 till 10 000 meter och OS-guld ända upp till maraton, men var sällan etta i någon enskild gren under någon längre tid."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "A global medallist from 2014 to 2025, moving up from the 1500 m to the marathon.",
+				"sv": "Medaljör i internationella mästerskap från 2014 till 2025, med en resa upp från 1 500 meter till maraton."
+			}
+		},
+		"fieldDepth": {
+			"value": 96,
+			"rationale": {
+				"en": "Faced the deep modern East African distance field throughout her career.",
+				"sv": "Har under hela karriären mött den breda moderna östafrikanska eliten på långdistans."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A star in the Netherlands and within athletics, famed for her audacious event triples.",
+				"sv": "En stjärna i Nederländerna och inom friidrotten, berömd för sina djärva satsningar på tre distanser i samma mästerskap."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic gold in the 5000 m and 10,000 m at Tokyo 2020, plus bronze in the 1500 m.",
+				"sv": "OS-guld på 5 000 och 10 000 meter i Tokyo 2020, samt brons på 1 500 meter."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sifan_Hassan"
+		},
+		{
+			"text": {
+				"en": "Olympic marathon champion at Paris 2024, with bronze in the 5000 m and 10,000 m at the same Games.",
+				"sv": "Olympisk mästare i maraton i Paris 2024, med brons på 5 000 och 10 000 meter vid samma OS."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sifan_Hassan"
+		},
+		{
+			"text": {
+				"en": "World champion in the 1500 m and 10,000 m in 2019, a double never achieved before.",
+				"sv": "Världsmästare på 1 500 och 10 000 meter 2019, en dubbel som ingen tidigare hade klarat."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sifan_Hassan"
+		}
+	],
+	"wikipedia": {
+		"en": "Sifan Hassan",
+		"sv": "Sifan Hassan"
+	},
+	"image": {
+		"file": "Hassan cropped.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Hassan_cropped.jpg",
+		"author": "Erik van Leeuwen (bron: Wikipedia).",
+		"authorUrl": null,
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Hassan cropped.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

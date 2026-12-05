@@ -1,0 +1,83 @@
+{
+	"id": "Q471571",
+	"slug": "roberto-duran",
+	"name": "Roberto Durán",
+	"summary": {
+		"en": "Widely rated the greatest lightweight ever, then beat Sugar Ray Leonard at welterweight, winning titles in four divisions, in a sport fought in many nations with big purses for stars.",
+		"sv": "Av många ansedd som den bäste lättviktaren genom tiderna, slog sedan Sugar Ray Leonard i weltervikt och tog titlar i fyra viktklasser, i en sport som utövas i många länder och ger stjärnorna stora prispengar."
+	},
+	"sport": "boxing",
+	"gender": "m",
+	"countries": ["PAN"],
+	"career": {
+		"start": 1968,
+		"end": 2001
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Ruled lightweight for six and a half years with twelve defences, then moved up and beat Leonard.",
+				"sv": "Härskade i lättvikt i sex och ett halvt år med tolv titelförsvar, gick sedan upp i vikt och slog Leonard."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Won world titles from 1972 to 1989, a 17-year span, though with dips after 1980.",
+				"sv": "Vann VM-titlar från 1972 till 1989, ett spann på 17 år, om än med svackor efter 1980."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A deep lightweight-to-middleweight era, though split across rival sanctioning bodies.",
+				"sv": "En era med stor bredd från lättvikt till mellanvikt, om än splittrad mellan rivaliserande förbund."
+			}
+		},
+		"culturalImpact": {
+			"value": 78,
+			"rationale": {
+				"en": "A national hero in Panama and Latin America's best-known boxer; the \"No Más\" fight became folklore.",
+				"sv": "Nationalhjälte i Panama och Latinamerikas mest kända boxare; \"No Más\"-matchen har blivit legendarisk."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Lightweight world champion from 1972 to 1979 with twelve defences, undisputed from 1978.",
+				"sv": "Världsmästare i lättvikt 1972–1979 med tolv titelförsvar, obestridd mästare från 1978."
+			},
+			"source": "https://en.wikipedia.org/wiki/Roberto_Dur%C3%A1n"
+		},
+		{
+			"text": {
+				"en": "World titles in four weight classes: lightweight, welterweight, light middleweight and middleweight.",
+				"sv": "VM-titlar i fyra viktklasser: lättvikt, weltervikt, lätt mellanvikt och mellanvikt."
+			},
+			"source": "https://en.wikipedia.org/wiki/Roberto_Dur%C3%A1n"
+		},
+		{
+			"text": {
+				"en": "Beat Sugar Ray Leonard for the WBC welterweight title in 1980; named best lightweight of the 20th century by the AP.",
+				"sv": "Besegrade Sugar Ray Leonard och tog WBC-titeln i weltervikt 1980; utsedd till 1900-talets bäste lättviktare av AP."
+			},
+			"source": "https://en.wikipedia.org/wiki/Roberto_Dur%C3%A1n"
+		}
+	],
+	"wikipedia": {
+		"en": "Roberto Durán",
+		"sv": "Roberto Durán"
+	},
+	"image": {
+		"file": "Roberto-Duran-1994 (cropped).png",
+		"page": "https://commons.wikimedia.org/wiki/File:Roberto-Duran-1994_(cropped).png",
+		"author": "Jim Accordino",
+		"authorUrl": "https://www.flickr.com/people/jimmyack205/",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Roberto-Duran-1994 (cropped).png|auto"
+	},
+	"researched": "2026-12-05"
+}

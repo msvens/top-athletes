@@ -1,0 +1,83 @@
+{
+	"id": "Q919634",
+	"slug": "sam-kerr",
+	"name": "Sam Kerr",
+	"summary": {
+		"en": "Won seven league Golden Boots on three continents and is Australia's all-time top scorer. Women's football has a huge global field but far less money than the men's game.",
+		"sv": "Har vunnit sju skytteligor på tre kontinenter och är Australiens bästa målskytt genom tiderna. Damfotbollen har en enorm global konkurrens men betydligt mindre pengar än herrfotbollen."
+	},
+	"sport": "football",
+	"gender": "f",
+	"countries": ["AUS"],
+	"career": {
+		"start": 2008,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "The world's most prolific striker from 2017 to 2022, twice third in the Ballon d'Or, but no major international title.",
+				"sv": "Världens målfarligaste anfallare 2017–2022, två gånger trea i Ballon d'Or, men utan någon stor internationell titel."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "Elite for about seven years before an ACL injury cost her nearly two seasons.",
+				"sv": "I eliten i omkring sju år innan en korsbandsskada kostade henne nästan två säsonger."
+			}
+		},
+		"fieldDepth": {
+			"value": 87,
+			"rationale": {
+				"en": "A largely professional, global women's game, though still thinner than the men's.",
+				"sv": "En i stort sett professionell och global damfotboll, men fortfarande med mindre bredd än herrfotbollen."
+			}
+		},
+		"culturalImpact": {
+			"value": 66,
+			"rationale": {
+				"en": "The face of the Matildas and of the women's game's boom in Australia.",
+				"sv": "Ansiktet utåt för Matildas och för damfotbollens uppsving i Australien."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven league Golden Boots: three in the NWSL, two in the W-League and two in the WSL.",
+				"sv": "Sju skytteligasegrar: tre i NWSL, två i W-League och två i WSL."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sam_Kerr"
+		},
+		{
+			"text": {
+				"en": "Five Women's Super League titles with Chelsea (2020–2024).",
+				"sv": "Fem ligatitlar i Women's Super League med Chelsea (2020–2024)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sam_Kerr"
+		},
+		{
+			"text": {
+				"en": "Australia's all-time leading goalscorer.",
+				"sv": "Australiens bästa målskytt genom tiderna."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sam_Kerr"
+		}
+	],
+	"wikipedia": {
+		"en": "Sam Kerr",
+		"sv": "Sam Kerr"
+	},
+	"image": {
+		"file": "Samkerr perthglory.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Samkerr_perthglory.jpg",
+		"author": "The original uploader was Thewomensgame at English Wikipedia .",
+		"authorUrl": "https://en.wikipedia.org/wiki/User:Thewomensgame",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Samkerr perthglory.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

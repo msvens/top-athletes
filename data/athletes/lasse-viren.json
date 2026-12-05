@@ -1,0 +1,87 @@
+{
+	"id": "Q52611",
+	"slug": "lasse-viren",
+	"name": "Lasse Virén",
+	"summary": {
+		"en": "Won the 5,000 m and 10,000 m double at two straight Olympics, in athletics, a global sport. Athletics pays its stars modestly, and his peaks were brief, which holds him back.",
+		"sv": "Vann dubbeln på 5 000 och 10 000 meter vid två OS i rad, i friidrotten, en global idrott. Friidrotten betalar sina stjärnor blygsamt och hans toppar var korta, vilket håller honom tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Long distance",
+		"sv": "Långdistans"
+	},
+	"gender": "m",
+	"countries": ["FIN"],
+	"career": {
+		"start": 1971,
+		"end": 1980
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "The 5,000 m and 10,000 m double at both 1972 and 1976, but rarely dominant between those Olympics.",
+				"sv": "Dubbeln på 5 000 och 10 000 meter både 1972 och 1976, men sällan dominant mellan de båda OS-turneringarna."
+			}
+		},
+		"longevity": {
+			"value": 60,
+			"rationale": {
+				"en": "Peaked for two Olympics but was rarely dominant in the years between.",
+				"sv": "Toppade formen till två OS men dominerade sällan under åren däremellan."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "A strong 1970s field, though the 1976 African boycott removed several distance rivals.",
+				"sv": "Stark 1970-talskonkurrens, även om den afrikanska bojkotten 1976 tog bort flera rivaler på distanserna."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A national hero in Finland and an icon of Olympic peaking, less known beyond running.",
+				"sv": "Nationalhjälte i Finland och en ikon för konsten att toppa formen till OS, mindre känd utanför löpningen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in the 5,000 m and 10,000 m at both Munich 1972 and Montreal 1976.",
+				"sv": "Olympisk mästare på 5 000 och 10 000 meter både i München 1972 och i Montréal 1976."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lasse_Vir%C3%A9n"
+		},
+		{
+			"text": {
+				"en": "Won the 1972 Olympic 10,000 m in world-record time despite falling mid-race.",
+				"sv": "Vann OS-guldet på 10 000 meter 1972 på världsrekordtid trots ett fall mitt i loppet."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lasse_Vir%C3%A9n"
+		},
+		{
+			"text": {
+				"en": "Set world records in the 5,000 m, 10,000 m and two miles in 1972.",
+				"sv": "Satte världsrekord på 5 000 meter, 10 000 meter och två engelska mil 1972."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lasse_Vir%C3%A9n"
+		}
+	],
+	"wikipedia": {
+		"en": "Lasse Virén",
+		"sv": "Lasse Virén"
+	},
+	"image": {
+		"file": "Lasse Virén c1974.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Lasse_Vir%C3%A9n_c1974.jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Lasse Virén c1974.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

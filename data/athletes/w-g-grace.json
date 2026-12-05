@@ -1,0 +1,82 @@
+{
+	"id": "Q616068",
+	"slug": "w-g-grace",
+	"name": "W. G. Grace",
+	"summary": {
+		"en": "Scored 54,211 first-class runs and took 2,809 wickets, towering over Victorian cricket. Cricket is played seriously in only a few nations, which holds him back.",
+		"sv": "Gjorde 54 211 runs och tog 2 809 wickets i förstaklasscricket och tornade upp sig över den viktorianska eran. Cricket spelas på allvar i bara ett fåtal nationer, vilket håller honom tillbaka."
+	},
+	"sport": "cricket",
+	"gender": "m",
+	"countries": ["ENG"],
+	"career": {
+		"start": 1865,
+		"end": 1908
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "In the 1870s he often averaged double the next-best batsman while also ranking among the leading bowlers.",
+				"sv": "Under 1870-talet hade han ofta dubbelt så högt slagsnitt som den näst bäste slagmannen och hörde samtidigt till de främsta bowlarna."
+			}
+		},
+		"longevity": {
+			"value": 98,
+			"rationale": {
+				"en": "Played first-class cricket for a record-equalling 44 seasons and was still England's Test captain at fifty.",
+				"sv": "Spelade förstaklasscricket i 44 säsonger, en tangering av rekordet, och var fortfarande Englands lagkapten i testmatcher vid femtio års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 25,
+			"rationale": {
+				"en": "A pioneer era: first-class cricket was largely English, with Test cricket only beginning in 1877.",
+				"sv": "En pionjärtid: förstaklasscricketen var till stor del engelsk, och testcricket började spelas först 1877."
+			}
+		},
+		"culturalImpact": {
+			"value": 75,
+			"rationale": {
+				"en": "The most famous Englishman of his age after the Queen, he shaped modern batting and the game's popularity.",
+				"sv": "Sin tids mest berömda person i England näst efter drottningen; han formade det moderna slagspelet och sportens popularitet."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "54,211 first-class runs with 124 centuries and 2,809 wickets from 1865 to 1908.",
+				"sv": "54 211 runs, varav 124 centuries, och 2 809 wickets i förstaklasscricket från 1865 till 1908."
+			},
+			"source": "https://en.wikipedia.org/wiki/W._G._Grace"
+		},
+		{
+			"text": {
+				"en": "Played 22 Tests for England between 1880 and 1899, captaining the side in 13.",
+				"sv": "Spelade 22 testmatcher för England mellan 1880 och 1899, varav 13 som lagkapten."
+			},
+			"source": "https://en.wikipedia.org/wiki/W._G._Grace"
+		},
+		{
+			"text": {
+				"en": "First player to score 100 first-class centuries, reaching the mark in 1895.",
+				"sv": "Förste spelaren att göra 100 centuries i förstaklasscricket, en gräns han nådde 1895."
+			},
+			"source": "https://en.wikipedia.org/wiki/W._G._Grace"
+		}
+	],
+	"wikipedia": {
+		"en": "W. G. Grace"
+	},
+	"image": {
+		"file": "WG Grace c1902.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:WG_Grace_c1902.jpg",
+		"author": "George Beldam",
+		"authorUrl": "https://en.wikipedia.org/wiki/en:George_Beldam",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "WG Grace c1902.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q239998",
+	"slug": "lyubov-yegorova",
+	"name": "Lyubov Yegorova",
+	"summary": {
+		"en": "Six Olympic golds across 1992 and 1994 and the 1993 World Cup title. Cross-country skiing is concentrated in a few snowy countries with modest money, and a 1997 doping ban ended her prime.",
+		"sv": "Sex OS-guld 1992 och 1994 och totalsegern i världscupen 1993. Längdskidåkningen är koncentrerad till ett fåtal snörika länder med blygsamma pengar, och en dopningsavstängning 1997 satte punkt för hennes storhetstid."
+	},
+	"sport": "cross-country-skiing",
+	"gender": "f",
+	"countries": ["URS", "RUS"],
+	"career": {
+		"start": 1989,
+		"end": 2002
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Won three golds at both the 1992 and 1994 Olympics, though she shared the top with Yelena Välbe and Manuela Di Centa.",
+				"sv": "Tog tre guld i både OS 1992 och OS 1994, även om hon delade toppen med Yelena Välbe och Manuela Di Centa."
+			}
+		},
+		"longevity": {
+			"value": 66,
+			"rationale": {
+				"en": "At the top from 1991 to 1994; a 1997 bromantan doping ban cut short her career.",
+				"sv": "I toppen från 1991 till 1994; en avstängning 1997 för dopning med bromantan bröt hennes karriär."
+			}
+		},
+		"fieldDepth": {
+			"value": 80,
+			"rationale": {
+				"en": "A strong 1990s field of Russian, Nordic and Italian skiers, though few nations were truly competitive.",
+				"sv": "Stark konkurrens på 1990-talet med ryska, nordiska och italienska åkare, även om få nationer verkligen kunde hävda sig."
+			}
+		},
+		"culturalImpact": {
+			"value": 38,
+			"rationale": {
+				"en": "Honored in Russia, but known mainly to cross-country skiing followers, and her name is tainted by doping.",
+				"sv": "Hyllad i Ryssland, men känd främst bland dem som följer längdskidåkning, och hennes namn är befläckat av dopning."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Nine Olympic medals (6 gold, 3 silver) at the 1992 and 1994 Games.",
+				"sv": "Nio OS-medaljer (6 guld, 3 silver) i spelen 1992 och 1994."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lyubov_Yegorova_(cross-country_skier)"
+		},
+		{
+			"text": {
+				"en": "World Cup overall winner in 1993 and three world championship golds (1991, 1993).",
+				"sv": "Totalsegrare i världscupen 1993 och tre VM-guld (1991, 1993)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lyubov_Yegorova_(cross-country_skier)"
+		},
+		{
+			"text": {
+				"en": "Disqualified for bromantan at the 1997 World Championships and stripped of her 5 km gold.",
+				"sv": "Diskvalificerad för bromantan vid VM 1997 och fråntagen guldet på 5 km."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lyubov_Yegorova_(cross-country_skier)"
+		}
+	],
+	"wikipedia": {
+		"en": "Lyubov Yegorova (cross-country skier)",
+		"sv": "Ljubov Jegorova"
+	},
+	"image": {
+		"file": "Егорова Любовь Ивановна.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:%D0%95%D0%B3%D0%BE%D1%80%D0%BE%D0%B2%D0%B0_%D0%9B%D1%8E%D0%B1%D0%BE%D0%B2%D1%8C_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%BD%D0%B0.jpg",
+		"author": "Ministry of Defense of Russia",
+		"authorUrl": null,
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Егорова Любовь Ивановна.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

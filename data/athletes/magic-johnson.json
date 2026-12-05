@@ -1,0 +1,83 @@
+{
+	"id": "Q134183",
+	"slug": "magic-johnson",
+	"name": "Magic Johnson",
+	"summary": {
+		"en": "Five NBA titles and three MVPs as the defining point guard of the 1980s. Basketball's huge player pool and rich league lift him; its narrower international reach and a shortened career hold him back.",
+		"sv": "Fem NBA-titlar och tre MVP-utmärkelser som 1980-talets tongivande point guard. Basketens enorma utövarbas och rika liga lyfter honom; sportens smalare internationella räckvidd och en förkortad karriär håller honom tillbaka."
+	},
+	"sport": "basketball",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1979,
+		"end": 1996
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Five titles, three MVPs and three Finals MVPs, sharing the 1980s summit with Larry Bird.",
+				"sv": "Fem titlar, tre MVP-utmärkelser och tre Finals MVP; delade 1980-talets tron med Larry Bird."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "Twelve elite seasons from 1979 to 1991, cut short by his HIV diagnosis, plus a brief 1996 comeback.",
+				"sv": "Tolv säsonger i yttersta eliten från 1979 till 1991, avbrutna av hivbeskedet, plus en kort comeback 1996."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A strong 1980s NBA, but overwhelmingly American and with fewer teams than today.",
+				"sv": "Ett starkt NBA på 1980-talet, men överväldigande amerikanskt och med färre lag än i dag."
+			}
+		},
+		"culturalImpact": {
+			"value": 90,
+			"rationale": {
+				"en": "His rivalry with Bird revived the NBA, and his HIV announcement changed public attitudes worldwide.",
+				"sv": "Rivaliteten med Bird gav NBA nytt liv, och hans besked om att han bar på hiv förändrade allmänhetens attityder världen över."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five NBA championships with the Los Angeles Lakers (1980, 1982, 1985, 1987, 1988).",
+				"sv": "Fem NBA-titlar med Los Angeles Lakers (1980, 1982, 1985, 1987, 1988)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Magic_Johnson"
+		},
+		{
+			"text": {
+				"en": "Three NBA MVP awards (1987, 1989, 1990) and three Finals MVP awards (1980, 1982, 1987).",
+				"sv": "Tre gånger NBA:s MVP (1987, 1989, 1990) och tre gånger Finals MVP (1980, 1982, 1987)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Magic_Johnson"
+		},
+		{
+			"text": {
+				"en": "Career average of 11.2 assists per game, a regular-season record, and Olympic gold with the 1992 Dream Team.",
+				"sv": "Ett karriärsnitt på 11,2 assist per match, rekord i grundserien, och OS-guld med Dream Team 1992."
+			},
+			"source": "https://en.wikipedia.org/wiki/Magic_Johnson"
+		}
+	],
+	"wikipedia": {
+		"en": "Magic Johnson",
+		"sv": "Magic Johnson"
+	},
+	"image": {
+		"file": "Magic Johnson at SXSW 2022 (51958828669) (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Magic_Johnson_at_SXSW_2022_(51958828669)_(cropped).jpg",
+		"author": "Daniel Benavides from Austin, TX",
+		"authorUrl": "https://www.flickr.com/people/52309209@N02",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Magic Johnson at SXSW 2022 (51958828669) (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

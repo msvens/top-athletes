@@ -1,0 +1,83 @@
+{
+	"id": "Q17717",
+	"slug": "oscar-robertson",
+	"name": "Oscar Robertson",
+	"summary": {
+		"en": "Averaged a triple-double over a full NBA season, the first ever, and won the 1964 MVP. Basketball's large global player pool and huge salaries lift him.",
+		"sv": "Snittade en trippeldubbel över en hel NBA-säsong, som förste spelare någonsin, och utsågs till MVP 1964. Basketens stora globala spelarbas och enorma löner lyfter honom."
+	},
+	"sport": "basketball",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1960,
+		"end": 1974
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Averaged a triple-double in 1961–62 and made nine straight All-NBA First Teams, but one MVP while Russell's Celtics won the titles.",
+				"sv": "Snittade en trippeldubbel 1961–62 och togs ut till All-NBA First Team nio år i rad, men blev MVP bara en gång medan Russells Celtics vann titlarna."
+			}
+		},
+		"longevity": {
+			"value": 84,
+			"rationale": {
+				"en": "Twelve straight All-Star selections and a 1971 championship as a veteran across 14 seasons.",
+				"sv": "Tolv raka All Star-uttagningar och en mästerskapstitel som veteran 1971, under en karriär på 14 säsonger."
+			}
+		},
+		"fieldDepth": {
+			"value": 60,
+			"rationale": {
+				"en": "A small, almost entirely American league of eight to seventeen teams in the 1960s.",
+				"sv": "En liten, nästan helt amerikansk liga med åtta till sjutton lag på 1960-talet."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "A defining all-round guard whose antitrust suit opened free agency for NBA players.",
+				"sv": "En stilbildande allround-guard vars konkurrensrättsliga stämning öppnade för free agency för NBA-spelarna."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Averaged a triple-double for the 1961–62 season, the first player in NBA history to do so.",
+				"sv": "Snittade en trippeldubbel under säsongen 1961–62, som förste spelare i NBA:s historia."
+			},
+			"source": "https://en.wikipedia.org/wiki/Oscar_Robertson"
+		},
+		{
+			"text": {
+				"en": "1964 NBA MVP, 12 All-Star selections and nine All-NBA First Team selections.",
+				"sv": "MVP i NBA 1964, 12 All Star-uttagningar och nio uttagningar till All-NBA First Team."
+			},
+			"source": "https://en.wikipedia.org/wiki/Oscar_Robertson"
+		},
+		{
+			"text": {
+				"en": "NBA champion with the Milwaukee Bucks in 1971 and Olympic gold medallist in 1960.",
+				"sv": "NBA-mästare med Milwaukee Bucks 1971 och OS-guldmedaljör 1960."
+			},
+			"source": "https://en.wikipedia.org/wiki/Oscar_Robertson"
+		}
+	],
+	"wikipedia": {
+		"en": "Oscar Robertson",
+		"sv": "Oscar Robertson"
+	},
+	"image": {
+		"file": "Oscar Robertson 1960.jpeg",
+		"page": "https://commons.wikimedia.org/wiki/File:Oscar_Robertson_1960.jpeg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Oscar Robertson 1960.jpeg|auto"
+	},
+	"researched": "2026-12-05"
+}

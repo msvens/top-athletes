@@ -1,0 +1,87 @@
+{
+	"id": "Q312690",
+	"slug": "kosuke-kitajima",
+	"name": "Kosuke Kitajima",
+	"summary": {
+		"en": "The only man to win the 100 m and 200 m breaststroke at two straight Olympics, 2004 and 2008. Swimming is contested by almost every nation, but it pays its stars little, which holds him back.",
+		"sv": "Den ende mannen som har vunnit både 100 m och 200 m bröstsim vid två raka OS, 2004 och 2008. Nästan alla nationer tävlar i simning, men idrotten betalar sina stjärnor lite, vilket håller honom tillbaka."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Breaststroke",
+		"sv": "Bröstsim"
+	},
+	"gender": "m",
+	"countries": ["JPN"],
+	"career": {
+		"start": 2000,
+		"end": 2016
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Swept both breaststroke events at the 2003 Worlds and the 2004 and 2008 Olympics, though rivals like Hansen ran him close.",
+				"sv": "Tog hem båda bröstsimsdistanserna vid VM 2003 och vid OS 2004 och 2008, även om rivaler som Hansen pressade honom hårt."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "World-class from the 2001 Worlds to his 2008 Olympic double, and still on world podiums in 2013.",
+				"sv": "I världsklass från VM 2001 till OS-dubbeln 2008, och fortfarande på prispallen i VM-sammanhang 2013."
+			}
+		},
+		"fieldDepth": {
+			"value": 92,
+			"rationale": {
+				"en": "A modern, global breaststroke field with strong American, Australian and European rivals such as Brendan Hansen.",
+				"sv": "Modern global bröstsimskonkurrens med starka rivaler från USA, Australien och Europa, som Brendan Hansen."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A national celebrity in Japan, but little known beyond swimming elsewhere.",
+				"sv": "Rikskändis i Japan, men i övriga världen föga känd utanför simningen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in the 100 m and 200 m breaststroke at both Athens 2004 and Beijing 2008.",
+				"sv": "OS-guld på 100 m och 200 m bröstsim i både Aten 2004 och Peking 2008."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kosuke_Kitajima"
+		},
+		{
+			"text": {
+				"en": "World champion in the 100 m and 200 m breaststroke in 2003.",
+				"sv": "Världsmästare på 100 m och 200 m bröstsim 2003."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kosuke_Kitajima"
+		},
+		{
+			"text": {
+				"en": "Set world records in the 100 m and 200 m breaststroke in 2002–2003 and again in 2008.",
+				"sv": "Satte världsrekord på 100 m och 200 m bröstsim 2002–2003 och på nytt 2008."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kosuke_Kitajima"
+		}
+	],
+	"wikipedia": {
+		"en": "Kosuke Kitajima",
+		"sv": "Kosuke Kitajima"
+	},
+	"image": {
+		"file": "Kitajima-2.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Kitajima-2.jpg",
+		"author": "Kitajima.jpg : Jmex60 derivative work: Philipmj24 ( talk )",
+		"authorUrl": "https://commons.wikimedia.org/wiki/File:Kitajima.jpg",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Kitajima-2.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

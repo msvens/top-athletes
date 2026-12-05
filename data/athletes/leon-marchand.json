@@ -1,0 +1,87 @@
+{
+	"id": "Q63246909",
+	"slug": "leon-marchand",
+	"name": "Léon Marchand",
+	"summary": {
+		"en": "Four individual golds at Paris 2024 and the 400 m medley world record that Phelps held for 15 years, in a sport contested by almost every nation. Swimming pays little, and his career is still short.",
+		"sv": "Fyra individuella guld vid OS i Paris 2024 och världsrekordet på 400 m medley som Phelps innehade i 15 år, i en idrott där nästan alla nationer tävlar. Simning betalar lite, och hans karriär är fortfarande kort."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Individual medley",
+		"sv": "Individuell medley"
+	},
+	"gender": "m",
+	"countries": ["FRA"],
+	"career": {
+		"start": 2021,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 91,
+			"rationale": {
+				"en": "Four individual golds across three strokes at one Olympics and both medley world records, over a still-short peak.",
+				"sv": "Fyra individuella guld i tre simsätt vid ett och samma OS och båda världsrekorden i medley, men toppperioden är ännu kort."
+			}
+		},
+		"longevity": {
+			"value": 64,
+			"rationale": {
+				"en": "World champion every year since 2022, but only about five seasons at the top so far.",
+				"sv": "Världsmästare varje år sedan 2022, men hittills bara omkring fem säsonger i toppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "A fully global, deep modern field in the medley, butterfly and breaststroke events.",
+				"sv": "En helt global, modern och bred konkurrens i medley, fjärilsim och bröstsim."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "Became France's breakout star of its home Olympics and is famous within swimming, but is not yet widely known beyond it.",
+				"sv": "Blev Frankrikes stora genombrottsstjärna vid hemma-OS och är berömd inom simningen, men ännu inte allmänt känd utanför den."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four individual gold medals at the 2024 Paris Olympics: 400 m IM, 200 m IM, 200 m butterfly and 200 m breaststroke.",
+				"sv": "Fyra individuella guld vid OS i Paris 2024: 400 m medley, 200 m medley, 200 m fjärilsim och 200 m bröstsim."
+			},
+			"source": "https://en.wikipedia.org/wiki/L%C3%A9on_Marchand"
+		},
+		{
+			"text": {
+				"en": "Broke Michael Phelps's 400 m IM world record in 2023 and set the 200 m IM world record in 2025.",
+				"sv": "Slog Michael Phelps världsrekord på 400 m medley 2023 och satte världsrekord på 200 m medley 2025."
+			},
+			"source": "https://en.wikipedia.org/wiki/L%C3%A9on_Marchand"
+		},
+		{
+			"text": {
+				"en": "Seven long-course world championship gold medals (2022, 2023, 2025).",
+				"sv": "Sju VM-guld på långbana (2022, 2023, 2025)."
+			},
+			"source": "https://en.wikipedia.org/wiki/L%C3%A9on_Marchand"
+		}
+	],
+	"wikipedia": {
+		"en": "Léon Marchand",
+		"sv": "Léon Marchand"
+	},
+	"image": {
+		"file": "Léon Marchand, 2023 Pac-12 Championships, 400 yard individual medley preliminaries - 3 March 2023.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:L%C3%A9on_Marchand,_2023_Pac-12_Championships,_400_yard_individual_medley_preliminaries_-_3_March_2023.jpg",
+		"author": "Tanis Coralee Leonhardi",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Tanis_Coralee_Leonhardi",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Léon Marchand, 2023 Pac-12 Championships, 400 yard individual medley preliminaries - 3 March 2023.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

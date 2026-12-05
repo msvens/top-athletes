@@ -1,0 +1,80 @@
+{
+	"id": "Q10494",
+	"slug": "alain-prost",
+	"name": "Alain Prost",
+	"summary": {
+		"en": "Four world titles and 51 Grand Prix wins against Senna, Piquet and Mansell. Motorsport pays very well, but only a small pool of drivers from a few dozen nations can realistically compete.",
+		"sv": "Fyra VM-titlar och 51 Grand Prix-segrar i konkurrens med Senna, Piquet och Mansell. Motorsport betalar mycket bra, men bara en liten krets förare från några dussin nationer har en realistisk chans att tävla."
+	},
+	"sport": "motorsport",
+	"discipline": {
+		"en": "Formula One",
+		"sv": "Formel 1"
+	},
+	"gender": "m",
+	"countries": ["FRA"],
+	"career": {
+		"start": 1980,
+		"end": 1993
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Four titles and 51 wins, a record at the time, but shared the top with Senna, Piquet and Mansell.",
+				"sv": "Fyra titlar och 51 segrar, då rekord, men delade toppen med Senna, Piquet och Mansell."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Won races in nearly every season from 1981 to 1993 and took titles eight years apart.",
+				"sv": "Vann lopp nästan varje säsong från 1981 till 1993 och tog titlar med åtta års mellanrum."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "The 1980s F1 grid was the world's car-racing elite, with several all-time greats at once.",
+				"sv": "1980-talets F1-fält var bilsportens världselit, med flera av de största genom tiderna samtidigt."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "'The Professor' and his rivalry with Senna made him one of the sport's defining figures.",
+				"sv": "'Professorn' och rivaliteten med Senna gjorde honom till en av sportens mest tongivande gestalter."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Formula One World Champion in 1985, 1986, 1989 and 1993.",
+				"sv": "Världsmästare i Formel 1 1985, 1986, 1989 och 1993."
+			},
+			"source": "https://en.wikipedia.org/wiki/Alain_Prost"
+		},
+		{
+			"text": {
+				"en": "51 Grand Prix wins, the record from 1987 until 2001.",
+				"sv": "51 Grand Prix-segrar, rekord från 1987 till 2001."
+			},
+			"source": "https://en.wikipedia.org/wiki/Alain_Prost"
+		}
+	],
+	"wikipedia": {
+		"en": "Alain Prost",
+		"sv": "Alain Prost"
+	},
+	"image": {
+		"file": "Festival automobile international 2015 - Photocall - 065 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2015_-_Photocall_-_065_(cropped).jpg",
+		"author": "Thesupermat",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Thesupermat",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Festival automobile international 2015 - Photocall - 065 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

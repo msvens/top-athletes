@@ -1,0 +1,83 @@
+{
+	"id": "Q312956",
+	"slug": "yuriy-sedykh",
+	"name": "Yuriy Sedykh",
+	"summary": {
+		"en": "Two Olympic hammer golds and a world record of 86.74 m that has stood since 1986. Athletics reaches almost every nation and has many practitioners, but its modest prize money holds him back.",
+		"sv": "Två OS-guld i slägga och ett världsrekord på 86,74 m som har stått sig sedan 1986. Friidrotten når nästan alla länder och har många utövare, men de måttliga prispengarna håller honom tillbaka."
+	},
+	"sport": "athletics",
+	"gender": "m",
+	"countries": ["URS"],
+	"career": {
+		"start": 1976,
+		"end": 1995
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Set a hammer world record that has lasted four decades and won Olympic and European titles, sharing the top with Litvinov.",
+				"sv": "Satte ett världsrekord i slägga som har stått sig i fyra decennier och vann OS- och EM-titlar, men delade toppen med Litvinov."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "Won global hammer medals from the 1976 Olympics to the 1991 World Championships, a span of fifteen years.",
+				"sv": "Tog globala medaljer i slägga från OS 1976 till VM 1991, ett spann på femton år."
+			}
+		},
+		"fieldDepth": {
+			"value": 72,
+			"rationale": {
+				"en": "The hammer was dominated by Soviet and Eastern Bloc throwers, and the 1984 boycott kept him from the Olympics.",
+				"sv": "Släggan dominerades av kastare från Sovjet och östblocket, och bojkotten 1984 höll honom borta från OS."
+			}
+		},
+		"culturalImpact": {
+			"value": 40,
+			"rationale": {
+				"en": "A legend among throwers, but little known outside athletics.",
+				"sv": "En legend bland kastare, men föga känd utanför friidrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic hammer gold in 1976 and 1980, and silver in 1988.",
+				"sv": "OS-guld i slägga 1976 och 1980, samt silver 1988."
+			},
+			"source": "https://en.wikipedia.org/wiki/Yuriy_Sedykh"
+		},
+		{
+			"text": {
+				"en": "World record of 86.74 m at the 1986 European Championships, unbroken since.",
+				"sv": "Världsrekord med 86,74 m vid EM 1986, oslaget sedan dess."
+			},
+			"source": "https://en.wikipedia.org/wiki/Yuriy_Sedykh"
+		},
+		{
+			"text": {
+				"en": "World champion in 1991 and European champion in 1978, 1982 and 1986.",
+				"sv": "Världsmästare 1991 och Europamästare 1978, 1982 och 1986."
+			},
+			"source": "https://en.wikipedia.org/wiki/Yuriy_Sedykh"
+		}
+	],
+	"wikipedia": {
+		"en": "Yuriy Sedykh",
+		"sv": "Jurij Sedych"
+	},
+	"image": {
+		"file": "Yuriy Sedykh 2012.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Yuriy_Sedykh_2012.jpg",
+		"author": "Nikolay Hetman",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Nikolay_Hetman&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Yuriy Sedykh 2012.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

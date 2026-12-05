@@ -1,0 +1,83 @@
+{
+	"id": "Q448054",
+	"slug": "hakuho-sho",
+	"name": "Hakuhō Shō",
+	"summary": {
+		"en": "A record 45 top-division titles, 13 more than any other yokozuna, and the most career wins. Sumo's tiny player pool, regional reach and modest pay hold him far back.",
+		"sv": "Rekordet på 45 titlar i högsta divisionen, 13 fler än någon annan yokozuna, och flest segrar under en karriär. Sumons mycket få utövare, regionala spridning och blygsamma ersättningar håller honom långt tillbaka."
+	},
+	"sport": "sumo",
+	"gender": "m",
+	"countries": ["MGL", "JPN"],
+	"career": {
+		"start": 2001,
+		"end": 2021
+	},
+	"scores": {
+		"peak": {
+			"value": 98,
+			"rationale": {
+				"en": "45 top-division titles, 16 of them perfect, and a 63-bout winning streak in 2010.",
+				"sv": "45 titlar i högsta divisionen, 16 av dem utan en enda förlust, och en segersvit på 63 matcher 2010."
+			}
+		},
+		"longevity": {
+			"value": 94,
+			"rationale": {
+				"en": "Yokozuna for 14 years (2007–2021), winning a perfect title in his final tournament.",
+				"sv": "Yokozuna i 14 år (2007–2021) och vann sin sista turnering utan en enda förlust."
+			}
+		},
+		"fieldDepth": {
+			"value": 82,
+			"rationale": {
+				"en": "A fully professional field, deepened by Mongolian rivals, but drawn from a small, mostly Japanese pool.",
+				"sv": "Helt professionell konkurrens, breddad av mongoliska rivaler, men hämtad ur en liten, främst japansk rekryteringsbas."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A national figure in Japan and Mongolia; little known outside the sport elsewhere.",
+				"sv": "En nationellt känd profil i Japan och Mongoliet; i övriga världen föga känd utanför idrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Record 45 top-division championships, including a record 16 with perfect records.",
+				"sv": "Rekordet på 45 mästartitlar i högsta divisionen, varav rekordmånga 16 utan förlust."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hakuhō_Shō"
+		},
+		{
+			"text": {
+				"en": "Record holder for career wins and top-division wins, the first to 1,000 top-division wins.",
+				"sv": "Rekordhållare i antal segrar totalt och i högsta divisionen, och först att nå 1 000 segrar i högsta divisionen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hakuhō_Shō"
+		},
+		{
+			"text": {
+				"en": "Won 63 consecutive bouts in 2010, the second-longest streak in sumo history.",
+				"sv": "Vann 63 matcher i rad 2010, den näst längsta sviten i sumons historia."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hakuhō_Shō"
+		}
+	],
+	"wikipedia": {
+		"en": "Hakuhō Shō",
+		"sv": "Hakuhō Shō"
+	},
+	"image": {
+		"file": "Hakuho May07.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Hakuho_May07.jpg",
+		"author": "Eckhard Pecher ( Arcimboldo )",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Arcimboldo",
+		"license": "CC BY 2.5",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+		"rendered": "Hakuho May07.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

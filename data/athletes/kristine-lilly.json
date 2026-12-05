@@ -1,0 +1,76 @@
+{
+	"id": "Q166207",
+	"slug": "kristine-lilly",
+	"name": "Kristine Lilly",
+	"summary": {
+		"en": "354 caps over 23 years, the most of any footballer, with two World Cups and two Olympic golds. Women's football has a huge, global player pool but far less money than the men's game.",
+		"sv": "354 landskamper under 23 år, flest av alla fotbollsspelare, samt två VM-guld och två OS-guld. Damfotbollen har en enorm, global spelarbas men betydligt mindre pengar än herrfotbollen."
+	},
+	"sport": "football",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1987,
+		"end": 2010
+	},
+	"scores": {
+		"peak": {
+			"value": 78,
+			"rationale": {
+				"en": "A key midfielder on the dominant US teams of the 1990s, but rarely seen as the world's single best player.",
+				"sv": "En nyckelspelare på mittfältet i 1990-talets dominanta amerikanska landslag, men sällan ansedd som världens allra bästa spelare."
+			}
+		},
+		"longevity": {
+			"value": 98,
+			"rationale": {
+				"en": "Played for the US from 1987 to 2010, appearing in five World Cups and winning medals at each.",
+				"sv": "Spelade för USA:s landslag 1987–2010, deltog i fem VM och tog medalj i vart och ett."
+			}
+		},
+		"fieldDepth": {
+			"value": 70,
+			"rationale": {
+				"en": "Much of her career came when few nations invested seriously in women's football.",
+				"sv": "En stor del av karriären inföll när få nationer satsade seriöst på damfotboll."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "Part of the 1999 World Cup team that put women's football on the US map, but overshadowed by teammates.",
+				"sv": "Ingick i VM-laget 1999 som satte damfotbollen på kartan i USA, men hamnade i skuggan av lagkamrater."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "354 international caps from 1987 to 2010, the most of any footballer, with 130 goals.",
+				"sv": "354 landskamper 1987–2010, flest av alla fotbollsspelare, och 130 mål."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kristine_Lilly"
+		},
+		{
+			"text": {
+				"en": "FIFA Women's World Cup winner in 1991 and 1999, and Olympic gold medallist in 1996 and 2004.",
+				"sv": "Världsmästare 1991 och 1999 och OS-guldmedaljör 1996 och 2004."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kristine_Lilly"
+		}
+	],
+	"wikipedia": {
+		"en": "Kristine Lilly",
+		"sv": "Kristine Lilly"
+	},
+	"image": {
+		"file": "Kristine Lilly 2015.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Kristine_Lilly_2015.jpg",
+		"author": "Jed Record",
+		"authorUrl": "https://www.flickr.com/people/127806741@N03",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Kristine Lilly 2015.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

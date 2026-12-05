@@ -1,0 +1,83 @@
+{
+	"id": "Q945877",
+	"slug": "harry-vardon",
+	"name": "Harry Vardon",
+	"summary": {
+		"en": "A record six Open Championships plus the 1900 U.S. Open. Golf pays richly and has many players, but fewer nations take it seriously, and he played in a small, almost purely British field.",
+		"sv": "Rekordmånga sex segrar i The Open Championship samt seger i US Open 1900. Golfen ger stora pengar och har många utövare, men färre nationer satsar seriöst på den, och han spelade i ett litet, nästan helt brittiskt startfält."
+	},
+	"sport": "golf",
+	"gender": "m",
+	"countries": ["GBR"],
+	"career": {
+		"start": 1890,
+		"end": 1920
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Best of the Great Triumvirate, with three Opens and a U.S. Open in 1896–1903, but Braid and Taylor each won five Opens in the same era.",
+				"sv": "Bäst i ”The Great Triumvirate”, med tre segrar i The Open och en i US Open 1896–1903, men Braid och Taylor vann vardera The Open fem gånger under samma epok."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Won Opens from 1896 to 1914 and was U.S. Open runner-up at 50 in 1920.",
+				"sv": "Vann The Open från 1896 till 1914 och blev tvåa i US Open 1920, 50 år gammal."
+			}
+		},
+		"fieldDepth": {
+			"value": 30,
+			"rationale": {
+				"en": "Pioneer era: a small field of British club professionals with few international contenders.",
+				"sv": "Pionjärtiden: ett litet startfält av brittiska klubbproffs med få internationella utmanare."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "Popularised the overlapping grip still used today, and his American tours spread golf in the United States.",
+				"sv": "Gjorde det överlappande greppet, som används än i dag, populärt, och hans Amerikaturnéer spred golfen i USA."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "A record six Open Championships: 1896, 1898, 1899, 1903, 1911 and 1914.",
+				"sv": "Rekordmånga sex segrar i The Open Championship:1896, 1898, 1899, 1903, 1911 och 1914."
+			},
+			"source": "https://en.wikipedia.org/wiki/Harry_Vardon"
+		},
+		{
+			"text": {
+				"en": "Won the 1900 U.S. Open during an exhibition tour of the United States.",
+				"sv": "Vann US Open 1900 under en uppvisningsturné i USA."
+			},
+			"source": "https://en.wikipedia.org/wiki/Harry_Vardon"
+		},
+		{
+			"text": {
+				"en": "The Vardon grip and the Vardon Trophy for the PGA Tour's lowest scoring average are named after him.",
+				"sv": "Vardongreppet och Vardon Trophy, för lägst snittscore på PGA-touren, är uppkallade efter honom."
+			},
+			"source": "https://en.wikipedia.org/wiki/Harry_Vardon"
+		}
+	],
+	"wikipedia": {
+		"en": "Harry Vardon",
+		"sv": "Harry Vardon"
+	},
+	"image": {
+		"file": "HarryVardon.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:HarryVardon.jpg",
+		"author": "Bain News Service",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "HarryVardon.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

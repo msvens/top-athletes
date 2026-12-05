@@ -1,0 +1,87 @@
+{
+	"id": "Q188502",
+	"slug": "sebastian-coe",
+	"name": "Sebastian Coe",
+	"summary": {
+		"en": "The only man to win successive Olympic 1500 m titles, with an 800 m world record that stood 16 years. Athletics reaches almost every nation, but pays modest prize money and his era was amateur.",
+		"sv": "Den ende man som tagit två raka OS-guld på 1 500 meter, med ett världsrekord på 800 meter som stod sig i 16 år. Friidrotten når nästan alla nationer, men ger blygsamma prispengar, och hans era var amatörernas."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Middle-distance running",
+		"sv": "Medeldistanslöpning"
+	},
+	"gender": "m",
+	"countries": ["GBR"],
+	"career": {
+		"start": 1977,
+		"end": 1990
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Set world records at 800 m, 1000 m, 1500 m and the mile, though Ovett and Cram shared the top with him.",
+				"sv": "Satte världsrekord på 800 meter, 1 000 meter, 1 500 meter och en engelsk mil, även om han delade toppen med Ovett och Cram."
+			}
+		},
+		"longevity": {
+			"value": 76,
+			"rationale": {
+				"en": "At the top from 1979 to 1986, with illness interrupting the middle of that span.",
+				"sv": "I toppen från 1979 till 1986, med ett avbrott för sjukdom mitt i perioden."
+			}
+		},
+		"fieldDepth": {
+			"value": 82,
+			"rationale": {
+				"en": "A strong but Cold War-era field, with the 1980 and 1984 Olympic boycotts removing some rivals.",
+				"sv": "Stark konkurrens men under kalla kriget, då OS-bojkotterna 1980 och 1984 tog bort en del rivaler."
+			}
+		},
+		"culturalImpact": {
+			"value": 75,
+			"rationale": {
+				"en": "His rivalry with Ovett gripped Britain, and he later led London 2012 and World Athletics.",
+				"sv": "Rivaliteten med Ovett trollband Storbritannien, och han ledde senare London-OS 2012 och World Athletics."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic 1500 m champion in 1980 and 1984, and 800 m silver medallist both times.",
+				"sv": "Olympisk mästare på 1 500 meter 1980 och 1984, och OS-silver på 800 meter båda gångerna."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sebastian_Coe"
+		},
+		{
+			"text": {
+				"en": "His 800 m world record of 1:41.73, set in 1981, stood for 16 years.",
+				"sv": "Hans världsrekord på 800 meter, 1.41,73 från 1981, stod sig i 16 år."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sebastian_Coe"
+		},
+		{
+			"text": {
+				"en": "Set world records at 800 m, 1500 m and the mile within 41 days in 1979.",
+				"sv": "Satte världsrekord på 800 meter, 1 500 meter och en engelsk mil inom 41 dagar 1979."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sebastian_Coe"
+		}
+	],
+	"wikipedia": {
+		"en": "Sebastian Coe",
+		"sv": "Sebastian Coe"
+	},
+	"image": {
+		"file": "Lord Coe - World Economic Forum Annual Meeting 2012 cropped.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Lord_Coe_-_World_Economic_Forum_Annual_Meeting_2012_cropped.jpg",
+		"author": "Lord_Coe_-_World_Economic_Forum_Annual_Meeting_2012.jpg : World Economic Forum derivative work: Connormah ( talk | contribs )",
+		"authorUrl": "https://commons.wikimedia.org/wiki/File:Lord_Coe_-_World_Economic_Forum_Annual_Meeting_2012.jpg",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Lord Coe - World Economic Forum Annual Meeting 2012 cropped.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

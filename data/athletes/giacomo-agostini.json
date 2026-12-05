@@ -1,0 +1,74 @@
+{
+	"id": "Q253450",
+	"slug": "giacomo-agostini",
+	"name": "Giacomo Agostini",
+	"summary": {
+		"en": "15 Grand Prix world titles and 122 wins, both still records. Motorcycle racing has a small player pool and few nations, and his era paid far less, which holds him back.",
+		"sv": "15 VM-titlar i Grand Prix och 122 segrar, båda fortfarande rekord. Roadracing har få utövare och få nationer, och under hans epok var pengarna betydligt mindre, vilket håller honom tillbaka."
+	},
+	"sport": "motorcycle-racing",
+	"gender": "m",
+	"countries": ["ITA"],
+	"career": {
+		"start": 1964,
+		"end": 1977
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Won the 500cc and 350cc titles every year from 1968 to 1972, often by huge margins.",
+				"sv": "Vann titlarna i både 500cc och 350cc varje år från 1968 till 1972, ofta med enorma marginaler."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Won world titles from 1966 to 1975, across a change from MV Agusta to Yamaha.",
+				"sv": "Vann VM-titlar från 1966 till 1975, även efter bytet från MV Agusta till Yamaha."
+			}
+		},
+		"fieldDepth": {
+			"value": 62,
+			"rationale": {
+				"en": "A thin, mostly European grid where his MV Agusta often faced no other factory team.",
+				"sv": "Ett tunt, mestadels europeiskt startfält där hans MV Agusta ofta saknade motstånd från andra fabriksstall."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "A celebrity in Italy and the defining rider of Grand Prix racing's early decades.",
+				"sv": "Kändis i Italien och den förare som mer än någon annan präglade Grand Prix-racingens första decennier."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "15 world titles: eight in 500cc (1966–1972, 1975) and seven in 350cc (1968–1974).",
+				"sv": "15 VM-titlar: åtta i 500cc (1966–1972, 1975) och sju i 350cc (1968–1974)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Giacomo_Agostini"
+		},
+		{
+			"text": {
+				"en": "122 Grand Prix wins, the most in the sport's history.",
+				"sv": "122 Grand Prix-segrar, flest i sportens historia."
+			},
+			"source": "https://en.wikipedia.org/wiki/Giacomo_Agostini"
+		},
+		{
+			"text": {
+				"en": "Ten Isle of Man TT wins.",
+				"sv": "Tio segrar i Isle of Man TT."
+			},
+			"source": "https://en.wikipedia.org/wiki/Giacomo_Agostini"
+		}
+	],
+	"wikipedia": {
+		"en": "Giacomo Agostini",
+		"sv": "Giacomo Agostini"
+	},
+	"researched": "2026-12-05"
+}

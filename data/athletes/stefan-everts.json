@@ -1,0 +1,80 @@
+{
+	"id": "Q709854",
+	"slug": "stefan-everts",
+	"name": "Stefan Everts",
+	"summary": {
+		"en": "A record ten motocross world titles across four classes and 101 Grand Prix wins. Motorcycle racing pays reasonably well but has a small player pool and few nations, which holds him back.",
+		"sv": "Rekordet tio VM-titlar i motocross i fyra klasser och 101 Grand Prix-segrar. Motorcykelsporten betalar hyggligt men har en liten utövarskara och få nationer, vilket håller honom tillbaka."
+	},
+	"sport": "motorcycle-racing",
+	"discipline": {
+		"en": "Motocross",
+		"sv": "Motocross"
+	},
+	"gender": "m",
+	"countries": ["BEL"],
+	"career": {
+		"start": 1988,
+		"end": 2006
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Six straight premier-class titles from 2001 to 2006, ending his career by winning almost every Grand Prix in 2006.",
+				"sv": "Sex raka titlar i den högsta klassen från 2001 till 2006, och avslutade karriären med att vinna nästan varje Grand Prix 2006."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "World titles spanning 1991 to 2006, across 125cc, 250cc, 500cc and MX1.",
+				"sv": "VM-titlar från 1991 till 2006, i 125cc, 250cc, 500cc och MX1."
+			}
+		},
+		"fieldDepth": {
+			"value": 82,
+			"rationale": {
+				"en": "A professional European-based field, though many top Americans raced supercross at home instead of the world championship.",
+				"sv": "Ett professionellt, europabaserat startfält, även om många av de främsta amerikanerna körde supercross på hemmaplan i stället för VM."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "A star in Belgium and the motocross world, but little known to the wider public.",
+				"sv": "En stjärna i Belgien och i motocrossvärlden, men föga känd för den breda allmänheten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Ten Motocross World Championships: 125cc (1991), 250cc (1995–1997), 500cc (2001, 2002) and MX1 (2003–2006).",
+				"sv": "Tio VM-titlar i motocross: 125cc (1991), 250cc (1995–1997), 500cc (2001, 2002) och MX1 (2003–2006)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Stefan_Everts"
+		},
+		{
+			"text": {
+				"en": "101 Grand Prix wins, the record until Jeffrey Herlings passed it in 2023.",
+				"sv": "101 Grand Prix-segrar, rekord tills Jeffrey Herlings passerade det 2023."
+			},
+			"source": "https://en.wikipedia.org/wiki/Stefan_Everts"
+		}
+	],
+	"wikipedia": {
+		"en": "Stefan Everts",
+		"sv": "Stefan Everts"
+	},
+	"image": {
+		"file": "Stefan Everts.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Stefan_Everts.jpg",
+		"author": "Michael on Picasa Web Albums",
+		"authorUrl": "http://picasaweb.google.com/ktm882",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Stefan Everts.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

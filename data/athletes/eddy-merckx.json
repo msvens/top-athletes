@@ -1,0 +1,81 @@
+{
+	"id": "Q103756",
+	"slug": "eddy-merckx",
+	"name": "Eddy Merckx",
+	"summary": {
+		"en": "525 wins, including 11 Grand Tours and 19 Monuments, the most dominant record in road cycling. The sport's modest player pool and few competing nations hold him back.",
+		"sv": "525 segrar, däribland 11 Grand Tours och 19 monument, den mest dominanta meritlistan i landsvägscykling. Sportens begränsade antal utövare och få tävlande nationer håller honom tillbaka."
+	},
+	"sport": "cycling",
+	"gender": "m",
+	"countries": ["BEL"],
+	"career": {
+		"start": 1965,
+		"end": 1978
+	},
+	"scores": {
+		"peak": {
+			"value": 99,
+			"rationale": {
+				"en": "Won Grand Tours, Monuments and world titles in the same seasons; nobody in cycling has come close to his win rate.",
+				"sv": "Vann Grand Tours, monument och VM-titlar under samma säsonger; ingen inom cyklingen har varit i närheten av hans segerprocent."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "Won major races every year from 1966 to 1976, from his first Milan–San Remo to his seventh.",
+				"sv": "Vann stora lopp varje år från 1966 till 1976, från sin första seger i Milano–San Remo till sin sjunde."
+			}
+		},
+		"fieldDepth": {
+			"value": 62,
+			"rationale": {
+				"en": "A professional peloton drawn almost entirely from a handful of Western European nations.",
+				"sv": "En proffsklunga hämtad nästan uteslutande från en handfull västeuropeiska länder."
+			}
+		},
+		"culturalImpact": {
+			"value": 75,
+			"rationale": {
+				"en": "'The Cannibal' is a Belgian national hero and cycling's universal byword for greatness.",
+				"sv": "'Kannibalen' är en belgisk nationalhjälte och cyklingens allmängiltiga sinnebild för storhet."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five Tours de France, five Giros d'Italia and one Vuelta a España: 11 Grand Tours.",
+				"sv": "Fem segrar i Tour de France, fem i Giro d'Italia och en i Vuelta a España: 11 Grand Tours."
+			},
+			"source": "https://en.wikipedia.org/wiki/Eddy_Merckx"
+		},
+		{
+			"text": {
+				"en": "19 Monument wins, including a record seven Milan–San Remos; the only rider to win each Monument at least twice.",
+				"sv": "19 segrar i monumenten, däribland rekordet sju i Milano–San Remo; den ende cyklisten som vunnit varje monument minst två gånger."
+			},
+			"source": "https://en.wikipedia.org/wiki/Eddy_Merckx"
+		},
+		{
+			"text": {
+				"en": "Three professional road world championships (1967, 1971, 1974) and the hour record in 1972.",
+				"sv": "Tre VM-guld i linjelopp för proffs (1967, 1971, 1974) och timrekordet 1972."
+			},
+			"source": "https://en.wikipedia.org/wiki/Eddy_Merckx"
+		},
+		{
+			"text": {
+				"en": "525 professional victories between 1965 and 1978.",
+				"sv": "525 segrar som proffs mellan 1965 och 1978."
+			},
+			"source": "https://en.wikipedia.org/wiki/Eddy_Merckx"
+		}
+	],
+	"wikipedia": {
+		"en": "Eddy Merckx",
+		"sv": "Eddy Merckx"
+	},
+	"researched": "2026-12-05"
+}

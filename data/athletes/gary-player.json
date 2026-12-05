@@ -1,0 +1,83 @@
+{
+	"id": "Q469721",
+	"slug": "gary-player",
+	"name": "Gary Player",
+	"summary": {
+		"en": "Nine majors and the career Grand Slam, with majors spanning 1959 to 1978. Golf pays richly and has many players, but fewer nations take it seriously, and he played before today's prize money.",
+		"sv": "Nio majorsegrar och en karriär-Grand Slam, med majortitlar från 1959 till 1978. Golfen betalar rikligt och har många utövare, men färre nationer satsar seriöst på den, och han spelade före dagens prispengar."
+	},
+	"sport": "golf",
+	"gender": "m",
+	"countries": ["RSA"],
+	"career": {
+		"start": 1953,
+		"end": 2009
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "A multiple major winner in the 1960s and 70s, but he shared the top with Nicklaus and Palmer.",
+				"sv": "Vann flera majortävlingar på 1960- och 70-talen, men delade tronen med Nicklaus och Palmer."
+			}
+		},
+		"longevity": {
+			"value": 93,
+			"rationale": {
+				"en": "Won majors across two decades, from the 1959 Open to the 1978 Masters, then nine senior majors.",
+				"sv": "Vann majortävlingar under två decennier, från The Open 1959 till Masters 1978, och därefter nio majors på seniortouren."
+			}
+		},
+		"fieldDepth": {
+			"value": 72,
+			"rationale": {
+				"en": "A mostly American and British Commonwealth field, deeper than the 1950s and close to Nicklaus's, but far short of today's global tour.",
+				"sv": "Ett startfält främst från USA och Brittiska samväldet, bredare än på 1950-talet och nära det Nicklaus mötte, men långt ifrån dagens globala tour."
+			}
+		},
+		"culturalImpact": {
+			"value": 75,
+			"rationale": {
+				"en": "Golf's first global traveller and a fitness pioneer, one of the 'Big Three' who brought the game to television.",
+				"sv": "Golfens första världsresenär och en pionjär inom fysträning, en av ”de tre stora” som förde sporten in i tv."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Nine major championships: three Masters, three Open Championships, two PGA Championships and one U.S. Open.",
+				"sv": "Nio majorsegrar: tre i Masters, tre i The Open Championship, två i PGA Championship och en i US Open."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gary_Player"
+		},
+		{
+			"text": {
+				"en": "Completed the career Grand Slam at the 1965 U.S. Open, the first non-American to do so.",
+				"sv": "Fullbordade sin karriär-Grand Slam i US Open 1965, som förste icke-amerikan."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gary_Player"
+		},
+		{
+			"text": {
+				"en": "Nine senior major championships and over 150 professional wins worldwide.",
+				"sv": "Nio majorsegrar på seniortouren och över 150 proffssegrar världen över."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gary_Player"
+		}
+	],
+	"wikipedia": {
+		"en": "Gary Player",
+		"sv": "Gary Player"
+	},
+	"image": {
+		"file": "All Black.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:All_Black.jpg",
+		"author": "Lady 11390",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Lady_11390&amp;action=edit&amp;redlink=1",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "All Black.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

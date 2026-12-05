@@ -1,0 +1,83 @@
+{
+	"id": "Q483837",
+	"slug": "luka-modric",
+	"name": "Luka Modrić",
+	"summary": {
+		"en": "Broke the Messi–Ronaldo Ballon d'Or run in 2018 and won six Champions Leagues with Real Madrid. Football has the biggest player pool, the most nations and the most money.",
+		"sv": "Bröt Messis och Ronaldos svit av Ballon d'Or 2018 och vann sex Champions League-titlar med Real Madrid. Fotbollen har flest utövare, flest nationer och mest pengar."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["CRO"],
+	"career": {
+		"start": 2003,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Ballon d'Or and World Cup Golden Ball in 2018, but mostly shared the top with Messi and Ronaldo.",
+				"sv": "Ballon d'Or och Guldbollen i VM 2018, men delade för det mesta toppen med Messi och Ronaldo."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "A world-class midfielder from around 2008 into his late thirties, still playing top-flight football at 41.",
+				"sv": "En mittfältare i världsklass från omkring 2008 till långt upp i 30-årsåldern, som fortfarande spelar i högsta divisionen vid 41."
+			}
+		},
+		"fieldDepth": {
+			"value": 100,
+			"rationale": {
+				"en": "The modern, fully global and fully professional men's game.",
+				"sv": "Modern, helt global och helt professionell herrfotboll."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "Croatia's greatest sporting icon, a refugee child who led a small nation to a World Cup final.",
+				"sv": "Kroatiens största idrottsikon, flyktingbarnet som ledde en liten nation till en VM-final."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "2018 Ballon d'Or and Golden Ball as best player at the 2018 World Cup, where Croatia reached the final.",
+				"sv": "Ballon d'Or 2018 och Guldbollen som bäste spelare i VM 2018, där Kroatien gick till final."
+			},
+			"source": "https://en.wikipedia.org/wiki/Luka_Modri%C4%87"
+		},
+		{
+			"text": {
+				"en": "Six UEFA Champions League titles with Real Madrid.",
+				"sv": "Sex Champions League-titlar med Real Madrid."
+			},
+			"source": "https://en.wikipedia.org/wiki/Luka_Modri%C4%87"
+		},
+		{
+			"text": {
+				"en": "Over 200 caps for Croatia, captaining them to World Cup medals in 2018 and 2022.",
+				"sv": "Över 200 landskamper för Kroatien, som han som lagkapten ledde till VM-medaljer 2018 och 2022."
+			},
+			"source": "https://en.wikipedia.org/wiki/Luka_Modri%C4%87"
+		}
+	],
+	"wikipedia": {
+		"en": "Luka Modrić",
+		"sv": "Luka Modrić"
+	},
+	"image": {
+		"file": "Luka Modric Croatia v Portugal 2 July 2026-055.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg",
+		"author": "Bryan Berlin",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Berlination",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Luka Modric Croatia v Portugal 2 July 2026-055.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q335798",
+	"slug": "sugar-ray-leonard",
+	"name": "Sugar Ray Leonard",
+	"summary": {
+		"en": "World titles in five weight classes, with wins over Benítez, Durán, Hearns and Hagler, in a sport fought in many nations with big purses for stars. His title fights were spread across sporadic comebacks.",
+		"sv": "Världstitlar i fem viktklasser, med segrar över Benítez, Durán, Hearns och Hagler, i en idrott som utövas i många nationer och ger stjärnorna stora börser. Hans titelmatcher var utspridda över sporadiska comebacker."
+	},
+	"sport": "boxing",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1977,
+		"end": 1997
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Beat Benítez, Durán, Hearns and Hagler, the best opposition of any fighter in his era.",
+				"sv": "Besegrade Benítez, Durán, Hearns och Hagler, det främsta motstånd någon boxare i hans epok mötte."
+			}
+		},
+		"longevity": {
+			"value": 70,
+			"rationale": {
+				"en": "Elite from 1979 to 1989, but eye injury and retirements left few fights in those years.",
+				"sv": "I eliten från 1979 till 1989, men en ögonskada och uppehåll då han lagt av gav få matcher under de åren."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A deep middleweight-range era, though split across rival sanctioning bodies.",
+				"sv": "En epok med stort djup i viktklasserna kring mellanvikt, men splittrad mellan rivaliserande boxningsförbund."
+			}
+		},
+		"culturalImpact": {
+			"value": 85,
+			"rationale": {
+				"en": "A mainstream star whose mega-fights defined boxing's pay-per-view era in the 1980s.",
+				"sv": "En stjärna för den breda publiken vars megamatcher definierade boxningens pay-per-view-era på 1980-talet."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "World champion in five weight classes and undisputed welterweight champion after beating Thomas Hearns in 1981.",
+				"sv": "Världsmästare i fem viktklasser och obestridd mästare i weltervikt efter segern över Thomas Hearns 1981."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sugar_Ray_Leonard"
+		},
+		{
+			"text": {
+				"en": "Beat Wilfred Benítez, Roberto Durán and Marvin Hagler in world title fights.",
+				"sv": "Besegrade Wilfred Benítez, Roberto Durán och Marvin Hagler i VM-titelmatcher."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sugar_Ray_Leonard"
+		},
+		{
+			"text": {
+				"en": "Olympic light welterweight champion in 1976 and named Boxer of the Decade for the 1980s.",
+				"sv": "OS-guld i lätt weltervikt 1976 och utsedd till 1980-talets boxare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sugar_Ray_Leonard"
+		}
+	],
+	"wikipedia": {
+		"en": "Sugar Ray Leonard",
+		"sv": "Sugar Ray Leonard"
+	},
+	"image": {
+		"file": "Sugar Ray Leonard.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Sugar_Ray_Leonard.jpg",
+		"author": "Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA",
+		"authorUrl": "https://www.flickr.com/people/36277035@N06",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Sugar Ray Leonard.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

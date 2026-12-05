@@ -1,0 +1,78 @@
+{
+	"id": "Q78489",
+	"slug": "niki-lauda",
+	"name": "Niki Lauda",
+	"summary": {
+		"en": "Three world titles, the last in 1984 after a near-fatal crash and a two-year retirement. Motorsport pays very well, but only a small pool of drivers from a few dozen nations can realistically compete.",
+		"sv": "Tre VM-titlar, den sista 1984 efter en nära nog dödlig krasch och två års uppehåll från sporten. Motorsport är mycket välbetalt, men bara en liten skara förare från några tiotal länder kan realistiskt vara med och tävla."
+	},
+	"sport": "motorsport",
+	"discipline": {
+		"en": "Formula One",
+		"sv": "Formel 1"
+	},
+	"gender": "m",
+	"countries": ["AUT"],
+	"career": {
+		"start": 1971,
+		"end": 1985
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "Dominant for Ferrari in 1975–1977 with two titles and 25 career wins, but shared the top with Hunt, Andretti and others.",
+				"sv": "Dominant för Ferrari 1975–1977, med två titlar och 25 segrar under karriären, men delade toppen med Hunt, Andretti och andra."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "Title winner across nine years, from 1975 to 1984, despite his 1976 burns and a two-year break.",
+				"sv": "Vann VM-titlar över ett spann på nio år, från 1975 till 1984, trots brännskadorna 1976 och ett tvåårigt uppehåll."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "The 1970s–80s F1 grid was the world's car-racing elite, if smaller and more European than today.",
+				"sv": "1970- och 80-talets startfält i F1 var världseliten inom bilsport, om än mindre och mer europeiskt än i dag."
+			}
+		},
+		"culturalImpact": {
+			"value": 80,
+			"rationale": {
+				"en": "His return six weeks after the Nürburgring fire became a famous sporting story, later told in the film Rush.",
+				"sv": "Comebacken sex veckor efter branden på Nürburgring blev en berömd idrottshistoria, senare skildrad i filmen Rush."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Formula One World Champion in 1975, 1977 and 1984.",
+				"sv": "Världsmästare i Formel 1 1975, 1977 och 1984."
+			},
+			"source": "https://en.wikipedia.org/wiki/Niki_Lauda"
+		},
+		{
+			"text": {
+				"en": "Raced again six weeks after his fiery 1976 Nürburgring crash and lost that title by one point.",
+				"sv": "Körde lopp igen sex veckor efter den brinnande kraschen på Nürburgring 1976 och förlorade titeln det året med en poäng."
+			},
+			"source": "https://en.wikipedia.org/wiki/Niki_Lauda"
+		},
+		{
+			"text": {
+				"en": "Beat teammate Alain Prost to the 1984 title by half a point, the smallest margin ever.",
+				"sv": "Slog stallkamraten Alain Prost i kampen om titeln 1984 med en halv poäng, den minsta marginalen någonsin."
+			},
+			"source": "https://en.wikipedia.org/wiki/Niki_Lauda"
+		}
+	],
+	"wikipedia": {
+		"en": "Niki Lauda",
+		"sv": "Niki Lauda"
+	},
+	"researched": "2026-12-05"
+}

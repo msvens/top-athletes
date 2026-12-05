@@ -1,0 +1,76 @@
+{
+	"id": "Q296473",
+	"slug": "laszlo-papp",
+	"name": "László Papp",
+	"summary": {
+		"en": "The first boxer to win three Olympic golds, then unbeaten as a professional. Boxing pays well and reaches many nations, but Hungary blocked his world-title fight, which caps his peak.",
+		"sv": "Den första boxaren att vinna tre OS-guld, därefter obesegrad som proffs. Boxningen betalar bra och når många nationer, men Ungern stoppade hans VM-titelmatch, vilket sätter ett tak för toppnivån."
+	},
+	"sport": "boxing",
+	"gender": "m",
+	"countries": ["HUN"],
+	"career": {
+		"start": 1948,
+		"end": 1964
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Olympic champion in 1948, 1952 and 1956, then 27–0–2 as a professional and European champion.",
+				"sv": "Olympisk mästare 1948, 1952 och 1956, därefter 27–0–2 som proffs och europamästare."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "At the top of amateur and then European professional boxing from 1948 to 1964.",
+				"sv": "I toppen av amatörboxningen och sedan den europeiska proffsboxningen från 1948 till 1964."
+			}
+		},
+		"fieldDepth": {
+			"value": 60,
+			"rationale": {
+				"en": "Post-war amateur fields, and Hungary's regime kept him from facing the world's best professionals.",
+				"sv": "Amatörkonkurrens under efterkrigstiden, och Ungerns regim hindrade honom från att möta världens bästa proffs."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A national icon in Hungary and a legend of Olympic boxing.",
+				"sv": "Nationalikon i Ungern och en legend inom den olympiska boxningen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic gold medals in 1948, 1952 and 1956, the first boxer to win three.",
+				"sv": "OS-guld 1948, 1952 och 1956, som första boxare att vinna tre."
+			},
+			"source": "https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_Papp"
+		},
+		{
+			"text": {
+				"en": "Unbeaten professional record of 27 wins and 2 draws, with the European middleweight title from 1962.",
+				"sv": "Obesegrad som proffs med 27 segrar och 2 oavgjorda, och europamästare i mellanvikt från 1962."
+			},
+			"source": "https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_Papp"
+		}
+	],
+	"wikipedia": {
+		"en": "László Papp",
+		"sv": "László Papp (boxare)"
+	},
+	"image": {
+		"file": "Bundesarchiv Bild 183-34311-0001, Laslo Papp.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-34311-0001,_Laslo_Papp.jpg",
+		"author": "Unknown",
+		"authorUrl": null,
+		"license": "CC BY-SA 3.0 de",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+		"rendered": "Bundesarchiv Bild 183-34311-0001, Laslo Papp.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

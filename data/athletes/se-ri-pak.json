@@ -1,0 +1,83 @@
+{
+	"id": "Q264816",
+	"slug": "se-ri-pak",
+	"name": "Se-ri Pak",
+	"summary": {
+		"en": "Five majors, two as a 20-year-old rookie, in the era of Sörenstam and Webb. Women's golf pays modestly and draws few nations, and she shared the top rather than ruled it.",
+		"sv": "Fem majors, varav två som 20-årig nykomling, under Sörenstams och Webbs era. Damgolfen betalar blygsamt och lockar få nationer, och hon delade toppen snarare än härskade över den."
+	},
+	"sport": "golf",
+	"gender": "f",
+	"countries": ["KOR"],
+	"career": {
+		"start": 1996,
+		"end": 2016
+	},
+	"scores": {
+		"peak": {
+			"value": 84,
+			"rationale": {
+				"en": "Won five majors from 1998 to 2006 but never held the top spot, which Sörenstam and Webb shared.",
+				"sv": "Vann fem majors från 1998 till 2006 men var aldrig etta, en position som Sörenstam och Webb delade på."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "A major winner and regular contender from 1998 to 2003, with a late major win in 2006.",
+				"sv": "Majorvinnare och ständig utmanare från 1998 till 2003, med en sen majorseger 2006."
+			}
+		},
+		"fieldDepth": {
+			"value": 84,
+			"rationale": {
+				"en": "A strong professional LPGA, though narrower than today's field before the Korean and Asian wave she started.",
+				"sv": "En stark professionell LPGA-tour, men med smalare startfält än i dag, före den koreanska och asiatiska våg som hon startade."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "A national hero in South Korea whose 1998 U.S. Open win inspired a generation of Korean women golfers.",
+				"sv": "Nationalhjälte i Sydkorea, vars seger i US Open 1998 inspirerade en generation koreanska kvinnliga golfare."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five major championships: the LPGA Championship (1998, 2002, 2006), the 1998 U.S. Women's Open and the 2001 Women's British Open.",
+				"sv": "Fem majortitlar: LPGA Championship (1998, 2002, 2006), U.S. Women's Open 1998 och Women's British Open 2001."
+			},
+			"source": "https://en.wikipedia.org/wiki/Pak_Se-ri"
+		},
+		{
+			"text": {
+				"en": "Won the 1998 U.S. Women's Open at 20 after a 20-hole playoff, then its youngest champion.",
+				"sv": "Vann U.S. Women's Open 1998 vid 20 års ålder efter ett särspel över 20 hål, och blev då tävlingens yngsta mästare dittills."
+			},
+			"source": "https://en.wikipedia.org/wiki/Pak_Se-ri"
+		},
+		{
+			"text": {
+				"en": "25 LPGA Tour wins and induction into the World Golf Hall of Fame in 2007.",
+				"sv": "25 segrar på LPGA-touren och invald i World Golf Hall of Fame 2007."
+			},
+			"source": "https://en.wikipedia.org/wiki/Pak_Se-ri"
+		}
+	],
+	"wikipedia": {
+		"en": "Pak Se-ri",
+		"sv": "Se-ri Pak"
+	},
+	"image": {
+		"file": "2009 LPGA Championship - Se-ri Pak (2).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:2009_LPGA_Championship_-_Se-ri_Pak_(2).jpg",
+		"author": "Keith Allison",
+		"authorUrl": "https://www.flickr.com/photos/27003603@N00",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "2009 LPGA Championship - Se-ri Pak (2).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

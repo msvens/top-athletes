@@ -1,0 +1,83 @@
+{
+	"id": "Q44068",
+	"slug": "dirk-nowitzki",
+	"name": "Dirk Nowitzki",
+	"summary": {
+		"en": "An MVP, a title and Finals MVP in 2011, and over 31,000 points in 21 seasons, in a sport with a huge player pool and the richest league. Basketball's narrower international reach holds him back.",
+		"sv": "MVP-titel, mästerskap och final-MVP 2011 samt över 31 000 poäng på 21 säsonger, i en idrott med en enorm mängd utövare och den rikaste ligan. Att basketen har en smalare internationell räckvidd håller honom tillbaka."
+	},
+	"sport": "basketball",
+	"gender": "m",
+	"countries": ["GER"],
+	"career": {
+		"start": 1998,
+		"end": 2019
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "2007 MVP and 2011 champion and Finals MVP, but rarely the league's clear best player.",
+				"sv": "MVP 2007 samt mästare och final-MVP 2011, men sällan ligans klart bästa spelare."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "Twelve All-NBA selections from 2001 to 2012 and 21 seasons with one franchise.",
+				"sv": "Uttagen i All-NBA tolv gånger mellan 2001 och 2012 och 21 säsonger i samma klubb."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "A modern, increasingly international NBA with players from every continent.",
+				"sv": "Ett modernt och alltmer internationellt NBA med spelare från alla världsdelar."
+			}
+		},
+		"culturalImpact": {
+			"value": 75,
+			"rationale": {
+				"en": "Europe's biggest basketball star and a German icon who changed how big men play.",
+				"sv": "Europas största basketstjärna och en tysk ikon som förändrade storspelarnas sätt att spela."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "NBA champion and Finals MVP with the Dallas Mavericks in 2011.",
+				"sv": "NBA-mästare och final-MVP med Dallas Mavericks 2011."
+			},
+			"source": "https://en.wikipedia.org/wiki/Dirk_Nowitzki"
+		},
+		{
+			"text": {
+				"en": "NBA MVP in 2007, 14 All-Star and 12 All-NBA selections.",
+				"sv": "MVP i NBA 2007, 14 gånger uttagen till All-Star och 12 gånger till All-NBA."
+			},
+			"source": "https://en.wikipedia.org/wiki/Dirk_Nowitzki"
+		},
+		{
+			"text": {
+				"en": "Scored 31,560 points, the first international player past 30,000.",
+				"sv": "Gjorde 31 560 poäng och var den förste internationella spelaren att passera 30 000."
+			},
+			"source": "https://en.wikipedia.org/wiki/Dirk_Nowitzki"
+		}
+	],
+	"wikipedia": {
+		"en": "Dirk Nowitzki",
+		"sv": "Dirk Nowitzki"
+	},
+	"image": {
+		"file": "Dirk Nowitzki - 2019202181209 2019-07-21 Champions for Charity - 1829 - B70I1864.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Dirk_Nowitzki_-_2019202181209_2019-07-21_Champions_for_Charity_-_1829_-_B70I1864.jpg",
+		"author": "Sven Mandel",
+		"authorUrl": null,
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Dirk Nowitzki - 2019202181209 2019-07-21 Champions for Charity - 1829 - B70I1864.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

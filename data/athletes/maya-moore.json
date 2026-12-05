@@ -1,0 +1,83 @@
+{
+	"id": "Q609527",
+	"slug": "maya-moore",
+	"name": "Maya Moore",
+	"summary": {
+		"en": "Four WNBA titles in seven seasons, an MVP and two Olympic golds before leaving at her peak. Women's basketball pays modestly and draws fewer nations than the most global sports, which holds her back.",
+		"sv": "Fyra WNBA-titlar på sju säsonger, en MVP-utmärkelse och två OS-guld innan hon slutade på toppen. Dambasketen betalar blygsamt och lockar färre nationer än de mest globala idrotterna, vilket håller henne tillbaka."
+	},
+	"sport": "basketball",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 2011,
+		"end": 2018
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "2014 WNBA MVP and the leader of a Lynx dynasty with four titles, though she shared the top with Parker and Taurasi.",
+				"sv": "MVP i WNBA 2014 och ledare för en Lynx-dynasti med fyra titlar, även om hon delade tronen med Parker och Taurasi."
+			}
+		},
+		"longevity": {
+			"value": 70,
+			"rationale": {
+				"en": "Eight elite WNBA seasons from 2011 to 2018 before stepping away in her prime.",
+				"sv": "Åtta säsonger på elitnivå i WNBA från 2011 till 2018 innan hon klev av under sina bästa år."
+			}
+		},
+		"fieldDepth": {
+			"value": 82,
+			"rationale": {
+				"en": "A professional WNBA and strong European leagues, though the US dominated and few nations contended.",
+				"sv": "Ett professionellt WNBA och starka europeiska ligor, även om USA dominerade och få nationer var med i toppstriden."
+			}
+		},
+		"culturalImpact": {
+			"value": 70,
+			"rationale": {
+				"en": "Left basketball at her peak to free a wrongly convicted man, making her known well beyond the sport.",
+				"sv": "Lämnade basketen på toppen för att få en oskyldigt dömd man fri, vilket gjorde henne känd långt utanför idrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four WNBA championships with the Minnesota Lynx (2011, 2013, 2015, 2017).",
+				"sv": "Fyra WNBA-titlar med Minnesota Lynx (2011, 2013, 2015, 2017)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Maya_Moore"
+		},
+		{
+			"text": {
+				"en": "2014 WNBA MVP, 2013 Finals MVP and 2011 Rookie of the Year.",
+				"sv": "MVP i WNBA 2014, MVP i finalserien 2013 och årets rookie 2011."
+			},
+			"source": "https://en.wikipedia.org/wiki/Maya_Moore"
+		},
+		{
+			"text": {
+				"en": "Olympic gold medals in 2012 and 2016, and two unbeaten NCAA title seasons with UConn.",
+				"sv": "OS-guld 2012 och 2016, samt två obesegrade säsonger med NCAA-titel med UConn."
+			},
+			"source": "https://en.wikipedia.org/wiki/Maya_Moore"
+		}
+	],
+	"wikipedia": {
+		"en": "Maya Moore",
+		"sv": "Maya Moore"
+	},
+	"image": {
+		"file": "Maya Moore UConn.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Maya_Moore_UConn.jpg",
+		"author": "Sphilbrick",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Sphilbrick",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Maya Moore UConn.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

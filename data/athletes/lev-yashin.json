@@ -1,0 +1,83 @@
+{
+	"id": "Q167828",
+	"slug": "lev-yashin",
+	"name": "Lev Yashin",
+	"summary": {
+		"en": "The only goalkeeper to win the Ballon d'Or, with Euro 1960 and Olympic gold for the Soviet Union, in the sport with the most players, nations and money. Goalkeepers rarely dominate games like great outfield players.",
+		"sv": "Den enda målvakten som vunnit Ballon d'Or, med EM-guld 1960 och OS-guld för Sovjetunionen, i idrotten med flest utövare, flest nationer och mest pengar. Målvakter dominerar sällan matcher på samma sätt som stora utespelare."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["URS"],
+	"career": {
+		"start": 1950,
+		"end": 1970
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Widely rated the best goalkeeper of his era, winning the 1963 Ballon d'Or, Euro 1960 and 1956 Olympic gold.",
+				"sv": "Allmänt ansedd som sin tids bästa målvakt, med Ballon d'Or 1963, EM-guld 1960 och OS-guld 1956."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "World-class from the mid-1950s to the late 1960s, playing three World Cups and twenty seasons for Dynamo Moscow.",
+				"sv": "I världsklass från mitten av 1950-talet till slutet av 1960-talet, med tre VM-slutspel och tjugo säsonger i Dynamo Moskva."
+			}
+		},
+		"fieldDepth": {
+			"value": 70,
+			"rationale": {
+				"en": "A mid-century field centred on Europe and South America, before the modern global, fully professional game.",
+				"sv": "Konkurrensen vid mitten av 1900-talet var koncentrerad till Europa och Sydamerika, före den moderna, globala och helt professionella fotbollen."
+			}
+		},
+		"culturalImpact": {
+			"value": 80,
+			"rationale": {
+				"en": "'The Black Spider' changed goalkeeping by commanding his area and gave his name to the Ballon d'Or goalkeeper award.",
+				"sv": "'Svarta spindeln' förändrade målvaktsspelet genom att härska i sitt straffområde och har gett namn åt Ballon d'Or-galans målvaktspris."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Ballon d'Or in 1963, the only goalkeeper ever to win it.",
+				"sv": "Ballon d'Or 1963, som den enda målvakten någonsin."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lev_Yashin"
+		},
+		{
+			"text": {
+				"en": "Won the 1960 European Championship and 1956 Olympic gold with the Soviet Union.",
+				"sv": "Vann EM-guld 1960 och OS-guld 1956 med Sovjetunionen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lev_Yashin"
+		},
+		{
+			"text": {
+				"en": "Five Soviet league titles with Dynamo Moscow and, per FIFA, over 150 penalties saved.",
+				"sv": "Fem sovjetiska ligatitlar med Dynamo Moskva och, enligt FIFA, över 150 räddade straffar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lev_Yashin"
+		}
+	],
+	"wikipedia": {
+		"en": "Lev Yashin",
+		"sv": "Lev Jasjin"
+	},
+	"image": {
+		"file": "Lev Yashin 1966.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Lev_Yashin_1966.jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Lev Yashin 1966.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

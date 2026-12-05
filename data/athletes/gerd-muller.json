@@ -1,0 +1,83 @@
+{
+	"id": "Q43744",
+	"slug": "gerd-muller",
+	"name": "Gerd Müller",
+	"summary": {
+		"en": "68 goals in 62 internationals, the 1974 World Cup winner and 365 Bundesliga goals, in the sport with the most players, nations and money. His career predates TV money.",
+		"sv": "68 mål på 62 landskamper, VM-guld 1974 och 365 mål i Bundesliga, i idrotten med flest utövare, nationer och mest pengar. Karriären inföll före tv-pengarnas tid."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["GER"],
+	"career": {
+		"start": 1963,
+		"end": 1981
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Unmatched scorer with 85 goals in 1972 and winners in the Euro and World Cup finals, but only one Ballon d'Or.",
+				"sv": "Oöverträffad målskytt med 85 mål 1972 och segermål i både EM- och VM-finalen, men bara en Ballon d'Or."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "Bundesliga top scorer seven times between 1967 and 1978, with three straight European Cups.",
+				"sv": "Skyttekung i Bundesliga sju gånger mellan 1967 och 1978, och tre raka titlar i Europacupen för mästarlag."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "A strong 1970s field, but narrower and less professional than the modern global game.",
+				"sv": "Stark konkurrens på 1970-talet, men smalare och mindre professionell än i dagens globala fotboll."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "'Der Bomber', the defining German striker and the archetype of the penalty-box goalscorer.",
+				"sv": "'Der Bomber', den tyske anfallaren framför andra och urtypen för målskytten i straffområdet."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "1974 World Cup winner, scoring the winner in the final, and 1972 European champion.",
+				"sv": "Världsmästare 1974, med segermålet i finalen, och europamästare 1972."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gerd_Müller"
+		},
+		{
+			"text": {
+				"en": "365 Bundesliga goals, the league record, and three European Cups with Bayern Munich (1974–1976).",
+				"sv": "365 mål i Bundesliga, ligarekord, och tre titlar i Europacupen för mästarlag med Bayern München (1974–1976)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gerd_Müller"
+		},
+		{
+			"text": {
+				"en": "Ballon d'Or 1970 and Golden Boot at the 1970 World Cup with 10 goals.",
+				"sv": "Ballon d'Or 1970 och Guldskon som skyttekung i VM 1970 med 10 mål."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gerd_Müller"
+		}
+	],
+	"wikipedia": {
+		"en": "Gerd Müller",
+		"sv": "Gerd Müller"
+	},
+	"image": {
+		"file": "Gerd Müller c1973 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Gerd_M%C3%BCller_c1973_(cropped).jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Gerd Müller c1973 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

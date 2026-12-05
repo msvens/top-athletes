@@ -1,0 +1,83 @@
+{
+	"id": "Q2690977",
+	"slug": "inbee-park",
+	"name": "Inbee Park",
+	"summary": {
+		"en": "Six majors in three years, including three in a row in 2013, and the 2016 Olympic gold. Women's golf pays modestly and draws few nations, and her peak was short.",
+		"sv": "Sex majorsegrar på tre år, varav tre raka 2013, och OS-guld 2016. Damgolfen betalar måttligt och lockar få nationer, och hennes storhetstid var kort."
+	},
+	"sport": "golf",
+	"gender": "f",
+	"countries": ["KOR"],
+	"career": {
+		"start": 2006,
+		"end": 2022
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Won six majors from 2013 to 2015, including the first three of 2013, and held world No. 1 for most of that span.",
+				"sv": "Vann sex majors 2013–2015, däribland de tre första 2013, och var världsetta under större delen av perioden."
+			}
+		},
+		"longevity": {
+			"value": 72,
+			"rationale": {
+				"en": "A 2008 U.S. Open win, then about five years at or near the top from 2012 to 2016, with a brief No. 1 return in 2018.",
+				"sv": "Seger i U.S. Open 2008, därefter omkring fem år i eller nära toppen 2012–2016, med en kort återkomst som världsetta 2018."
+			}
+		},
+		"fieldDepth": {
+			"value": 92,
+			"rationale": {
+				"en": "A deep, fully global modern LPGA with strong Korean, Japanese, American and European fields.",
+				"sv": "En modern, helt global LPGA-tour med stor bredd och starka koreanska, japanska, amerikanska och europeiska spelare."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A star in South Korea and the first Olympic women's golf champion in over a century.",
+				"sv": "En stjärna i Sydkorea och den första olympiska mästaren i damgolf på över hundra år."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven major championships, including three straight in 2013: the Kraft Nabisco, LPGA Championship and U.S. Women's Open.",
+				"sv": "Sju majortitlar, däribland tre raka 2013: Kraft Nabisco, LPGA Championship och U.S. Women's Open."
+			},
+			"source": "https://en.wikipedia.org/wiki/Inbee_Park"
+		},
+		{
+			"text": {
+				"en": "Olympic gold medal at Rio 2016, golf's first Olympic title since 1900.",
+				"sv": "OS-guld i Rio 2016, golfens första OS-titel sedan 1900."
+			},
+			"source": "https://en.wikipedia.org/wiki/Inbee_Park"
+		},
+		{
+			"text": {
+				"en": "21 LPGA Tour wins and four spells as world No. 1 between 2013 and 2018.",
+				"sv": "21 segrar på LPGA-touren och fyra perioder som världsetta mellan 2013 och 2018."
+			},
+			"source": "https://en.wikipedia.org/wiki/Inbee_Park"
+		}
+	],
+	"wikipedia": {
+		"en": "Inbee Park",
+		"sv": "Inbee Park"
+	},
+	"image": {
+		"file": "2009 LPGA Championship - Inbee Park (2).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:2009_LPGA_Championship_-_Inbee_Park_(2).jpg",
+		"author": "Keith Allison",
+		"authorUrl": "https://www.flickr.com/photos/27003603@N00",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "2009 LPGA Championship - Inbee Park (2).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

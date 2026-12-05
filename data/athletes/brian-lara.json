@@ -1,0 +1,87 @@
+{
+	"id": "Q202877",
+	"slug": "brian-lara",
+	"name": "Brian Lara",
+	"summary": {
+		"en": "Holds the highest scores in both Test (400*) and first-class cricket (501*), carrying a declining West Indies side. Cricket has a large player pool and good pay, but few nations play it seriously.",
+		"sv": "Har de högsta noteringarna i både testcricket (400*) och förstaklasscricket (501*) och bar ett västindiskt landslag på nedgång. Cricket har många utövare och bra betalt, men få nationer spelar det på allvar."
+	},
+	"sport": "cricket",
+	"discipline": {
+		"en": "Batter",
+		"sv": "Slagman"
+	},
+	"gender": "m",
+	"countries": ["TTO"],
+	"career": {
+		"start": 1990,
+		"end": 2007
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Produced the era's biggest innings and carried a weak side, but shared the top batting tier with Tendulkar, Ponting and Kallis.",
+				"sv": "Stod för epokens största innings och bar ett svagt lag, men delade den översta nivån bland slagmännen med Tendulkar, Ponting och Kallis."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "A world-class Test batter from 1993 until his retirement in 2007.",
+				"sv": "Slagman i världsklass i testcricket från 1993 tills karriären avslutades 2007."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "A professional era with strong bowling attacks, but Test cricket was still played seriously by only about ten nations.",
+				"sv": "En professionell epok med starka kastaruppställningar, men testcricket spelades fortfarande på allvar av bara ett tiotal nationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 75,
+			"rationale": {
+				"en": "A Caribbean icon whose record innings made him one of cricket's most famous names worldwide.",
+				"sv": "En karibisk ikon vars rekordinnings gjorde honom till ett av crickets mest berömda namn världen över."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Highest Test innings of 400 not out, against England in 2004.",
+				"sv": "Högsta inningsnoteringen i testcricket, 400 utan att bli utslagen, mot England 2004."
+			},
+			"source": "https://en.wikipedia.org/wiki/Brian_Lara"
+		},
+		{
+			"text": {
+				"en": "Highest first-class innings of 501 not out, for Warwickshire in 1994.",
+				"sv": "Högsta inningsnoteringen i förstaklasscricket, 501 utan att bli utslagen, för Warwickshire 1994."
+			},
+			"source": "https://en.wikipedia.org/wiki/Brian_Lara"
+		},
+		{
+			"text": {
+				"en": "11,953 Test runs, a world record at the time of his retirement.",
+				"sv": "11 953 runs i testcricket, världsrekord när karriären avslutades."
+			},
+			"source": "https://en.wikipedia.org/wiki/Brian_Lara"
+		}
+	],
+	"wikipedia": {
+		"en": "Brian Lara",
+		"sv": "Brian Lara"
+	},
+	"image": {
+		"file": "Lord's Bicentenary Anniversary Match - Brian Lara (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Lord%27s_Bicentenary_Anniversary_Match_-_Brian_Lara_(cropped).jpg",
+		"author": "p_a_h",
+		"authorUrl": null,
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Lord's Bicentenary Anniversary Match - Brian Lara (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

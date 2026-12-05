@@ -1,0 +1,83 @@
+{
+	"id": "Q232666",
+	"slug": "kerri-walsh-jennings",
+	"name": "Kerri Walsh Jennings",
+	"summary": {
+		"en": "Three straight Olympic golds and three world titles with Misty May-Treanor, plus a record 112-match winning streak. Beach volleyball has many nations but modest prize money, which holds her back.",
+		"sv": "Tre raka OS-guld och tre VM-titlar med Misty May-Treanor, plus en rekordsvit på 112 vunna matcher. Beachvolleyn har många nationer men blygsamma prispengar, vilket håller henne tillbaka."
+	},
+	"sport": "beach-volleyball",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 2001,
+		"end": 2021
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Won Olympic gold in 2004, 2008 and 2012 without losing a match, plus 112 straight match wins.",
+				"sv": "Vann OS-guld 2004, 2008 och 2012 utan att förlora en match, plus 112 raka matchsegrar."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "Elite from 2002 to 2016, adding Olympic bronze with April Ross in her fifth Games.",
+				"sv": "I eliten från 2002 till 2016, och tog dessutom OS-brons med April Ross i sitt femte OS."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A global professional field led by Brazil, the US, China and Germany, slightly thinner than today's.",
+				"sv": "Global proffskonkurrens med Brasilien, USA, Kina och Tyskland i spetsen, något tunnare än dagens."
+			}
+		},
+		"culturalImpact": {
+			"value": 68,
+			"rationale": {
+				"en": "Beach volleyball's most famous player, well known in the US through her Olympic runs.",
+				"sv": "Beachvolleyns mest berömda spelare, välkänd i USA genom sina OS-framgångar."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in 2004, 2008 and 2012 with Misty May-Treanor, and bronze in 2016 with April Ross.",
+				"sv": "Olympisk mästare 2004, 2008 och 2012 med Misty May-Treanor, och brons 2016 med April Ross."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kerri_Walsh_Jennings"
+		},
+		{
+			"text": {
+				"en": "World champion in 2003, 2005 and 2007.",
+				"sv": "Världsmästare 2003, 2005 och 2007."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kerri_Walsh_Jennings"
+		},
+		{
+			"text": {
+				"en": "112 consecutive match wins and 19 straight tournament titles in 2007–2008.",
+				"sv": "112 raka matchsegrar och 19 raka turneringssegrar 2007–2008."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kerri_Walsh_Jennings"
+		}
+	],
+	"wikipedia": {
+		"en": "Kerri Walsh Jennings",
+		"sv": "Kerri Walsh Jennings"
+	},
+	"image": {
+		"file": "Kerri Walsh 2007.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Kerri_Walsh_2007.jpg",
+		"author": "Jasonschock",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Jasonschock&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Kerri Walsh 2007.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

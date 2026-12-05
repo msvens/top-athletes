@@ -1,0 +1,87 @@
+{
+	"id": "Q21005673",
+	"slug": "caeleb-dressel",
+	"name": "Caeleb Dressel",
+	"summary": {
+		"en": "Nine Olympic golds, five of them in Tokyo, and 15 long-course world titles as the best sprinter of his era. Swimming reaches nearly every nation but pays its stars little.",
+		"sv": "Nio OS-guld, varav fem i Tokyo, och 15 VM-guld på långbana som sin generations bästa sprinter. Simningen når nästan alla nationer men betalar sina stjärnor lite."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Sprint freestyle and butterfly",
+		"sv": "Sprint i frisim och fjärilsim"
+	},
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 2015,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Seven world titles in 2017, six in 2019 and five Olympic golds in 2021, an intense but brief peak.",
+				"sv": "Sju VM-guld 2017, sex 2019 och fem OS-guld 2021, en intensiv men kort toppperiod."
+			}
+		},
+		"longevity": {
+			"value": 70,
+			"rationale": {
+				"en": "Dominant from 2017 to 2021, then a 2022 break and mainly relay medals since.",
+				"sv": "Dominant 2017–2021, därefter ett uppehåll 2022 och sedan dess främst medaljer i lagkapp."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "Men's sprinting is the deepest, most global part of modern swimming.",
+				"sv": "Herrsprinten är den bredaste och mest globala delen av modern simning."
+			}
+		},
+		"culturalImpact": {
+			"value": 52,
+			"rationale": {
+				"en": "Swimming's biggest star after Phelps for a time, but little known outside Olympic years.",
+				"sv": "Under en period simningens största stjärna efter Phelps, men föga känd utanför OS-åren."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Nine Olympic gold medals (2016–2024), including the 50 m and 100 m freestyle and 100 m butterfly in Tokyo.",
+				"sv": "Nio OS-guld (2016–2024), bland annat på 50 m och 100 m frisim och 100 m fjärilsim i Tokyo."
+			},
+			"source": "https://en.wikipedia.org/wiki/Caeleb_Dressel"
+		},
+		{
+			"text": {
+				"en": "Seven golds at the 2017 World Championships and six in 2019.",
+				"sv": "Sju guld vid VM 2017 och sex 2019."
+			},
+			"source": "https://en.wikipedia.org/wiki/Caeleb_Dressel"
+		},
+		{
+			"text": {
+				"en": "Holds the long-course 100 m butterfly world record.",
+				"sv": "Innehar världsrekordet på 100 m fjärilsim i långbana."
+			},
+			"source": "https://en.wikipedia.org/wiki/Caeleb_Dressel"
+		}
+	],
+	"wikipedia": {
+		"en": "Caeleb Dressel",
+		"sv": "Caeleb Dressel"
+	},
+	"image": {
+		"file": "Caeleb Dressel before winning 100 fly (42769914221) (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Caeleb_Dressel_before_winning_100_fly_(42769914221)_(cropped).jpg",
+		"author": "JD Lasica from Pleasanton, CA, US",
+		"authorUrl": "https://www.flickr.com/people/36521958135@N01",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Caeleb Dressel before winning 100 fly (42769914221) (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,87 @@
+{
+	"id": "Q233672",
+	"slug": "paula-radcliffe",
+	"name": "Paula Radcliffe",
+	"summary": {
+		"en": "Her 2:15:25 marathon world record stood for 16 years, in athletics, a global sport. She never won an Olympic medal, and athletics pays its stars modestly, which holds her back.",
+		"sv": "Hennes världsrekord i maraton, 2.15.25, stod sig i 16 år, i friidrotten, en global idrott. Hon tog aldrig någon OS-medalj, och friidrotten betalar sina stjärnor blygsamt, vilket håller henne tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Marathon",
+		"sv": "Maraton"
+	},
+	"gender": "f",
+	"countries": ["GBR"],
+	"career": {
+		"start": 1992,
+		"end": 2015
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Ran the marathon minutes faster than any rival; world champion in the marathon, half marathon and cross country, but no Olympic medal.",
+				"sv": "Sprang maraton flera minuter snabbare än någon konkurrent; världsmästare i maraton, halvmaraton och terränglöpning, men ingen OS-medalj."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "World-class from the mid-1990s on track and cross country to her last marathon win in 2008.",
+				"sv": "I världsklass från mitten av 1990-talet på bana och i terräng till den sista maratonsegern 2008."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "A global distance field, though women's marathon depth was still growing in the early 2000s.",
+				"sv": "Global konkurrens på långdistans, även om bredden i damernas maraton fortfarande växte i början av 2000-talet."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A household name in Britain and a defining figure of women's marathon running.",
+				"sv": "Ett välkänt namn i varje brittiskt hem och en förgrundsgestalt i damernas maratonlöpning."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Set the marathon world record of 2:15:25 at the 2003 London Marathon; it stood until 2019.",
+				"sv": "Satte världsrekordet i maraton, 2.15.25, i London Marathon 2003; det stod sig till 2019."
+			},
+			"source": "https://en.wikipedia.org/wiki/Paula_Radcliffe"
+		},
+		{
+			"text": {
+				"en": "World marathon champion in 2005, with three world half marathon and two world cross country titles.",
+				"sv": "Världsmästare i maraton 2005, med tre VM-titlar i halvmaraton och två i terränglöpning."
+			},
+			"source": "https://en.wikipedia.org/wiki/Paula_Radcliffe"
+		},
+		{
+			"text": {
+				"en": "Won the London Marathon three times, the New York City Marathon three times and Chicago once.",
+				"sv": "Vann London Marathon tre gånger, New York City Marathon tre gånger och Chicago en gång."
+			},
+			"source": "https://en.wikipedia.org/wiki/Paula_Radcliffe"
+		}
+	],
+	"wikipedia": {
+		"en": "Paula Radcliffe",
+		"sv": "Paula Radcliffe"
+	},
+	"image": {
+		"file": "Paula Radcliffe at the Berlin Marathon 2011.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Paula_Radcliffe_at_the_Berlin_Marathon_2011.jpg",
+		"author": "Avda",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Avda",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Paula Radcliffe at the Berlin Marathon 2011.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

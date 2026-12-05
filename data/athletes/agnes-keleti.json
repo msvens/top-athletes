@@ -1,0 +1,83 @@
+{
+	"id": "Q233572",
+	"slug": "agnes-keleti",
+	"name": "Ágnes Keleti",
+	"summary": {
+		"en": "Five Olympic golds, four of them at Melbourne 1956 aged 35, after surviving the Holocaust. Gymnastics is a small sport with little money, and the post-war field was narrow.",
+		"sv": "Fem OS-guld, fyra av dem i Melbourne 1956 vid 35 års ålder, efter att ha överlevt Förintelsen. Gymnastik är en liten idrott med lite pengar, och konkurrensen efter kriget var smal."
+	},
+	"sport": "gymnastics",
+	"gender": "f",
+	"countries": ["HUN"],
+	"career": {
+		"start": 1937,
+		"end": 1958
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Won four golds in 1956, but lost the all-around to Latynina, who led the era.",
+				"sv": "Vann fyra guld 1956, men förlorade mångkampen mot Latynina, som dominerade epoken."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "World-class from 1952 to 1956, after the war cost her what should have been her prime years.",
+				"sv": "I världsklass 1952–1956, efter att kriget berövat henne det som borde ha varit hennes bästa år."
+			}
+		},
+		"fieldDepth": {
+			"value": 62,
+			"rationale": {
+				"en": "Post-war women's gymnastics was contested seriously by the Soviet Union and a few European nations, slightly thinner than the 1960s.",
+				"sv": "Efterkrigstidens kvinnliga gymnastik utövades på allvar av Sovjetunionen och några få europeiska nationer, med något tunnare konkurrens än på 1960-talet."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A Holocaust survivor who defected in 1956 and lived to 103, honoured in Hungary and Israel.",
+				"sv": "En överlevare från Förintelsen som hoppade av 1956 och blev 103 år, hedrad i Ungern och Israel."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "10 Olympic medals (5 gold, 3 silver, 2 bronze) at the 1952 and 1956 Games.",
+				"sv": "10 OS-medaljer (5 guld, 3 silver, 2 brons) vid OS 1952 och 1956."
+			},
+			"source": "https://en.wikipedia.org/wiki/%C3%81gnes_Keleti"
+		},
+		{
+			"text": {
+				"en": "Four golds at Melbourne 1956 aged 35, the oldest female gymnast to win Olympic gold.",
+				"sv": "Fyra guld i Melbourne 1956 vid 35 års ålder, den äldsta kvinnliga gymnasten som vunnit OS-guld."
+			},
+			"source": "https://en.wikipedia.org/wiki/%C3%81gnes_Keleti"
+		},
+		{
+			"text": {
+				"en": "World champion on the uneven bars in 1954.",
+				"sv": "Världsmästare i barr 1954."
+			},
+			"source": "https://en.wikipedia.org/wiki/%C3%81gnes_Keleti"
+		}
+	],
+	"wikipedia": {
+		"en": "Ágnes Keleti",
+		"sv": "Ágnes Keleti"
+	},
+	"image": {
+		"file": "Keleti Ágnes 2021 RTG 2950 (crop).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Keleti_%C3%81gnes_2021_RTG_2950_(crop).jpg",
+		"author": "Róth Tamás",
+		"authorUrl": null,
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Keleti Ágnes 2021 RTG 2950 (crop).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

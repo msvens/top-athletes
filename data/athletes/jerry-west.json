@@ -1,0 +1,90 @@
+{
+	"id": "Q311195",
+	"slug": "jerry-west",
+	"name": "Jerry West",
+	"summary": {
+		"en": "Fourteen All-Star selections, a 1972 title and the only Finals MVP from a losing team, in a global, very well-paid sport. His career predates its modern money and global player pool.",
+		"sv": "Fjorton All Star-uttagningar, en mästartitel 1972 och den enda finalserie-MVP:n från ett förlorande lag, i en global och mycket välbetald idrott. Hans karriär inföll före dagens pengar och globala spelarunderlag."
+	},
+	"sport": "basketball",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1960,
+		"end": 1974
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Ten All-NBA First Teams and a 1970 scoring title, but Russell's Celtics beat him in six Finals.",
+				"sv": "Tio gånger uttagen i All-NBA First Team och vinnare av poängligan 1970, men Russells Celtics besegrade honom i sex finalserier."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "An All-Star in all 14 seasons, winning his only title at 33 in 1972.",
+				"sv": "Uttagen till All Star-matchen alla 14 säsonger och vann sin enda mästartitel 1972, 33 år gammal."
+			}
+		},
+		"fieldDepth": {
+			"value": 60,
+			"rationale": {
+				"en": "A small, almost entirely American league of eight to seventeen teams in the 1960s.",
+				"sv": "En liten, nästan helt amerikansk liga med åtta till sjutton lag på 1960-talet."
+			}
+		},
+		"culturalImpact": {
+			"value": 75,
+			"rationale": {
+				"en": "His silhouette is the NBA logo and he built the Showtime Lakers as an executive, but he was famous mainly within basketball.",
+				"sv": "Hans siluett är NBA:s logotyp och som klubbledare byggde han Showtime Lakers, men han var främst känd inom basketen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "NBA champion in 1972 and 1969 Finals MVP, the only one awarded to a player on the losing team.",
+				"sv": "NBA-mästare 1972 och MVP i finalserien 1969, den enda gången utmärkelsen gått till en spelare i det förlorande laget."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jerry_West"
+		},
+		{
+			"text": {
+				"en": "14 All-Star selections, 10 All-NBA First Teams and the 1970 scoring title.",
+				"sv": "14 All Star-uttagningar, 10 gånger i All-NBA First Team och vinnare av poängligan 1970."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jerry_West"
+		},
+		{
+			"text": {
+				"en": "Averaged a record 46.3 points in a playoff series (1965) and 27.0 points over his career.",
+				"sv": "Snittade rekordhöga 46,3 poäng i en slutspelsserie (1965) och 27,0 poäng under karriären."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jerry_West"
+		},
+		{
+			"text": {
+				"en": "Olympic gold medallist in 1960 as co-captain of the US team.",
+				"sv": "OS-guld 1960 som en av det amerikanska lagets två kaptener."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jerry_West"
+		}
+	],
+	"wikipedia": {
+		"en": "Jerry West",
+		"sv": "Jerry West (basketspelare)"
+	},
+	"image": {
+		"file": "Jerry West 1972.jpeg",
+		"page": "https://commons.wikimedia.org/wiki/File:Jerry_West_1972.jpeg",
+		"author": "Malcolm W. Emmons",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Jerry West 1972.jpeg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,87 @@
+{
+	"id": "Q57484",
+	"slug": "ruth-fuchs",
+	"name": "Ruth Fuchs",
+	"summary": {
+		"en": "Back-to-back Olympic javelin titles and six world records in the 1970s, in a sport contested by almost every nation. Athletics pays its stars modestly, which holds her back.",
+		"sv": "Två raka OS-guld i spjut och sex världsrekord på 1970-talet, i en idrott där nästan alla nationer tävlar. Friidrotten betalar sina stjärnor blygsamt, vilket håller henne tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Javelin throw",
+		"sv": "Spjutkastning"
+	},
+	"gender": "f",
+	"countries": ["GDR"],
+	"career": {
+		"start": 1970,
+		"end": 1980
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Olympic champion in 1972 and 1976 and six-time world record holder, the dominant javelin thrower of the 1970s.",
+				"sv": "OS-mästare 1972 och 1976 och sexfaldig världsrekordsättare, 1970-talets dominerande spjutkastare."
+			}
+		},
+		"longevity": {
+			"value": 74,
+			"rationale": {
+				"en": "Won major titles from 1972 to 1978, staying world class for about eight seasons.",
+				"sv": "Vann stora mästerskapstitlar från 1972 till 1978 och höll världsklass i omkring åtta säsonger."
+			}
+		},
+		"fieldDepth": {
+			"value": 72,
+			"rationale": {
+				"en": "A Cold War field dominated by Eastern Bloc state programmes, with few nations seriously contesting women's javelin.",
+				"sv": "Konkurrens under kalla kriget, dominerad av östblockets statliga idrottsprogram, där få nationer satsade seriöst på damernas spjut."
+			}
+		},
+		"culturalImpact": {
+			"value": 40,
+			"rationale": {
+				"en": "Well known in Germany, later a politician, but known mainly within athletics elsewhere.",
+				"sv": "Välkänd i Tyskland, senare politiker, men på andra håll mest känd inom friidrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic javelin champion in 1972 and 1976.",
+				"sv": "OS-guld i spjut 1972 och 1976."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ruth_Fuchs"
+		},
+		{
+			"text": {
+				"en": "European champion in 1974 and 1978.",
+				"sv": "Europamästare 1974 och 1978."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ruth_Fuchs"
+		},
+		{
+			"text": {
+				"en": "Set the javelin world record six times during the 1970s.",
+				"sv": "Satte världsrekord i spjut sex gånger under 1970-talet."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ruth_Fuchs"
+		}
+	],
+	"wikipedia": {
+		"en": "Ruth Fuchs",
+		"sv": "Ruth Fuchs"
+	},
+	"image": {
+		"file": "Bundesarchiv Bild 183-1990-0622-310, Dr. Ruth Fuchs.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1990-0622-310,_Dr._Ruth_Fuchs.jpg",
+		"author": "Elke Schöps",
+		"authorUrl": "https://www.wikidata.org/wiki/Q113200933",
+		"license": "CC BY-SA 3.0 de",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+		"rendered": "Bundesarchiv Bild 183-1990-0622-310, Dr. Ruth Fuchs.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

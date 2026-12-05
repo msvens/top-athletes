@@ -1,0 +1,87 @@
+{
+	"id": "Q230954",
+	"slug": "shirley-strickland",
+	"name": "Shirley Strickland",
+	"summary": {
+		"en": "Seven Olympic medals across three Games, including two 80 m hurdles golds. Athletics is a global sport, but in her amateur era it paid nothing.",
+		"sv": "Sju OS-medaljer vid tre olympiska spel, däribland två guld på 80 meter häck. Friidrott är en global idrott, men under hennes amatörepok gav den ingenting betalt."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Hurdles and sprints",
+		"sv": "Häcklöpning och sprint"
+	},
+	"gender": "f",
+	"countries": ["AUS"],
+	"career": {
+		"start": 1948,
+		"end": 1956
+	},
+	"scores": {
+		"peak": {
+			"value": 84,
+			"rationale": {
+				"en": "Olympic 80 m hurdles champion in 1952 and 1956 and world record holder in the hurdles and 100 m.",
+				"sv": "Olympisk mästare på 80 meter häck 1952 och 1956 och världsrekordhållare på häcken och 100 meter."
+			}
+		},
+		"longevity": {
+			"value": 76,
+			"rationale": {
+				"en": "Won Olympic medals at three Games, 1948 to 1956, winning her last golds at 31.",
+				"sv": "Tog OS-medaljer vid tre olympiska spel, 1948 till 1956, och vann sina sista guld vid 31 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 50,
+			"rationale": {
+				"en": "A small post-war women's field drawn from few nations, under strict amateur rules.",
+				"sv": "Ett litet damfält under efterkrigstiden med deltagare från få nationer, under strikta amatörregler."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "Celebrated in Australia, but less famous than Cuthbert and little known abroad.",
+				"sv": "Hyllad i Australien, men mindre berömd än Cuthbert och föga känd utomlands."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven Olympic medals: three golds, one silver and three bronzes across 1948, 1952 and 1956.",
+				"sv": "Sju OS-medaljer: tre guld, ett silver och tre brons vid spelen 1948, 1952 och 1956."
+			},
+			"source": "https://en.wikipedia.org/wiki/Shirley_Strickland"
+		},
+		{
+			"text": {
+				"en": "Olympic 80 m hurdles champion in 1952 and 1956, plus 4 × 100 m relay gold in 1956.",
+				"sv": "Olympisk mästare på 80 meter häck 1952 och 1956, samt guld i stafetten 4 × 100 meter 1956."
+			},
+			"source": "https://en.wikipedia.org/wiki/Shirley_Strickland"
+		},
+		{
+			"text": {
+				"en": "World records in the 80 m hurdles (10.9 s, 1952) and 100 m (11.3 s, 1955).",
+				"sv": "Världsrekord på 80 meter häck (10,9 s, 1952) och 100 meter (11,3 s, 1955)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Shirley_Strickland"
+		}
+	],
+	"wikipedia": {
+		"en": "Shirley Strickland",
+		"sv": "Shirley Strickland"
+	},
+	"image": {
+		"file": "Shirley Strickland.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Shirley_Strickland.jpg",
+		"author": "Melburnian",
+		"authorUrl": "https://en.wikipedia.org/wiki/User:Melburnian",
+		"license": "CC BY 2.5",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+		"rendered": "Shirley Strickland.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

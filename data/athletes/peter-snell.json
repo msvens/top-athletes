@@ -1,0 +1,87 @@
+{
+	"id": "Q52659",
+	"slug": "peter-snell",
+	"name": "Peter Snell",
+	"summary": {
+		"en": "Three Olympic golds, including the 1964 800–1500 m double no man has repeated, and world records in the mile and 800 m. A global sport, but a short career in an era that paid nothing.",
+		"sv": "Tre OS-guld, däribland dubbeln på 800 och 1 500 m 1964 som ingen man har upprepat, samt världsrekord på en engelsk mil och 800 m. En global idrott, men en kort karriär i en tid som inte gav någon betalning."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Middle distance",
+		"sv": "Medeldistans"
+	},
+	"gender": "m",
+	"countries": ["NZL"],
+	"career": {
+		"start": 1960,
+		"end": 1965
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Won the 800 m in 1960 and the 1964 800–1500 m double with world records, but at the top for only a few seasons.",
+				"sv": "Vann 800 m 1960 och dubbeln på 800 och 1 500 m 1964, med världsrekord på meritlistan, men var i toppen bara några få säsonger."
+			}
+		},
+		"longevity": {
+			"value": 58,
+			"rationale": {
+				"en": "Five seasons at the top, from his 1960 Rome upset to retirement in 1965.",
+				"sv": "Fem säsonger i toppen, från skrällsegern i Rom 1960 till att karriären avslutades 1965."
+			}
+		},
+		"fieldDepth": {
+			"value": 68,
+			"rationale": {
+				"en": "1960s amateur middle distance: competitive but drawn from far fewer nations than today.",
+				"sv": "1960-talets medeldistanslöpning på amatörnivå: hård konkurrens, men från betydligt färre nationer än i dag."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "New Zealand's sporting icon of the century and the face of Arthur Lydiard's influential training methods.",
+				"sv": "Nya Zeelands stora idrottsikon under 1900-talet och ansiktet utåt för Arthur Lydiards inflytelserika träningsmetoder."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic 800 m champion in 1960 and 1964, and 1500 m champion in 1964.",
+				"sv": "Olympisk mästare på 800 m 1960 och 1964 och på 1 500 m 1964."
+			},
+			"source": "https://en.wikipedia.org/wiki/Peter_Snell"
+		},
+		{
+			"text": {
+				"en": "World records in the mile (1962, 1964), 800 m and 880 yards (1962) and 1000 m (1964).",
+				"sv": "Världsrekord på en engelsk mil (1962, 1964), 800 m och 880 yards (1962) samt 1 000 m (1964)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Peter_Snell"
+		},
+		{
+			"text": {
+				"en": "Commonwealth Games gold in the 880 yards and the mile in 1962.",
+				"sv": "Guld på 880 yards och en engelsk mil vid samväldesspelen 1962."
+			},
+			"source": "https://en.wikipedia.org/wiki/Peter_Snell"
+		}
+	],
+	"wikipedia": {
+		"en": "Peter Snell",
+		"sv": "Peter Snell"
+	},
+	"image": {
+		"file": "Peter Snell 1964.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Peter_Snell_1964.jpg",
+		"author": "Unknown (Asahi Shinbun)",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Peter Snell 1964.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

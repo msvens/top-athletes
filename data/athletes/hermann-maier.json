@@ -1,0 +1,87 @@
+{
+	"id": "Q1956",
+	"slug": "hermann-maier",
+	"name": "Hermann Maier",
+	"summary": {
+		"en": "Four overall World Cup titles, 54 wins and two Olympic golds, plus a title-winning comeback after nearly losing a leg. Alpine skiing is raced by few nations and pays modest money, which holds him back.",
+		"sv": "Fyra totalsegrar i världscupen, 54 segrar och två OS-guld, plus en comeback med ny titel efter att nästan ha förlorat ett ben. Alpin skidåkning utövas på tävlingsnivå av få nationer och ger blygsamma pengar, vilket håller honom tillbaka."
+	},
+	"sport": "alpine-skiing",
+	"discipline": {
+		"en": "Super-G, giant slalom and downhill",
+		"sv": "Super-G, storslalom och störtlopp"
+	},
+	"gender": "m",
+	"countries": ["AUT"],
+	"career": {
+		"start": 1996,
+		"end": 2009
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Dominated speed and giant slalom from 1998 to 2001 with three overall titles, but his peak was shorter than Hirscher's or Stenmark's.",
+				"sv": "Dominerade fartgrenarna och storslalom från 1998 till 2001 med tre totalsegrar, men hans storhetstid var kortare än Hirschers eller Stenmarks."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "At the top from 1997 to 2001 and again from 2003 to about 2006, after his near-career-ending accident.",
+				"sv": "I toppen från 1997 till 2001 och igen från 2003 till omkring 2006, efter olyckan som nästan avslutade karriären."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "A professional field with strong rivals, though medals concentrated in a handful of Alpine nations.",
+				"sv": "Professionell konkurrens med starka rivaler, även om medaljerna samlades hos en handfull alpnationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 68,
+			"rationale": {
+				"en": "The 'Herminator', an Austrian icon whose Nagano crash and comeback made him famous well beyond ski fans.",
+				"sv": "”Herminator”, en österrikisk ikon vars krasch i Nagano och comeback gjorde honom berömd långt utanför skidpubliken."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four overall World Cup titles (1998, 2000, 2001, 2004) and 54 World Cup race wins.",
+				"sv": "Fyra totalsegrar i världscupen (1998, 2000, 2001, 2004) och 54 segrar i världscuptävlingar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hermann_Maier"
+		},
+		{
+			"text": {
+				"en": "Olympic champion in super-G and giant slalom at Nagano 1998, days after a spectacular downhill crash.",
+				"sv": "Olympisk mästare i super-G och storslalom i Nagano 1998, bara dagar efter en spektakulär krasch i störtloppet."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hermann_Maier"
+		},
+		{
+			"text": {
+				"en": "Won the 2004 overall title after a 2001 motorcycle accident nearly cost him his leg.",
+				"sv": "Vann totalcupen 2004 efter att en motorcykelolycka 2001 nästan kostat honom benet."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hermann_Maier"
+		}
+	],
+	"wikipedia": {
+		"en": "Hermann Maier",
+		"sv": "Hermann Maier"
+	},
+	"image": {
+		"file": "Hermann Maier 2.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Hermann_Maier_2.jpg",
+		"author": "Christian Jansky ( User:Tschaensky )",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Tschaensky",
+		"license": "CC BY-SA 2.5",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+		"rendered": "Hermann Maier 2.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q172478",
+	"slug": "ted-williams",
+	"name": "Ted Williams",
+	"summary": {
+		"en": "The last .400 hitter and the highest career on-base percentage ever. Baseball is played seriously in few countries, and his pre-TV-money era counts MLB's riches for less.",
+		"sv": "Den senaste att slå över ,400 och högsta on-base percentage under en karriär någonsin. Baseboll spelas på allvar i få länder, och hans era före tv-pengarna gör att MLB:s rikedomar väger lättare."
+	},
+	"sport": "baseball",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1939,
+		"end": 1960
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Hit .406 in 1941 and won two Triple Crowns; arguably the greatest pure hitter ever, though war service cut into his peak.",
+				"sv": "Slog ,406 år 1941 och vann två Triple Crowns; kanske den främste rene slagmannen genom tiderna, även om krigstjänsten inkräktade på hans bästa år."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Won batting titles 17 years apart, 1941 and 1958, despite losing nearly five seasons to military service.",
+				"sv": "Vann slagtitlar med 17 års mellanrum, 1941 och 1958, trots att nästan fem säsonger gick förlorade till militärtjänst."
+			}
+		},
+		"fieldDepth": {
+			"value": 50,
+			"rationale": {
+				"en": "MLB excluded Black players until 1947, and integration was slow through his career.",
+				"sv": "MLB stängde ute svarta spelare fram till 1947, och integrationen gick långsamt under hela hans karriär."
+			}
+		},
+		"culturalImpact": {
+			"value": 78,
+			"rationale": {
+				"en": "An American icon whose combat flying in two wars added to his legend.",
+				"sv": "En amerikansk ikon vars insatser som stridspilot i två krig bidrog till legenden."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Batted .406 in 1941, the last major leaguer to hit over .400 in a season.",
+				"sv": "Slog ,406 år 1941 och är den senaste i MLB att slå över ,400 under en säsong."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ted_Williams"
+		},
+		{
+			"text": {
+				"en": "Career .482 on-base percentage, the highest of all time, with 521 home runs.",
+				"sv": "On-base percentage på ,482 under karriären, den högsta genom tiderna, samt 521 homeruns."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ted_Williams"
+		},
+		{
+			"text": {
+				"en": "Two MVP awards, two Triple Crowns and six batting titles.",
+				"sv": "Två MVP-utmärkelser, två Triple Crowns och sex slagtitlar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ted_Williams"
+		}
+	],
+	"wikipedia": {
+		"en": "Ted Williams",
+		"sv": "Ted Williams"
+	},
+	"image": {
+		"file": "Ted Williams (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Ted_Williams_(cropped).jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Ted Williams (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

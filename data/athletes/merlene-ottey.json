@@ -1,0 +1,87 @@
+{
+	"id": "Q217358",
+	"slug": "merlene-ottey",
+	"name": "Merlene Ottey",
+	"summary": {
+		"en": "Nine Olympic and 14 world medals across seven Olympics, but never Olympic gold and often second best. Athletics reaches nearly every nation, but modest prize money holds her back.",
+		"sv": "Nio OS-medaljer och 14 VM-medaljer under sju olympiska spel, men aldrig OS-guld och ofta tvåa. Friidrotten når nästan alla nationer, men blygsamma prispengar håller henne tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Sprints",
+		"sv": "Sprint"
+	},
+	"gender": "f",
+	"countries": ["JAM", "SLO"],
+	"career": {
+		"start": 1980,
+		"end": 2012
+	},
+	"scores": {
+		"peak": {
+			"value": 82,
+			"rationale": {
+				"en": "Two world 200 m titles and a long unbeaten run, but beaten to every Olympic sprint gold.",
+				"sv": "Två VM-guld på 200 m och en lång svit utan förluster, men besegrad i jakten på varje OS-guld i sprint."
+			}
+		},
+		"longevity": {
+			"value": 99,
+			"rationale": {
+				"en": "Olympic medals from 1980 to 2000 and an Olympic semi-finalist at 44; sprinting's greatest longevity.",
+				"sv": "OS-medaljer från 1980 till 2000 och OS-semifinal som 44-åring; sprintens längsta karriär på toppnivå."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A global sprint field, thinned by the 1984 boycott and distorted by the doping of the era.",
+				"sv": "En global sprintkonkurrens, uttunnad av bojkotten 1984 och snedvriden av epokens dopning."
+			}
+		},
+		"culturalImpact": {
+			"value": 66,
+			"rationale": {
+				"en": "A national icon in Jamaica, famed as the 'Queen of the Track' and for competing into her fifties.",
+				"sv": "En nationalikon på Jamaica, berömd som 'Queen of the Track' och för att ha tävlat även efter fyllda 50."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Nine Olympic medals (three silver, six bronze) from 1980 to 2000.",
+				"sv": "Nio OS-medaljer (tre silver, sex brons) från 1980 till 2000."
+			},
+			"source": "https://en.wikipedia.org/wiki/Merlene_Ottey"
+		},
+		{
+			"text": {
+				"en": "World 200 m champion in 1993 and 1995 among 14 World Championship medals.",
+				"sv": "Världsmästare på 200 m 1993 och 1995, bland totalt 14 VM-medaljer."
+			},
+			"source": "https://en.wikipedia.org/wiki/Merlene_Ottey"
+		},
+		{
+			"text": {
+				"en": "Three world indoor titles and the indoor 200 m world record (21.87 s, 1993).",
+				"sv": "Tre VM-guld inomhus och världsrekordet på 200 m inomhus (21,87 s, 1993)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Merlene_Ottey"
+		}
+	],
+	"wikipedia": {
+		"en": "Merlene Ottey",
+		"sv": "Merlene Ottey"
+	},
+	"image": {
+		"file": "Ottey.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Ottey.jpg",
+		"author": "File/File:Merlene_Ottey_-_2._Memoriał_Kamili_Skolimowskiej_-_Warszawa,_2011-09-20.jpg : User:Kastom derivative work: Kmhkmh",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=File/File:Merlene_Ottey_-_2._Memoria%C5%82_Kamili_Skolimowskiej_-_Warszawa,_2011-09-20.jpg&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Ottey.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

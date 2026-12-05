@@ -1,0 +1,83 @@
+{
+	"id": "Q228559",
+	"slug": "evonne-goolagong-cawley",
+	"name": "Evonne Goolagong Cawley",
+	"summary": {
+		"en": "Won seven Grand Slam singles titles, including Wimbledon nine years apart, while sharing the top with Evert and Court. Tennis has a global field and big prize money, though less in her era.",
+		"sv": "Vann sju Grand Slam-titlar i singel, däribland Wimbledon med nio års mellanrum, samtidigt som hon delade toppen med Evert och Court. Tennisen har global konkurrens och stora prispengar, om än mindre på hennes tid."
+	},
+	"sport": "tennis",
+	"gender": "f",
+	"countries": ["AUS"],
+	"career": {
+		"start": 1967,
+		"end": 1983
+	},
+	"scores": {
+		"peak": {
+			"value": 84,
+			"rationale": {
+				"en": "Seven major singles titles and a brief world No. 1 ranking, but behind Evert and Court overall.",
+				"sv": "Sju Grand Slam-titlar i singel och en kort period som världsetta, men sammantaget bakom Evert och Court."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Major champion from 1971 to 1980, reaching 18 Grand Slam singles finals.",
+				"sv": "Grand Slam-mästare från 1971 till 1980, med 18 Grand Slam-finaler i singel."
+			}
+		},
+		"fieldDepth": {
+			"value": 72,
+			"rationale": {
+				"en": "Early Open-era women's tennis, with a narrower field and many top players skipping the Australian Open.",
+				"sv": "Damtennis i början av den öppna eran, med smalare konkurrens och många toppspelare som hoppade över Australian Open."
+			}
+		},
+		"culturalImpact": {
+			"value": 76,
+			"rationale": {
+				"en": "A pioneering Aboriginal champion and a national icon in Australia.",
+				"sv": "En banbrytande mästare med aboriginskt ursprung och en nationalikon i Australien."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven Grand Slam singles titles: Australian Open 1974–1977 (December), French Open 1971 and Wimbledon 1971 and 1980.",
+				"sv": "Sju Grand Slam-titlar i singel: Australian Open 1974–1977 (december), French Open 1971 och Wimbledon 1971 och 1980."
+			},
+			"source": "https://en.wikipedia.org/wiki/Evonne_Goolagong_Cawley"
+		},
+		{
+			"text": {
+				"en": "18 Grand Slam singles finals and six Grand Slam women's doubles titles.",
+				"sv": "18 Grand Slam-finaler i singel och sex Grand Slam-titlar i damdubbel."
+			},
+			"source": "https://en.wikipedia.org/wiki/Evonne_Goolagong_Cawley"
+		},
+		{
+			"text": {
+				"en": "Ranked world No. 1 by the WTA in 1976.",
+				"sv": "Rankad som världsetta av WTA 1976."
+			},
+			"source": "https://en.wikipedia.org/wiki/Evonne_Goolagong_Cawley"
+		}
+	],
+	"wikipedia": {
+		"en": "Evonne Goolagong Cawley",
+		"sv": "Evonne Goolagong"
+	},
+	"image": {
+		"file": "Internationale tenniskampioenschappen bij Melkhuisje te Hilversum, Evonne Goolag, Bestanddeelnr 924-7659.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Internationale_tenniskampioenschappen_bij_Melkhuisje_te_Hilversum,_Evonne_Goolag,_Bestanddeelnr_924-7659.jpg",
+		"author": "Rob Mieremet / Anefo",
+		"authorUrl": null,
+		"license": "CC0",
+		"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+		"rendered": "Internationale tenniskampioenschappen bij Melkhuisje te Hilversum, Evonne Goolag, Bestanddeelnr 924-7659.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

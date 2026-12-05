@@ -1,0 +1,87 @@
+{
+	"id": "Q312655",
+	"slug": "daley-thompson",
+	"name": "Daley Thompson",
+	"summary": {
+		"en": "Two Olympic decathlon golds, four world records and nine years unbeaten, in athletics, a global sport. Athletics pays its stars modestly, which holds him back.",
+		"sv": "Två OS-guld i tiokamp, fyra världsrekord och nio år obesegrad, i friidrott, en global idrott. Friidrotten betalar sina stjärnor blygsamt, vilket håller honom tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Decathlon",
+		"sv": "Tiokamp"
+	},
+	"gender": "m",
+	"countries": ["GBR"],
+	"career": {
+		"start": 1975,
+		"end": 1992
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Held Olympic, world, European and Commonwealth decathlon titles at once and set four world records; the best in his event in the 1980s.",
+				"sv": "Var samtidigt olympisk mästare, världsmästare, Europamästare och samväldesmästare i tiokamp och satte fyra världsrekord; bäst i sin gren på 1980-talet."
+			}
+		},
+		"longevity": {
+			"value": 84,
+			"rationale": {
+				"en": "Unbeaten in the decathlon from 1978 to 1987, a long reign in a gruelling event.",
+				"sv": "Obesegrad i tiokamp från 1978 till 1987, ett långt herravälde i en slitsam gren."
+			}
+		},
+		"fieldDepth": {
+			"value": 80,
+			"rationale": {
+				"en": "A strong Cold War-era field, though the 1980 and 1984 boycotts each removed some rivals.",
+				"sv": "En stark konkurrens under kalla krigets era, även om bojkotterna 1980 och 1984 båda tog bort några rivaler."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "A charismatic British household name of the 1980s, widely seen as the greatest decathlete.",
+				"sv": "Ett karismatiskt och folkkärt namn i 1980-talets Storbritannien, av många ansedd som den störste tiokamparen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic decathlon champion in 1980 and 1984.",
+				"sv": "Olympisk mästare i tiokamp 1980 och 1984."
+			},
+			"source": "https://en.wikipedia.org/wiki/Daley_Thompson"
+		},
+		{
+			"text": {
+				"en": "World champion in 1983, European champion in 1982 and 1986, Commonwealth champion in 1978, 1982 and 1986.",
+				"sv": "Världsmästare 1983, Europamästare 1982 och 1986, mästare i samväldesspelen 1978, 1982 och 1986."
+			},
+			"source": "https://en.wikipedia.org/wiki/Daley_Thompson"
+		},
+		{
+			"text": {
+				"en": "Set four decathlon world records and went unbeaten in the event from 1978 to 1987.",
+				"sv": "Satte fyra världsrekord i tiokamp och var obesegrad i grenen från 1978 till 1987."
+			},
+			"source": "https://en.wikipedia.org/wiki/Daley_Thompson"
+		}
+	],
+	"wikipedia": {
+		"en": "Daley Thompson",
+		"sv": "Daley Thompson"
+	},
+	"image": {
+		"file": "Daley Thomson 2007 Laureus day.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Daley_Thomson_2007_Laureus_day.jpg",
+		"author": "Billpolo",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Billpolo&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Daley Thomson 2007 Laureus day.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

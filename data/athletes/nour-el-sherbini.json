@@ -1,0 +1,82 @@
+{
+	"id": "Q4355286",
+	"slug": "nour-el-sherbini",
+	"name": "Nour El Sherbini",
+	"summary": {
+		"en": "Eight world titles, level with Nicol David's record, won against the deepest field women's squash has known. Squash's small player pool, few nations and modest prize money hold her back.",
+		"sv": "Åtta VM-titlar, i nivå med Nicol Davids rekord, vunna i den hårdaste konkurrens damsquashen har känt. Squashens få utövare, få nationer och blygsamma prispengar håller henne tillbaka."
+	},
+	"sport": "squash",
+	"gender": "f",
+	"countries": ["EGY"],
+	"career": {
+		"start": 2009,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Won eight world titles in eleven years and repeatedly held world No. 1, though Nouran Gohar and others shared the top.",
+				"sv": "Vann åtta VM-titlar på elva år och har upprepade gånger varit världsetta, även om Nouran Gohar och andra har delat toppen."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "A British Open finalist at 16 in 2012 and still a world finalist and top-two player in 2026.",
+				"sv": "Final i British Open som 16-åring 2012, och 2026 fortfarande VM-finalist och bland de två bästa i världen."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "The deepest women's field yet, led by a strong Egyptian generation, though squash still draws on few nations.",
+				"sv": "Den hittills bredaste konkurrensen på damsidan, anförd av en stark egyptisk generation, även om squashen fortfarande hämtar spelare från få länder."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "Well known in Egypt and the face of modern women's squash, but little known beyond the sport.",
+				"sv": "Välkänd i Egypten och den moderna damsquashens ansikte utåt, men föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight World Championship titles (2015 to 2025), equalling Nicol David's record.",
+				"sv": "Åtta VM-titlar (2015 till 2025), en tangering av Nicol Davids rekord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nour_El_Sherbini"
+		},
+		{
+			"text": {
+				"en": "Four British Open titles (2016, 2018, 2021, 2023), the first by an Egyptian woman.",
+				"sv": "Fyra titlar i British Open (2016, 2018, 2021, 2023), där den första var historisk som den första för en egyptisk kvinna."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nour_El_Sherbini"
+		},
+		{
+			"text": {
+				"en": "Youngest-ever world junior champion, at 13 in 2009.",
+				"sv": "Den yngsta juniorvärldsmästaren någonsin, som 13-åring 2009."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nour_El_Sherbini"
+		}
+	],
+	"wikipedia": {
+		"en": "Nour El Sherbini"
+	},
+	"image": {
+		"file": "Nour El Sherbini at the 2023-24 PSA World Tour Finals-4 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Nour_El_Sherbini_at_the_2023-24_PSA_World_Tour_Finals-4_(cropped).jpg",
+		"author": "Nettrom",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Nettrom",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Nour El Sherbini at the 2023-24 PSA World Tour Finals-4 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

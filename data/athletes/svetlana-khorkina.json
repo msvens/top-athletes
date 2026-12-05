@@ -1,0 +1,83 @@
+{
+	"id": "Q233830",
+	"slug": "svetlana-khorkina",
+	"name": "Svetlana Khorkina",
+	"summary": {
+		"en": "Three world all-around titles and Olympic uneven bars gold twice, with 20 world medals over a decade. Gymnastics is a small sport with little money, which holds her back.",
+		"sv": "Tre VM-guld i mångkamp och två OS-guld i barr, med 20 VM-medaljer under ett decennium. Gymnastiken är en liten idrott med lite pengar, vilket håller henne tillbaka."
+	},
+	"sport": "gymnastics",
+	"gender": "f",
+	"countries": ["RUS"],
+	"career": {
+		"start": 1994,
+		"end": 2004
+	},
+	"scores": {
+		"peak": {
+			"value": 90,
+			"rationale": {
+				"en": "The best uneven bars worker of her era and three-time world all-around champion, though she never won Olympic all-around gold.",
+				"sv": "Sin tids bästa barrgymnast och trefaldig världsmästare i mångkamp, även om hon aldrig tog OS-guld i mångkampen."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "World and Olympic medals from 1995 to 2004, across three Olympic Games, a very long run for a gymnast.",
+				"sv": "VM- och OS-medaljer från 1995 till 2004, över tre olympiska spel, en mycket lång tid i toppen för en gymnast."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "A broad post-Soviet field with strong Romanian, American, Chinese and Russian teams.",
+				"sv": "Ett brett startfält efter Sovjettiden, med starka rumänska, amerikanska, kinesiska och ryska lag."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A celebrity in Russia and a gymnastics star, little known beyond the sport elsewhere.",
+				"sv": "Kändis i Ryssland och stjärna inom gymnastiken, men på andra håll föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic uneven bars champion in 1996 and 2000, with seven Olympic medals in total.",
+				"sv": "Olympisk mästare i barr 1996 och 2000, med totalt sju OS-medaljer."
+			},
+			"source": "https://en.wikipedia.org/wiki/Svetlana_Khorkina"
+		},
+		{
+			"text": {
+				"en": "World all-around champion in 1997, 2001 and 2003, and five-time world uneven bars champion.",
+				"sv": "Världsmästare i mångkamp 1997, 2001 och 2003 samt femfaldig världsmästare i barr."
+			},
+			"source": "https://en.wikipedia.org/wiki/Svetlana_Khorkina"
+		},
+		{
+			"text": {
+				"en": "20 world championship medals, nine of them gold.",
+				"sv": "20 VM-medaljer, varav nio guld."
+			},
+			"source": "https://en.wikipedia.org/wiki/Svetlana_Khorkina"
+		}
+	],
+	"wikipedia": {
+		"en": "Svetlana Khorkina",
+		"sv": "Svetlana Chorkina"
+	},
+	"image": {
+		"file": "Svetlana Khorkina 2017.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Svetlana_Khorkina_2017.jpg",
+		"author": "Department of Information of the Ministry of Defense of Russia",
+		"authorUrl": null,
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Svetlana Khorkina 2017.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

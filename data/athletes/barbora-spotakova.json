@@ -1,0 +1,87 @@
+{
+	"id": "Q6419",
+	"slug": "barbora-spotakova",
+	"name": "Barbora Špotáková",
+	"summary": {
+		"en": "The javelin world record and two Olympic and three world titles across a decade, in a sport contested by almost every nation. Athletics pays its stars modestly, which holds her back.",
+		"sv": "Världsrekordet i spjut samt två OS-guld och tre VM-guld under ett decennium, i en idrott där nästan alla nationer tävlar. Friidrotten betalar sina stjärnor blygsamt, vilket håller henne tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Javelin throw",
+		"sv": "Spjutkastning"
+	},
+	"gender": "f",
+	"countries": ["CZE"],
+	"career": {
+		"start": 2000,
+		"end": 2022
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "World record of 72.28 m and Olympic titles in 2008 and 2012, but shared the top with strong rivals.",
+				"sv": "Världsrekord på 72,28 m och OS-guld 2008 och 2012, men delade toppen med starka rivaler."
+			}
+		},
+		"longevity": {
+			"value": 94,
+			"rationale": {
+				"en": "Won global titles from 2007 to 2017 and a European medal in 2022, her final season.",
+				"sv": "Vann globala mästerskapstitlar 2007–2017 och tog en EM-medalj 2022, under sin sista säsong."
+			}
+		},
+		"fieldDepth": {
+			"value": 84,
+			"rationale": {
+				"en": "A professional era, though women's javelin is concentrated in Europe and a handful of other nations.",
+				"sv": "En professionell era, även om damernas spjut är koncentrerat till Europa och en handfull andra nationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 52,
+			"rationale": {
+				"en": "A national sporting icon in the Czech Republic, known mainly within athletics elsewhere.",
+				"sv": "En nationell idrottsikon i Tjeckien, på andra håll känd främst inom friidrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic javelin champion in 2008 and 2012, and bronze medallist in 2016.",
+				"sv": "Olympisk mästare i spjut 2008 och 2012 och bronsmedaljör 2016."
+			},
+			"source": "https://en.wikipedia.org/wiki/Barbora_%C5%A0pot%C3%A1kov%C3%A1"
+		},
+		{
+			"text": {
+				"en": "World champion in 2007, 2011 and 2017.",
+				"sv": "Världsmästare 2007, 2011 och 2017."
+			},
+			"source": "https://en.wikipedia.org/wiki/Barbora_%C5%A0pot%C3%A1kov%C3%A1"
+		},
+		{
+			"text": {
+				"en": "Set the javelin world record of 72.28 m in Stuttgart in 2008.",
+				"sv": "Satte världsrekordet i spjut, 72,28 m, i Stuttgart 2008."
+			},
+			"source": "https://en.wikipedia.org/wiki/Barbora_%C5%A0pot%C3%A1kov%C3%A1"
+		}
+	],
+	"wikipedia": {
+		"en": "Barbora Špotáková",
+		"sv": "Barbora Špotáková"
+	},
+	"image": {
+		"file": "Barbora Špotáková.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Barbora_%C5%A0pot%C3%A1kov%C3%A1.jpg",
+		"author": "che (Please credit as \"Petr Novák, Wikipedia\" in case you use this outside Wikimedia projects.)",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Che",
+		"license": "CC BY-SA 2.5",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+		"rendered": "Barbora Špotáková.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

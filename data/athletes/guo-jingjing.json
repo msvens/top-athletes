@@ -1,0 +1,87 @@
+{
+	"id": "Q270693",
+	"slug": "guo-jingjing",
+	"name": "Guo Jingjing",
+	"summary": {
+		"en": "Four Olympic golds and ten world titles, sweeping the springboard golds at every Worlds from 2001 to 2009. Diving is a tiny sport with few nations and almost no money, which holds her back.",
+		"sv": "Fyra OS-guld och tio VM-guld, med seger i sviktgrenarna vid varje VM från 2001 till 2009. Simhopp är en pytteliten idrott med få nationer och nästan inga pengar, vilket håller henne tillbaka."
+	},
+	"sport": "diving",
+	"discipline": {
+		"en": "Springboard",
+		"sv": "Svikt"
+	},
+	"gender": "f",
+	"countries": ["CHN"],
+	"career": {
+		"start": 1996,
+		"end": 2009
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Won individual and synchro springboard golds at two Olympics and five straight World Championships.",
+				"sv": "Tog guld i både individuell svikt och parhoppning vid två OS och fem VM i rad."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "Medalled from the 1998 Worlds and 2000 Olympics to world titles in 2009, over a decade at the top.",
+				"sv": "Tog medaljer från VM 1998 och OS 2000 fram till VM-gulden 2009, över ett decennium i toppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 80,
+			"rationale": {
+				"en": "A competitive 2000s field, but diving is narrow and her strongest rivals were often Chinese teammates.",
+				"sv": "Hård konkurrens på 2000-talet, men simhopp är en smal idrott och hennes starkaste rivaler var ofta kinesiska lagkamrater."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A major celebrity in China, dubbed the 'Princess of Diving'; little known outside the sport elsewhere.",
+				"sv": "Stor kändis i Kina, kallad 'simhoppets prinsessa'; i övriga världen föga känd utanför idrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four Olympic golds: 3 m springboard and synchronized 3 m springboard in 2004 and 2008.",
+				"sv": "Fyra OS-guld: 3 m svikt och parhoppning från 3 m svikt 2004 och 2008."
+			},
+			"source": "https://en.wikipedia.org/wiki/Guo_Jingjing"
+		},
+		{
+			"text": {
+				"en": "Ten World Championship golds, individual and synchronized 3 m springboard at every edition from 2001 to 2009.",
+				"sv": "Tio VM-guld, individuellt och i parhoppning från 3 m svikt vid varje mästerskap från 2001 till 2009."
+			},
+			"source": "https://en.wikipedia.org/wiki/Guo_Jingjing"
+		},
+		{
+			"text": {
+				"en": "Two Olympic silvers in 2000, in 3 m springboard and synchronized 3 m springboard.",
+				"sv": "Två OS-silver 2000, i 3 m svikt och parhoppning från 3 m svikt."
+			},
+			"source": "https://en.wikipedia.org/wiki/Guo_Jingjing"
+		}
+	],
+	"wikipedia": {
+		"en": "Guo Jingjing",
+		"sv": "Guo Jingjing"
+	},
+	"image": {
+		"file": "Guo Jingjing 03.png",
+		"page": "https://commons.wikimedia.org/wiki/File:Guo_Jingjing_03.png",
+		"author": "中国新闻网",
+		"authorUrl": null,
+		"license": "CC BY 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+		"rendered": "Guo Jingjing 03.png|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,80 @@
+{
+	"id": "Q310471",
+	"slug": "toni-sailer",
+	"name": "Toni Sailer",
+	"summary": {
+		"en": "Swept all three alpine golds at the 1956 Olympics by margins of up to six seconds. Alpine skiing has a small racing pool and modest money, and his peak was brief.",
+		"sv": "Tog alla tre alpina gulden vid OS 1956 med marginaler på upp till sex sekunder. Alpin skidåkning har få tävlande och blygsamma pengar, och hans storhetstid var kort."
+	},
+	"sport": "alpine-skiing",
+	"discipline": {
+		"en": "All-round",
+		"sv": "Allround"
+	},
+	"gender": "m",
+	"countries": ["AUT"],
+	"career": {
+		"start": 1952,
+		"end": 1959
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Won the 1956 Olympic downhill, slalom and giant slalom by 3.5 to 6.2 seconds, then three world titles in 1958; a three-season peak.",
+				"sv": "Vann störtloppet, slalomen och storslalomen vid OS 1956 med 3,5 till 6,2 sekunders marginal och tog sedan tre VM-guld 1958; en storhetstid på tre säsonger."
+			}
+		},
+		"longevity": {
+			"value": 52,
+			"rationale": {
+				"en": "Dominant only from 1956 to 1958 before an amateur-status dispute ended his career at 23.",
+				"sv": "Dominerade bara från 1956 till 1958, innan en tvist om hans amatörstatus avslutade karriären vid 23 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 55,
+			"rationale": {
+				"en": "A small 1950s amateur field drawn mainly from the Alpine nations.",
+				"sv": "Ett litet amatörstartfält på 1950-talet, främst från alpländerna."
+			}
+		},
+		"culturalImpact": {
+			"value": 70,
+			"rationale": {
+				"en": "An Austrian national hero who became a film star and singer.",
+				"sv": "En österrikisk nationalhjälte som blev filmstjärna och sångare."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in downhill, giant slalom and slalom at Cortina 1956, the first to win all three.",
+				"sv": "Olympisk mästare i störtlopp, storslalom och slalom i Cortina 1956, som förste åkare att vinna alla tre."
+			},
+			"source": "https://en.wikipedia.org/wiki/Toni_Sailer"
+		},
+		{
+			"text": {
+				"en": "World champion in downhill, giant slalom and combined in 1958, with silver in the slalom.",
+				"sv": "Världsmästare i störtlopp, storslalom och kombination 1958, samt VM-silver i slalom."
+			},
+			"source": "https://en.wikipedia.org/wiki/Toni_Sailer"
+		}
+	],
+	"wikipedia": {
+		"en": "Toni Sailer",
+		"sv": "Anton Sailer"
+	},
+	"image": {
+		"file": "Stig Sollander, Tony Sailer and Chiharu Chick Igaya 1956 - Sailer cropped.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Stig_Sollander,_Tony_Sailer_and_Chiharu_Chick_Igaya_1956_-_Sailer_cropped.jpg",
+		"author": "Scanpix",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Stig Sollander, Tony Sailer and Chiharu Chick Igaya 1956 - Sailer cropped.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

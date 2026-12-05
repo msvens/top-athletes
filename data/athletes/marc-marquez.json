@@ -1,0 +1,83 @@
+{
+	"id": "Q40615",
+	"slug": "marc-marquez",
+	"name": "Marc Márquez",
+	"summary": {
+		"en": "Eight premier-class titles, level with the record, and ten world titles in all. Motorcycle racing pays reasonably well but has a small player pool and few nations, which holds him back.",
+		"sv": "Åtta titlar i kungaklassen, tangerat rekord, och totalt tio VM-titlar. Roadracing betalar hyfsat bra men har en liten utövarbas och få nationer, vilket håller honom tillbaka."
+	},
+	"sport": "motorcycle-racing",
+	"gender": "m",
+	"countries": ["ESP"],
+	"career": {
+		"start": 2008,
+		"end": 2026
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Six MotoGP titles in seven seasons from 2013 to 2019, often by huge margins; arguably the sport's best peak.",
+				"sv": "Sex MotoGP-titlar på sju säsonger från 2013 till 2019, ofta med enorma marginaler; kanske sportens främsta toppnivå någonsin."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "World titles from 2010 to 2026, despite losing most of 2020–2023 to a badly broken arm.",
+				"sv": "VM-titlar från 2010 till 2026, trots att större delen av 2020–2023 gick förlorad på grund av ett svårt armbrott."
+			}
+		},
+		"fieldDepth": {
+			"value": 92,
+			"rationale": {
+				"en": "A fully professional modern grid with rivals such as Rossi, Lorenzo, Dovizioso and Bagnaia.",
+				"sv": "Ett helt professionellt, modernt startfält med rivaler som Rossi, Lorenzo, Dovizioso och Bagnaia."
+			}
+		},
+		"culturalImpact": {
+			"value": 76,
+			"rationale": {
+				"en": "A huge star in Spain whose all-out riding style redefined how MotoGP bikes are ridden.",
+				"sv": "En jättestjärna i Spanien vars kompromisslösa körstil omdefinierade hur man kör en MotoGP-hoj."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight MotoGP titles (2013, 2014, 2016–2019, 2025, 2026), equalling Giacomo Agostini's premier-class record.",
+				"sv": "Åtta MotoGP-titlar (2013, 2014, 2016–2019, 2025, 2026), en tangering av Giacomo Agostinis rekord i kungaklassen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marc_M%C3%A1rquez"
+		},
+		{
+			"text": {
+				"en": "Ten Grand Prix world titles in all, adding the 125cc (2010) and Moto2 (2012) championships.",
+				"sv": "Totalt tio VM-titlar i roadracing, inklusive titlarna i 125cc (2010) och Moto2 (2012)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marc_M%C3%A1rquez"
+		},
+		{
+			"text": {
+				"en": "80 premier-class race wins and 78 premier-class pole positions.",
+				"sv": "80 racesegrar och 78 pole positions i kungaklassen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marc_M%C3%A1rquez"
+		}
+	],
+	"wikipedia": {
+		"en": "Marc Márquez",
+		"sv": "Marc Márquez"
+	},
+	"image": {
+		"file": "Marc Marquez at the 2026 Spanish Grand Prix (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Marc_Marquez_at_the_2026_Spanish_Grand_Prix_(cropped).jpg",
+		"author": "Denkmit",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Denkmit&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Marc Marquez at the 2026 Spanish Grand Prix (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

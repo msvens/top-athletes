@@ -1,0 +1,78 @@
+{
+	"id": "Q1652538",
+	"slug": "ivan-yarygin",
+	"name": "Ivan Yarygin",
+	"summary": {
+		"en": "Two Olympic heavyweight golds, winning every 1972 Olympic bout by fall. Wrestling reaches many nations but offers almost no money to draw talent, which is what holds him back.",
+		"sv": "Två OS-guld i tungvikt, och vid OS 1972 vann han varje match på fall. Brottningen når många nationer men erbjuder nästan inga pengar som lockar talanger, vilket är det som håller honom tillbaka."
+	},
+	"sport": "wrestling",
+	"discipline": {
+		"en": "Freestyle",
+		"sv": "Fristil"
+	},
+	"gender": "m",
+	"countries": ["URS"],
+	"career": {
+		"start": 1970,
+		"end": 1980
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Won every 1972 Olympic bout by fall, then world champion in 1973 and Olympic champion again in 1976.",
+				"sv": "Vann varje match på fall vid OS 1972, blev sedan världsmästare 1973 och olympisk mästare igen 1976."
+			}
+		},
+		"longevity": {
+			"value": 66,
+			"rationale": {
+				"en": "Won major titles from 1972 to 1976, with World Cup wins until 1980.",
+				"sv": "Vann stora mästerskapstitlar från 1972 till 1976, med segrar i världscupen fram till 1980."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "A strong 1970s Cold War field led by the Soviet Union, Iran, Turkey, Bulgaria and the US.",
+				"sv": "Stark konkurrens under 1970-talets kalla krig, med Sovjetunionen, Iran, Turkiet, Bulgarien och USA i täten."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "A wrestling legend in Russia, where a top international tournament bears his name.",
+				"sv": "En brottningslegend i Ryssland, där en internationell toppturnering bär hans namn."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic gold medals at 100 kg in 1972 and 1976.",
+				"sv": "OS-guld i 100-kilosklassen 1972 och 1976."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ivan_Yarygin"
+		},
+		{
+			"text": {
+				"en": "World champion in 1973 and European champion in 1972, 1975 and 1976.",
+				"sv": "Världsmästare 1973 och europamästare 1972, 1975 och 1976."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ivan_Yarygin"
+		},
+		{
+			"text": {
+				"en": "Won every bout at the 1972 Olympics by fall.",
+				"sv": "Vann varje match på fall vid OS 1972."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ivan_Yarygin"
+		}
+	],
+	"wikipedia": {
+		"en": "Ivan Yarygin",
+		"sv": "Ivan Jarigin"
+	},
+	"researched": "2026-12-05"
+}

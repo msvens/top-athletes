@@ -1,0 +1,83 @@
+{
+	"id": "Q505423",
+	"slug": "jerry-rice",
+	"name": "Jerry Rice",
+	"summary": {
+		"en": "Holds the NFL career records for receptions, receiving yards and touchdowns by huge margins, in one of the best-paid leagues in sport. American football is played seriously in barely one country, which caps his rank.",
+		"sv": "Har NFL:s karriärrekord i mottagningar, mottagna yards och touchdowns med enorma marginaler, i en av idrottens bäst betalda ligor. Amerikansk fotboll spelas på allvar i knappt mer än ett land, vilket begränsar hans placering."
+	},
+	"sport": "american-football",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1985,
+		"end": 2004
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Led the NFL in receiving yards six times and was first-team All-Pro ten times.",
+				"sv": "Ledde NFL i mottagna yards sex gånger och togs ut i All-Pros förstalag tio gånger."
+			}
+		},
+		"longevity": {
+			"value": 96,
+			"rationale": {
+				"en": "Elite receiver from 1986 to 2002, with a Pro Bowl season at age 40.",
+				"sv": "Receiver i absolut toppklass från 1986 till 2002, med en Pro Bowl-säsong vid 40 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "A fully integrated NFL with a deep American player pool, just before today's era.",
+				"sv": "Ett helt integrerat NFL med ett djupt amerikanskt spelarunderlag, strax före dagens era."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "Widely called the greatest NFL player ever, but famous mainly within American football.",
+				"sv": "Kallas ofta den största NFL-spelaren genom tiderna, men är främst känd inom amerikansk fotboll."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "NFL career leader in receptions (1,549), receiving yards (22,895) and receiving touchdowns (197).",
+				"sv": "Etta genom tiderna i NFL i mottagningar (1 549), mottagna yards (22 895) och mottagna touchdowns (197)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jerry_Rice"
+		},
+		{
+			"text": {
+				"en": "Three Super Bowl titles with San Francisco and MVP of Super Bowl XXIII.",
+				"sv": "Tre Super Bowl-titlar med San Francisco och MVP i Super Bowl XXIII."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jerry_Rice"
+		},
+		{
+			"text": {
+				"en": "13 Pro Bowls and 10 first-team All-Pro selections.",
+				"sv": "13 uttagningar till Pro Bowl och 10 till All-Pros förstalag."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jerry_Rice"
+		}
+	],
+	"wikipedia": {
+		"en": "Jerry Rice",
+		"sv": "Jerry Rice"
+	},
+	"image": {
+		"file": "Jerry Rice.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Jerry_Rice.jpg",
+		"author": "Glenn's GISuser.com Map, Mash-up & GIS PhotoBlog (GISuser.com) from Canada",
+		"authorUrl": "https://www.flickr.com/people/gisuser/",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Jerry Rice.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

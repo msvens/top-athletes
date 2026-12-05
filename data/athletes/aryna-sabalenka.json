@@ -1,0 +1,83 @@
+{
+	"id": "Q23448791",
+	"slug": "aryna-sabalenka",
+	"name": "Aryna Sabalenka",
+	"summary": {
+		"en": "Four Grand Slam titles and over 100 weeks at No. 1 in women's tennis, one of the best-paid women's sports and played in over a hundred countries. Her major tally still trails the all-time greats.",
+		"sv": "Fyra Grand Slam-titlar och över 100 veckor som världsetta i damtennisen, en av de bäst betalda damidrotterna, som spelas i över hundra länder. I antal Grand Slam-titlar ligger hon ännu efter de största genom tiderna."
+	},
+	"sport": "tennis",
+	"gender": "f",
+	"countries": ["BLR"],
+	"career": {
+		"start": 2015,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "World No. 1 with four majors in 2023–25, but shared the top with Świątek, Gauff and Rybakina.",
+				"sv": "Världsetta med fyra Grand Slam-titlar 2023–25, men delade toppen med Świątek, Gauff och Rybakina."
+			}
+		},
+		"longevity": {
+			"value": 76,
+			"rationale": {
+				"en": "A Grand Slam contender from 2021 to 2026, reaching major finals in four straight seasons.",
+				"sv": "Titelkandidat i Grand Slam-turneringarna 2021–2026, med Grand Slam-finaler fyra säsonger i rad."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "Modern, global professional women's tennis.",
+				"sv": "Modern, global och professionell damtennis."
+			}
+		},
+		"culturalImpact": {
+			"value": 58,
+			"rationale": {
+				"en": "A leading star of her generation, famous within tennis for her power game and personality.",
+				"sv": "En av sin generations främsta stjärnor, känd i tennisvärlden för sitt kraftfulla spel och sin personlighet."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four Grand Slam singles titles: Australian Open 2023 and 2024, US Open 2024 and 2025.",
+				"sv": "Fyra Grand Slam-titlar i singel: Australian Open 2023 och 2024, US Open 2024 och 2025."
+			},
+			"source": "https://en.wikipedia.org/wiki/Aryna_Sabalenka"
+		},
+		{
+			"text": {
+				"en": "Year-end world No. 1 in 2024 and 2025, with over 100 weeks at the top of the rankings.",
+				"sv": "Världsetta vid årets slut 2024 och 2025, med över 100 veckor i toppen av världsrankningen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Aryna_Sabalenka"
+		},
+		{
+			"text": {
+				"en": "Former world No. 1 in doubles and winner of the 2026 Indian Wells–Miami Sunshine Double.",
+				"sv": "Tidigare världsetta i dubbel och vinnare av \"Sunshine Double\", Indian Wells och Miami, 2026."
+			},
+			"source": "https://en.wikipedia.org/wiki/Aryna_Sabalenka"
+		}
+	],
+	"wikipedia": {
+		"en": "Aryna Sabalenka",
+		"sv": "Aryna Sabalenka"
+	},
+	"image": {
+		"file": "Aryna Sabalenka Trophy US Open 2024 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Aryna_Sabalenka_Trophy_US_Open_2024_(cropped).jpg",
+		"author": "Ocoudis derivative work: Kacir",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Ocoudis",
+		"license": "CC0",
+		"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+		"rendered": "Aryna Sabalenka Trophy US Open 2024 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

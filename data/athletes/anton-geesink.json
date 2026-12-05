@@ -1,0 +1,78 @@
+{
+	"id": "Q536992",
+	"slug": "anton-geesink",
+	"name": "Anton Geesink",
+	"summary": {
+		"en": "The first non-Japanese world and Olympic judo champion, winning the 1964 open title in Tokyo. Judo draws many nations, but its modest player pool and little money hold him back.",
+		"sv": "Den första icke-japanen att bli både världsmästare och olympisk mästare i judo, med OS-guldet i öppna klassen i Tokyo 1964. Judon lockar många nationer, men det begränsade antalet utövare och de små pengarna håller honom tillbaka."
+	},
+	"sport": "judo",
+	"discipline": {
+		"en": "Heavyweight and openweight",
+		"sv": "Tungvikt och öppen klass"
+	},
+	"gender": "m",
+	"countries": ["NED"],
+	"career": {
+		"start": 1951,
+		"end": 1967
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Beat Japan's best to win world titles in 1961 and 1965 and Olympic open gold in 1964.",
+				"sv": "Besegrade Japans bästa på vägen till VM-guld 1961 och 1965 och OS-guld i öppna klassen 1964."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "A record 21 European titles across roughly 15 years at the top of European judo.",
+				"sv": "Rekordartade 21 EM-guld under omkring 15 år i den europeiska judotoppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 55,
+			"rationale": {
+				"en": "International judo was young, with depth concentrated in Japan and a small European field.",
+				"sv": "Den internationella judon var ung, med bredden koncentrerad till Japan och ett litet europeiskt startfält."
+			}
+		},
+		"culturalImpact": {
+			"value": 70,
+			"rationale": {
+				"en": "Broke Japan's monopoly and turned judo into a global sport; later an IOC member.",
+				"sv": "Bröt Japans monopol och gjorde judon till en global idrott; senare IOK-ledamot."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic open-category gold in 1964, beating Akio Kaminaga in Tokyo.",
+				"sv": "OS-guld i öppna klassen 1964 efter seger mot Akio Kaminaga i Tokyo."
+			},
+			"source": "https://en.wikipedia.org/wiki/Anton_Geesink"
+		},
+		{
+			"text": {
+				"en": "World champion in 1961 (open) and 1965 (+80 kg), the first non-Japanese world champion.",
+				"sv": "Världsmästare 1961 (öppna klassen) och 1965 (+80 kg), den första världsmästaren som inte kom från Japan."
+			},
+			"source": "https://en.wikipedia.org/wiki/Anton_Geesink"
+		},
+		{
+			"text": {
+				"en": "A record 21 European championship titles.",
+				"sv": "Rekordartade 21 EM-titlar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Anton_Geesink"
+		}
+	],
+	"wikipedia": {
+		"en": "Anton Geesink",
+		"sv": "Anton Geesink"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q240741",
+	"slug": "teresa-edwards",
+	"name": "Teresa Edwards",
+	"summary": {
+		"en": "Four Olympic golds and two world titles across five Olympics, mostly before women had a US pro league. Women's basketball pays modestly and draws fewer nations than the most global sports.",
+		"sv": "Fyra OS-guld och två VM-guld under fem olympiska spel, mestadels innan kvinnorna hade en proffsliga i USA. Dambasketen betalar blygsamt och lockar färre nationer än de mest globala idrotterna."
+	},
+	"sport": "basketball",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1984,
+		"end": 2004
+	},
+	"scores": {
+		"peak": {
+			"value": 82,
+			"rationale": {
+				"en": "A star guard on dominant US teams, but shared the top with Cheryl Miller, Lisa Leslie and Sheryl Swoopes.",
+				"sv": "Stjärnguard i dominanta amerikanska landslag, men delade toppen med Cheryl Miller, Lisa Leslie och Sheryl Swoopes."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "Played five Olympics from 1984 to 2000, the first female basketball player to do so.",
+				"sv": "Spelade fem OS från 1984 till 2000, som första kvinnliga basketspelare."
+			}
+		},
+		"fieldDepth": {
+			"value": 68,
+			"rationale": {
+				"en": "No US pro league for most of her career, few contending nations, and a boycotted 1984 Olympics.",
+				"sv": "Ingen proffsliga i USA under större delen av karriären, få nationer med i toppstriden och ett bojkottat OS 1984."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A pioneer of the women's game and the ABL, respected within basketball more than beyond it.",
+				"sv": "Pionjär för dambasketen och ABL, mer respekterad inom basketen än utanför den."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic gold in 1984, 1988, 1996 and 2000, bronze in 1992.",
+				"sv": "OS-guld 1984, 1988, 1996 och 2000, brons 1992."
+			},
+			"source": "https://en.wikipedia.org/wiki/Teresa_Edwards"
+		},
+		{
+			"text": {
+				"en": "FIBA World Championship gold in 1986 and 1990.",
+				"sv": "VM-guld 1986 och 1990."
+			},
+			"source": "https://en.wikipedia.org/wiki/Teresa_Edwards"
+		},
+		{
+			"text": {
+				"en": "Inducted into the Naismith Memorial Basketball Hall of Fame (2011) and FIBA Hall of Fame (2013).",
+				"sv": "Invald i Naismith Memorial Basketball Hall of Fame (2011) och FIBA Hall of Fame (2013)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Teresa_Edwards"
+		}
+	],
+	"wikipedia": {
+		"en": "Teresa Edwards",
+		"sv": "Teresa Edwards"
+	},
+	"image": {
+		"file": "Teresa Edwards and Ambassador Wayne 2011.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Teresa_Edwards_and_Ambassador_Wayne_2011.jpg",
+		"author": "USEmbassyMEX",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Teresa Edwards and Ambassador Wayne 2011.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

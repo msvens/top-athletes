@@ -1,0 +1,83 @@
+{
+	"id": "Q39444",
+	"slug": "ronaldinho",
+	"name": "Ronaldinho",
+	"summary": {
+		"en": "World Cup winner and twice world player of the year, leading Barcelona to the 2006 Champions League, in the sport with the most players, nations and money. A short peak holds him back.",
+		"sv": "Världsmästare och två gånger utsedd till världens bästa spelare, ledde Barcelona till Champions League-titeln 2006, i idrotten med flest utövare, flest nationer och mest pengar. En kort storhetstid håller honom tillbaka."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["BRA"],
+	"career": {
+		"start": 1998,
+		"end": 2015
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "The world's best player in 2004–06 with a Ballon d'Or and the Champions League, but that dominance lasted only about three seasons.",
+				"sv": "Världens bästa spelare 2004–06, med Ballon d'Or och en Champions League-titel, men dominansen varade bara omkring tre säsonger."
+			}
+		},
+		"longevity": {
+			"value": 72,
+			"rationale": {
+				"en": "World-class from about 2001 to 2007, then declined quickly despite winning the 2013 Copa Libertadores.",
+				"sv": "I världsklass från omkring 2001 till 2007, därefter snabbt på nedgång trots segern i Copa Libertadores 2013."
+			}
+		},
+		"fieldDepth": {
+			"value": 98,
+			"rationale": {
+				"en": "A modern, fully global and professional field at the top of European club football.",
+				"sv": "Modern, helt global och professionell konkurrens i toppen av den europeiska klubbfotbollen."
+			}
+		},
+		"culturalImpact": {
+			"value": 88,
+			"rationale": {
+				"en": "His joyful flair made him one of the most famous and imitated footballers in the world.",
+				"sv": "Hans lekfulla elegans gjorde honom till en av världens mest berömda och imiterade fotbollsspelare."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Won the 2002 World Cup, the 1999 Copa América and, as captain, the 2005 Confederations Cup with Brazil.",
+				"sv": "Vann med Brasilien VM 2002, Copa América 1999 och, som lagkapten, Confederations Cup 2005."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ronaldinho"
+		},
+		{
+			"text": {
+				"en": "FIFA World Player of the Year in 2004 and 2005 and the 2005 Ballon d'Or.",
+				"sv": "FIFA World Player of the Year 2004 och 2005 samt Ballon d'Or 2005."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ronaldinho"
+		},
+		{
+			"text": {
+				"en": "Won the 2006 Champions League and two La Liga titles with Barcelona, and the 2013 Copa Libertadores with Atlético Mineiro.",
+				"sv": "Vann Champions League 2006 och två La Liga-titlar med Barcelona samt Copa Libertadores 2013 med Atlético Mineiro."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ronaldinho"
+		}
+	],
+	"wikipedia": {
+		"en": "Ronaldinho",
+		"sv": "Ronaldinho"
+	},
+	"image": {
+		"file": "Ronaldinho in 2019.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Ronaldinho_in_2019.jpg",
+		"author": "Marcos Corrêa/PR",
+		"authorUrl": null,
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Ronaldinho in 2019.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

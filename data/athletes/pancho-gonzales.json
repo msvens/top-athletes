@@ -1,0 +1,83 @@
+{
+	"id": "Q53554",
+	"slug": "pancho-gonzales",
+	"name": "Pancho Gonzales",
+	"summary": {
+		"en": "The dominant professional of the 1950s, with 13 pro majors and nine US Pro titles, in a sport played in many countries with rich prize money. Pre-Open-Era split fields cost him Grand Slams.",
+		"sv": "1950-talets dominerande proffs, med 13 majortitlar för proffs och nio US Pro-titlar, i en sport som spelas i många länder och har stora prispengar. Uppdelningen mellan amatörer och proffs före den öppna eran kostade honom Grand Slam-titlar."
+	},
+	"sport": "tennis",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1947,
+		"end": 1974
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "World No. 1 professional for most of 1952 to 1961, beating every challenger on head-to-head tours of only a few players.",
+				"sv": "Världsetta bland proffsen under större delen av 1952–1961 och besegrade varje utmanare på turnéer med inbördes möten mellan bara några få spelare."
+			}
+		},
+		"longevity": {
+			"value": 96,
+			"rationale": {
+				"en": "Won the US Championships in 1948 and was still beating top players in the Open Era past 40.",
+				"sv": "Vann US Championships 1948 och slog fortfarande toppspelare under den öppna eran efter att ha fyllt 40."
+			}
+		},
+		"fieldDepth": {
+			"value": 55,
+			"rationale": {
+				"en": "The professional tour he ruled was a handful of players, split from the amateur game.",
+				"sv": "Proffstouren han härskade över bestod av en handfull spelare, skilda från amatörtennisen."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "A Mexican-American star and fierce competitor, famous within tennis but less known beyond it.",
+				"sv": "En mexikansk-amerikansk stjärna och benhård tävlingsmänniska, berömd inom tennisen men mindre känd utanför den."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "US Championships singles titles in 1948 and 1949 as an amateur.",
+				"sv": "Singeltitlar i US Championships 1948 och 1949 som amatör."
+			},
+			"source": "https://en.wikipedia.org/wiki/Pancho_Gonzales"
+		},
+		{
+			"text": {
+				"en": "13 professional major singles titles, including a record nine US Pro Championships.",
+				"sv": "13 majortitlar i singel som proffs, däribland rekordnoteringen nio US Pro Championships."
+			},
+			"source": "https://en.wikipedia.org/wiki/Pancho_Gonzales"
+		},
+		{
+			"text": {
+				"en": "At 41, beat Charlie Pasarell at 1969 Wimbledon in a 112-game match, saving seven match points.",
+				"sv": "Besegrade vid 41 års ålder Charlie Pasarell i Wimbledon 1969 i en match på 112 game, där han räddade sju matchbollar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Pancho_Gonzales"
+		}
+	],
+	"wikipedia": {
+		"en": "Pancho Gonzales",
+		"sv": "Pancho Gonzales"
+	},
+	"image": {
+		"file": "Pancho Gonzales 1954.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Pancho_Gonzales_1954.jpg",
+		"author": "Unknown",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Pancho Gonzales 1954.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

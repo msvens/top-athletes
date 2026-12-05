@@ -1,0 +1,83 @@
+{
+	"id": "Q7539",
+	"slug": "peyton-manning",
+	"name": "Peyton Manning",
+	"summary": {
+		"en": "A record five NFL MVP awards and two Super Bowls, in one of the best-paid leagues in sport. American football is played seriously in few countries, which caps how high he can rank.",
+		"sv": "Fem MVP-utmärkelser i NFL, vilket är rekord, och två Super Bowl-segrar, i en av idrottsvärldens mest välbetalda ligor. Amerikansk fotboll spelas på allvar i få länder, vilket begränsar hur högt han kan rankas."
+	},
+	"sport": "american-football",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1998,
+		"end": 2015
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Five MVPs, the most ever, and a record 55 touchdown passes in 2013, but only two Super Bowls and many playoff exits.",
+				"sv": "Fem MVP-utmärkelser, flest någonsin, och rekordet 55 touchdownpassningar 2013, men bara två Super Bowl-segrar och många uttåg i slutspelet."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "Elite quarterback from 1999 to 2014, missing only 2011 to a neck injury.",
+				"sv": "Quarterback i absoluta toppklass 1999–2014 och missade bara säsongen 2011 på grund av en nackskada."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "The modern NFL; the American player pool is deep.",
+				"sv": "Det moderna NFL; det amerikanska spelarunderlaget är brett."
+			}
+		},
+		"culturalImpact": {
+			"value": 75,
+			"rationale": {
+				"en": "A household name in the US through his play, commercials and broadcasting.",
+				"sv": "Ett namn som alla känner till i USA tack vare spelet, reklamfilmerna och arbetet i tv."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five NFL MVP awards (2003, 2004, 2008, 2009, 2013), the most in league history.",
+				"sv": "Fem MVP-utmärkelser i NFL (2003, 2004, 2008, 2009, 2013), flest i ligans historia."
+			},
+			"source": "https://en.wikipedia.org/wiki/Peyton_Manning"
+		},
+		{
+			"text": {
+				"en": "Won Super Bowl XLI with Indianapolis (as MVP) and Super Bowl 50 with Denver.",
+				"sv": "Vann Super Bowl XLI med Indianapolis (som MVP) och Super Bowl 50 med Denver."
+			},
+			"source": "https://en.wikipedia.org/wiki/Peyton_Manning"
+		},
+		{
+			"text": {
+				"en": "Set NFL single-season records with 55 touchdown passes and 5,477 passing yards in 2013.",
+				"sv": "Satte NFL-rekord för en enskild säsong med 55 touchdownpassningar och 5 477 passade yards 2013."
+			},
+			"source": "https://en.wikipedia.org/wiki/Peyton_Manning"
+		}
+	],
+	"wikipedia": {
+		"en": "Peyton Manning",
+		"sv": "Peyton Manning"
+	},
+	"image": {
+		"file": "Peyton Manning (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Peyton_Manning_(cropped).jpg",
+		"author": "Jeffrey Beall",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Denverjeffrey",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Peyton Manning (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

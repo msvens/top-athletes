@@ -1,0 +1,78 @@
+{
+	"id": "Q213854",
+	"slug": "virat-kohli",
+	"name": "Virat Kohli",
+	"summary": {
+		"en": "The most ODI centuries ever and over 27,000 international runs, the leading batsman of his era. Cricket has a large player pool and good pay, but is played seriously in few nations.",
+		"sv": "Flest centuries i ODI-historien och över 27 000 internationella runs, sin epoks främsta slagman. Cricket har många utövare och betalar bra, men spelas på allvar i få nationer."
+	},
+	"sport": "cricket",
+	"discipline": {
+		"en": "Batting",
+		"sv": "Slagman"
+	},
+	"gender": "m",
+	"countries": ["IND"],
+	"career": {
+		"start": 2008,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "The world's best all-format batsman around 2016–2019, back-to-back ICC Cricketer of the Year, though rivals Smith and Root matched him in Tests.",
+				"sv": "Världens bästa slagman över alla format omkring 2016–2019 och ICC Cricketer of the Year två år i rad, även om rivalerna Smith och Root stod sig lika bra i testmatcher."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "A top international batsman for well over a decade since 2008, despite a lean spell around 2020–2022.",
+				"sv": "En internationell toppslagman i långt över ett decennium sedan 2008, trots en svagare period omkring 2020–2022."
+			}
+		},
+		"fieldDepth": {
+			"value": 80,
+			"rationale": {
+				"en": "A professional, well-funded modern era, but serious international cricket is still played by about a dozen nations.",
+				"sv": "En professionell och välfinansierad modern epok, men internationell cricket på allvar spelas fortfarande bara av omkring ett dussin nationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 88,
+			"rationale": {
+				"en": "India's biggest sports celebrity of his generation and one of the most-followed athletes in the world.",
+				"sv": "Sin generations största idrottskändis i Indien och en av världens mest följda idrottare."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Most centuries in ODI history, passing Sachin Tendulkar's record of 49.",
+				"sv": "Flest centuries i ODI-historien, förbi Sachin Tendulkars rekord på 49."
+			},
+			"source": "https://en.wikipedia.org/wiki/Virat_Kohli"
+		},
+		{
+			"text": {
+				"en": "Won the 2011 World Cup, the 2024 T20 World Cup and the 2013 and 2025 Champions Trophies with India.",
+				"sv": "Vann VM 2011, T20-VM 2024 och Champions Trophy 2013 och 2025 med Indien."
+			},
+			"source": "https://en.wikipedia.org/wiki/Virat_Kohli"
+		},
+		{
+			"text": {
+				"en": "ICC Cricketer of the Year in 2017 and 2018 and ICC Cricketer of the Decade (2011–2020).",
+				"sv": "ICC Cricketer of the Year 2017 och 2018 och ICC Cricketer of the Decade (2011–2020)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Virat_Kohli"
+		}
+	],
+	"wikipedia": {
+		"en": "Virat Kohli",
+		"sv": "Virat Kohli"
+	},
+	"researched": "2026-12-05"
+}

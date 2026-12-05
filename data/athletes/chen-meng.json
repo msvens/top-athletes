@@ -1,0 +1,82 @@
+{
+	"id": "Q13360632",
+	"slug": "chen-meng",
+	"name": "Chen Meng",
+	"summary": {
+		"en": "Olympic singles champion in 2020 and 2024 and four-time World Tour Grand Finals winner, though never world singles champion. Table tennis has a big player pool, but moderate reach and little money hold her back.",
+		"sv": "OS-guld i singel 2020 och 2024 och fyra segrar i World Tour Grand Finals, men aldrig världsmästare i singel. Bordtennisen har många utövare, men måttlig räckvidd och lite pengar håller henne tillbaka."
+	},
+	"sport": "table-tennis",
+	"gender": "f",
+	"countries": ["CHN"],
+	"career": {
+		"start": 2013,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Back-to-back Olympic singles golds and world No. 1, but shared the top with Sun Yingsha and never won a world singles title.",
+				"sv": "Två raka OS-guld i singel och världsetta, men delade toppen med Sun Yingsha och vann aldrig VM-guld i singel."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "Among the world's top players from 2017 to 2024, winning her second Olympic singles title at 30.",
+				"sv": "Bland världens bästa spelare från 2017 till 2024, och tog sitt andra OS-guld i singel vid 30 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 92,
+			"rationale": {
+				"en": "Modern table tennis is global, though her real rivals were almost all Chinese teammates.",
+				"sv": "Modern bordtennis är global, även om hennes verkliga rivaler nästan alla var kinesiska landslagskamrater."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "A star in China and famous within table tennis; little known elsewhere.",
+				"sv": "En stjärna i Kina och berömd inom bordtennisen; föga känd i övrigt."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four Olympic gold medals: singles and team in both 2020 and 2024.",
+				"sv": "Fyra OS-guld: singel och lag både 2020 och 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Chen_Meng"
+		},
+		{
+			"text": {
+				"en": "World Tour Grand Finals singles champion four years running (2017–2020) and 2020 World Cup winner.",
+				"sv": "Singelsegrare i World Tour Grand Finals fyra år i rad (2017–2020) och vinnare av World Cup 2020."
+			},
+			"source": "https://en.wikipedia.org/wiki/Chen_Meng"
+		},
+		{
+			"text": {
+				"en": "World singles medallist in 2019, 2021 and 2023, and first reached world No. 1 in 2018.",
+				"sv": "VM-medaljör i singel 2019, 2021 och 2023, och världsetta för första gången 2018."
+			},
+			"source": "https://en.wikipedia.org/wiki/Chen_Meng"
+		}
+	],
+	"wikipedia": {
+		"en": "Chen Meng"
+	},
+	"image": {
+		"file": "Chen Meng ATTC 2017 crop.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Chen_Meng_ATTC_2017_crop.jpg",
+		"author": "Xiaoyu Tang",
+		"authorUrl": "https://www.flickr.com/people/tangxiaoyu/",
+		"license": "CC BY-SA 2.5",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+		"rendered": "Chen Meng ATTC 2017 crop.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

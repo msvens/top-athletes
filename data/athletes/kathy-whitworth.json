@@ -1,0 +1,74 @@
+{
+	"id": "Q2266429",
+	"slug": "kathy-whitworth",
+	"name": "Kathy Whitworth",
+	"summary": {
+		"en": "88 LPGA wins, the most by anyone on the LPGA or PGA Tour, and seven Player of the Year awards. Women's golf pays modestly, has fewer serious nations, and her era paid little.",
+		"sv": "88 segrar på LPGA-touren, flest av alla på LPGA- eller PGA-touren, och sju utmärkelser som årets spelare. Damgolfen ger blygsamma inkomster och har färre konkurrenskraftiga nationer, och under hennes epok var prispengarna små."
+	},
+	"sport": "golf",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1958,
+		"end": 1991
+	},
+	"scores": {
+		"peak": {
+			"value": 90,
+			"rationale": {
+				"en": "Player of the Year seven times in eight years (1966–73) and eight money titles, the clear best of her era.",
+				"sv": "Årets spelare sju gånger på åtta år (1966–73) och åtta gånger etta i prispengaligan, den klart bästa under sin epok."
+			}
+		},
+		"longevity": {
+			"value": 93,
+			"rationale": {
+				"en": "Won tournaments for over two decades, from 1962 to 1985.",
+				"sv": "Vann tävlingar i över två decennier, från 1962 till 1985."
+			}
+		},
+		"fieldDepth": {
+			"value": 55,
+			"rationale": {
+				"en": "A small, almost entirely American tour of the 1960s–70s with few international players.",
+				"sv": "En liten, nästan helt amerikansk tour på 1960- och 70-talen med få internationella spelare."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A respected figure within golf, but little known outside it.",
+				"sv": "En respekterad profil inom golfen, men föga känd utanför den."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "88 LPGA Tour wins, the record for either the LPGA or PGA Tour.",
+				"sv": "88 segrar på LPGA-touren, rekord för både LPGA- och PGA-touren."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kathy_Whitworth"
+		},
+		{
+			"text": {
+				"en": "Six major championships between 1965 and 1975.",
+				"sv": "Sex majortitlar mellan 1965 och 1975."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kathy_Whitworth"
+		},
+		{
+			"text": {
+				"en": "Seven LPGA Player of the Year awards, eight money titles and a record seven Vare Trophies.",
+				"sv": "Årets spelare på LPGA-touren sju gånger, åtta gånger etta i prispengaligan och rekordmånga sju Vare Trophy."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kathy_Whitworth"
+		}
+	],
+	"wikipedia": {
+		"en": "Kathy Whitworth",
+		"sv": "Kathy Whitworth"
+	},
+	"researched": "2026-12-05"
+}

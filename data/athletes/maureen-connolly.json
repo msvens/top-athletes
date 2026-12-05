@@ -1,0 +1,76 @@
+{
+	"id": "Q53390",
+	"slug": "maureen-connolly",
+	"name": "Maureen Connolly",
+	"summary": {
+		"en": "The first woman to win the calendar Grand Slam, taking nine of the 11 majors she entered. Tennis offers good money today, but a riding accident ended her career at 19 in the amateur era.",
+		"sv": "Den första kvinnan att ta en äkta Grand Slam under ett kalenderår, med seger i nio av de 11 Grand Slam-turneringar hon ställde upp i. Tennisen ger i dag goda inkomster, men en ridolycka avslutade hennes karriär vid 19 års ålder under amatörepoken."
+	},
+	"sport": "tennis",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1951,
+		"end": 1954
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Won nine of the 11 majors she played and the 1953 calendar Grand Slam, but her dominance lasted only three seasons.",
+				"sv": "Vann nio av de 11 Grand Slam-turneringar hon spelade och tog Grand Slam under kalenderåret 1953, men dominansen varade bara i tre säsonger."
+			}
+		},
+		"longevity": {
+			"value": 50,
+			"rationale": {
+				"en": "Four seasons at the top before a riding accident ended her career in 1954.",
+				"sv": "Fyra säsonger i toppen innan en ridolycka avslutade karriären 1954."
+			}
+		},
+		"fieldDepth": {
+			"value": 55,
+			"rationale": {
+				"en": "Amateur-era women's tennis, dominated by a few nations and closed to professionals.",
+				"sv": "Damtennis under amatörepoken, dominerad av ett fåtal nationer och stängd för proffs."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "'Little Mo' was a 1950s sports celebrity, now remembered mainly within tennis.",
+				"sv": "”Little Mo” var en idrottskändis på 1950-talet, som i dag främst är ihågkommen inom tennisen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "First woman to win the calendar Grand Slam, sweeping all four majors in 1953.",
+				"sv": "Första kvinnan att ta Grand Slam under ett kalenderår, med seger i alla fyra stora turneringarna 1953."
+			},
+			"source": "https://en.wikipedia.org/wiki/Maureen_Connolly"
+		},
+		{
+			"text": {
+				"en": "Nine Grand Slam singles titles from 1951 to 1954, including three Wimbledons and three US titles.",
+				"sv": "Nio Grand Slam-titlar i singel 1951–1954, varav tre i Wimbledon och tre i amerikanska mästerskapen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Maureen_Connolly"
+		}
+	],
+	"wikipedia": {
+		"en": "Maureen Connolly",
+		"sv": "Maureen Connolly"
+	},
+	"image": {
+		"file": "Maureen Connolly 1953.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Maureen_Connolly_1953.jpg",
+		"author": "Harry Pot for Anefo ]]",
+		"authorUrl": "https://commons.wikimedia.org/wiki/Category:Harry_Pot",
+		"license": "CC0",
+		"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+		"rendered": "Maureen Connolly 1953.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

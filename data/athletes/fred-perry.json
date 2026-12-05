@@ -1,0 +1,83 @@
+{
+	"id": "Q312639",
+	"slug": "fred-perry",
+	"name": "Fred Perry",
+	"summary": {
+		"en": "Eight Grand Slam titles and amateur world No. 1 from 1934 to 1936, in a sport played in many countries with rich prize money. A short peak at the majors before turning pro holds him back.",
+		"sv": "Åtta Grand Slam-titlar och världsetta bland amatörerna 1934–1936, i en idrott som spelas i många länder och har stora prispengar. Den korta toppen i Grand Slam-turneringarna innan han blev proffs håller honom tillbaka."
+	},
+	"sport": "tennis",
+	"gender": "m",
+	"countries": ["GBR"],
+	"career": {
+		"start": 1929,
+		"end": 1941
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Won seven majors from 1934 to 1936, including three straight Wimbledons, as the clear amateur No. 1.",
+				"sv": "Vann sju Grand Slam-titlar 1934–1936, däribland Wimbledon tre år i rad, som den klara ettan bland amatörerna."
+			}
+		},
+		"longevity": {
+			"value": 72,
+			"rationale": {
+				"en": "Amateur No. 1 from 1933 to 1936, then a top professional, ranked No. 1 again in 1937 (shared) and 1941.",
+				"sv": "Etta bland amatörerna 1933–1936 och därefter ett toppproffs, åter rankad etta 1937 (delad) och 1941."
+			}
+		},
+		"fieldDepth": {
+			"value": 40,
+			"rationale": {
+				"en": "A small amateur field, with the best professionals barred from the majors.",
+				"sv": "Ett litet amatörfält, där de bästa proffsen var utestängda från Grand Slam-turneringarna."
+			}
+		},
+		"culturalImpact": {
+			"value": 68,
+			"rationale": {
+				"en": "Britain's last men's Wimbledon champion for 77 years, and his name lives on as a global clothing brand.",
+				"sv": "I 77 år den senaste brittiska herrsegraren i Wimbledon, och hans namn lever vidare som ett globalt klädmärke."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight Grand Slam singles titles, including Wimbledon in 1934, 1935 and 1936.",
+				"sv": "Åtta Grand Slam-titlar i singel, däribland Wimbledon 1934, 1935 och 1936."
+			},
+			"source": "https://en.wikipedia.org/wiki/Fred_Perry"
+		},
+		{
+			"text": {
+				"en": "The first man to win all four Grand Slam singles titles (career Grand Slam, 1935).",
+				"sv": "Förste man att vinna alla fyra Grand Slam-turneringarna i singel (karriär-Grand Slam, 1935)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Fred_Perry"
+		},
+		{
+			"text": {
+				"en": "Led Great Britain to four straight Davis Cup titles (1933–1936) and won the 1929 world table tennis title.",
+				"sv": "Ledde Storbritannien till fyra raka Davis Cup-titlar (1933–1936) och blev världsmästare i bordtennis 1929."
+			},
+			"source": "https://en.wikipedia.org/wiki/Fred_Perry"
+		}
+	],
+	"wikipedia": {
+		"en": "Fred Perry",
+		"sv": "Fred Perry"
+	},
+	"image": {
+		"file": "Fred Perry 01.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Fred_Perry_01.jpg",
+		"author": "Unknown - Distributed by AFP and ACME Newspictures",
+		"authorUrl": "https://commons.wikimedia.org/wiki/Category:Agence_France-Presse",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Fred Perry 01.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

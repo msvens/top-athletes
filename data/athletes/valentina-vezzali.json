@@ -1,0 +1,80 @@
+{
+	"id": "Q229967",
+	"slug": "valentina-vezzali",
+	"name": "Valentina Vezzali",
+	"summary": {
+		"en": "Three straight Olympic foil titles and six individual world titles make her the greatest foil fencer ever. Fencing is a small sport with modest prize money, which holds her back.",
+		"sv": "Tre raka OS-guld i florett och sex individuella VM-guld gör henne till den största florettfäktaren genom tiderna. Fäktning är en liten idrott med blygsamma prispengar, vilket håller henne tillbaka."
+	},
+	"sport": "fencing",
+	"discipline": {
+		"en": "Foil",
+		"sv": "Florett"
+	},
+	"gender": "f",
+	"countries": ["ITA"],
+	"career": {
+		"start": 1993,
+		"end": 2016
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Olympic foil champion in 2000, 2004 and 2008 and six-time individual world champion, the clear best of her era.",
+				"sv": "Olympisk mästare i florett 2000, 2004 och 2008 och sexfaldig individuell världsmästare, sin tids klart bästa."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "World Championship medals from 1994 to 2016 and Olympic medals at five Games, over two decades near the top.",
+				"sv": "VM-medaljer från 1994 till 2016 och OS-medaljer vid fem spel, mer än två decennier nära toppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A professionalised global field, though women's foil medals are concentrated in a handful of European and Asian nations.",
+				"sv": "En professionaliserad global konkurrens, även om medaljerna i damflorett är koncentrerade till en handfull europeiska och asiatiska länder."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A national sporting icon in Italy who went on to politics; famous mainly within fencing elsewhere.",
+				"sv": "En nationell idrottsikon i Italien som senare gick in i politiken; i övriga världen känd främst inom fäktningen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Six Olympic golds: individual foil in 2000, 2004 and 2008, and team foil in 1996, 2000 and 2012.",
+				"sv": "Sex OS-guld: individuellt i florett 2000, 2004 och 2008 samt i lagflorett 1996, 2000 och 2012."
+			},
+			"source": "https://en.wikipedia.org/wiki/Valentina_Vezzali"
+		},
+		{
+			"text": {
+				"en": "16 world championship golds, six individual and ten team.",
+				"sv": "16 VM-guld, sex individuella och tio i lag."
+			},
+			"source": "https://en.wikipedia.org/wiki/Valentina_Vezzali"
+		}
+	],
+	"wikipedia": {
+		"en": "Valentina Vezzali",
+		"sv": "Valentina Vezzali"
+	},
+	"image": {
+		"file": "Valentina Vezzali daticamera.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Valentina_Vezzali_daticamera.jpg",
+		"author": "Camera dei deputati",
+		"authorUrl": "https://it.wikipedia.org/wiki/Camera_dei_deputati",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Valentina Vezzali daticamera.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

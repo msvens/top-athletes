@@ -1,0 +1,87 @@
+{
+	"id": "Q231036",
+	"slug": "martina-sablikova",
+	"name": "Martina Sáblíková",
+	"summary": {
+		"en": "Three Olympic golds and over a decade ruling the 3000 m and 5000 m, with five world allround titles. Speed skating is a small, regional sport with few nations and little money, which holds her back.",
+		"sv": "Tre OS-guld och över ett decennium som härskare på 3 000 m och 5 000 m, med fem VM-titlar i allround. Hastighetsåkning på skridskor är en liten, regional idrott med få nationer och lite pengar, vilket håller henne tillbaka."
+	},
+	"sport": "speed-skating",
+	"discipline": {
+		"en": "Long distances and allround",
+		"sv": "Långdistans och allround"
+	},
+	"gender": "f",
+	"countries": ["CZE"],
+	"career": {
+		"start": 2005,
+		"end": 2026
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "The dominant long-distance skater of her era, holding the 3000 m and 5000 m world records and winning most world titles.",
+				"sv": "Sin tids dominerande långdistansåkare, med världsrekorden på 3 000 m och 5 000 m och flertalet av VM-titlarna."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "Won Olympic medals at four Games, from 2010 to 2022, and world titles across more than a decade.",
+				"sv": "Tog OS-medaljer i fyra olympiska spel, från 2010 till 2022, och VM-titlar under mer än ett decennium."
+			}
+		},
+		"fieldDepth": {
+			"value": 92,
+			"rationale": {
+				"en": "The modern, fully professional field of the Dutch commercial teams, Japan, Canada and Norway.",
+				"sv": "Modern, helt professionell konkurrens från de nederländska proffsstallen, Japan, Kanada och Norge."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A national star in the Czech Republic, a country with no speed skating tradition or indoor oval.",
+				"sv": "Nationell stjärna i Tjeckien, ett land utan skridskotradition i hastighetsåkning och utan inomhusoval."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Three Olympic golds: 3000 m and 5000 m in 2010 and 5000 m in 2014, among seven Olympic medals.",
+				"sv": "Tre OS-guld: 3 000 m och 5 000 m 2010 samt 5 000 m 2014, bland totalt sju OS-medaljer."
+			},
+			"source": "https://en.wikipedia.org/wiki/Martina_S%C3%A1bl%C3%ADkov%C3%A1"
+		},
+		{
+			"text": {
+				"en": "Five World Allround titles (2009, 2010, 2015, 2016, 2019) and many world single-distance titles.",
+				"sv": "Fem VM-guld i allround (2009, 2010, 2015, 2016, 2019) och många VM-guld på enskilda distanser."
+			},
+			"source": "https://en.wikipedia.org/wiki/Martina_S%C3%A1bl%C3%ADkov%C3%A1"
+		},
+		{
+			"text": {
+				"en": "World records in the 3000 m (3:52.02, 2019) and 5000 m (6:41.18, 2020).",
+				"sv": "Världsrekord på 3 000 m (3.52,02, 2019) och 5 000 m (6.41,18, 2020)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Martina_S%C3%A1bl%C3%ADkov%C3%A1"
+		}
+	],
+	"wikipedia": {
+		"en": "Martina Sáblíková",
+		"sv": "Martina Sáblíková"
+	},
+	"image": {
+		"file": "Martina Sáblíková (CZE) 2018.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Martina_S%C3%A1bl%C3%ADkov%C3%A1_(CZE)_2018.jpg",
+		"author": "David Sedlecký",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:David_Sedleck%C3%BD",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Martina Sáblíková (CZE) 2018.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

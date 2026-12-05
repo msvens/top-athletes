@@ -1,0 +1,83 @@
+{
+	"id": "Q219309",
+	"slug": "nikolai-andrianov",
+	"name": "Nikolai Andrianov",
+	"summary": {
+		"en": "15 Olympic medals, including seven golds and the 1976 all-around title, plus the 1978 world all-around crown. Gymnastics is a small sport with little money, and the field was narrower then.",
+		"sv": "15 OS-medaljer, varav sju guld, däribland i mångkampen 1976, och dessutom VM-guld i mångkamp 1978. Gymnastik är en liten sport med lite pengar, och konkurrensen var smalare då."
+	},
+	"sport": "gymnastics",
+	"gender": "m",
+	"countries": ["URS"],
+	"career": {
+		"start": 1971,
+		"end": 1980
+	},
+	"scores": {
+		"peak": {
+			"value": 91,
+			"rationale": {
+				"en": "Won four golds at the 1976 Olympics and the 1978 world all-around, the leading gymnast of the late 1970s.",
+				"sv": "Vann fyra guld vid OS 1976 och VM-guldet i mångkamp 1978 och var den ledande gymnasten under det sena 1970-talet."
+			}
+		},
+		"longevity": {
+			"value": 85,
+			"rationale": {
+				"en": "Won Olympic medals at three Games (1972–1980), a long span at the top for a gymnast.",
+				"sv": "Tog OS-medaljer vid tre olympiska spel (1972–1980), en lång tid i toppen för en gymnast."
+			}
+		},
+		"fieldDepth": {
+			"value": 72,
+			"rationale": {
+				"en": "A Cold War field contested seriously by the Soviet Union, Japan and a few European nations; Japan missed 1980.",
+				"sv": "Kalla krigets konkurrens, där Sovjetunionen, Japan och några få europeiska länder var de seriösa utmanarna; Japan saknades 1980."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "Held the men's record for Olympic medals for decades, but was little known beyond the sport.",
+				"sv": "Hade herrarnas rekord i antal OS-medaljer i årtionden, men var föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "15 Olympic medals (7 gold, 5 silver, 3 bronze) at the 1972, 1976 and 1980 Games, a men's record until 2008.",
+				"sv": "15 OS-medaljer (7 guld, 5 silver, 3 brons) vid spelen 1972, 1976 och 1980, rekord på herrsidan fram till 2008."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nikolai_Andrianov"
+		},
+		{
+			"text": {
+				"en": "Olympic all-around champion in 1976, winning four golds at those Games.",
+				"sv": "Olympisk mästare i mångkamp 1976, med totalt fyra guld vid de spelen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nikolai_Andrianov"
+		},
+		{
+			"text": {
+				"en": "World all-around champion in 1978.",
+				"sv": "Världsmästare i mångkamp 1978."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nikolai_Andrianov"
+		}
+	],
+	"wikipedia": {
+		"en": "Nikolai Andrianov",
+		"sv": "Nikolaj Andrianov"
+	},
+	"image": {
+		"file": "Nikolai Andrianov c1974.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Nikolai_Andrianov_c1974.jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Nikolai Andrianov c1974.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

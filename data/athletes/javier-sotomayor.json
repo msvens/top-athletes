@@ -1,0 +1,87 @@
+{
+	"id": "Q208693",
+	"slug": "javier-sotomayor",
+	"name": "Javier Sotomayor",
+	"summary": {
+		"en": "His 2.45 m high jump world record has stood since 1993, alongside Olympic and two world titles. Athletics draws almost every nation but pays modestly, which holds him back.",
+		"sv": "Hans världsrekord i höjdhopp på 2,45 m har stått sig sedan 1993, och till det kommer ett OS-guld och två VM-guld. Friidrotten lockar nästan alla nationer men ger blygsamma inkomster, vilket håller honom tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "High jump",
+		"sv": "Höjdhopp"
+	},
+	"gender": "m",
+	"countries": ["CUB"],
+	"career": {
+		"start": 1984,
+		"end": 2001
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Set three world records up to 2.45 m, unbeaten since 1993, but won one Olympic gold and two outdoor world titles.",
+				"sv": "Satte tre världsrekord, som bäst 2,45 m, oslaget sedan 1993, men vann ett OS-guld och två VM-guld utomhus."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "World-class from his 1988 world record to Olympic silver in 2000, with indoor world titles a decade apart.",
+				"sv": "I världsklass från världsrekordet 1988 till OS-silvret 2000, med VM-guld inomhus med tio års mellanrum."
+			}
+		},
+		"fieldDepth": {
+			"value": 86,
+			"rationale": {
+				"en": "A global high jump field, though Cuba's boycotts kept him out of the 1984 and 1988 Olympics.",
+				"sv": "Global konkurrens i höjdhopp, även om Kubas bojkotter höll honom borta från OS 1984 och 1988."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A Cuban national hero and the high jump's defining name; later doping bans tarnished his image.",
+				"sv": "Nationalhjälte på Kuba och höjdhoppets stora namn; senare dopningsavstängningar solkade hans anseende."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "High jump world record of 2.45 m (Salamanca, 1993), still unbeaten; also set 2.43 m (1988) and 2.44 m (1989).",
+				"sv": "Världsrekord i höjdhopp med 2,45 m (Salamanca, 1993), fortfarande oslaget; satte även 2,43 m (1988) och 2,44 m (1989)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Javier_Sotomayor"
+		},
+		{
+			"text": {
+				"en": "Olympic gold in 1992 and silver in 2000.",
+				"sv": "OS-guld 1992 och OS-silver 2000."
+			},
+			"source": "https://en.wikipedia.org/wiki/Javier_Sotomayor"
+		},
+		{
+			"text": {
+				"en": "World champion outdoors in 1993 and 1997, and four-time world indoor champion (1989, 1993, 1995, 1999).",
+				"sv": "Världsmästare utomhus 1993 och 1997 och fyrfaldig inomhusvärldsmästare (1989, 1993, 1995, 1999)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Javier_Sotomayor"
+		}
+	],
+	"wikipedia": {
+		"en": "Javier Sotomayor",
+		"sv": "Javier Sotomayor"
+	},
+	"image": {
+		"file": "Javier Sotomayor 2009.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Javier_Sotomayor_2009.jpg",
+		"author": "ZBOBZ",
+		"authorUrl": "https://www.flickr.com/people/26519626@N02",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Javier Sotomayor 2009.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,87 @@
+{
+	"id": "Q3188",
+	"slug": "jackie-stewart",
+	"name": "Jackie Stewart",
+	"summary": {
+		"en": "Three world titles and a record 27 Grand Prix wins from just 99 starts. Motorsport pays very well, but only a small pool of drivers from a few dozen nations can realistically compete.",
+		"sv": "Tre VM-titlar och rekordet 27 Grand Prix-segrar på bara 99 starter. Motorsport betalar mycket bra, men bara en liten skara förare från några tiotal länder har en realistisk chans att tävla."
+	},
+	"sport": "motorsport",
+	"discipline": {
+		"en": "Formula One",
+		"sv": "Formel 1"
+	},
+	"gender": "m",
+	"countries": ["GBR"],
+	"career": {
+		"start": 1965,
+		"end": 1973
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Three titles in five seasons (1969–1973) and the best driver of his era, though over a short span.",
+				"sv": "Tre VM-titlar på fem säsonger (1969–1973) och sin eras bästa förare, om än under en kort period."
+			}
+		},
+		"longevity": {
+			"value": 72,
+			"rationale": {
+				"en": "Won races in seven of his nine F1 seasons before retiring as reigning champion.",
+				"sv": "Vann lopp under sju av sina nio F1-säsonger innan han slutade som regerande världsmästare."
+			}
+		},
+		"fieldDepth": {
+			"value": 70,
+			"rationale": {
+				"en": "A small, mostly European grid with few competitive cars, in an era when drivers also raced other series.",
+				"sv": "Ett litet, mest europeiskt startfält med få konkurrenskraftiga bilar, under en tid då förarna även körde i andra serier."
+			}
+		},
+		"culturalImpact": {
+			"value": 78,
+			"rationale": {
+				"en": "His safety campaigning changed motor racing for good; a household name in Britain.",
+				"sv": "Hans kamp för säkerheten förändrade motorsporten för alltid; ett känt namn i hela Storbritannien."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Formula One World Champion in 1969, 1971 and 1973.",
+				"sv": "Världsmästare i Formel 1 1969, 1971 och 1973."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jackie_Stewart"
+		},
+		{
+			"text": {
+				"en": "27 Grand Prix wins from 99 starts, the all-time record until 1987.",
+				"sv": "27 Grand Prix-segrar på 99 starter, rekord genom tiderna fram till 1987."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jackie_Stewart"
+		},
+		{
+			"text": {
+				"en": "Led the drivers' campaign for seat belts, full-face helmets, barriers and medical care at circuits.",
+				"sv": "Ledde förarnas kampanj för säkerhetsbälten, integralhjälmar, skyddsbarriärer och sjukvård vid banorna."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jackie_Stewart"
+		}
+	],
+	"wikipedia": {
+		"en": "Jackie Stewart",
+		"sv": "Jackie Stewart"
+	},
+	"image": {
+		"file": "Jackie Stewart speaking.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Jackie_Stewart_speaking.jpg",
+		"author": "Unknown",
+		"authorUrl": null,
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Jackie Stewart speaking.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

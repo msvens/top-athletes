@@ -1,0 +1,87 @@
+{
+	"id": "Q233683",
+	"slug": "jarmila-kratochvilova",
+	"name": "Jarmila Kratochvílová",
+	"summary": {
+		"en": "Won the 400 m and 800 m at the 1983 World Championships, and her 800 m world record still stands. Athletics has a huge global pool but modest pay, and her short peak holds her back.",
+		"sv": "Vann både 400 m och 800 m vid VM 1983, och hennes världsrekord på 800 m står sig än. Friidrotten har en enorm global bredd men blygsamma inkomster, och hennes korta toppperiod håller henne tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "400 m and 800 m",
+		"sv": "400 m och 800 m"
+	},
+	"gender": "f",
+	"countries": ["TCH"],
+	"career": {
+		"start": 1979,
+		"end": 1987
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "A unique 400 m and 800 m world double in 1983, but she shared the top with Marita Koch.",
+				"sv": "En unik VM-dubbel på 400 m och 800 m 1983, men hon delade tronen med Marita Koch."
+			}
+		},
+		"longevity": {
+			"value": 66,
+			"rationale": {
+				"en": "World-class from 1980 to about 1985, a short peak that started late, at 29.",
+				"sv": "I världsklass från 1980 till omkring 1985, en kort toppperiod som började sent, vid 29 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 70,
+			"rationale": {
+				"en": "A Cold War field split by the 1980 and 1984 boycotts and distorted by state doping.",
+				"sv": "Konkurrens under kalla kriget, splittrad av bojkotterna 1980 och 1984 och snedvriden av statsdopning."
+			}
+		},
+		"culturalImpact": {
+			"value": 48,
+			"rationale": {
+				"en": "Famous for athletics' oldest world record, which keeps her at the centre of the doping-era debate.",
+				"sv": "Känd för friidrottens äldsta världsrekord, som håller henne i centrum för debatten om dopningseran."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "World champion in the 400 m and 800 m at Helsinki 1983, the 400 m in a world record 47.99.",
+				"sv": "Världsmästare på 400 m och 800 m i Helsingfors 1983, på 400 m med världsrekordet 47,99."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jarmila_Kratochv%C3%ADlov%C3%A1"
+		},
+		{
+			"text": {
+				"en": "Set the 800 m world record of 1:53.28 in Munich in 1983, the longest-standing record in athletics.",
+				"sv": "Satte världsrekordet på 800 m, 1.53,28, i München 1983, friidrottens mest långlivade rekord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jarmila_Kratochv%C3%ADlov%C3%A1"
+		},
+		{
+			"text": {
+				"en": "Olympic silver medallist in the 400 m at Moscow 1980.",
+				"sv": "OS-silver på 400 m i Moskva 1980."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jarmila_Kratochv%C3%ADlov%C3%A1"
+		}
+	],
+	"wikipedia": {
+		"en": "Jarmila Kratochvílová",
+		"sv": "Jarmila Kratochvílová"
+	},
+	"image": {
+		"file": "Jarmila Kratochvílová.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Jarmila_Kratochv%C3%ADlov%C3%A1.jpg",
+		"author": "Djmig.cz",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Djmig.cz&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Jarmila Kratochvílová.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

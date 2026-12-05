@@ -1,0 +1,83 @@
+{
+	"id": "Q50893",
+	"slug": "paul-elvstrom",
+	"name": "Paul Elvstrøm",
+	"summary": {
+		"en": "Four straight individual Olympic golds (1948–1960) and world titles in eight classes. Sailing has few regular practitioners and modest pay, and his mid-century fields were thinner.",
+		"sv": "Fyra raka individuella OS-guld (1948–1960) och VM-titlar i åtta klasser. Seglingen har få regelbundna utövare och blygsamma inkomster, och konkurrensen vid mitten av 1900-talet var tunnare."
+	},
+	"sport": "sailing",
+	"gender": "m",
+	"countries": ["DEN"],
+	"career": {
+		"start": 1948,
+		"end": 1988
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Won four consecutive individual Olympic golds and world titles across many different boat classes.",
+				"sv": "Vann fyra raka individuella OS-guld och VM-titlar i många olika båtklasser."
+			}
+		},
+		"longevity": {
+			"value": 98,
+			"rationale": {
+				"en": "Sailed at eight Olympics from 1948 to 1988 and won world titles from 1957 to 1981.",
+				"sv": "Seglade i åtta OS från 1948 till 1988 och vann VM-titlar från 1957 till 1981."
+			}
+		},
+		"fieldDepth": {
+			"value": 58,
+			"rationale": {
+				"en": "Mid-century amateur fields drawn from a small group of mostly European and Commonwealth sailing nations.",
+				"sv": "Amatörfält vid mitten av 1900-talet, hämtade från en liten grupp seglarnationer, mest europeiska länder och samväldesländer."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "Changed the sport with hiking fitness, the self-bailer and the boom vang; a Danish legend known mainly to sailors.",
+				"sv": "Förändrade sporten med hängträning, självlänsen och kicken; en dansk legend känd främst bland seglare."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic gold in the Firefly in 1948 and the Finn in 1952, 1956 and 1960.",
+				"sv": "OS-guld i Firefly 1948 och i finnjolle 1952, 1956 och 1960."
+			},
+			"source": "https://en.wikipedia.org/wiki/Paul_Elvstrøm"
+		},
+		{
+			"text": {
+				"en": "World champion in the 505, Finn, Snipe, Flying Dutchman, 5.5 Metre, Star, Soling and Half Ton classes.",
+				"sv": "Världsmästare i klasserna 505, finnjolle, Snipe, Flying Dutchman, 5,5:a, starbåt, Soling och Half Ton."
+			},
+			"source": "https://en.wikipedia.org/wiki/Paul_Elvstrøm"
+		},
+		{
+			"text": {
+				"en": "Competed at eight Olympic Games, the last in 1988 with his daughter Trine in the Tornado.",
+				"sv": "Tävlade i åtta OS, det sista 1988 tillsammans med dottern Trine i Tornado."
+			},
+			"source": "https://en.wikipedia.org/wiki/Paul_Elvstrøm"
+		}
+	],
+	"wikipedia": {
+		"en": "Paul Elvstrøm",
+		"sv": "Paul Elvstrøm"
+	},
+	"image": {
+		"file": "Paul Elvstrøm 1960.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Paul_Elvstr%C3%B8m_1960.jpg",
+		"author": "Erik Petersen",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Paul Elvstrøm 1960.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

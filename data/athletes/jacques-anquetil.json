@@ -1,0 +1,78 @@
+{
+	"id": "Q221001",
+	"slug": "jacques-anquetil",
+	"name": "Jacques Anquetil",
+	"summary": {
+		"en": "The first five-time Tour de France winner, with eight Grand Tours and the hour record. Road cycling pays well, but its modest player pool and few competing nations hold him back.",
+		"sv": "Den förste att vinna Tour de France fem gånger, med åtta Grand Tour-segrar och timvärldsrekordet. Landsvägscykling betalar bra, men det begränsade antalet utövare och tävlande nationer håller honom tillbaka."
+	},
+	"sport": "cycling",
+	"discipline": {
+		"en": "Grand Tours and time trials",
+		"sv": "Grand Tours och tempolopp"
+	},
+	"gender": "m",
+	"countries": ["FRA"],
+	"career": {
+		"start": 1953,
+		"end": 1969
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Four straight Tours (1961–1964) plus the Giro and Vuelta, built on time-trialling no rival could match.",
+				"sv": "Fyra raka Tour-segrar (1961–1964) samt Girot och Vueltan, byggda på en tempokörning som ingen rival kunde matcha."
+			}
+		},
+		"longevity": {
+			"value": 84,
+			"rationale": {
+				"en": "Won major races from the 1953 Grand Prix des Nations to Liège–Bastogne–Liège in 1966.",
+				"sv": "Vann stora lopp från Grand Prix des Nations 1953 till Liège–Bastogne–Liège 1966."
+			}
+		},
+		"fieldDepth": {
+			"value": 60,
+			"rationale": {
+				"en": "A peloton drawn almost entirely from a handful of Western European nations.",
+				"sv": "En klunga med cyklister nästan uteslutande från en handfull västeuropeiska länder."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A French icon whose rivalry with Raymond Poulidor divided the country.",
+				"sv": "En fransk ikon vars rivalitet med Raymond Poulidor delade landet."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight Grand Tours: five Tours de France (1957, 1961–1964), two Giros d'Italia and the 1963 Vuelta a España.",
+				"sv": "Åtta Grand Tour-segrar: fem i Tour de France (1957, 1961–1964), två i Giro d'Italia och Vuelta a España 1963."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jacques_Anquetil"
+		},
+		{
+			"text": {
+				"en": "Hour record of 46.159 km in Milan in 1956, beating Fausto Coppi's mark.",
+				"sv": "Timvärldsrekord på 46,159 km i Milano 1956, då han slog Fausto Coppis notering."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jacques_Anquetil"
+		},
+		{
+			"text": {
+				"en": "A record nine wins in the Grand Prix des Nations time trial.",
+				"sv": "Rekordartade nio segrar i tempoloppet Grand Prix des Nations."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jacques_Anquetil"
+		}
+	],
+	"wikipedia": {
+		"en": "Jacques Anquetil",
+		"sv": "Jacques Anquetil"
+	},
+	"researched": "2026-12-05"
+}

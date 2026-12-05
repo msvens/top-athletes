@@ -1,0 +1,80 @@
+{
+	"id": "Q313496",
+	"slug": "noureddine-morceli",
+	"name": "Noureddine Morceli",
+	"summary": {
+		"en": "Three straight world 1500 m titles, the 1996 Olympic gold and world records from 1500 m to 3000 m. Athletics reaches nearly every nation but pays modestly, which holds him back.",
+		"sv": "Tre raka VM-guld på 1 500 m, OS-guld 1996 och världsrekord från 1 500 till 3 000 m. Friidrotten når nästan alla nationer men betalar blygsamt, vilket håller honom tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Middle distance",
+		"sv": "Medeldistans"
+	},
+	"gender": "m",
+	"countries": ["ALG"],
+	"career": {
+		"start": 1990,
+		"end": 2000
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Rarely beaten at 1500 m for five years, winning three world titles and Olympic gold, but El Guerrouj soon surpassed his records.",
+				"sv": "Sällan slagen på 1 500 m under fem år, med tre VM-guld och ett OS-guld, men El Guerrouj överträffade snart hans rekord."
+			}
+		},
+		"longevity": {
+			"value": 74,
+			"rationale": {
+				"en": "The world's best miler from 1990 to 1996 before fading as Hicham El Guerrouj took over.",
+				"sv": "Världens bästa milelöpare 1990–1996, innan han tappade när Hicham El Guerrouj tog över."
+			}
+		},
+		"fieldDepth": {
+			"value": 92,
+			"rationale": {
+				"en": "A fully professional, global 1990s middle-distance field with deep East and North African rivals.",
+				"sv": "Ett helprofessionellt, globalt medeldistansfält på 1990-talet med många starka rivaler från Öst- och Nordafrika."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A national hero in Algeria and a star of the 1990s Grand Prix circuit.",
+				"sv": "Nationalhjälte i Algeriet och en stjärna på 1990-talets Grand Prix-tävlingar."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "World 1500 m champion in 1991, 1993 and 1995, and Olympic champion in Atlanta in 1996.",
+				"sv": "Världsmästare på 1 500 m 1991, 1993 och 1995 samt olympisk mästare i Atlanta 1996."
+			},
+			"source": "https://en.wikipedia.org/wiki/Noureddine_Morceli"
+		},
+		{
+			"text": {
+				"en": "Outdoor world records in the 1500 m (1992, 1995), mile (1993), 3000 m (1994) and 2000 m (1995).",
+				"sv": "Världsrekord utomhus på 1 500 m (1992, 1995), en engelsk mil (1993), 3 000 m (1994) och 2 000 m (1995)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Noureddine_Morceli"
+		}
+	],
+	"wikipedia": {
+		"en": "Noureddine Morceli",
+		"sv": "Noureddine Morceli"
+	},
+	"image": {
+		"file": "Morceli athene 1997.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Morceli_athene_1997.jpg",
+		"author": "Amine3193",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Amine3193&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Morceli athene 1997.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

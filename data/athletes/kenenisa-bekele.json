@@ -1,0 +1,94 @@
+{
+	"id": "Q9119",
+	"slug": "kenenisa-bekele",
+	"name": "Kenenisa Bekele",
+	"summary": {
+		"en": "Three Olympic golds, 11 world cross-country titles and 5000/10,000 m world records that stood until 2020, in one of sport's deepest global fields, though athletics offers modest prize money.",
+		"sv": "Tre OS-guld, 11 VM-titlar i terränglöpning och världsrekord på 5 000 och 10 000 m som stod sig till 2020, i en av idrottens bredaste globala konkurrenser, även om friidrotten ger blygsamma prispengar."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Long-distance running",
+		"sv": "Långdistanslöpning"
+	},
+	"gender": "m",
+	"countries": ["ETH"],
+	"career": {
+		"start": 2001,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 90,
+			"rationale": {
+				"en": "Olympic and world track titles, 11 senior cross-country golds and both long-distance track records at once; an era-defining distance peak.",
+				"sv": "OS- och VM-guld på bana, 11 VM-guld för seniorer i terränglöpning och båda världsrekorden på långdistans på bana samtidigt; en toppnivå som definierade en hel epok i långdistanslöpningen."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Dominant on track and cross-country 2002–2009, then ran a 2:01:41 marathon in 2019.",
+				"sv": "Dominerade på bana och i terräng 2002–2009 och sprang sedan maraton på 2:01.41 år 2019."
+			}
+		},
+		"fieldDepth": {
+			"value": 97,
+			"rationale": {
+				"en": "Faced the deep East African distance fields of the 2000s, among the strongest in the sport.",
+				"sv": "Mötte 2000-talets breda östafrikanska konkurrens på långdistans, bland den starkaste i idrotten."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A national hero in Ethiopia and a defining distance runner, but little known outside athletics.",
+				"sv": "Nationalhjälte i Etiopien och en av de stora profilerna inom långdistanslöpningen, men föga känd utanför friidrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion at 10,000 m in 2004 and at both 5000 m and 10,000 m in 2008.",
+				"sv": "Olympisk mästare på 10 000 m 2004 och på både 5 000 m och 10 000 m 2008."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kenenisa_Bekele"
+		},
+		{
+			"text": {
+				"en": "Four straight world 10,000 m titles (2003–2009) plus the 2009 world 5000 m title.",
+				"sv": "Fyra raka VM-guld på 10 000 m (2003–2009) och dessutom VM-guld på 5 000 m 2009."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kenenisa_Bekele"
+		},
+		{
+			"text": {
+				"en": "Set 5000 m (12:37.35) and 10,000 m (26:17.53) world records in 2004–2005 that stood until 2020.",
+				"sv": "Satte världsrekord på 5 000 m (12.37,35) och 10 000 m (26.17,53) 2004–2005 som stod sig till 2020."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kenenisa_Bekele"
+		},
+		{
+			"text": {
+				"en": "Won 11 senior individual world cross-country titles.",
+				"sv": "Vann 11 individuella VM-guld för seniorer i terränglöpning."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kenenisa_Bekele"
+		}
+	],
+	"wikipedia": {
+		"en": "Kenenisa Bekele",
+		"sv": "Kenenisa Bekele"
+	},
+	"image": {
+		"file": "Kenenisa Bekele Berlin 17082009 cropped.JPG",
+		"page": "https://commons.wikimedia.org/wiki/File:Kenenisa_Bekele_Berlin_17082009_cropped.JPG",
+		"author": "Kenenisa_Bekele_Berlin_17082009.JPG : Erik van Leeuwen derivative work: MachoCarioca ( talk )",
+		"authorUrl": "https://commons.wikimedia.org/wiki/File:Kenenisa_Bekele_Berlin_17082009.JPG",
+		"license": "GFDL",
+		"licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+		"rendered": "Kenenisa Bekele Berlin 17082009 cropped.JPG|auto"
+	},
+	"researched": "2026-12-05"
+}

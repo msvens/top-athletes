@@ -1,0 +1,83 @@
+{
+	"id": "Q10091",
+	"slug": "janica-kostelic",
+	"name": "Janica Kostelić",
+	"summary": {
+		"en": "Four Olympic golds, three at one Games, and three overall World Cup titles despite ten knee operations. Alpine skiing is raced seriously by few nations and pays modest money, which holds her back.",
+		"sv": "Fyra OS-guld, tre av dem vid ett och samma OS, och tre totalsegrar i världscupen trots tio knäoperationer. Alpin skidåkning utövas på allvar av få nationer och ger blygsamma pengar, vilket håller henne tillbaka."
+	},
+	"sport": "alpine-skiing",
+	"gender": "f",
+	"countries": ["CRO"],
+	"career": {
+		"start": 1998,
+		"end": 2006
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Three golds at the 2002 Olympics, three overall titles and wins in all five disciplines, the most complete skier of her era.",
+				"sv": "Tre guld vid OS 2002, tre totalsegrar i världscupen och vinster i alla fem discipliner; sin tids mest kompletta skidåkare."
+			}
+		},
+		"longevity": {
+			"value": 70,
+			"rationale": {
+				"en": "At the top from 2001 to 2006, with seasons lost to repeated knee and thyroid surgery.",
+				"sv": "I toppen från 2001 till 2006, med säsonger som gick förlorade på grund av upprepade knä- och sköldkörteloperationer."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "A professional field with strong rivals such as Pärson, though medals concentrated in a handful of Alpine nations.",
+				"sv": "Professionell konkurrens med starka rivaler som Pärson, även om medaljerna samlades hos en handfull alpnationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "A national icon in Croatia who put a small, non-Alpine nation on the skiing map.",
+				"sv": "En nationalikon i Kroatien som satte en liten nation utanför alpländerna på skidkartan."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four Olympic gold medals: slalom, giant slalom and combined in 2002, combined in 2006, plus two super-G silvers.",
+				"sv": "Fyra OS-guld: slalom, storslalom och kombination 2002 samt kombination 2006, plus två silver i super-G."
+			},
+			"source": "https://en.wikipedia.org/wiki/Janica_Kosteli%C4%87"
+		},
+		{
+			"text": {
+				"en": "Three overall World Cup titles (2001, 2003, 2006) and 30 World Cup wins in all five disciplines.",
+				"sv": "Tre totalsegrar i världscupen (2001, 2003, 2006) och 30 världscupsegrar i alla fem discipliner."
+			},
+			"source": "https://en.wikipedia.org/wiki/Janica_Kosteli%C4%87"
+		},
+		{
+			"text": {
+				"en": "Five world championship gold medals, in 2003 and 2005.",
+				"sv": "Fem VM-guld, 2003 och 2005."
+			},
+			"source": "https://en.wikipedia.org/wiki/Janica_Kosteli%C4%87"
+		}
+	],
+	"wikipedia": {
+		"en": "Janica Kostelić",
+		"sv": "Janica Kostelić"
+	},
+	"image": {
+		"file": "JanicaKostelic.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:JanicaKostelic.jpg",
+		"author": "Blazv at Slovenian Wikipedia",
+		"authorUrl": "https://en.wikipedia.org/wiki/sl:User:Blazv",
+		"license": "CC BY-SA 2.5",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+		"rendered": "JanicaKostelic.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

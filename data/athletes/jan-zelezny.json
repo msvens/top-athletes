@@ -1,0 +1,87 @@
+{
+	"id": "Q193187",
+	"slug": "jan-zelezny",
+	"name": "Jan Železný",
+	"summary": {
+		"en": "Three Olympic and three world javelin titles, and a world record of 98.48 m that still stands. Athletics reaches nearly every nation, but its modest prize money holds him back.",
+		"sv": "Tre OS-guld och tre VM-guld i spjut, och ett världsrekord på 98,48 m som fortfarande står sig. Friidrotten når nästan alla nationer, men de blygsamma prispengarna håller honom tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Javelin throw",
+		"sv": "Spjutkastning"
+	},
+	"gender": "m",
+	"countries": ["CZE", "TCH"],
+	"career": {
+		"start": 1986,
+		"end": 2006
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Three straight Olympic golds, three world titles and four world records; the greatest javelin thrower, below the sport's all-time elite.",
+				"sv": "Tre raka OS-guld, tre VM-guld och fyra världsrekord; den främste spjutkastaren, men under friidrottens allra största genom tiderna."
+			}
+		},
+		"longevity": {
+			"value": 94,
+			"rationale": {
+				"en": "World-class from the late 1980s until 2006, winning a world title at 35 and a European medal at 40.",
+				"sv": "I världsklass från slutet av 1980-talet till 2006, med ett VM-guld vid 35 års ålder och en EM-medalj vid 40."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A strong but mostly European and Nordic javelin field, deep in Finland, Germany and Britain.",
+				"sv": "Stark men främst europeisk och nordisk spjutkonkurrens, med stor bredd i Finland, Tyskland och Storbritannien."
+			}
+		},
+		"culturalImpact": {
+			"value": 52,
+			"rationale": {
+				"en": "A national hero in the Czech Republic and a legend among athletics fans, little known beyond them.",
+				"sv": "Nationalhjälte i Tjeckien och en legend bland friidrottsfans, men föga känd utanför de kretsarna."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic javelin champion in 1992, 1996 and 2000, silver in 1988.",
+				"sv": "OS-guld i spjut 1992, 1996 och 2000, silver 1988."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jan_%C5%BDelezn%C3%BD"
+		},
+		{
+			"text": {
+				"en": "World champion in 1993, 1995 and 2001.",
+				"sv": "Världsmästare 1993, 1995 och 2001."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jan_%C5%BDelezn%C3%BD"
+		},
+		{
+			"text": {
+				"en": "Broke the world record four times; his 98.48 m from 1996 still stands.",
+				"sv": "Slog världsrekordet fyra gånger; hans 98,48 m från 1996 står sig fortfarande."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jan_%C5%BDelezn%C3%BD"
+		}
+	],
+	"wikipedia": {
+		"en": "Jan Železný",
+		"sv": "Jan Železný"
+	},
+	"image": {
+		"file": "Jan Zelezny.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Jan_Zelezny.jpg",
+		"author": "Chell Hill",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Chell_Hill",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Jan Zelezny.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

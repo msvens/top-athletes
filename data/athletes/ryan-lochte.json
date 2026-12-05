@@ -1,0 +1,87 @@
+{
+	"id": "Q201517",
+	"slug": "ryan-lochte",
+	"name": "Ryan Lochte",
+	"summary": {
+		"en": "Twelve Olympic medals and 18 long-course world titles, briefly beating Phelps at his best, in a sport contested by almost every nation. Swimming pays its stars little, and Phelps's shadow holds him back.",
+		"sv": "Tolv OS-medaljer och 18 VM-guld i långbana, och som allra bäst slog han under en kort period även Phelps, i en idrott där nästan alla nationer tävlar. Simningen betalar sina stjärnor dåligt, och skuggan av Phelps håller honom tillbaka."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Individual medley, backstroke and freestyle",
+		"sv": "Medley, ryggsim och frisim"
+	},
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 2004,
+		"end": 2021
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Beat Phelps for the 2011 world 200 m IM title in a world record, but usually finished behind him.",
+				"sv": "Slog Phelps i kampen om VM-guldet på 200 m medley 2011 på världsrekordtid, men slutade oftast bakom honom."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "Olympic medals at four Games from 2004 to 2016 and world titles across a decade.",
+				"sv": "OS-medaljer vid fyra spel från 2004 till 2016 och VM-guld under ett decennium."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "A modern global swimming field.",
+				"sv": "Modern, global konkurrens i simning."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "A celebrity in the United States, partly through reality TV and the 2016 Rio scandal.",
+				"sv": "Kändis i USA, delvis tack vare dokusåpor och skandalen i Rio 2016."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Twelve Olympic medals (2004–2016), six of them gold, including the 400 m individual medley in 2012.",
+				"sv": "Tolv OS-medaljer (2004–2016), varav sex guld, bland annat på 400 m medley 2012."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ryan_Lochte"
+		},
+		{
+			"text": {
+				"en": "18 long-course world championship gold medals, including five at the 2011 Worlds.",
+				"sv": "18 VM-guld i långbana, varav fem vid VM 2011."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ryan_Lochte"
+		},
+		{
+			"text": {
+				"en": "Set the 200 m individual medley world record (1:54.00) at the 2011 World Championships, beating Phelps.",
+				"sv": "Satte världsrekord på 200 m medley (1.54,00) vid VM 2011 och besegrade Phelps."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ryan_Lochte"
+		}
+	],
+	"wikipedia": {
+		"en": "Ryan Lochte",
+		"sv": "Ryan Lochte"
+	},
+	"image": {
+		"file": "London 2012 200m backstroke IMG 5105 (7737962738) (Lochte).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:London_2012_200m_backstroke_IMG_5105_(7737962738)_(Lochte).jpg",
+		"author": "Rory",
+		"authorUrl": "https://www.flickr.com/people/73714450@N08",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "London 2012 200m backstroke IMG 5105 (7737962738) (Lochte).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q380613",
+	"slug": "rory-mcilroy",
+	"name": "Rory McIlroy",
+	"summary": {
+		"en": "Six majors, the career Grand Slam and 122 weeks at world number one, against golf's deepest global field. Golf pays richly but fewer nations take it seriously, and he shared his era with rivals.",
+		"sv": "Sex majortitlar, en karriär-Grand Slam och 122 veckor som världsetta, mot golfens bredaste globala konkurrens. Golfen betalar rikligt men färre nationer satsar seriöst på den, och han delade sin epok med starka rivaler."
+	},
+	"sport": "golf",
+	"gender": "m",
+	"countries": ["GBR"],
+	"career": {
+		"start": 2007,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "Four majors by 25 and long spells at world number one, but he never dominated his era the way Woods did.",
+				"sv": "Fyra majortitlar vid 25 års ålder och långa perioder som världsetta, men han dominerade aldrig sin epok så som Woods gjorde."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "World-class for nearly two decades, winning majors from 2011 to 2026 and eight European Order of Merit titles.",
+				"sv": "I världsklass i nästan två decennier, med majorsegrar från 2011 till 2026 och åtta titlar i Europatourens Order of Merit."
+			}
+		},
+		"fieldDepth": {
+			"value": 97,
+			"rationale": {
+				"en": "Competed in the deepest, most global professional golf field in history.",
+				"sv": "Har tävlat i den bredaste och mest globala professionella konkurrensen i golfens historia."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "A global golf star and Ryder Cup figurehead, and a prominent voice in the LIV Golf split.",
+				"sv": "En global golfstjärna och galjonsfigur i Ryder Cup, och en framträdande röst i splittringen kring LIV Golf."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Six major championships: the 2011 U.S. Open, two PGA Championships, the 2014 Open and the 2025 and 2026 Masters.",
+				"sv": "Sex majortitlar: US Open 2011, två PGA Championship, The Open 2014 samt Masters 2025 och 2026."
+			},
+			"source": "https://en.wikipedia.org/wiki/Rory_McIlroy"
+		},
+		{
+			"text": {
+				"en": "Completed the career Grand Slam at the 2025 Masters, the first European to do so.",
+				"sv": "Fullbordade en karriär-Grand Slam i och med segern i Masters 2025, som förste europé."
+			},
+			"source": "https://en.wikipedia.org/wiki/Rory_McIlroy"
+		},
+		{
+			"text": {
+				"en": "122 weeks as world number one, three FedEx Cup titles and eight Race to Dubai titles.",
+				"sv": "122 veckor som världsetta, tre FedEx Cup-titlar och åtta titlar i Race to Dubai."
+			},
+			"source": "https://en.wikipedia.org/wiki/Rory_McIlroy"
+		}
+	],
+	"wikipedia": {
+		"en": "Rory McIlroy",
+		"sv": "Rory McIlroy"
+	},
+	"image": {
+		"file": "Rory McIlroy watches drive flight (portrait orientation).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Rory_McIlroy_watches_drive_flight_(portrait_orientation).jpg",
+		"author": "TourProGolfClubs",
+		"authorUrl": null,
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Rory McIlroy watches drive flight (portrait orientation).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

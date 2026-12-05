@@ -1,0 +1,83 @@
+{
+	"id": "Q182106",
+	"slug": "misty-may-treanor",
+	"name": "Misty May-Treanor",
+	"summary": {
+		"en": "Three straight Olympic golds and three world titles with Kerri Walsh Jennings, plus a record 112-match winning streak. Beach volleyball has many nations but modest prize money, which holds her back.",
+		"sv": "Tre raka OS-guld och tre VM-guld med Kerri Walsh Jennings, plus en rekordsvit på 112 vunna matcher. Beachvolleyn har många nationer men blygsamma prispengar, vilket håller henne tillbaka."
+	},
+	"sport": "beach-volleyball",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1999,
+		"end": 2012
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Won Olympic gold in 2004, 2008 and 2012 without losing a match, plus 112 straight match wins.",
+				"sv": "Tog OS-guld 2004, 2008 och 2012 utan att förlora en match, och vann dessutom 112 matcher i rad."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "Elite from 2001 to 2012, retiring straight after her third Olympic title.",
+				"sv": "I världseliten 2001–2012 och slutade direkt efter sitt tredje OS-guld."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A global professional field led by Brazil, the US, China and Germany, slightly thinner than today's.",
+				"sv": "Global proffskonkurrens med Brasilien, USA, Kina och Tyskland i spetsen, något tunnare än dagens."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "One half of beach volleyball's most famous team, well known in the US through her Olympic runs.",
+				"sv": "Ena halvan av beachvolleyns mest berömda lag, välkänd i USA genom sina OS-framgångar."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in 2004, 2008 and 2012 with Kerri Walsh Jennings.",
+				"sv": "Olympisk mästare 2004, 2008 och 2012 med Kerri Walsh Jennings."
+			},
+			"source": "https://en.wikipedia.org/wiki/Misty_May-Treanor"
+		},
+		{
+			"text": {
+				"en": "World champion in 2003, 2005 and 2007, and runner-up in 2011.",
+				"sv": "Världsmästare 2003, 2005 och 2007 samt VM-silver 2011."
+			},
+			"source": "https://en.wikipedia.org/wiki/Misty_May-Treanor"
+		},
+		{
+			"text": {
+				"en": "112 consecutive match wins and 19 straight tournament titles in 2007–2008, and 112 career tournament wins.",
+				"sv": "112 raka matchsegrar och 19 turneringssegrar i följd 2007–2008, samt 112 turneringssegrar under karriären."
+			},
+			"source": "https://en.wikipedia.org/wiki/Misty_May-Treanor"
+		}
+	],
+	"wikipedia": {
+		"en": "Misty May-Treanor",
+		"sv": "Misty May-Treanor"
+	},
+	"image": {
+		"file": "Misty May-Treanor.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Misty_May-Treanor.jpg",
+		"author": "Jasonschock ( talk )",
+		"authorUrl": "https://en.wikipedia.org/wiki/User:Jasonschock",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+		"rendered": "Misty May-Treanor.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

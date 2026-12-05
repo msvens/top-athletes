@@ -1,0 +1,87 @@
+{
+	"id": "Q379709",
+	"slug": "muttiah-muralitharan",
+	"name": "Muttiah Muralitharan",
+	"summary": {
+		"en": "800 Test wickets and 534 in ODIs, both all-time records. Cricket has a large player pool and good money, but it is played seriously in few nations, which holds him back.",
+		"sv": "800 wickets i testcricket och 534 i endagslandskamper (ODI), båda rekord genom tiderna. Cricket har många utövare och goda pengar, men spelas på allvar i få länder, vilket håller honom tillbaka."
+	},
+	"sport": "cricket",
+	"discipline": {
+		"en": "Off-spin bowler",
+		"sv": "Off spin-bowlare"
+	},
+	"gender": "m",
+	"countries": ["SRI"],
+	"career": {
+		"start": 1992,
+		"end": 2011
+	},
+	"scores": {
+		"peak": {
+			"value": 91,
+			"rationale": {
+				"en": "Twice Wisden's leading cricketer in the world and the era's fastest long-career wicket-taker, edging rival Shane Warne.",
+				"sv": "Två gånger utsedd av Wisden till världens främsta cricketspelare och epokens snabbaste wickettagare över en lång karriär, strax före rivalen Shane Warne."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "A world-class wicket-taker for 18 years, from his 1992 debut to his last Test in 2010.",
+				"sv": "Wickettagare i världsklass i 18 år, från debuten 1992 till den sista testmatchen 2010."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "A professional, televised era, but Test cricket was still played seriously by only about ten nations.",
+				"sv": "En professionell tv-epok, men testcricket spelades fortfarande på allvar av bara ett tiotal nationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "A national icon in Sri Lanka whose bowling action sparked a global debate over the throwing laws.",
+				"sv": "En nationalikon i Sri Lanka vars kastteknik väckte en världsomfattande debatt om reglerna mot otillåtna kast."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "800 Test wickets, the most in history, including a record 67 five-wicket hauls.",
+				"sv": "800 wickets i testcricket, flest i historien, däribland rekordet 67 innings med minst fem wickets."
+			},
+			"source": "https://en.wikipedia.org/wiki/Muttiah_Muralitharan"
+		},
+		{
+			"text": {
+				"en": "534 ODI wickets, also the most in history.",
+				"sv": "534 wickets i ODI-landskamper, även det flest i historien."
+			},
+			"source": "https://en.wikipedia.org/wiki/Muttiah_Muralitharan"
+		},
+		{
+			"text": {
+				"en": "Won the 1996 Cricket World Cup with Sri Lanka.",
+				"sv": "Vann VM i cricket 1996 med Sri Lanka."
+			},
+			"source": "https://en.wikipedia.org/wiki/Muttiah_Muralitharan"
+		}
+	],
+	"wikipedia": {
+		"en": "Muttiah Muralitharan",
+		"sv": "Muttiah Muralitharan"
+	},
+	"image": {
+		"file": "MuralitharanBust2004IMG.JPG",
+		"page": "https://commons.wikimedia.org/wiki/File:MuralitharanBust2004IMG.JPG",
+		"author": "Unknown",
+		"authorUrl": null,
+		"license": "CC BY 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+		"rendered": "MuralitharanBust2004IMG.JPG|auto"
+	},
+	"researched": "2026-12-05"
+}

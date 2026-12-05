@@ -1,0 +1,83 @@
+{
+	"id": "Q2730379",
+	"slug": "cristina-neagu",
+	"name": "Cristina Neagu",
+	"summary": {
+		"en": "Four IHF World Player of the Year awards, the most by any woman, and the European Championship scoring record. Handball is Europe-centred with a modest player pool and modest pay, which holds her back.",
+		"sv": "Utsedd till årets bästa spelare i världen av IHF fyra gånger, flest av alla kvinnor, och målrekordet i EM. Handbollen är Europacentrerad med ett blygsamt antal utövare och blygsamma löner, vilket håller henne tillbaka."
+	},
+	"sport": "handball",
+	"gender": "f",
+	"countries": ["ROU"],
+	"career": {
+		"start": 2006,
+		"end": 2025
+	},
+	"scores": {
+		"peak": {
+			"value": 91,
+			"rationale": {
+				"en": "Four World Player of the Year awards and repeated top-scorer titles, though Romania won no major title.",
+				"sv": "Fyra gånger årets bästa spelare i världen och upprepade skytteligasegrar, även om Rumänien inte vann någon stor mästerskapstitel."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "Among the world's best from 2010 to the early 2020s despite several serious knee injuries.",
+				"sv": "Bland världens bästa från 2010 till början av 2020-talet, trots flera allvarliga knäskador."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A professional but largely European women's game, with Norway, France and Russia as strong rivals.",
+				"sv": "En professionell men till stor del europeisk damhandboll, med Norge, Frankrike och Ryssland som starka rivaler."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A national star in Romania and famous among handball fans; little known beyond them.",
+				"sv": "En nationell stjärna i Rumänien och berömd bland handbollsfans; föga känd utanför de kretsarna."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "IHF World Player of the Year in 2010, 2015, 2016 and 2018, the only woman with four.",
+				"sv": "Årets bästa spelare i världen enligt IHF 2010, 2015, 2016 och 2018, som enda kvinna med fyra utmärkelser."
+			},
+			"source": "https://en.wikipedia.org/wiki/Cristina_Neagu"
+		},
+		{
+			"text": {
+				"en": "All-time top scorer at the European Championship, and top scorer and MVP at the 2015 World Championship.",
+				"sv": "Bästa målskytt genom tiderna i EM, samt skyttedrottning och MVP i VM 2015."
+			},
+			"source": "https://en.wikipedia.org/wiki/Cristina_Neagu"
+		},
+		{
+			"text": {
+				"en": "EHF Champions League winner with Budućnost in 2015.",
+				"sv": "Vinnare av EHF Champions League med Budućnost 2015."
+			},
+			"source": "https://en.wikipedia.org/wiki/Cristina_Neagu"
+		}
+	],
+	"wikipedia": {
+		"en": "Cristina Neagu",
+		"sv": "Cristina Neagu"
+	},
+	"image": {
+		"file": "20170613 Handball AUT-ROU Cristina Neagu 8446 .jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:20170613_Handball_AUT-ROU_Cristina_Neagu_8446_.jpg",
+		"author": "Ailura",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Ailura",
+		"license": "CC BY-SA 3.0 at",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+		"rendered": "20170613 Handball AUT-ROU Cristina Neagu 8446 .jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

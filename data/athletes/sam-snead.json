@@ -1,0 +1,83 @@
+{
+	"id": "Q945056",
+	"slug": "sam-snead",
+	"name": "Sam Snead",
+	"summary": {
+		"en": "A record 82 PGA Tour wins and seven majors, still winning at 52. Golf pays richly and has many players, but fewer nations take it seriously, and he played before big prize money.",
+		"sv": "Rekordhöga 82 segrar på PGA-touren och sju majors, och han vann fortfarande vid 52. Golfen betalar rikligt och har många utövare, men färre nationer satsar seriöst på den, och han spelade före de stora prispengarnas tid."
+	},
+	"sport": "golf",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1934,
+		"end": 1979
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "Seven majors and stacks of wins in the 1940s and early 1950s, but shared the top with Hogan and never won the U.S. Open.",
+				"sv": "Sju majors och mängder av segrar under 1940-talet och början av 1950-talet, men delade toppen med Hogan och vann aldrig US Open."
+			}
+		},
+		"longevity": {
+			"value": 96,
+			"rationale": {
+				"en": "Won from 1936 to 1965, the oldest PGA Tour winner, and finished third at the 1974 PGA Championship aged 62.",
+				"sv": "Vann från 1936 till 1965, är den äldsta segraren på PGA-touren och slutade trea i PGA Championship 1974 vid 62 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 53,
+			"rationale": {
+				"en": "A largely American field that barred Black players, with few international contenders and modest money.",
+				"sv": "Ett i huvudsak amerikanskt startfält som stängde ute svarta spelare, med få internationella utmanare och blygsamma pengar."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "His smooth swing and folksy persona made him one of golf's best-known figures in America.",
+				"sv": "Hans mjuka sving och folkliga framtoning gjorde honom till en av golfens mest kända profiler i USA."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "82 PGA Tour wins, tied with Tiger Woods for the most ever.",
+				"sv": "82 segrar på PGA-touren, flest genom tiderna tillsammans med Tiger Woods."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sam_Snead"
+		},
+		{
+			"text": {
+				"en": "Seven majors: three Masters, three PGA Championships and the 1946 Open Championship.",
+				"sv": "Sju majors: tre Masters, tre PGA Championship och The Open Championship 1946."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sam_Snead"
+		},
+		{
+			"text": {
+				"en": "Oldest PGA Tour winner, taking the 1965 Greater Greensboro Open at 52.",
+				"sv": "Äldsta segraren på PGA-touren, efter att ha vunnit Greater Greensboro Open 1965 vid 52 års ålder."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sam_Snead"
+		}
+	],
+	"wikipedia": {
+		"en": "Sam Snead",
+		"sv": "Sam Snead"
+	},
+	"image": {
+		"file": "Sam Snead 1967.JPG",
+		"page": "https://commons.wikimedia.org/wiki/File:Sam_Snead_1967.JPG",
+		"author": "ABC Television",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Sam Snead 1967.JPG|auto"
+	},
+	"researched": "2026-12-05"
+}

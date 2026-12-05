@@ -1,0 +1,83 @@
+{
+	"id": "Q29545",
+	"slug": "kevin-durant",
+	"name": "Kevin Durant",
+	"summary": {
+		"en": "Two titles with two Finals MVPs, four scoring titles and a record four Olympic golds. Basketball has a huge player pool and the best-paid league, but narrower international reach.",
+		"sv": "Två titlar med två utmärkelser som Finals MVP, fyra skytteligasegrar och rekordet fyra OS-guld. Basketen har en enorm spelarbas och den bäst betalande ligan, men en smalare internationell räckvidd."
+	},
+	"sport": "basketball",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 2007,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "One MVP, four scoring titles and two Finals MVPs, but shared the top with LeBron James and Stephen Curry.",
+				"sv": "En MVP-titel, fyra skytteligasegrar och två utmärkelser som Finals MVP, men delade toppen med LeBron James och Stephen Curry."
+			}
+		},
+		"longevity": {
+			"value": 93,
+			"rationale": {
+				"en": "An elite scorer from 2010 into his late thirties, despite missing a full season to an Achilles rupture.",
+				"sv": "Poänggörare i eliten från 2010 och långt upp i 30-årsåldern, trots att en avsliten hälsena kostade honom en hel säsong."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "A fully professional, increasingly international NBA in the modern era.",
+				"sv": "Ett helprofessionellt och alltmer internationellt NBA i modern tid."
+			}
+		},
+		"culturalImpact": {
+			"value": 75,
+			"rationale": {
+				"en": "A global basketball star and Team USA mainstay, though less culturally defining than Jordan, James or Curry.",
+				"sv": "Global basketstjärna och stöttepelare i USA:s landslag, men mindre kulturellt tongivande än Jordan, James eller Curry."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "NBA champion and Finals MVP in 2017 and 2018 with the Golden State Warriors.",
+				"sv": "NBA-mästare och Finals MVP 2017 och 2018 med Golden State Warriors."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kevin_Durant"
+		},
+		{
+			"text": {
+				"en": "2014 NBA MVP and four NBA scoring titles.",
+				"sv": "MVP i NBA 2014 och fyra skytteligasegrar i NBA."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kevin_Durant"
+		},
+		{
+			"text": {
+				"en": "Olympic gold in 2012, 2016, 2020 and 2024, the only male basketball player with four.",
+				"sv": "OS-guld 2012, 2016, 2020 och 2024, som ende manlige basketspelare med fyra."
+			},
+			"source": "https://en.wikipedia.org/wiki/Kevin_Durant"
+		}
+	],
+	"wikipedia": {
+		"en": "Kevin Durant",
+		"sv": "Kevin Durant"
+	},
+	"image": {
+		"file": "Kevin Durant Feb 2014.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Kevin_Durant_Feb_2014.jpg",
+		"author": "Keith Allison",
+		"authorUrl": "https://www.flickr.com/people/27003603@N00",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Kevin Durant Feb 2014.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

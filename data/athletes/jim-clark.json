@@ -1,0 +1,87 @@
+{
+	"id": "Q3137",
+	"slug": "jim-clark",
+	"name": "Jim Clark",
+	"summary": {
+		"en": "Two world titles, 25 wins from 72 starts, plus the 1965 Indianapolis 500, before his death at 32. Motorsport pays very well, but only a small pool of drivers can compete.",
+		"sv": "Två VM-titlar, 25 segrar på 72 starter och dessutom Indianapolis 500 år 1965, innan han dog vid 32. Motorsporten betalar mycket bra, men bara en liten skara förare kan vara med och tävla."
+	},
+	"sport": "motorsport",
+	"discipline": {
+		"en": "Formula One",
+		"sv": "Formel 1"
+	},
+	"gender": "m",
+	"countries": ["GBR"],
+	"career": {
+		"start": 1960,
+		"end": 1968
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Won seven of ten races in 1963 and six of ten in 1965, but only two titles as Lotus reliability cost him others.",
+				"sv": "Vann sju av tio lopp 1963 och sex av tio 1965, men det blev bara två titlar eftersom Lotus bristande tillförlitlighet kostade honom fler."
+			}
+		},
+		"longevity": {
+			"value": 74,
+			"rationale": {
+				"en": "The benchmark driver from 1962 until his death in April 1968, while leading that season's championship.",
+				"sv": "Föraren alla mättes mot från 1962 fram till sin död i april 1968, då han ledde den säsongens VM."
+			}
+		},
+		"fieldDepth": {
+			"value": 65,
+			"rationale": {
+				"en": "Small 1960s grids of mostly British and European drivers, with few competitive cars.",
+				"sv": "Små startfält på 1960-talet med främst brittiska och europeiska förare och få konkurrenskraftiga bilar."
+			}
+		},
+		"culturalImpact": {
+			"value": 68,
+			"rationale": {
+				"en": "A Scottish icon and, for many drivers, the purest talent the sport has seen.",
+				"sv": "En skotsk ikon och, enligt många förare, den renaste talang sporten har sett."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Formula One World Champion in 1963 and 1965 with Lotus.",
+				"sv": "Världsmästare i Formel 1 1963 och 1965 med Lotus."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jim_Clark"
+		},
+		{
+			"text": {
+				"en": "25 Grand Prix wins and 33 pole positions from 72 starts, and a record eight grand slams.",
+				"sv": "25 Grand Prix-segrar och 33 pole positions på 72 starter, samt rekordet på åtta grand slam."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jim_Clark"
+		},
+		{
+			"text": {
+				"en": "Won the 1965 Indianapolis 500, the first non-American winner in almost 50 years.",
+				"sv": "Vann Indianapolis 500 år 1965 som förste icke-amerikanske segrare på nästan 50 år."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jim_Clark"
+		}
+	],
+	"wikipedia": {
+		"en": "Jim Clark",
+		"sv": "Jim Clark"
+	},
+	"image": {
+		"file": "Jim Clark 1965.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Jim_Clark_1965.jpg",
+		"author": "Unknown photographer; NL-HaNA, ANEFO / neg. stroken, 1945-1989, 2.24.01.05, item number 918-4009",
+		"authorUrl": null,
+		"license": "CC0",
+		"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+		"rendered": "Jim Clark 1965.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,90 @@
+{
+	"id": "Q352159",
+	"slug": "stephen-curry",
+	"name": "Stephen Curry",
+	"summary": {
+		"en": "Four titles, two MVPs including the first unanimous one, and the most three-pointers in NBA history. Basketball's huge player pool, wide global reach and the best-paid league all lift him.",
+		"sv": "Fyra titlar, två MVP-utmärkelser, varav den första enhälliga någonsin, och flest trepoängare i NBA:s historia. Basketens enorma spelarbas, stora globala räckvidd och den bäst betalande ligan lyfter honom."
+	},
+	"sport": "basketball",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 2009,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Back-to-back MVPs in 2015 and 2016, the second unanimous, but shared his title years with Durant and LeBron.",
+				"sv": "MVP två år i rad, 2015 och 2016, det andra valet enhälligt, men delade sina mästarår med Durant och LeBron."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "An elite player for over a decade, winning titles from 2015 to 2022 and still an All-Star in 2026.",
+				"sv": "Spelare i den absoluta eliten i över ett decennium, med titlar från 2015 till 2022 och fortfarande All-Star 2026."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "A fully professional, increasingly international NBA in the modern era.",
+				"sv": "Ett helt professionellt och alltmer internationellt NBA i modern tid."
+			}
+		},
+		"culturalImpact": {
+			"value": 90,
+			"rationale": {
+				"en": "Changed how basketball is played worldwide, making long-range shooting the centre of the modern game.",
+				"sv": "Förändrade hur basket spelas världen över och gjorde långdistansskyttet till kärnan i det moderna spelet."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four NBA championships (2015, 2017, 2018, 2022) and the 2022 Finals MVP.",
+				"sv": "Fyra NBA-titlar (2015, 2017, 2018, 2022) och finalseriens MVP 2022."
+			},
+			"source": "https://en.wikipedia.org/wiki/Stephen_Curry"
+		},
+		{
+			"text": {
+				"en": "Two NBA MVP awards, including the first unanimous MVP in league history (2016).",
+				"sv": "Två gånger NBA:s MVP, däribland ligahistoriens första enhälliga MVP-val (2016)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Stephen_Curry"
+		},
+		{
+			"text": {
+				"en": "NBA all-time leader in three-pointers made.",
+				"sv": "Flest satta trepoängare i NBA genom tiderna."
+			},
+			"source": "https://en.wikipedia.org/wiki/Stephen_Curry"
+		},
+		{
+			"text": {
+				"en": "Olympic gold medal with the United States at Paris 2024.",
+				"sv": "OS-guld med USA i Paris 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Stephen_Curry"
+		}
+	],
+	"wikipedia": {
+		"en": "Stephen Curry",
+		"sv": "Stephen Curry"
+	},
+	"image": {
+		"file": "Stephen Curry Shooting (cropped) (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Stephen_Curry_Shooting_(cropped)_(cropped).jpg",
+		"author": "Cyrus Saatsaz",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Cyrus_Saatsaz&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Stephen Curry Shooting (cropped) (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

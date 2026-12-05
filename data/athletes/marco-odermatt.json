@@ -1,0 +1,87 @@
+{
+	"id": "Q23707652",
+	"slug": "marco-odermatt",
+	"name": "Marco Odermatt",
+	"summary": {
+		"en": "Five straight overall World Cup titles and 55 race wins across giant slalom, super-G and downhill. Alpine skiing has a small racing pool, few serious nations and modest money, which holds him back.",
+		"sv": "Fem raka totalsegrar i världscupen och 55 tävlingssegrar i storslalom, super-G och störtlopp. Alpin skidåkning har få tävlande, få seriösa nationer och blygsamma pengar, vilket håller honom tillbaka."
+	},
+	"sport": "alpine-skiing",
+	"discipline": {
+		"en": "Giant slalom, super-G and downhill",
+		"sv": "Storslalom, super-G och störtlopp"
+	},
+	"gender": "m",
+	"countries": ["SUI"],
+	"career": {
+		"start": 2016,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Won the overall World Cup every season from 2022 to 2026 with record points tallies, though Hirscher's run of eight is longer.",
+				"sv": "Vann totala världscupen varje säsong från 2022 till 2026 med rekordhöga poängsummor, även om Hirschers svit på åtta är längre."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "At the very top since 2021 and still dominant; his career is not yet a decade long.",
+				"sv": "I den absoluta toppen sedan 2021 och fortfarande dominant; karriären är ännu inte ett decennium lång."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "A modern professional field, though medals are concentrated in a handful of Alpine nations.",
+				"sv": "Modern professionell konkurrens, men medaljerna är koncentrerade till en handfull alpländer."
+			}
+		},
+		"culturalImpact": {
+			"value": 58,
+			"rationale": {
+				"en": "A national star in Switzerland and the face of current ski racing; little known outside winter sports.",
+				"sv": "Nationell stjärna i Schweiz och dagens ansikte utåt för den alpina sporten; föga känd utanför vintersporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five consecutive World Cup overall titles (2022–2026).",
+				"sv": "Fem raka totalsegrar i världscupen (2022–2026)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marco_Odermatt"
+		},
+		{
+			"text": {
+				"en": "55 World Cup wins: 29 giant slalom, 17 super-G and 9 downhill.",
+				"sv": "55 segrar i världscupen: 29 i storslalom, 17 i super-G och 9 i störtlopp."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marco_Odermatt"
+		},
+		{
+			"text": {
+				"en": "Olympic giant slalom champion in 2022 (plus three medals in 2026) and three-time world champion (2023, 2025).",
+				"sv": "OS-guld i storslalom 2022 (plus tre medaljer 2026) och trefaldig världsmästare (2023, 2025)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marco_Odermatt"
+		}
+	],
+	"wikipedia": {
+		"en": "Marco Odermatt",
+		"sv": "Marco Odermatt"
+	},
+	"image": {
+		"file": "Marco Odermatt (SUI) 2018.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Marco_Odermatt_(SUI)_2018.jpg",
+		"author": "Manuellopez.ch",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Manuellopez.ch&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Marco Odermatt (SUI) 2018.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

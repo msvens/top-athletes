@@ -1,0 +1,83 @@
+{
+	"id": "Q219912",
+	"slug": "fausto-coppi",
+	"name": "Fausto Coppi",
+	"summary": {
+		"en": "Five Giros, two Tours, nine Monuments and the hour record, often winning alone by minutes. Road cycling's modest player pool and few competing nations hold him back.",
+		"sv": "Fem Giro-segrar, två Tour-segrar, nio monument och timrekordet, ofta som ensam segrare med flera minuters marginal. Landsvägscykelns blygsamma utövarbas och få tävlande nationer håller honom tillbaka."
+	},
+	"sport": "cycling",
+	"gender": "m",
+	"countries": ["ITA"],
+	"career": {
+		"start": 1940,
+		"end": 1959
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "First to win the Giro–Tour double, twice, often by solo breakaways of many minutes.",
+				"sv": "Först att vinna dubbeln Giro–Tour, och gjorde det två gånger, ofta efter soloutbrytningar med många minuters marginal."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "Won Grand Tours from 1940 to 1953, though the war took away several of his best years.",
+				"sv": "Vann Grand Tour-lopp från 1940 till 1953, trots att kriget tog ifrån honom flera av hans bästa år."
+			}
+		},
+		"fieldDepth": {
+			"value": 50,
+			"rationale": {
+				"en": "A postwar peloton of a few Western European nations, dominated by Italians, French and Belgians.",
+				"sv": "En efterkrigsklunga från ett fåtal västeuropeiska nationer, dominerad av italienare, fransmän och belgare."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "'Il Campionissimo' and his rivalry with Bartali divided postwar Italy; a national legend.",
+				"sv": "\"Il Campionissimo\" och rivaliteten med Bartali delade efterkrigstidens Italien; en nationell legend."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five Giros d'Italia and two Tours de France; the Giro–Tour double in 1949 and 1952.",
+				"sv": "Fem segrar i Giro d'Italia och två i Tour de France; dubbeln Giro–Tour 1949 och 1952."
+			},
+			"source": "https://en.wikipedia.org/wiki/Fausto_Coppi"
+		},
+		{
+			"text": {
+				"en": "Nine Monuments, including five Giri di Lombardia and three Milan–San Remos.",
+				"sv": "Nio monument, bland annat fem segrar i Giro di Lombardia och tre i Milano–San Remo."
+			},
+			"source": "https://en.wikipedia.org/wiki/Fausto_Coppi"
+		},
+		{
+			"text": {
+				"en": "Road world champion in 1953 and hour record holder from 1942 to 1956.",
+				"sv": "Världsmästare på landsväg 1953 och innehavare av timrekordet från 1942 till 1956."
+			},
+			"source": "https://en.wikipedia.org/wiki/Fausto_Coppi"
+		}
+	],
+	"wikipedia": {
+		"en": "Fausto Coppi",
+		"sv": "Fausto Coppi"
+	},
+	"image": {
+		"file": "Fausto Coppi, Tour de France 1952 01 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Fausto_Coppi,_Tour_de_France_1952_01_(cropped).jpg",
+		"author": "J.D. Noske (Anefo)",
+		"authorUrl": "https://commons.wikimedia.org/wiki/Category:J.D._Noske",
+		"license": "CC BY-SA 3.0 nl",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+		"rendered": "Fausto Coppi, Tour de France 1952 01 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,76 @@
+{
+	"id": "Q560421",
+	"slug": "marvelous-marvin-hagler",
+	"name": "Marvelous Marvin Hagler",
+	"summary": {
+		"en": "Undisputed middleweight champion for nearly seven years with twelve defenses, beating Hearns, Durán and Mugabi. Boxing reaches many nations and pays well, but has a smaller player pool than the big team sports.",
+		"sv": "Obestridd mellanviktsmästare i nästan sju år med tolv titelförsvar och segrar över Hearns, Durán och Mugabi. Boxningen når många nationer och betalar bra, men har färre utövare än de stora lagsporterna."
+	},
+	"sport": "boxing",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1973,
+		"end": 1987
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Undisputed middleweight king 1980–87 who demolished Hearns, but lost the era's biggest fight to Leonard.",
+				"sv": "Obestridd kung i mellanvikt 1980–87 som krossade Hearns, men förlorade epokens största match mot Leonard."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "Contender from the mid-1970s and champion for almost seven years, before retiring after the 1987 Leonard loss.",
+				"sv": "Titelutmanare från mitten av 1970-talet och mästare i nästan sju år, innan han slutade efter förlusten mot Leonard 1987."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "The deep 1980s middleweight era of the Four Kings, with unified titles.",
+				"sv": "1980-talets tuffa mellanviktsepok med ”De fyra kungarna”, med enade titlar."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A defining figure of 1980s boxing whose Hearns and Leonard fights became pop-culture events.",
+				"sv": "En förgrundsgestalt i 1980-talets boxning, vars matcher mot Hearns och Leonard blev populärkulturella händelser."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Undisputed world middleweight champion from 1980 to 1987, with twelve successful title defenses.",
+				"sv": "Obestridd världsmästare i mellanvikt 1980–1987, med tolv lyckade titelförsvar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marvelous_Marvin_Hagler"
+		},
+		{
+			"text": {
+				"en": "Professional record of 62 wins (52 by knockout), 3 losses and 2 draws.",
+				"sv": "Proffsfacit: 62 segrar (52 på knockout), 3 förluster och 2 oavgjorda."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marvelous_Marvin_Hagler"
+		}
+	],
+	"wikipedia": {
+		"en": "Marvelous Marvin Hagler",
+		"sv": "Marvin Hagler"
+	},
+	"image": {
+		"file": "Hagler elgrafico.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Hagler_elgrafico.jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Hagler elgrafico.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

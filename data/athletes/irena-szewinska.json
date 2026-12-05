@@ -1,0 +1,87 @@
+{
+	"id": "Q229424",
+	"slug": "irena-szewinska",
+	"name": "Irena Szewińska",
+	"summary": {
+		"en": "Olympic medals in five events across four Games, and world records at 100, 200 and 400 m, in a sport contested by nearly every nation. Athletics' modest prize money holds her back.",
+		"sv": "OS-medaljer i fem grenar under fyra spel och världsrekord på 100, 200 och 400 m, i en idrott som utövas av nästan alla nationer. Friidrottens blygsamma prispengar håller henne tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Sprints and long jump",
+		"sv": "Sprint och längdhopp"
+	},
+	"gender": "f",
+	"countries": ["POL"],
+	"career": {
+		"start": 1964,
+		"end": 1980
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "World records at 100, 200 and 400 m and three Olympic golds, but she shared the top with rivals in each era.",
+				"sv": "Världsrekord på 100, 200 och 400 m och tre OS-guld, men hon delade tronen med rivaler under varje epok."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "Won Olympic medals from 1964 to 1976, moving from long jump and 200 m to a 400 m world record.",
+				"sv": "Tog OS-medaljer från 1964 till 1976 och gick från längdhopp och 200 m till världsrekord på 400 m."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "A strong Cold War-era field, narrower than today's fully global women's sprinting.",
+				"sv": "Stark konkurrens under kalla kriget, men smalare än dagens helt globala damsprint."
+			}
+		},
+		"culturalImpact": {
+			"value": 60,
+			"rationale": {
+				"en": "A national icon in Poland and one of the most admired figures in women's athletics.",
+				"sv": "En nationalikon i Polen och en av de mest beundrade profilerna inom damfriidrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven Olympic medals (3 gold) from 1964 to 1976, including 200 m gold in 1968 and 400 m gold in 1976.",
+				"sv": "Sju OS-medaljer (3 guld) från 1964 till 1976, däribland guld på 200 m 1968 och på 400 m 1976."
+			},
+			"source": "https://en.wikipedia.org/wiki/Irena_Szewi%C5%84ska"
+		},
+		{
+			"text": {
+				"en": "Set world records at 100 m, 200 m and 400 m, including 49.28 at the 1976 Olympics.",
+				"sv": "Satte världsrekord på 100 m, 200 m och 400 m, däribland 49,28 vid OS 1976."
+			},
+			"source": "https://en.wikipedia.org/wiki/Irena_Szewi%C5%84ska"
+		},
+		{
+			"text": {
+				"en": "Five European titles, in 1966 and 1974.",
+				"sv": "Fem EM-guld, 1966 och 1974."
+			},
+			"source": "https://en.wikipedia.org/wiki/Irena_Szewi%C5%84ska"
+		}
+	],
+	"wikipedia": {
+		"en": "Irena Szewińska",
+		"sv": "Irena Szewińska"
+	},
+	"image": {
+		"file": "Irena Szewinska 2012.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Irena_Szewinska_2012.jpg",
+		"author": "Ja Fryta from Strzegom",
+		"authorUrl": "https://www.flickr.com/people/96799800@N07",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Irena Szewinska 2012.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

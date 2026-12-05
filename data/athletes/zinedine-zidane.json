@@ -1,0 +1,83 @@
+{
+	"id": "Q1835",
+	"slug": "zinedine-zidane",
+	"name": "Zinedine Zidane",
+	"summary": {
+		"en": "Won the 1998 World Cup, Euro 2000 and the Champions League as the best playmaker of his era, in the sport with the most players, nations and money. Rivals shared the top with him.",
+		"sv": "Vann VM 1998, EM 2000 och Champions League som sin tids främste spelfördelare, i idrotten med flest utövare, nationer och mest pengar. Han fick dock dela toppen med rivaler."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["FRA"],
+	"career": {
+		"start": 1989,
+		"end": 2006
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Ballon d'Or 1998, three FIFA World Player awards and decisive in two major finals, but shared his era with Ronaldo.",
+				"sv": "Ballon d'Or 1998, tre FIFA World Player-utmärkelser och avgörande i två stora finaler, men delade sin era med Ronaldo."
+			}
+		},
+		"longevity": {
+			"value": 84,
+			"rationale": {
+				"en": "World-class from about 1996 at Juventus to the 2006 World Cup, where he won the Golden Ball at 34.",
+				"sv": "I världsklass från omkring 1996 i Juventus till VM 2006, där han vann Guldbollen vid 34 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "A fully global, professional field after the Bosman ruling, slightly less wealthy and deep than today's game.",
+				"sv": "Helt global och professionell konkurrens efter Bosmandomen, om än något mindre förmögen och bred än dagens fotboll."
+			}
+		},
+		"culturalImpact": {
+			"value": 88,
+			"rationale": {
+				"en": "A symbol of multicultural France after 1998 and globally famous, not least for his 2006 final headbutt.",
+				"sv": "Symbol för det mångkulturella Frankrike efter 1998 och världsberömd, inte minst för skallningen i VM-finalen 2006."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Won the 1998 World Cup, scoring twice in the final, and Euro 2000 with France.",
+				"sv": "Vann med Frankrike VM 1998, med två mål i finalen, och EM 2000."
+			},
+			"source": "https://en.wikipedia.org/wiki/Zinedine_Zidane"
+		},
+		{
+			"text": {
+				"en": "Ballon d'Or 1998 and FIFA World Player of the Year in 1998, 2000 and 2003.",
+				"sv": "Ballon d'Or 1998 och FIFA World Player of the Year 1998, 2000 och 2003."
+			},
+			"source": "https://en.wikipedia.org/wiki/Zinedine_Zidane"
+		},
+		{
+			"text": {
+				"en": "Won the 2002 Champions League with Real Madrid with a famous volley in the final.",
+				"sv": "Vann Champions League 2002 med Real Madrid efter ett berömt volleyskott i finalen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Zinedine_Zidane"
+		}
+	],
+	"wikipedia": {
+		"en": "Zinedine Zidane",
+		"sv": "Zinedine Zidane"
+	},
+	"image": {
+		"file": "Zinedine Zidane by Tasnim 03.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Zinedine_Zidane_by_Tasnim_03.jpg",
+		"author": "Hadi Abyar",
+		"authorUrl": null,
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Zinedine Zidane by Tasnim 03.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

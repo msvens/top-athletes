@@ -1,0 +1,83 @@
+{
+	"id": "Q4167514",
+	"slug": "nafissatou-thiam",
+	"name": "Nafissatou Thiam",
+	"summary": {
+		"en": "Three straight Olympic heptathlon golds (2016–2024), the first woman to do it, plus two world titles. Athletics is contested by almost every nation, but modest prize money holds her back.",
+		"sv": "Tre raka OS-guld i sjukamp (2016–2024), som första kvinna, och därtill två VM-guld. Friidrott utövas i nästan alla länder, men de blygsamma prispengarna håller henne tillbaka."
+	},
+	"sport": "athletics",
+	"gender": "f",
+	"countries": ["BEL"],
+	"career": {
+		"start": 2014,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Three Olympic and two world heptathlon titles, but her best scores stayed well below Joyner-Kersee's world record.",
+				"sv": "Tre OS-guld och två VM-guld i sjukamp, men hennes bästa resultat låg långt under Joyner-Kersees världsrekord."
+			}
+		},
+		"longevity": {
+			"value": 85,
+			"rationale": {
+				"en": "Winning global heptathlon titles across eight years, from Rio 2016 to Paris 2024.",
+				"sv": "Vann globala titlar i sjukamp under åtta år, från Rio 2016 till Paris 2024."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "A modern, fully global field in women's combined events.",
+				"sv": "Modern, helt global konkurrens i damernas mångkamp."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A national star in Belgium, known mainly within athletics elsewhere.",
+				"sv": "En nationell stjärna i Belgien, i övrigt känd främst inom friidrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic heptathlon champion in 2016, 2020 and 2024, the first woman to win three in a row.",
+				"sv": "Olympisk mästare i sjukamp 2016, 2020 och 2024, som första kvinna att vinna tre raka."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nafissatou_Thiam"
+		},
+		{
+			"text": {
+				"en": "World heptathlon champion in 2017 and 2022.",
+				"sv": "Världsmästare i sjukamp 2017 och 2022."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nafissatou_Thiam"
+		},
+		{
+			"text": {
+				"en": "Three European heptathlon titles (2018, 2022, 2024) and a personal best of 7,013 points.",
+				"sv": "Tre EM-guld i sjukamp (2018, 2022, 2024) och ett personligt rekord på 7 013 poäng."
+			},
+			"source": "https://en.wikipedia.org/wiki/Nafissatou_Thiam"
+		}
+	],
+	"wikipedia": {
+		"en": "Nafissatou Thiam",
+		"sv": "Nafissatou Thiam"
+	},
+	"image": {
+		"file": "Nafissatou Thiam Oregon 2022 (2).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Nafissatou_Thiam_Oregon_2022_(2).jpg",
+		"author": "Erik van Leeuwen (bron: Wikipedia).",
+		"authorUrl": null,
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Nafissatou Thiam Oregon 2022 (2).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

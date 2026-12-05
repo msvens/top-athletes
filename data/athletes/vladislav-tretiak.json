@@ -1,0 +1,83 @@
+{
+	"id": "Q316864",
+	"slug": "vladislav-tretiak",
+	"name": "Vladislav Tretiak",
+	"summary": {
+		"en": "Three Olympic golds and ten world titles as the Soviet Union's goaltender, widely called the best of his era. Ice hockey is played seriously in few countries, which holds him back.",
+		"sv": "Tre OS-guld och tio VM-guld som Sovjetunionens målvakt, av många kallad sin tids bäste. Ishockey spelas på allvar i få länder, vilket håller honom tillbaka."
+	},
+	"sport": "ice-hockey",
+	"gender": "m",
+	"countries": ["URS"],
+	"career": {
+		"start": 1968,
+		"end": 1984
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Backbone of a Soviet side that won almost every international title; starred against NHL professionals in the 1972 Summit Series.",
+				"sv": "Ryggraden i ett sovjetiskt landslag som vann nästan alla internationella titlar; glänste mot NHL-proffsen i Summit Series 1972."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "World and Olympic champion from 1970 to 1984, a league first all-star every year from 1971 to 1984.",
+				"sv": "Världs- och olympisk mästare från 1970 till 1984, uttagen i ligans första all star-lag varje år från 1971 till 1984."
+			}
+		},
+		"fieldDepth": {
+			"value": 75,
+			"rationale": {
+				"en": "Amateur rules kept NHL players out of the Olympics and most world championships, splitting the elite field.",
+				"sv": "Amatörreglerna stängde ute NHL-spelarna från OS och de flesta VM-turneringar, vilket splittrade världseliten."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "A Soviet icon and the first player trained outside North America inducted into the Hockey Hall of Fame.",
+				"sv": "En sovjetisk ikon och den första spelaren fostrad utanför Nordamerika som valdes in i Hockey Hall of Fame."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic gold in 1972, 1976 and 1984, and silver in 1980.",
+				"sv": "OS-guld 1972, 1976 och 1984 samt silver 1980."
+			},
+			"source": "https://en.wikipedia.org/wiki/Vladislav_Tretiak"
+		},
+		{
+			"text": {
+				"en": "Ten world championship golds between 1970 and 1983.",
+				"sv": "Tio VM-guld mellan 1970 och 1983."
+			},
+			"source": "https://en.wikipedia.org/wiki/Vladislav_Tretiak"
+		},
+		{
+			"text": {
+				"en": "Thirteen Soviet league titles with CSKA Moscow; inducted into the Hockey Hall of Fame in 1989.",
+				"sv": "Tretton sovjetiska ligatitlar med CSKA Moskva; invald i Hockey Hall of Fame 1989."
+			},
+			"source": "https://en.wikipedia.org/wiki/Vladislav_Tretiak"
+		}
+	],
+	"wikipedia": {
+		"en": "Vladislav Tretiak",
+		"sv": "Vladislav Tretiak"
+	},
+	"image": {
+		"file": "Vladislav Tretiak.JPG",
+		"page": "https://commons.wikimedia.org/wiki/File:Vladislav_Tretiak.JPG",
+		"author": "Alexey Chernyadyev",
+		"authorUrl": null,
+		"license": "CC BY 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+		"rendered": "Vladislav Tretiak.JPG|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q68060",
+	"slug": "gianluigi-buffon",
+	"name": "Gianluigi Buffon",
+	"summary": {
+		"en": "A World Cup winner, ten Serie A titles and 176 Italy caps across a 28-year career, in the world's biggest and richest sport. As a goalkeeper, his peak dominance is harder to stand out with.",
+		"sv": "VM-guld, tio Serie A-titlar och 176 landskamper för Italien under en 28 år lång karriär, i världens största och rikaste idrott. Som målvakt är det svårare för honom att sticka ut med sin toppnivå."
+	},
+	"sport": "football",
+	"gender": "m",
+	"countries": ["ITA"],
+	"career": {
+		"start": 1995,
+		"end": 2023
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Best goalkeeper of the 2006 World Cup and Ballon d'Or runner-up, but shared the top with other great keepers.",
+				"sv": "Bäste målvakt i VM 2006 och tvåa i Ballon d'Or, men delade tronen med andra stora målvakter."
+			}
+		},
+		"longevity": {
+			"value": 98,
+			"rationale": {
+				"en": "World-class for roughly two decades, still fourth in the Ballon d'Or at 39.",
+				"sv": "I världsklass i ungefär två decennier, och fortfarande fyra i Ballon d'Or vid 39 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 98,
+			"rationale": {
+				"en": "A fully global, professional modern field.",
+				"sv": "Modern, helt global och professionell konkurrens."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "An Italian icon and a reference point for goalkeepers worldwide.",
+				"sv": "En italiensk ikon och en referenspunkt för målvakter världen över."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Won the 2006 World Cup with Italy, taking the Golden Glove and a record five clean sheets.",
+				"sv": "Vann VM 2006 med Italien, utsågs till turneringens bäste målvakt och höll nollan rekordmånga fem gånger."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gianluigi_Buffon"
+		},
+		{
+			"text": {
+				"en": "Ten Serie A titles and the league's all-time appearance record.",
+				"sv": "Tio Serie A-titlar och rekordet för flest matcher i ligans historia."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gianluigi_Buffon"
+		},
+		{
+			"text": {
+				"en": "176 caps for Italy, the most in the national team's history.",
+				"sv": "176 landskamper för Italien, flest i landslagets historia."
+			},
+			"source": "https://en.wikipedia.org/wiki/Gianluigi_Buffon"
+		}
+	],
+	"wikipedia": {
+		"en": "Gianluigi Buffon",
+		"sv": "Gianluigi Buffon"
+	},
+	"image": {
+		"file": "Gianluigi Buffon (31784615942) (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Gianluigi_Buffon_(31784615942)_(cropped).jpg",
+		"author": "Original: Doha Stadium Plus Qatar from Doha, Qatar Derivative work: Alza08 Author:",
+		"authorUrl": "https://www.flickr.com/people/66463488@N06",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Gianluigi Buffon (31784615942) (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

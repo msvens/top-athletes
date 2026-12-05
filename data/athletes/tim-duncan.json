@@ -1,0 +1,83 @@
+{
+	"id": "Q193020",
+	"slug": "tim-duncan",
+	"name": "Tim Duncan",
+	"summary": {
+		"en": "Five titles across 15 years with San Antonio, in a sport with a huge player pool and the richest league. Basketball's narrower international reach holds him back.",
+		"sv": "Fem mästartitlar under 15 år med San Antonio, i en idrott med enormt många utövare och den rikaste ligan. Basketens smalare internationella räckvidd håller honom tillbaka."
+	},
+	"sport": "basketball",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1997,
+		"end": 2016
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Two MVPs and three Finals MVPs from 1999 to 2005, the era's most decorated player though rarely its clear best.",
+				"sv": "Två MVP-titlar och tre utmärkelser som finalseriens MVP 1999–2005, epokens mest dekorerade spelare men sällan dess klart bäste."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "Won titles from 1999 to 2014 and made 15 All-NBA teams in 19 seasons.",
+				"sv": "Vann mästartitlar från 1999 till 2014 och togs ut i All-NBA-laget 15 gånger på 19 säsonger."
+			}
+		},
+		"fieldDepth": {
+			"value": 95,
+			"rationale": {
+				"en": "A modern, increasingly international NBA with players from every continent.",
+				"sv": "Ett modernt och alltmer internationellt NBA med spelare från alla världsdelar."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "Revered within the game as 'The Big Fundamental', but low-key and little known outside basketball.",
+				"sv": "Vördad inom sporten som ”The Big Fundamental”, men lågmäld och föga känd utanför basketen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five NBA championships with the San Antonio Spurs (1999, 2003, 2005, 2007, 2014) and three Finals MVPs.",
+				"sv": "Fem NBA-titlar med San Antonio Spurs (1999, 2003, 2005, 2007, 2014) och tre gånger finalseriens MVP."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tim_Duncan"
+		},
+		{
+			"text": {
+				"en": "NBA MVP in 2002 and 2003.",
+				"sv": "NBA:s MVP 2002 och 2003."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tim_Duncan"
+		},
+		{
+			"text": {
+				"en": "15 All-NBA and 15 All-Defensive team selections.",
+				"sv": "15 uttagningar till All-NBA-laget och 15 till All-Defensive-laget."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tim_Duncan"
+		}
+	],
+	"wikipedia": {
+		"en": "Tim Duncan",
+		"sv": "Tim Duncan"
+	},
+	"image": {
+		"file": "Tim Duncan.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Tim_Duncan.jpg",
+		"author": "Keith Allison from Owings Mills, USA",
+		"authorUrl": "https://www.flickr.com/photos/27003603@N00",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Tim Duncan.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

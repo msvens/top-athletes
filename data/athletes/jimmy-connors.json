@@ -1,0 +1,83 @@
+{
+	"id": "Q53393",
+	"slug": "jimmy-connors",
+	"name": "Jimmy Connors",
+	"summary": {
+		"en": "Eight Grand Slam titles and Open Era records for titles and match wins, in a sport played in many countries with rich prize money. He shared his era with Borg and McEnroe.",
+		"sv": "Åtta Grand Slam-titlar och rekord under den öppna eran för både titlar och matchsegrar, i en sport som spelas i många länder och har stora prispengar. Han delade sin epok med Borg och McEnroe."
+	},
+	"sport": "tennis",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1972,
+		"end": 1996
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Year-end No. 1 five straight years and 160 straight weeks at No. 1, but shared the top with Borg and later McEnroe.",
+				"sv": "Världsetta vid årets slut fem år i rad och 160 raka veckor som nummer ett, men han delade toppen med Borg och senare McEnroe."
+			}
+		},
+		"longevity": {
+			"value": 95,
+			"rationale": {
+				"en": "Won majors from 1974 to 1983 and reached a US Open semifinal at 39 in 1991.",
+				"sv": "Vann Grand Slam-titlar från 1974 till 1983 och gick till semifinal i US Open som 39-åring 1991."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A professional Open Era field, though top players often skipped the Australian Open.",
+				"sv": "Professionell konkurrens under den öppna eran, även om toppspelarna ofta hoppade över Australian Open."
+			}
+		},
+		"culturalImpact": {
+			"value": 75,
+			"rationale": {
+				"en": "A brash, crowd-pleasing star who helped drive the 1970s tennis boom.",
+				"sv": "En kaxig publikfavorit som bidrog till att driva på 1970-talets tennisboom."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight Grand Slam singles titles: five US Opens, two Wimbledons and one Australian Open.",
+				"sv": "Åtta Grand Slam-titlar i singel: fem i US Open, två i Wimbledon och en i Australian Open."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jimmy_Connors"
+		},
+		{
+			"text": {
+				"en": "Open Era records of 109 singles titles and 1,274 match wins.",
+				"sv": "Rekord under den öppna eran med 109 singeltitlar och 1 274 matchsegrar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jimmy_Connors"
+		},
+		{
+			"text": {
+				"en": "268 weeks at world No. 1, including 160 in a row from 1974 to 1977.",
+				"sv": "268 veckor som världsetta, varav 160 i rad från 1974 till 1977."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jimmy_Connors"
+		}
+	],
+	"wikipedia": {
+		"en": "Jimmy Connors",
+		"sv": "Jimmy Connors"
+	},
+	"image": {
+		"file": "Jimmy Conners 1994.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Jimmy_Conners_1994.jpg",
+		"author": "John Mathew Smith & www.celebrity-photos.com from Laurel Maryland, USA",
+		"authorUrl": "https://www.flickr.com/people/36277035@N06",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Jimmy Conners 1994.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

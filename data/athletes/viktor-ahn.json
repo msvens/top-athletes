@@ -1,0 +1,83 @@
+{
+	"id": "Q118002",
+	"slug": "viktor-ahn",
+	"name": "Viktor Ahn",
+	"summary": {
+		"en": "Six Olympic golds for two nations, three in 2006 and three in 2014, plus six overall world titles. Short track is a small, regional sport with few practitioners and little money, which holds him back.",
+		"sv": "Sex OS-guld för två nationer, tre 2006 och tre 2014, plus sex VM-guld i sammandraget. Short track är en liten, regional sport med få utövare och lite pengar, vilket håller honom tillbaka."
+	},
+	"sport": "short-track-speed-skating",
+	"gender": "m",
+	"countries": ["KOR", "RUS"],
+	"career": {
+		"start": 2002,
+		"end": 2020
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Won five straight overall world titles from 2003 to 2007 and three golds at Turin 2006.",
+				"sv": "Vann fem raka VM-guld i sammandraget 2003–2007 och tre guld vid OS i Turin 2006."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Returned from a serious knee injury to win three more golds and a sixth world title in 2014.",
+				"sv": "Kom tillbaka efter en allvarlig knäskada och vann ytterligare tre OS-guld och en sjätte VM-titel 2014."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "A modern field led by deep Korean, Chinese, Canadian and American programmes.",
+				"sv": "Modern konkurrens, anförd av breda satsningar i Korea, Kina, Kanada och USA."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "Famous in Korea and Russia, and his switch of nationality became a major story in both.",
+				"sv": "Berömd i Korea och Ryssland, och hans nationsbyte blev en stor nyhet i båda länderna."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in the 1000 m, 1500 m and 5000 m relay for South Korea at Turin 2006.",
+				"sv": "Olympisk mästare på 1 000 m, 1 500 m och i stafetten 5 000 m för Sydkorea i Turin 2006."
+			},
+			"source": "https://en.wikipedia.org/wiki/Viktor_An"
+		},
+		{
+			"text": {
+				"en": "Olympic champion in the 500 m, 1000 m and 5000 m relay for Russia at Sochi 2014.",
+				"sv": "Olympisk mästare på 500 m, 1 000 m och i stafetten 5 000 m för Ryssland i Sotji 2014."
+			},
+			"source": "https://en.wikipedia.org/wiki/Viktor_An"
+		},
+		{
+			"text": {
+				"en": "Six overall world titles: 2003–2007 and 2014.",
+				"sv": "Sex VM-guld i sammandraget: 2003–2007 och 2014."
+			},
+			"source": "https://en.wikipedia.org/wiki/Viktor_An"
+		}
+	],
+	"wikipedia": {
+		"en": "Viktor An",
+		"sv": "Viktor Ahn"
+	},
+	"image": {
+		"file": "Viktor Ahn Sochi 2014.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Viktor_Ahn_Sochi_2014.jpg",
+		"author": "Kremlin.ru",
+		"authorUrl": "http://www.kremlin.ru/",
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Viktor Ahn Sochi 2014.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

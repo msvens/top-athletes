@@ -1,0 +1,82 @@
+{
+	"id": "Q741690",
+	"slug": "jahangir-khan",
+	"name": "Jahangir Khan",
+	"summary": {
+		"en": "Unbeaten in 555 matches from 1981 to 1986, with six world and ten British Open titles. Squash's small player pool, few nations and modest prize money hold him back.",
+		"sv": "Obesegrad i 555 matcher 1981–1986, med sex VM-titlar och tio titlar i British Open. Squashens fåtaliga utövare, få nationer och blygsamma prispengar håller honom tillbaka."
+	},
+	"sport": "squash",
+	"gender": "m",
+	"countries": ["PAK"],
+	"career": {
+		"start": 1979,
+		"end": 1993
+	},
+	"scores": {
+		"peak": {
+			"value": 99,
+			"rationale": {
+				"en": "A 555-match unbeaten streak over five years, among the longest in any professional sport.",
+				"sv": "En svit på 555 matcher utan förlust under fem år, en av de längsta inom någon professionell idrott."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "Won the British Open every year from 1982 to 1991 and world titles from 1981 to 1988.",
+				"sv": "Vann British Open varje år från 1982 till 1991 och tog VM-titlar från 1981 till 1988."
+			}
+		},
+		"fieldDepth": {
+			"value": 72,
+			"rationale": {
+				"en": "1980s professional squash drew mainly from Pakistan, Australia, Britain and New Zealand, narrower than today's field.",
+				"sv": "1980-talets proffssquash hämtade spelarna främst från Pakistan, Australien, Storbritannien och Nya Zeeland, en smalare konkurrens än dagens."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "A household name in Pakistan and squash's defining figure, but little known outside the sport elsewhere.",
+				"sv": "Ett känt namn i varje hem i Pakistan och squashens stora förgrundsgestalt, men på andra håll föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Unbeaten in 555 consecutive matches from 1981 to 1986.",
+				"sv": "Obesegrad i 555 raka matcher 1981–1986."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jahangir_Khan"
+		},
+		{
+			"text": {
+				"en": "Six World Open titles (1981–1985, 1988).",
+				"sv": "Sex titlar i World Open (1981–1985, 1988)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jahangir_Khan"
+		},
+		{
+			"text": {
+				"en": "Ten consecutive British Open titles (1982–1991).",
+				"sv": "Tio raka titlar i British Open (1982–1991)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Jahangir_Khan"
+		}
+	],
+	"wikipedia": {
+		"en": "Jahangir Khan"
+	},
+	"image": {
+		"file": "Jahangir Khan in Karachi by Faizan Munawar Varya.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Jahangir_Khan_in_Karachi_by_Faizan_Munawar_Varya.jpg",
+		"author": "Faizanalivarya",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Faizanalivarya",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Jahangir Khan in Karachi by Faizan Munawar Varya.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

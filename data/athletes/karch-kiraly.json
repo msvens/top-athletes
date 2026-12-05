@@ -1,0 +1,87 @@
+{
+	"id": "Q472336",
+	"slug": "karch-kiraly",
+	"name": "Karch Kiraly",
+	"summary": {
+		"en": "Two indoor Olympic golds and a world title, then beach Olympic gold and a record 148 beach titles. Volleyball has many nations but modest pay, which holds him back.",
+		"sv": "Två OS-guld inomhus och en VM-titel, därefter OS-guld i beachvolley och rekordmånga 148 titlar på sanden. Volleybollen har många nationer men blygsamma inkomster, vilket håller honom tillbaka."
+	},
+	"sport": "volleyball",
+	"discipline": {
+		"en": "Indoor and beach",
+		"sv": "Inomhus och beach"
+	},
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1981,
+		"end": 2007
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "FIVB best player in 1986 and 1988, leading the US to every major indoor title; co-best player of the 20th century.",
+				"sv": "Utsedd till världens bästa spelare av FIVB 1986 och 1988, ledde USA till alla stora titlar inomhus; delad utmärkelse som 1900-talets bästa spelare."
+			}
+		},
+		"longevity": {
+			"value": 98,
+			"rationale": {
+				"en": "Elite indoors through the 1980s, then dominated the beach into his forties: effectively two careers.",
+				"sv": "I världseliten inomhus under 1980-talet och dominerade sedan på sanden upp i 40-årsåldern: i praktiken två karriärer."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "A strong Cold War-era indoor field, with the Soviet bloc absent from the 1984 Olympics.",
+				"sv": "Stark konkurrens inomhus under kalla kriget, men östblocket saknades vid OS 1984."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "Volleyball's best-known American player, who helped popularise professional beach volleyball.",
+				"sv": "Volleybollens mest kända amerikanska spelare, som bidrog till att popularisera den professionella beachvolleyn."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Indoor Olympic champion in 1984 and 1988, World Cup winner in 1985 and world champion in 1986.",
+				"sv": "OS-mästare inomhus 1984 och 1988, vinnare av World Cup 1985 och världsmästare 1986."
+			},
+			"source": "https://en.wikipedia.org/wiki/Karch_Kiraly"
+		},
+		{
+			"text": {
+				"en": "Won the first Olympic men's beach volleyball gold, in 1996 with Kent Steffes.",
+				"sv": "Vann det första OS-guldet i beachvolley för herrar, 1996 tillsammans med Kent Steffes."
+			},
+			"source": "https://en.wikipedia.org/wiki/Karch_Kiraly"
+		},
+		{
+			"text": {
+				"en": "148 professional beach titles, the most in the sport's history.",
+				"sv": "148 proffstitlar i beachvolley, flest i sportens historia."
+			},
+			"source": "https://en.wikipedia.org/wiki/Karch_Kiraly"
+		}
+	],
+	"wikipedia": {
+		"en": "Karch Kiraly",
+		"sv": "Karch Kiraly"
+	},
+	"image": {
+		"file": "Karch Kiraly 2014.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Karch_Kiraly_2014.jpg",
+		"author": "therouterguy",
+		"authorUrl": null,
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Karch Kiraly 2014.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

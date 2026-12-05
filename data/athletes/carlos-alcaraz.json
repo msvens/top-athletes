@@ -1,0 +1,87 @@
+{
+	"id": "Q85518537",
+	"slug": "carlos-alcaraz",
+	"name": "Carlos Alcaraz",
+	"summary": {
+		"en": "Seven Grand Slams, a career Grand Slam by 22, and the youngest year-end No. 1, in a sport with a large global player base and serious prize money. His short career so far holds him back.",
+		"sv": "Sju Grand Slam-titlar, karriär-Grand Slam vid 22 års ålder och den yngste världsettan någonsin vid ett årsslut, i en idrott med stor global spelarbas och rejäla prispengar. Den hittills korta karriären håller honom tillbaka."
+	},
+	"sport": "tennis",
+	"discipline": {
+		"en": "Singles",
+		"sv": "Singel"
+	},
+	"gender": "m",
+	"countries": ["ESP"],
+	"career": {
+		"start": 2018,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Seven Slams across all four majors by 22 and year-end No. 1 twice, but sharing the top with Sinner.",
+				"sv": "Sju Grand Slam-titlar vid 22 års ålder, med seger i alla fyra turneringarna, och världsetta vid årets slut två gånger, men delar tronen med Sinner."
+			}
+		},
+		"longevity": {
+			"value": 66,
+			"rationale": {
+				"en": "At the top from 2022 to 2026, about five seasons so far, with a 2026 wrist injury.",
+				"sv": "I toppen från 2022 till 2026, hittills omkring fem säsonger, med en handledsskada 2026."
+			}
+		},
+		"fieldDepth": {
+			"value": 98,
+			"rationale": {
+				"en": "Modern, fully global professional men's tennis.",
+				"sv": "Modern, helt global professionell herrtennis."
+			}
+		},
+		"culturalImpact": {
+			"value": 74,
+			"rationale": {
+				"en": "A national hero in Spain and the face of tennis's post-Big Three generation.",
+				"sv": "Nationalhjälte i Spanien och ansiktet utåt för tennisgenerationen efter de tre stora."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven Grand Slam singles titles: US Open 2022 and 2025, Wimbledon 2023 and 2024, French Open 2024 and 2025, Australian Open 2026.",
+				"sv": "Sju Grand Slam-titlar i singel: US Open 2022 och 2025, Wimbledon 2023 och 2024, Franska öppna 2024 och 2025, Australiska öppna 2026."
+			},
+			"source": "https://en.wikipedia.org/wiki/Carlos_Alcaraz"
+		},
+		{
+			"text": {
+				"en": "Youngest year-end world No. 1 in ATP history (2022), again year-end No. 1 in 2025.",
+				"sv": "Yngste världsettan vid ett årsslut i ATP:s historia (2022), och världsetta vid årets slut igen 2025."
+			},
+			"source": "https://en.wikipedia.org/wiki/Carlos_Alcaraz"
+		},
+		{
+			"text": {
+				"en": "Completed the career Grand Slam at the 2026 Australian Open; Olympic singles silver in 2024.",
+				"sv": "Fullbordade sin karriär-Grand Slam i Australiska öppna 2026; OS-silver i singel 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Carlos_Alcaraz"
+		}
+	],
+	"wikipedia": {
+		"en": "Carlos Alcaraz",
+		"sv": "Carlos Alcaraz"
+	},
+	"image": {
+		"file": "Carlos Alcaraz Roland Garros 2025 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_Roland_Garros_2025_(cropped).jpg",
+		"author": "Like tears in rain derivative work: Kacir",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Like_tears_in_rain",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Carlos Alcaraz Roland Garros 2025 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

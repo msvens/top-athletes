@@ -1,0 +1,83 @@
+{
+	"id": "Q259815",
+	"slug": "arianna-fontana",
+	"name": "Arianna Fontana",
+	"summary": {
+		"en": "Fourteen Olympic medals over six Games, the most of any short track skater, with three golds. Short track is a small, regional sport with few practitioners and little money, which holds her back.",
+		"sv": "Fjorton OS-medaljer vid sex olympiska spel, flest av alla i short track, varav tre guld. Short track är en liten, regional idrott med få utövare och lite pengar, vilket håller henne tillbaka."
+	},
+	"sport": "short-track-speed-skating",
+	"gender": "f",
+	"countries": ["ITA"],
+	"career": {
+		"start": 2006,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 84,
+			"rationale": {
+				"en": "Olympic 500 m champion in 2018 and 2022, but shared the top with Korean, Chinese and Dutch rivals and won one world title.",
+				"sv": "Olympisk mästare på 500 m 2018 och 2022, men delade toppen med koreanska, kinesiska och nederländska rivaler och vann ett VM-guld."
+			}
+		},
+		"longevity": {
+			"value": 98,
+			"rationale": {
+				"en": "Won Olympic medals at six consecutive Games, from 2006 to 2026, twenty years at the top.",
+				"sv": "Tog OS-medaljer vid sex raka olympiska spel, från 2006 till 2026, tjugo år i toppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "A modern field with deep Korean, Chinese, Dutch and North American programmes.",
+				"sv": "Modern konkurrens med breda satsningar i Korea, Kina, Nederländerna och Nordamerika."
+			}
+		},
+		"culturalImpact": {
+			"value": 58,
+			"rationale": {
+				"en": "A national star in Italy and Italy's most decorated Winter Olympian, little known beyond the sport elsewhere.",
+				"sv": "Nationell stjärna i Italien och landets mest meriterade vinterolympier, i övrigt föga känd utanför sin idrott."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "14 Olympic medals (3 gold, 6 silver, 5 bronze) from 2006 to 2026, the most in short track.",
+				"sv": "14 OS-medaljer (3 guld, 6 silver, 5 brons) från 2006 till 2026, flest i short track."
+			},
+			"source": "https://en.wikipedia.org/wiki/Arianna_Fontana"
+		},
+		{
+			"text": {
+				"en": "Olympic 500 m champion in 2018 and 2022.",
+				"sv": "Olympisk mästare på 500 m 2018 och 2022."
+			},
+			"source": "https://en.wikipedia.org/wiki/Arianna_Fontana"
+		},
+		{
+			"text": {
+				"en": "World champion over 1500 m in 2015 and overall World Cup winner in 2011–12.",
+				"sv": "Världsmästare på 1 500 m 2015 och totalsegrare i världscupen 2011–12."
+			},
+			"source": "https://en.wikipedia.org/wiki/Arianna_Fontana"
+		}
+	],
+	"wikipedia": {
+		"en": "Arianna Fontana",
+		"sv": "Arianna Fontana"
+	},
+	"image": {
+		"file": "Arianna Fontana Sochi ST1500m 09 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Arianna_Fontana_Sochi_ST1500m_09_(cropped).jpg",
+		"author": "Korea.net / Korean Culture and Information Service (Korean Olympic Committee)",
+		"authorUrl": "http://www.korea.net",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Arianna Fontana Sochi ST1500m 09 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

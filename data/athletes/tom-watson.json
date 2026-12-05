@@ -1,0 +1,83 @@
+{
+	"id": "Q532111",
+	"slug": "tom-watson",
+	"name": "Tom Watson",
+	"summary": {
+		"en": "Eight majors, including five Open Championships, and repeated wins over Nicklaus at his peak. Golf pays its stars richly and has many players, but fewer nations take it seriously than the most global sports.",
+		"sv": "Åtta majortitlar, varav fem i The Open Championship, och upprepade segrar över Nicklaus under sin storhetstid. Golfen belönar sina stjärnor rikligt och har många utövare, men färre nationer satsar seriöst på den än på de mest globala idrotterna."
+	},
+	"sport": "golf",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1971,
+		"end": 2019
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "World's best from 1977 to 1982 with six Player of the Year awards, but shared the era with Nicklaus and Ballesteros.",
+				"sv": "Världens bäste 1977–1982 med sex utmärkelser som årets spelare, men delade epoken med Nicklaus och Ballesteros."
+			}
+		},
+		"longevity": {
+			"value": 90,
+			"rationale": {
+				"en": "Won majors from 1975 to 1983, won on tour at 48 and nearly won the 2009 Open at 59.",
+				"sv": "Vann majortävlingar från 1975 till 1983, vann på touren vid 48 års ålder och var nära att vinna The Open 2009 som 59-åring."
+			}
+		},
+		"fieldDepth": {
+			"value": 78,
+			"rationale": {
+				"en": "A professional field still largely American, though European and other international challengers were rising.",
+				"sv": "Ett professionellt startfält som fortfarande till stor del var amerikanskt, även om utmanare från Europa och andra håll var på frammarsch."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "A defining golfer of his era, revered in Scotland; famous within golf rather than far beyond it.",
+				"sv": "En av de golfare som präglade sin epok, vördad i Skottland; mer berömd inom golfen än långt utanför den."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight major championships: five Open Championships, two Masters and the 1982 U.S. Open.",
+				"sv": "Åtta majortitlar: fem i The Open Championship, två i Masters och US Open 1982."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tom_Watson_(golfer)"
+		},
+		{
+			"text": {
+				"en": "39 PGA Tour wins, five money titles and six PGA Player of the Year awards.",
+				"sv": "39 segrar på PGA-touren, fem gånger etta i penningligan och sex utmärkelser som PGA Player of the Year."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tom_Watson_(golfer)"
+		},
+		{
+			"text": {
+				"en": "Six senior majors, and lost the 2009 Open only in a playoff at age 59.",
+				"sv": "Sex majortitlar på seniornivå, och förlorade The Open 2009 först efter särspel vid 59 års ålder."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tom_Watson_(golfer)"
+		}
+	],
+	"wikipedia": {
+		"en": "Tom Watson (golfer)",
+		"sv": "Tom Watson (golfspelare)"
+	},
+	"image": {
+		"file": "Greenbrier Classic - 2013 - Tom Watson (9207252693) (6x9 cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Greenbrier_Classic_-_2013_-_Tom_Watson_(9207252693)_(6x9_cropped).jpg",
+		"author": "B Wendell Jones",
+		"authorUrl": "https://www.flickr.com/people/32986576@N08",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Greenbrier Classic - 2013 - Tom Watson (9207252693) (6x9 cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

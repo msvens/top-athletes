@@ -1,0 +1,83 @@
+{
+	"id": "Q6707639",
+	"slug": "lydia-ko",
+	"name": "Lydia Ko",
+	"summary": {
+		"en": "World No. 1 at 17, three majors and a full set of Olympic medals including Paris 2024 gold. Women's golf pays modestly and draws a moderate number of nations, which holds her back.",
+		"sv": "Världsetta vid 17, tre majortitlar och en komplett uppsättning OS-medaljer, med guld i Paris 2024. Damgolfen ger blygsamma inkomster och lockar ett måttligt antal nationer, vilket håller henne tillbaka."
+	},
+	"sport": "golf",
+	"gender": "f",
+	"countries": ["NZL"],
+	"career": {
+		"start": 2012,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 85,
+			"rationale": {
+				"en": "Youngest-ever world No. 1, with two majors and 125 weeks on top in 2015–2016, but never dominant for long.",
+				"sv": "Den yngsta världsettan någonsin, med två majortitlar och 125 veckor i topp 2015–2016, men aldrig dominant under någon längre tid."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "Won from 2012 as a 15-year-old amateur to a major and Olympic gold in 2024, but with a long slump in between.",
+				"sv": "Segrar från 2012, som 15-årig amatör, till en majortitel och OS-guld 2024, men med en lång svacka däremellan."
+			}
+		},
+		"fieldDepth": {
+			"value": 92,
+			"rationale": {
+				"en": "A deep, fully global modern LPGA led by strong Korean, Japanese, American and European fields.",
+				"sv": "En bred, helt global och modern LPGA-konkurrens med starka koreanska, japanska, amerikanska och europeiska spelare i täten."
+			}
+		},
+		"culturalImpact": {
+			"value": 58,
+			"rationale": {
+				"en": "A prodigy famous across golf and a national star in New Zealand and South Korea.",
+				"sv": "Ett underbarn som är känt i hela golfvärlden och en nationell stjärna i Nya Zeeland och Sydkorea."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Three major championships: the 2015 Evian Championship, 2016 ANA Inspiration and 2024 Women's British Open.",
+				"sv": "Tre majortitlar: Evian Championship 2015, ANA Inspiration 2016 och Women's British Open 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lydia_Ko"
+		},
+		{
+			"text": {
+				"en": "Olympic gold (2024), silver (2016) and bronze (2020) in women's golf.",
+				"sv": "OS-guld (2024), silver (2016) och brons (2020) i damgolf."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lydia_Ko"
+		},
+		{
+			"text": {
+				"en": "Youngest world No. 1 in professional golf at 17, with 125 weeks on top, and 23 LPGA Tour wins.",
+				"sv": "Den yngsta världsettan i professionell golf vid 17 års ålder, med 125 veckor i topp, och 23 segrar på LPGA-touren."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lydia_Ko"
+		}
+	],
+	"wikipedia": {
+		"en": "Lydia Ko",
+		"sv": "Lydia Ko"
+	},
+	"image": {
+		"file": "2013 Women's British Open – Lydia Ko (1).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:2013_Women%27s_British_Open_%E2%80%93_Lydia_Ko_(1).jpg",
+		"author": "Wojciech Migda ( Wmigda )",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Wmigda",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "2013 Women's British Open – Lydia Ko (1).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

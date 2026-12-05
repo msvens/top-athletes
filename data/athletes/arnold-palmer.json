@@ -1,0 +1,83 @@
+{
+	"id": "Q9434",
+	"slug": "arnold-palmer",
+	"name": "Arnold Palmer",
+	"summary": {
+		"en": "Seven majors from 1958 to 1964 and 62 PGA Tour wins, golf's best player before Nicklaus. Golf pays richly and has many players, but fewer nations take it seriously, and he played before big prize money.",
+		"sv": "Sju majorsegrar 1958–1964 och 62 segrar på PGA-touren, golfens bäste spelare före Nicklaus. Golfen betalar rikligt och har många utövare, men färre nationer satsar seriöst på den, och han spelade före de stora prispengarnas tid."
+	},
+	"sport": "golf",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1955,
+		"end": 2006
+	},
+	"scores": {
+		"peak": {
+			"value": 86,
+			"rationale": {
+				"en": "Won seven majors in seven seasons, 1958–1964, and led the money list four times before Nicklaus overtook him.",
+				"sv": "Vann sju majortävlingar på sju säsonger, 1958–1964, och toppade penningligan fyra gånger innan Nicklaus gick om."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "A top contender from 1957 to the late 1960s, then a winner on the senior tour.",
+				"sv": "I den yttersta toppen från 1957 till slutet av 1960-talet, därefter segrare på seniortouren."
+			}
+		},
+		"fieldDepth": {
+			"value": 62,
+			"rationale": {
+				"en": "A mostly American field with few international contenders and only recently opened to Black players.",
+				"sv": "Ett mestadels amerikanskt startfält med få internationella utmanare, som nyligen hade öppnats för svarta spelare."
+			}
+		},
+		"culturalImpact": {
+			"value": 88,
+			"rationale": {
+				"en": "Golf's first television star; \"Arnie's Army\" and his marketing deals brought golf to the masses and created modern sports endorsement.",
+				"sv": "Golfens första tv-stjärna; \"Arnie's Army\" och hans reklamavtal förde golfen till de breda massorna och skapade den moderna idrottssponsringen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Seven major championships: four Masters, one U.S. Open and two Open Championships.",
+				"sv": "Sju majortitlar: fyra Masters, en U.S. Open och två Open Championship."
+			},
+			"source": "https://en.wikipedia.org/wiki/Arnold_Palmer"
+		},
+		{
+			"text": {
+				"en": "62 PGA Tour wins, fifth all-time.",
+				"sv": "62 segrar på PGA-touren, femte flest genom tiderna."
+			},
+			"source": "https://en.wikipedia.org/wiki/Arnold_Palmer"
+		},
+		{
+			"text": {
+				"en": "Played on six Ryder Cup teams and was playing captain in 1963.",
+				"sv": "Spelade i sex Ryder Cup-lag och var spelande kapten 1963."
+			},
+			"source": "https://en.wikipedia.org/wiki/Arnold_Palmer"
+		}
+	],
+	"wikipedia": {
+		"en": "Arnold Palmer",
+		"sv": "Arnold Palmer"
+	},
+	"image": {
+		"file": "YN3ArnoldPalmer.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:YN3ArnoldPalmer.jpg",
+		"author": "U.S. Coast Guard",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "YN3ArnoldPalmer.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

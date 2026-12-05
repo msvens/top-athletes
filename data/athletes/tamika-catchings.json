@@ -1,0 +1,82 @@
+{
+	"id": "Q255518",
+	"slug": "tamika-catchings",
+	"name": "Tamika Catchings",
+	"summary": {
+		"en": "A WNBA MVP and title, five Defensive Player of the Year awards and four Olympic golds. Women's basketball pays modestly and draws fewer nations and players than the most global sports.",
+		"sv": "En MVP-utmärkelse och en titel i WNBA, fem priser som årets försvarsspelare och fyra OS-guld. Dambasketen betalar blygsamt och lockar färre nationer och utövare än de mest globala idrotterna."
+	},
+	"sport": "basketball",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 2002,
+		"end": 2016
+	},
+	"scores": {
+		"peak": {
+			"value": 85,
+			"rationale": {
+				"en": "The league's best two-way player for years, with the 2011 MVP and 2012 title and Finals MVP.",
+				"sv": "Under många år ligans bästa spelare i både anfall och försvar, med MVP-priset 2011 samt mästartiteln och finalseriens MVP 2012."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "Fifteen WNBA seasons, all elite, and Olympic gold across four Games from 2004 to 2016.",
+				"sv": "Femton säsonger i WNBA, alla på elitnivå, och OS-guld vid fyra olympiska spel från 2004 till 2016."
+			}
+		},
+		"fieldDepth": {
+			"value": 80,
+			"rationale": {
+				"en": "The WNBA drew the world's best women, though the global player pool was still developing.",
+				"sv": "WNBA lockade världens bästa kvinnliga spelare, även om den globala bredden fortfarande höll på att växa fram."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A respected figure in women's basketball, known for overcoming hearing loss, but little known outside it.",
+				"sv": "En respekterad profil inom dambasketen, känd för att ha övervunnit en hörselnedsättning, men föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "WNBA MVP in 2011 and WNBA champion and Finals MVP in 2012.",
+				"sv": "MVP i WNBA 2011 samt WNBA-mästare och finalseriens MVP 2012."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tamika_Catchings"
+		},
+		{
+			"text": {
+				"en": "Five-time WNBA Defensive Player of the Year and the league's all-time steals leader.",
+				"sv": "Utsedd till årets försvarsspelare i WNBA fem gånger och ligans främsta bollerövrare genom tiderna."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tamika_Catchings"
+		},
+		{
+			"text": {
+				"en": "Four Olympic gold medals with the United States, 2004 to 2016.",
+				"sv": "Fyra OS-guld med USA, 2004–2016."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tamika_Catchings"
+		}
+	],
+	"wikipedia": {
+		"en": "Tamika Catchings"
+	},
+	"image": {
+		"file": "Tamika Catchings.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Tamika_Catchings.jpg",
+		"author": "Ruben.caraveo",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Ruben.caraveo&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Tamika Catchings.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

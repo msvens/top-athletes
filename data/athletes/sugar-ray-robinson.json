@@ -1,0 +1,83 @@
+{
+	"id": "Q316706",
+	"slug": "sugar-ray-robinson",
+	"name": "Sugar Ray Robinson",
+	"summary": {
+		"en": "Welterweight champion and five-time middleweight champion, unbeaten in 91 straight fights. Boxing reaches many nations, but its player pool is modest, and he fought before TV money, so today's big purses don't lift him.",
+		"sv": "Världsmästare i weltervikt och femfaldig mästare i mellanvikt, obesegrad i 91 raka matcher. Boxningen når många nationer, men antalet utövare är blygsamt, och han boxades före tv-pengarnas tid, så dagens stora prissummor lyfter honom inte."
+	},
+	"sport": "boxing",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1940,
+		"end": 1965
+	},
+	"scores": {
+		"peak": {
+			"value": 97,
+			"rationale": {
+				"en": "Went 91 fights unbeaten from 1943 to 1951; widely rated the greatest pound-for-pound boxer ever.",
+				"sv": "Gick 91 matcher obesegrad från 1943 till 1951; räknas av många som den bäste boxaren genom tiderna, pund för pund."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "World-class from the early 1940s until regaining the middleweight title for a fifth time in 1958.",
+				"sv": "I världsklass från det tidiga 1940-talet tills han återtog mellanviktstiteln för femte gången 1958."
+			}
+		},
+		"fieldDepth": {
+			"value": 70,
+			"rationale": {
+				"en": "A deep American talent pool, but few nations and limited international competition in the 1940s–50s.",
+				"sv": "En stor amerikansk talangbas, men få nationer och begränsad internationell konkurrens på 1940- och 50-talen."
+			}
+		},
+		"culturalImpact": {
+			"value": 78,
+			"rationale": {
+				"en": "The boxer for whom 'pound for pound' was coined; a flamboyant Harlem celebrity who inspired Ali.",
+				"sv": "Boxaren för vilken uttrycket ”pound for pound” myntades; en färgstark kändis i Harlem som inspirerade Ali."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "World welterweight champion from 1946 to 1951.",
+				"sv": "Världsmästare i weltervikt 1946–1951."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sugar_Ray_Robinson"
+		},
+		{
+			"text": {
+				"en": "Won the world middleweight title five times, the last against Carmen Basilio in 1958.",
+				"sv": "Vann VM-titeln i mellanvikt fem gånger, den sista mot Carmen Basilio 1958."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sugar_Ray_Robinson"
+		},
+		{
+			"text": {
+				"en": "A professional record of 174 wins (109 by knockout), 19 losses and 6 draws, including a 91-fight unbeaten streak.",
+				"sv": "Som proffs 174 segrar (109 på knockout), 19 förluster och 6 oavgjorda, däribland en svit på 91 matcher utan förlust."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sugar_Ray_Robinson"
+		}
+	],
+	"wikipedia": {
+		"en": "Sugar Ray Robinson",
+		"sv": "Sugar Ray Robinson"
+	},
+	"image": {
+		"file": "Sugar Ray Robinson 1947.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Sugar_Ray_Robinson_1947.jpg",
+		"author": "ACME",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Sugar Ray Robinson 1947.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

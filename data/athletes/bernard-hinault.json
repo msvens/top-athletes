@@ -1,0 +1,83 @@
+{
+	"id": "Q109255",
+	"slug": "bernard-hinault",
+	"name": "Bernard Hinault",
+	"summary": {
+		"en": "Ten Grand Tours, including five Tours de France, plus a world title and five Monuments. Road cycling's modest player pool and few competing nations hold him back.",
+		"sv": "Tio Grand Tour-segrar, däribland fem i Tour de France, plus ett VM-guld och fem monument. Landsvägscykelns begränsade bredd och få tävlande nationer håller honom tillbaka."
+	},
+	"sport": "cycling",
+	"gender": "m",
+	"countries": ["FRA"],
+	"career": {
+		"start": 1975,
+		"end": 1986
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Won all three Grand Tours and the world title; the clear patron of the peloton from 1978 to 1985.",
+				"sv": "Vann alla tre Grand Tours och VM-titeln; klungans självklare härskare från 1978 till 1985."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "Won Grand Tours across eight seasons, from the 1978 Vuelta and Tour to the 1985 Giro and Tour.",
+				"sv": "Vann Grand Tours under åtta säsonger, från Vueltan och Touren 1978 till Giro d'Italia och Touren 1985."
+			}
+		},
+		"fieldDepth": {
+			"value": 68,
+			"rationale": {
+				"en": "A peloton still drawn mostly from Western Europe, with the first Americans and Colombians arriving late in his career.",
+				"sv": "En klunga som fortfarande mest bestod av västeuropéer, där de första amerikanerna och colombianerna kom sent under hans karriär."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "'The Badger' is a French sporting icon and still the last Frenchman to win the Tour.",
+				"sv": "”Grävlingen” är en fransk idrottsikon och fortfarande den senaste fransmannen som vunnit Touren."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Ten Grand Tours: five Tours de France, three Giros d'Italia and two Vueltas a España.",
+				"sv": "Tio Grand Tour-segrar: fem i Tour de France, tre i Giro d'Italia och två i Vuelta a España."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bernard_Hinault"
+		},
+		{
+			"text": {
+				"en": "Road world champion in 1980.",
+				"sv": "Världsmästare på landsväg 1980."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bernard_Hinault"
+		},
+		{
+			"text": {
+				"en": "Five Monuments: two Liège–Bastogne–Liège, two Giri di Lombardia and Paris–Roubaix.",
+				"sv": "Fem monument: två Liège–Bastogne–Liège, två Giro di Lombardia och Paris–Roubaix."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bernard_Hinault"
+		}
+	],
+	"wikipedia": {
+		"en": "Bernard Hinault",
+		"sv": "Bernard Hinault"
+	},
+	"image": {
+		"file": "Bernard Hinault - Critérium du Dauphiné 2012 - Prologue (2).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Bernard_Hinault_-_Crit%C3%A9rium_du_Dauphin%C3%A9_2012_-_Prologue_(2).jpg",
+		"author": "English : This photo has been taken by Matthieu Riegler ( User:Kyro ) and released under the licenses stated below. You are free to use it for any purpose as long as you credit me as author, Wikimedia Commons as site and follow the terms of the licenses. Could you be kind enough to leave me a message on this page to inform me about your use of this picture. Example : © Matthieu Riegler , CC-BY Français : Cette photo a été prise par Matthieu Riegler ( User:Kyro ) et placée sous les licences ci-dessous. Vous êtes libre de la réutiliser, pour n'importe quelle utilisation, tant que vous me citez en tant qu'auteur, Wikimedia Commons en tant que site et suivez les instructions des licences. Pourriez-vous avoir l'amabilité de me laisser un message sur cette page pour m'informer de votre utilisation de cette image. Exemple : © Matthieu Riegler , CC-BY This file is licensed under the Creative Commons Attribution 3.0 Unported license. Attribution: Matthieu Riegler, CC-by You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. https://creativecommons.org/licenses/by/3.0 CC BY 3.0 Creative Commons Attribution 3.0 true true Vous souhaitez faire apparaitre cette photo sans crédit ? Contactez moi ! If you want to use the photo without credit, please contact me .",
+		"authorUrl": "http://matthieu.riegler.fr",
+		"license": "CC BY 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+		"rendered": "Bernard Hinault - Critérium du Dauphiné 2012 - Prologue (2).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

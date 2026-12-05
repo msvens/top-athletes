@@ -1,0 +1,83 @@
+{
+	"id": "Q266738",
+	"slug": "aliya-mustafina",
+	"name": "Aliya Mustafina",
+	"summary": {
+		"en": "Seven Olympic medals, including two uneven bars golds, and the 2010 world all-around title, but often second to Americans. Gymnastics draws many nations but pays its stars little, which holds her back.",
+		"sv": "Sju OS-medaljer, varav två guld i barr, och VM-guldet i mångkamp 2010, men ofta slagen av amerikanskor. Gymnastiken lockar många nationer men ger sina stjärnor lite pengar, vilket håller henne tillbaka."
+	},
+	"sport": "gymnastics",
+	"gender": "f",
+	"countries": ["RUS"],
+	"career": {
+		"start": 2010,
+		"end": 2021
+	},
+	"scores": {
+		"peak": {
+			"value": 84,
+			"rationale": {
+				"en": "World all-around champion in 2010 and Olympic bars champion twice, but behind Douglas and Biles in the all-around.",
+				"sv": "Världsmästare i mångkamp 2010 och två gånger olympisk mästare i barr, men bakom Douglas och Biles i mångkampen."
+			}
+		},
+		"longevity": {
+			"value": 85,
+			"rationale": {
+				"en": "Won world or Olympic medals from 2010 to 2018, a long span in women's gymnastics.",
+				"sv": "Tog VM- eller OS-medaljer från 2010 till 2018, en lång period inom damgymnastiken."
+			}
+		},
+		"fieldDepth": {
+			"value": 93,
+			"rationale": {
+				"en": "A modern global field led by a deep American team and strong Chinese rivals.",
+				"sv": "Modern global konkurrens, ledd av ett brett amerikanskt lag och starka kinesiska rivaler."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "A star in Russia and among gymnastics fans, but little known beyond the sport.",
+				"sv": "En stjärna i Ryssland och bland gymnastikfans, men föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic uneven bars champion in 2012 and 2016, among seven Olympic medals.",
+				"sv": "Olympisk mästare i barr 2012 och 2016, två av totalt sju OS-medaljer."
+			},
+			"source": "https://en.wikipedia.org/wiki/Aliya_Mustafina"
+		},
+		{
+			"text": {
+				"en": "World all-around and team champion in 2010, and world balance beam champion in 2013.",
+				"sv": "Världsmästare i mångkamp och lag 2010 samt i bom 2013."
+			},
+			"source": "https://en.wikipedia.org/wiki/Aliya_Mustafina"
+		},
+		{
+			"text": {
+				"en": "12 World Championship medals between 2010 and 2018.",
+				"sv": "12 VM-medaljer mellan 2010 och 2018."
+			},
+			"source": "https://en.wikipedia.org/wiki/Aliya_Mustafina"
+		}
+	],
+	"wikipedia": {
+		"en": "Aliya Mustafina",
+		"sv": "Alija Mustafina"
+	},
+	"image": {
+		"file": "Aliya Mustafina 2016.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Aliya_Mustafina_2016.jpg",
+		"author": "Kremlin.ru",
+		"authorUrl": null,
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Aliya Mustafina 2016.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

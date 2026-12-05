@@ -1,0 +1,87 @@
+{
+	"id": "Q349369",
+	"slug": "clas-thunberg",
+	"name": "Clas Thunberg",
+	"summary": {
+		"en": "Five Olympic golds and five World Allround titles, still winning in his late thirties. Speed skating is raced in few nations for little money, which holds him back.",
+		"sv": "Fem OS-guld och fem VM-titlar i allround, och han vann fortfarande när han närmade sig 40. Hastighetsåkning på skridskor utövas i få nationer och för lite pengar, vilket håller honom tillbaka."
+	},
+	"sport": "speed-skating",
+	"discipline": {
+		"en": "Allround",
+		"sv": "Allround"
+	},
+	"gender": "m",
+	"countries": ["FIN"],
+	"career": {
+		"start": 1922,
+		"end": 1935
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Won three golds at the 1924 Olympics, two more in 1928, and five World Allround titles in a decade.",
+				"sv": "Tog tre guld vid OS 1924, ytterligare två 1928 och fem VM-titlar i allround under ett decennium."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "World-class from 1922 to 1932, winning his last European title and a world record at 38.",
+				"sv": "I världsklass från 1922 till 1932, med sin sista EM-titel och ett världsrekord vid 38 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 42,
+			"rationale": {
+				"en": "A small interwar field dominated by Norway and Finland, with few nations racing seriously.",
+				"sv": "En liten konkurrens under mellankrigstiden, dominerad av Norge och Finland, där få nationer tävlade på allvar."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A Finnish sporting hero of the Nurmi era, famous within the skating world.",
+				"sv": "En finländsk idrottshjälte från Nurmi-eran, berömd inom skridskovärlden."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five Olympic golds: 1500 m, 5000 m and allround in 1924, 500 m and 1500 m in 1928.",
+				"sv": "Fem OS-guld: 1 500 m, 5 000 m och allround 1924, 500 m och 1 500 m 1928."
+			},
+			"source": "https://en.wikipedia.org/wiki/Clas_Thunberg"
+		},
+		{
+			"text": {
+				"en": "World Allround champion in 1923, 1925, 1928, 1929 and 1931.",
+				"sv": "Världsmästare i allround 1923, 1925, 1928, 1929 och 1931."
+			},
+			"source": "https://en.wikipedia.org/wiki/Clas_Thunberg"
+		},
+		{
+			"text": {
+				"en": "Four European Allround titles and four world records, the last set in 1932 at age 38.",
+				"sv": "Fyra EM-titlar i allround och fyra världsrekord, det sista satt 1932 vid 38 års ålder."
+			},
+			"source": "https://en.wikipedia.org/wiki/Clas_Thunberg"
+		}
+	],
+	"wikipedia": {
+		"en": "Clas Thunberg",
+		"sv": "Clas Thunberg"
+	},
+	"image": {
+		"file": "Clas Thunberg Chamonix 1924.gif",
+		"page": "https://commons.wikimedia.org/wiki/File:Clas_Thunberg_Chamonix_1924.gif",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Clas Thunberg Chamonix 1924.gif|auto"
+	},
+	"researched": "2026-12-05"
+}

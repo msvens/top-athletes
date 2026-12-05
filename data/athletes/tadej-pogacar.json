@@ -1,0 +1,83 @@
+{
+	"id": "Q26904312",
+	"slug": "tadej-pogacar",
+	"name": "Tadej Pogačar",
+	"summary": {
+		"en": "Five Tours de France, two world titles and 13 Monuments, winning both Grand Tours and Classics like no one since Merckx. Road cycling's modest player pool and few competing nations hold him back.",
+		"sv": "Fem segrar i Tour de France, två VM-guld och 13 monumentsegrar, och vinster i både Grand Tours och klassiker som ingen sedan Merckx. Landsvägscykelns begränsade antal utövare och få tävlande nationer håller honom tillbaka."
+	},
+	"sport": "cycling",
+	"gender": "m",
+	"countries": ["SLO"],
+	"career": {
+		"start": 2019,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 97,
+			"rationale": {
+				"en": "Wins Grand Tours, Monuments and world titles in the same seasons, the closest anyone has come to Merckx.",
+				"sv": "Vinner Grand Tours, monument och VM-guld under samma säsonger, närmare Merckx än någon annan har kommit."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "Has won Grand Tours or Monuments in eight straight seasons, 2019 to 2026, and is still at his peak.",
+				"sv": "Har vunnit Grand Tours eller monument åtta säsonger i rad, 2019–2026, och är fortfarande på toppen av sin förmåga."
+			}
+		},
+		"fieldDepth": {
+			"value": 90,
+			"rationale": {
+				"en": "A fully professional, increasingly global peloton with rivals like Vingegaard, Evenepoel and van der Poel.",
+				"sv": "En helt professionell och alltmer global klunga med rivaler som Vingegaard, Evenepoel och van der Poel."
+			}
+		},
+		"culturalImpact": {
+			"value": 68,
+			"rationale": {
+				"en": "Slovenia's biggest sports star and the face of cycling's current era.",
+				"sv": "Sloveniens största idrottsstjärna och ansiktet utåt för cykelsportens nuvarande era."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five Tours de France (2020, 2021, 2024, 2025, 2026) and the 2024 Giro d'Italia.",
+				"sv": "Fem segrar i Tour de France (2020, 2021, 2024, 2025, 2026) samt Giro d'Italia 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tadej_Pogačar"
+		},
+		{
+			"text": {
+				"en": "Road world champion in 2024 and 2025.",
+				"sv": "Världsmästare i landsvägscykling 2024 och 2025."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tadej_Pogačar"
+		},
+		{
+			"text": {
+				"en": "13 Monuments, including five straight Giri di Lombardia (2021–2025) and four of the five Monuments.",
+				"sv": "13 monumentsegrar, däribland fem raka i Giro di Lombardia (2021–2025), och segrar i fyra av de fem monumenten."
+			},
+			"source": "https://en.wikipedia.org/wiki/Tadej_Pogačar"
+		}
+	],
+	"wikipedia": {
+		"en": "Tadej Pogačar",
+		"sv": "Tadej Pogačar"
+	},
+	"image": {
+		"file": "Tadej Pogačar, 2025 Tour de France 54683927314.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Tadej_Poga%C4%8Dar,_2025_Tour_de_France_54683927314.jpg",
+		"author": "Vlada Republike Slovenije on Flickr (Original version) UCinternational (Crop)",
+		"authorUrl": "https://www.flickr.com/people/vladars/",
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Tadej Pogačar, 2025 Tour de France 54683927314.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

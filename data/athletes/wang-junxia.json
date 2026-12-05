@@ -1,0 +1,74 @@
+{
+	"id": "Q233622",
+	"slug": "wang-junxia",
+	"name": "Wang Junxia",
+	"summary": {
+		"en": "Her 1993 10,000 m world record cut 42 seconds and stood for 23 years. She also won Olympic 5000 m gold. Athletics is global with a broad player pool, but her peak was brief.",
+		"sv": "Hennes världsrekord på 10 000 m från 1993 sänkte det gamla med 42 sekunder och stod sig i 23 år. Hon tog också OS-guld på 5 000 m. Friidrotten är global med en bred rekryteringsbas, men hennes topperiod var kort."
+	},
+	"sport": "athletics",
+	"gender": "f",
+	"countries": ["CHN"],
+	"career": {
+		"start": 1991,
+		"end": 1996
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "World records at 3000 m and 10,000 m by huge margins in 1993, plus world and Olympic titles, over a peak of barely three seasons.",
+				"sv": "Världsrekord på 3 000 m och 10 000 m med enorma marginaler 1993, plus VM- och OS-titlar, under en topperiod på knappt tre säsonger."
+			}
+		},
+		"longevity": {
+			"value": 55,
+			"rationale": {
+				"en": "World-class only from 1993 to 1996, retiring after the Atlanta Olympics.",
+				"sv": "I världsklass endast 1993–1996; slutade efter OS i Atlanta."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A global distance field, though East African women were not yet at their later depth.",
+				"sv": "Global konkurrens på långdistans, även om de östafrikanska kvinnorna ännu inte hade sin senare bredd."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "Famous in China and among distance fans; her records remain clouded by doping allegations against her coach's group.",
+				"sv": "Berömd i Kina och bland långdistansentusiaster; hennes rekord överskuggas fortfarande av dopningsanklagelser mot hennes tränares grupp."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "10,000 m world record of 29:31.78 in 1993, unbroken until 2016.",
+				"sv": "Världsrekord på 10 000 m med 29.31,78 1993, oslaget till 2016."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wang_Junxia"
+		},
+		{
+			"text": {
+				"en": "3000 m world record of 8:06.11 in 1993.",
+				"sv": "Världsrekord på 3 000 m med 8.06,11 1993."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wang_Junxia"
+		},
+		{
+			"text": {
+				"en": "1993 world champion at 10,000 m, and Olympic 5000 m gold and 10,000 m silver in 1996.",
+				"sv": "Världsmästare på 10 000 m 1993 samt OS-guld på 5 000 m och OS-silver på 10 000 m 1996."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wang_Junxia"
+		}
+	],
+	"wikipedia": {
+		"en": "Wang Junxia",
+		"sv": "Wang Junxia"
+	},
+	"researched": "2026-12-05"
+}

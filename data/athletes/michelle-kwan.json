@@ -1,0 +1,83 @@
+{
+	"id": "Q235254",
+	"slug": "michelle-kwan",
+	"name": "Michelle Kwan",
+	"summary": {
+		"en": "Five world titles and nine world medals, but Olympic silver and bronze rather than gold. Figure skating's small player pool, few nations and little prize money hold her back.",
+		"sv": "Fem VM-guld och nio VM-medaljer, men OS-silver och OS-brons i stället för guld. Konståkningens lilla utövarskara, få nationer och små prispengar håller henne tillbaka."
+	},
+	"sport": "figure-skating",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1993,
+		"end": 2006
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "World champion five times between 1996 and 2003, but beaten to Olympic gold by Lipinski and Hughes.",
+				"sv": "Världsmästare fem gånger mellan 1996 och 2003, men besegrad av Lipinski och Hughes i kampen om OS-guldet."
+			}
+		},
+		"longevity": {
+			"value": 89,
+			"rationale": {
+				"en": "World medals in nine straight years (1996–2004), a shorter reign at the top than Henie's decade of titles.",
+				"sv": "VM-medaljer nio år i rad (1996–2004), en kortare tid på tronen än Henies decennium av titlar."
+			}
+		},
+		"fieldDepth": {
+			"value": 82,
+			"rationale": {
+				"en": "A strong field from the US, Russia and Japan, though narrower than the modern global sport.",
+				"sv": "Stark konkurrens från USA, Ryssland och Japan, om än smalare än i dagens globala sport."
+			}
+		},
+		"culturalImpact": {
+			"value": 78,
+			"rationale": {
+				"en": "America's most popular skater for a decade and later a US ambassador.",
+				"sv": "USA:s populäraste konståkare under ett decennium och senare amerikansk ambassadör."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "World champion in 1996, 1998, 2000, 2001 and 2003, with nine world medals in all.",
+				"sv": "Världsmästare 1996, 1998, 2000, 2001 och 2003, med totalt nio VM-medaljer."
+			},
+			"source": "https://en.wikipedia.org/wiki/Michelle_Kwan"
+		},
+		{
+			"text": {
+				"en": "Olympic silver medallist in 1998 and bronze medallist in 2002.",
+				"sv": "OS-silver 1998 och OS-brons 2002."
+			},
+			"source": "https://en.wikipedia.org/wiki/Michelle_Kwan"
+		},
+		{
+			"text": {
+				"en": "Nine US titles and a singles-record 57 perfect 6.0 marks.",
+				"sv": "Nio amerikanska mästerskapstitlar och 57 maxpoäng på 6,0, rekord för singelåkare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Michelle_Kwan"
+		}
+	],
+	"wikipedia": {
+		"en": "Michelle Kwan",
+		"sv": "Michelle Kwan"
+	},
+	"image": {
+		"file": "Michelle Kwan, U.S. Ambassador.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Michelle_Kwan,_U.S._Ambassador.jpg",
+		"author": "United States Department of State",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Michelle Kwan, U.S. Ambassador.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,87 @@
+{
+	"id": "Q52674",
+	"slug": "ray-ewry",
+	"name": "Ray Ewry",
+	"summary": {
+		"en": "Unbeaten in Olympic standing jumps, with eight official golds from 1900 to 1908, in events long since dropped. Athletics reaches nearly every nation, but its modest prize money holds him back.",
+		"sv": "Obesegrad i OS i hoppen utan ansats, med åtta officiella guld 1900–1908, i grenar som sedan länge är strukna. Friidrotten når nästan alla nationer, men dess blygsamma prispengar håller honom tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Standing jumps",
+		"sv": "Hopp utan ansats"
+	},
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1898,
+		"end": 1908
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "Never lost an Olympic standing jump final, but in long-extinct events contested by a tiny field.",
+				"sv": "Förlorade aldrig en OS-final i hopp utan ansats, men i sedan länge försvunna grenar med ett mycket litet startfält."
+			}
+		},
+		"longevity": {
+			"value": 76,
+			"rationale": {
+				"en": "Olympic champion at four straight Games from 1900 to 1908, winning his last golds at 34.",
+				"sv": "Olympisk mästare vid fyra raka spel 1900–1908 och tog sina sista guld vid 34 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 25,
+			"rationale": {
+				"en": "Pioneer-era Olympics with small, mostly American and European fields in niche events.",
+				"sv": "OS under pionjärtiden med små, mestadels amerikanska och europeiska startfält i smala grenar."
+			}
+		},
+		"culturalImpact": {
+			"value": 45,
+			"rationale": {
+				"en": "A celebrated story of overcoming childhood polio, but known mainly to Olympic historians.",
+				"sv": "En hyllad berättelse om att övervinna polio i barndomen, men känd främst bland OS-historiker."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight Olympic gold medals in the standing jumps (1900, 1904, 1908), plus two at the 1906 Intercalated Games.",
+				"sv": "Åtta OS-guld i hopp utan ansats (1900, 1904, 1908), plus två vid de olympiska mellanspelen 1906."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ray_Ewry"
+		},
+		{
+			"text": {
+				"en": "Won the standing high, long and triple jumps at both the 1900 and 1904 Olympics.",
+				"sv": "Vann höjdhopp, längdhopp och tresteg utan ansats vid både OS 1900 och OS 1904."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ray_Ewry"
+		},
+		{
+			"text": {
+				"en": "Set the standing long jump world record of 3.47 m in 1904.",
+				"sv": "Satte världsrekordet i längdhopp utan ansats, 3,47 m, 1904."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ray_Ewry"
+		}
+	],
+	"wikipedia": {
+		"en": "Ray Ewry",
+		"sv": "Ray Ewry"
+	},
+	"image": {
+		"file": "Ray Ewry 1908.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Ray_Ewry_1908.jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Ray Ewry 1908.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

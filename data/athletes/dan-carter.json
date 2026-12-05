@@ -1,0 +1,82 @@
+{
+	"id": "Q726199",
+	"slug": "dan-carter",
+	"name": "Dan Carter",
+	"summary": {
+		"en": "Test rugby's record points scorer (1,598) and three-time World Player of the Year, widely seen as the best fly-half ever. Rugby union is played seriously in few nations and pays modest salaries, which holds him back.",
+		"sv": "Den främste poängplockaren genom tiderna i landskamper (1 598) och trefaldigt utsedd till världens bästa spelare, av många ansedd som den bästa flyhalfen någonsin. Rugby union spelas på allvar i få länder och ger blygsamma löner, vilket håller honom tillbaka."
+	},
+	"sport": "rugby-union",
+	"gender": "m",
+	"countries": ["NZL"],
+	"career": {
+		"start": 2003,
+		"end": 2020
+	},
+	"scores": {
+		"peak": {
+			"value": 93,
+			"rationale": {
+				"en": "Three World Player of the Year awards, a record-breaking 2005 Lions series and man of the match in the 2015 World Cup final.",
+				"sv": "Tre utmärkelser som världens bästa spelare, en rekordartad serie mot Lions 2005 och matchens bästa spelare i VM-finalen 2015."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "The All Blacks' first-choice fly-half from 2003 to 2015, though injuries cost him most of the 2011 World Cup.",
+				"sv": "All Blacks förstaval som flyhalf från 2003 till 2015, även om skador gjorde att han missade större delen av VM 2011."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "Fully professional era, though only about ten nations contend seriously for the World Cup.",
+				"sv": "En helt professionell era, men bara ett tiotal länder konkurrerar på allvar om VM-titeln."
+			}
+		},
+		"culturalImpact": {
+			"value": 68,
+			"rationale": {
+				"en": "A household name in rugby nations and one of the sport's most marketable stars, but little known beyond them.",
+				"sv": "Ett välkänt namn i rugbyländerna och en av sportens mest säljande stjärnor, men föga känd utanför dem."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Won the Rugby World Cup in 2011 and 2015, and was man of the match in the 2015 final.",
+				"sv": "Vann rugby-VM 2011 och 2015 och utsågs till matchens bästa spelare i finalen 2015."
+			},
+			"source": "https://en.wikipedia.org/wiki/Dan_Carter"
+		},
+		{
+			"text": {
+				"en": "1,598 points in 112 tests, the record in test rugby.",
+				"sv": "1 598 poäng på 112 landskamper, rekord i landskampsrugby."
+			},
+			"source": "https://en.wikipedia.org/wiki/Dan_Carter"
+		},
+		{
+			"text": {
+				"en": "World Rugby Player of the Year in 2005, 2012 and 2015, a joint record.",
+				"sv": "Utsedd till World Rugby Player of the Year 2005, 2012 och 2015, ett delat rekord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Dan_Carter"
+		}
+	],
+	"wikipedia": {
+		"en": "Dan Carter"
+	},
+	"image": {
+		"file": "Dan Carter ONZM (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Dan_Carter_ONZM_(cropped).jpg",
+		"author": "New Zealand Government, Office of the Governor-General",
+		"authorUrl": null,
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"rendered": "Dan Carter ONZM (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,77 @@
+{
+	"id": "Q177969",
+	"slug": "matt-biondi",
+	"name": "Matt Biondi",
+	"summary": {
+		"en": "Eight Olympic golds and 11 medals over three Games, with seven medals in Seoul 1988, as the world's best sprinter. Swimming is contested by almost every nation, but it pays its stars little, which holds him back.",
+		"sv": "Åtta OS-guld och 11 medaljer under tre spel, varav sju medaljer i Seoul 1988, som världens bästa sprinter. Simning utövas i nästan alla länder, men ger sina stjärnor små inkomster, vilket håller honom tillbaka."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Freestyle sprint",
+		"sv": "Frisim, sprint"
+	},
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1984,
+		"end": 1992
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "The leading sprinter of 1985–1988, with five golds in Seoul, though three came in relays.",
+				"sv": "Den främsta sprintern 1985–1988, med fem guld i Seoul, även om tre av dem kom i lagkapper."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "Won Olympic gold in 1984, 1988 and 1992, about eight years at or near the top.",
+				"sv": "Tog OS-guld 1984, 1988 och 1992, omkring åtta år i eller nära toppen."
+			}
+		},
+		"fieldDepth": {
+			"value": 80,
+			"rationale": {
+				"en": "A strong Cold War-era field, narrowed by the 1984 Soviet bloc boycott.",
+				"sv": "Stark konkurrens under kalla kriget, uttunnad av östblockets bojkott 1984."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A star of the 1988 Olympics, famous within swimming but little known beyond it.",
+				"sv": "En av stjärnorna vid OS 1988, berömd inom simningen men föga känd utanför den."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight Olympic golds among 11 Olympic medals from 1984 to 1992.",
+				"sv": "Åtta OS-guld bland 11 OS-medaljer 1984–1992."
+			},
+			"source": "https://en.wikipedia.org/wiki/Matt_Biondi"
+		},
+		{
+			"text": {
+				"en": "Seven medals at Seoul 1988, five of them gold, including the 50 m freestyle in world-record time.",
+				"sv": "Sju medaljer i Seoul 1988, varav fem guld, bland annat på 50 m frisim på världsrekordtid."
+			},
+			"source": "https://en.wikipedia.org/wiki/Matt_Biondi"
+		},
+		{
+			"text": {
+				"en": "Held the 100 m freestyle world record for nearly nine years.",
+				"sv": "Innehade världsrekordet på 100 m frisim i nästan nio år."
+			},
+			"source": "https://en.wikipedia.org/wiki/Matt_Biondi"
+		}
+	],
+	"wikipedia": {
+		"en": "Matt Biondi"
+	},
+	"researched": "2026-12-05"
+}

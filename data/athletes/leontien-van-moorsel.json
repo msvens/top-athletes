@@ -1,0 +1,83 @@
+{
+	"id": "Q234158",
+	"slug": "leontien-van-moorsel",
+	"name": "Leontien van Moorsel",
+	"summary": {
+		"en": "Four Olympic golds, including three in Sydney 2000, plus road, time-trial and pursuit world titles and the hour record. Women's road cycling has a small player pool, few nations and modest pay.",
+		"sv": "Fyra OS-guld, varav tre i Sydney 2000, samt VM-titlar i linjelopp, tempolopp och förföljelse och timrekordet. Damernas landsvägscykling har få utövare, få nationer och blygsamma inkomster."
+	},
+	"sport": "cycling",
+	"gender": "f",
+	"countries": ["NED"],
+	"career": {
+		"start": 1989,
+		"end": 2004
+	},
+	"scores": {
+		"peak": {
+			"value": 91,
+			"rationale": {
+				"en": "Won road race, time trial and pursuit gold at Sydney 2000 and set an hour record that stood for twelve years.",
+				"sv": "Vann guld i linjelopp, tempolopp och förföljelse vid OS i Sydney 2000 och satte ett timrekord som stod sig i tolv år."
+			}
+		},
+		"longevity": {
+			"value": 78,
+			"rationale": {
+				"en": "World champion from 1990 to 2003, but lost several years to anorexia in the mid-1990s.",
+				"sv": "Världsmästare från 1990 till 2003, men förlorade flera år till anorexi i mitten av 1990-talet."
+			}
+		},
+		"fieldDepth": {
+			"value": 68,
+			"rationale": {
+				"en": "A small, semi-professional women's peloton dominated by a few European nations.",
+				"sv": "En liten, halvprofessionell damklunga som dominerades av några få europeiska nationer."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A national star in the Netherlands, admired for returning from anorexia to Olympic gold.",
+				"sv": "Nationell stjärna i Nederländerna, beundrad för vägen tillbaka från anorexi till OS-guld."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic champion in the road race, time trial and individual pursuit in 2000, and in the time trial in 2004.",
+				"sv": "Olympisk mästare i linjelopp, tempolopp och individuell förföljelse 2000 samt i tempolopp 2004."
+			},
+			"source": "https://en.wikipedia.org/wiki/Leontien_van_Moorsel"
+		},
+		{
+			"text": {
+				"en": "Road race world champion in 1991 and 1993, time-trial world champion in 1998 and 1999, and four pursuit world titles.",
+				"sv": "Världsmästare i linjelopp 1991 och 1993 och i tempolopp 1998 och 1999, samt fyra VM-titlar i förföljelse."
+			},
+			"source": "https://en.wikipedia.org/wiki/Leontien_van_Moorsel"
+		},
+		{
+			"text": {
+				"en": "Won the Tour de France Féminin in 1992 and 1993, and set the hour record (46.065 km) in 2003.",
+				"sv": "Vann Tour de France Féminin 1992 och 1993 och satte timrekord (46,065 km) 2003."
+			},
+			"source": "https://en.wikipedia.org/wiki/Leontien_van_Moorsel"
+		}
+	],
+	"wikipedia": {
+		"en": "Leontien van Moorsel",
+		"sv": "Leontien van Moorsel"
+	},
+	"image": {
+		"file": "1991 World Road Champion - Leontien van Moorsel (15432192291).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:1991_World_Road_Champion_-_Leontien_van_Moorsel_(15432192291).jpg",
+		"author": "Brian Townsley",
+		"authorUrl": "https://www.flickr.com/people/28149760@N04",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "1991 World Road Champion - Leontien van Moorsel (15432192291).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

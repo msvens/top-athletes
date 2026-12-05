@@ -1,0 +1,83 @@
+{
+	"id": "Q240726",
+	"slug": "diana-taurasi",
+	"name": "Diana Taurasi",
+	"summary": {
+		"en": "Six Olympic golds, three WNBA titles and the WNBA's career scoring record over a 20-year career. Women's basketball pays modestly and draws fewer nations and players than the most global sports.",
+		"sv": "Sex OS-guld, tre WNBA-titlar och WNBA:s poängrekord genom tiderna under en 20 år lång karriär. Dambasketen ger måttligt betalt och lockar färre nationer och utövare än de mest globala idrotterna."
+	},
+	"sport": "basketball",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 2004,
+		"end": 2024
+	},
+	"scores": {
+		"peak": {
+			"value": 87,
+			"rationale": {
+				"en": "2009 WNBA MVP, five scoring titles and two Finals MVPs, but shared the top with Leslie, Jackson and Catchings.",
+				"sv": "MVP i WNBA 2009, fem poängligasegrar och två gånger MVP i finalserien, men delade toppen med Leslie, Jackson och Catchings."
+			}
+		},
+		"longevity": {
+			"value": 97,
+			"rationale": {
+				"en": "Olympic gold at every Games from 2004 to 2024 and an All-WNBA player across two decades.",
+				"sv": "OS-guld i samtliga spel från 2004 till 2024 och uttagen i All-WNBA under två decennier."
+			}
+		},
+		"fieldDepth": {
+			"value": 82,
+			"rationale": {
+				"en": "A professional WNBA and strong European leagues, though the US dominated and few nations contended.",
+				"sv": "Ett professionellt WNBA och starka europeiska ligor, även om USA dominerade och få nationer kunde utmana."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A defining figure of the WNBA, widely seen as the greatest women's player, but modestly known beyond basketball.",
+				"sv": "En portalfigur i WNBA, av många sedd som den största kvinnliga spelaren, men måttligt känd utanför basketen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Six Olympic gold medals (2004–2024), a record for a basketball player.",
+				"sv": "Sex OS-guld (2004–2024), rekord för en basketspelare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Diana_Taurasi"
+		},
+		{
+			"text": {
+				"en": "Three WNBA championships (2007, 2009, 2014), two Finals MVPs and the 2009 MVP.",
+				"sv": "Tre WNBA-titlar (2007, 2009, 2014), två gånger MVP i finalserien och ligans MVP 2009."
+			},
+			"source": "https://en.wikipedia.org/wiki/Diana_Taurasi"
+		},
+		{
+			"text": {
+				"en": "The WNBA's all-time leading scorer with 10,646 points, plus six EuroLeague titles.",
+				"sv": "WNBA:s främsta poänggörare genom tiderna med 10 646 poäng, därtill sex Euroleague-titlar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Diana_Taurasi"
+		}
+	],
+	"wikipedia": {
+		"en": "Diana Taurasi",
+		"sv": "Diana Taurasi"
+	},
+	"image": {
+		"file": "Diana Taurasi 2024 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Diana_Taurasi_2024_(cropped).jpg",
+		"author": "John Mac",
+		"authorUrl": null,
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Diana Taurasi 2024 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

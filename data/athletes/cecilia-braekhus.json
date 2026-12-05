@@ -1,0 +1,83 @@
+{
+	"id": "Q292783",
+	"slug": "cecilia-braekhus",
+	"name": "Cecilia Brækhus",
+	"summary": {
+		"en": "The first woman to hold all four major belts at once, undisputed welterweight champion for six years. Women's boxing has a small player pool, fewer nations and modest pay below the top names.",
+		"sv": "Den första kvinnan att inneha alla fyra stora bälten samtidigt, obestridd mästare i weltervikt i sex år. Damboxningen har få utövare, färre nationer och blygsamma ersättningar under de största namnen."
+	},
+	"sport": "boxing",
+	"gender": "f",
+	"countries": ["NOR"],
+	"career": {
+		"start": 2007,
+		"end": 2025
+	},
+	"scores": {
+		"peak": {
+			"value": 89,
+			"rationale": {
+				"en": "Unbeaten welterweight world champion from 2009 to 2020, undisputed from 2014, with over 20 title defences.",
+				"sv": "Obesegrad världsmästare i weltervikt från 2009 till 2020, obestridd från 2014, med över 20 titelförsvar."
+			}
+		},
+		"longevity": {
+			"value": 88,
+			"rationale": {
+				"en": "A world champion from 2009 to 2020, and won titles again in her final fight in 2025.",
+				"sv": "Världsmästare från 2009 till 2020, och vann titlar igen i sin sista match 2025."
+			}
+		},
+		"fieldDepth": {
+			"value": 50,
+			"rationale": {
+				"en": "Women's professional welterweight was a thin division with few serious contenders in her era.",
+				"sv": "Damernas proffsweltervikt var en tunn viktklass med få seriösa utmanare under hennes tid."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A household name in Norway, where she helped end the ban on professional boxing.",
+				"sv": "Ett välkänt namn för alla i Norge, där hon bidrog till att förbudet mot proffsboxning hävdes."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "First woman to hold the WBA, WBC, IBF and WBO titles at the same time (2014).",
+				"sv": "Första kvinnan att inneha WBA-, WBC-, IBF- och WBO-titlarna samtidigt (2014)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Cecilia_Br%C3%A6khus"
+		},
+		{
+			"text": {
+				"en": "Undisputed welterweight champion from 2014 to 2020.",
+				"sv": "Obestridd mästare i weltervikt från 2014 till 2020."
+			},
+			"source": "https://en.wikipedia.org/wiki/Cecilia_Br%C3%A6khus"
+		},
+		{
+			"text": {
+				"en": "Professional record of 39 wins, 2 losses and 1 draw.",
+				"sv": "Proffsfacit: 39 segrar, 2 förluster och 1 oavgjord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Cecilia_Br%C3%A6khus"
+		}
+	],
+	"wikipedia": {
+		"en": "Cecilia Brækhus",
+		"sv": "Cecilia Brækhus"
+	},
+	"image": {
+		"file": "Cecilia Brækhus 2011.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Cecilia_Br%C3%A6khus_2011.jpg",
+		"author": "beatebodenhagen",
+		"authorUrl": "https://www.flickr.com/people/61427873@N06",
+		"license": "CC BY 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+		"rendered": "Cecilia Brækhus 2011.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,87 @@
+{
+	"id": "Q229015",
+	"slug": "krisztina-egerszegi",
+	"name": "Krisztina Egerszegi",
+	"summary": {
+		"en": "Three straight Olympic 200 m backstroke titles and a world record that stood over 16 years. Swimming is contested by almost every nation, but it pays its stars little, which holds her back.",
+		"sv": "Tre raka OS-guld på 200 m ryggsim och ett världsrekord som stod sig i över 16 år. I simning tävlar nästan alla nationer, men sporten betalar sina stjärnor lite, vilket håller henne tillbaka."
+	},
+	"sport": "swimming",
+	"discipline": {
+		"en": "Backstroke",
+		"sv": "Ryggsim"
+	},
+	"gender": "f",
+	"countries": ["HUN"],
+	"career": {
+		"start": 1987,
+		"end": 1996
+	},
+	"scores": {
+		"peak": {
+			"value": 92,
+			"rationale": {
+				"en": "Three Olympic golds in Barcelona 1992 and a 200 m backstroke world record that stood from 1991 to 2008.",
+				"sv": "Tre OS-guld i Barcelona 1992 och ett världsrekord på 200 m ryggsim som stod sig från 1991 till 2008."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "Olympic champion in 1988, 1992 and 1996, about nine years at the top, long for a female swimmer.",
+				"sv": "Olympisk mästare 1988, 1992 och 1996, omkring nio år i toppen, vilket är länge för en kvinnlig simmare."
+			}
+		},
+		"fieldDepth": {
+			"value": 80,
+			"rationale": {
+				"en": "A strong but narrower field around the end of the Cold War, with East German doping distorting results.",
+				"sv": "En stark men smalare konkurrens kring slutet av kalla kriget, där den östtyska dopningen snedvred resultaten."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A Hungarian national icon, famous within swimming but little known beyond it elsewhere.",
+				"sv": "En nationalikon i Ungern, berömd inom simningen men i övriga världen föga känd utanför den."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Five Olympic golds, including the 200 m backstroke in 1988, 1992 and 1996.",
+				"sv": "Fem OS-guld, däribland på 200 m ryggsim 1988, 1992 och 1996."
+			},
+			"source": "https://en.wikipedia.org/wiki/Krisztina_Egerszegi"
+		},
+		{
+			"text": {
+				"en": "Held the 200 m backstroke world record from 1991 to 2008.",
+				"sv": "Innehade världsrekordet på 200 m ryggsim från 1991 till 2008."
+			},
+			"source": "https://en.wikipedia.org/wiki/Krisztina_Egerszegi"
+		},
+		{
+			"text": {
+				"en": "World champion in the 100 m and 200 m backstroke in 1991.",
+				"sv": "Världsmästare på 100 m och 200 m ryggsim 1991."
+			},
+			"source": "https://en.wikipedia.org/wiki/Krisztina_Egerszegi"
+		}
+	],
+	"wikipedia": {
+		"en": "Krisztina Egerszegi",
+		"sv": "Krisztina Egerszegi"
+	},
+	"image": {
+		"file": "Egerszegi Krisztina fortepan 40687.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Egerszegi_Krisztina_fortepan_40687.jpg",
+		"author": "Fortepan adományozó URBÁN TAMÁS",
+		"authorUrl": null,
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Egerszegi Krisztina fortepan 40687.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

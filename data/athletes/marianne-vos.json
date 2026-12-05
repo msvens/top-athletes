@@ -1,0 +1,90 @@
+{
+	"id": "Q6242",
+	"slug": "marianne-vos",
+	"name": "Marianne Vos",
+	"summary": {
+		"en": "Three road world titles, Olympic road gold and three Giros, plus eight cyclo-cross world titles, across two decades. Women's cycling's small player pool, few nations and modest pay hold her back.",
+		"sv": "Tre VM-guld på landsväg, OS-guld i linjeloppet och tre segrar i Giro d'Italia, plus åtta VM-titlar i cykelcross, över två decennier. Damcyklingens få utövare, få nationer och blygsamma ersättningar håller henne tillbaka."
+	},
+	"sport": "cycling",
+	"gender": "f",
+	"countries": ["NED"],
+	"career": {
+		"start": 2006,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "From 2006 to 2014 won world titles on road, track and cyclo-cross; nobody in women's cycling has dominated as widely.",
+				"sv": "Tog från 2006 till 2014 VM-titlar på landsväg, bana och i cykelcross; ingen inom damcyklingen har dominerat så brett."
+			}
+		},
+		"longevity": {
+			"value": 97,
+			"rationale": {
+				"en": "Winning major races from 2006 into the mid-2020s, including Tour de France Femmes stages and green jerseys.",
+				"sv": "Har vunnit stora lopp från 2006 in på mitten av 2020-talet, däribland etapper och gröna tröjor i Tour de France Femmes."
+			}
+		},
+		"fieldDepth": {
+			"value": 70,
+			"rationale": {
+				"en": "Her peak came before the Women's WorldTour, in a small, mostly European, semi-professional peloton.",
+				"sv": "Hennes storhetstid kom före Women's WorldTour, i en liten, mestadels europeisk och halvprofessionell klunga."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A Dutch sporting icon and leading voice in the push for a women's Tour de France.",
+				"sv": "En nederländsk idrottsikon och en ledande röst i kampen för ett Tour de France för damer."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Road world champion in 2006, 2012 and 2013, and eight cyclo-cross world titles (2006–2014, 2022).",
+				"sv": "Världsmästare på landsväg 2006, 2012 och 2013 samt åtta VM-titlar i cykelcross (2006–2014, 2022)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marianne_Vos"
+		},
+		{
+			"text": {
+				"en": "Olympic gold in the track points race (2008) and the road race (2012).",
+				"sv": "OS-guld i poänglopp på bana (2008) och i linjeloppet (2012)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marianne_Vos"
+		},
+		{
+			"text": {
+				"en": "Three Giro d'Italia Women titles (2011, 2012, 2014) and 32 Giro stage wins.",
+				"sv": "Tre totalsegrar i Giro d'Italia Women (2011, 2012, 2014) och 32 etappsegrar i Girot."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marianne_Vos"
+		},
+		{
+			"text": {
+				"en": "Tour de France Femmes points classification in 2022 and 2024.",
+				"sv": "Vann poängtävlingen i Tour de France Femmes 2022 och 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Marianne_Vos"
+		}
+	],
+	"wikipedia": {
+		"en": "Marianne Vos",
+		"sv": "Marianne Vos"
+	},
+	"image": {
+		"file": "Jumbo tour de france reims 1408748.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Jumbo_tour_de_france_reims_1408748.jpg",
+		"author": "G.Garitan",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:G%C3%A9rald_Garitan",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Jumbo tour de france reims 1408748.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

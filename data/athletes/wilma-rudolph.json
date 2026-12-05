@@ -1,0 +1,87 @@
+{
+	"id": "Q31083",
+	"slug": "wilma-rudolph",
+	"name": "Wilma Rudolph",
+	"summary": {
+		"en": "Three sprint golds at the 1960 Olympics after childhood polio, in a sport contested by nearly every nation. A career over by 22 and athletics' modest prize money hold her back.",
+		"sv": "Tre sprintguld vid OS 1960 efter att ha haft polio som barn, i en idrott där nästan alla nationer tävlar. En karriär som var över vid 22 och friidrottens blygsamma prispengar håller henne tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Sprints",
+		"sv": "Sprint"
+	},
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1956,
+		"end": 1962
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Swept the 100 m, 200 m and relay in Rome 1960 and held all three world records.",
+				"sv": "Tog hem 100 m, 200 m och stafetten i Rom 1960 och innehade alla tre världsrekorden."
+			}
+		},
+		"longevity": {
+			"value": 58,
+			"rationale": {
+				"en": "World-class from roughly 1959 to 1962; she retired at 22.",
+				"sv": "I världsklass från ungefär 1959 till 1962; hon slutade vid 22 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 66,
+			"rationale": {
+				"en": "Women's sprinting around 1960 drew from far fewer nations and athletes than today.",
+				"sv": "Damsprinten omkring 1960 hämtade sina löpare från långt färre nationer och med långt färre utövare än i dag."
+			}
+		},
+		"culturalImpact": {
+			"value": 88,
+			"rationale": {
+				"en": "A polio survivor and global star who insisted her homecoming parade be integrated, inspiring Black and female athletes.",
+				"sv": "En polioöverlevare och världsstjärna som krävde att hennes hemkomstparad skulle vara öppen för både svarta och vita, och som inspirerade svarta och kvinnliga idrottare."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Three Olympic golds at Rome 1960: 100 m, 200 m and 4 × 100 m relay, the first American woman to win three at one Games.",
+				"sv": "Tre OS-guld i Rom 1960: 100 m, 200 m och stafett 4 × 100 m, som första amerikanska kvinna att vinna tre vid ett och samma OS."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wilma_Rudolph"
+		},
+		{
+			"text": {
+				"en": "Olympic relay bronze at Melbourne 1956, aged 16.",
+				"sv": "OS-brons i stafett i Melbourne 1956, 16 år gammal."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wilma_Rudolph"
+		},
+		{
+			"text": {
+				"en": "Retired in 1962 holding the 100 m, 200 m and 4 × 100 m world records.",
+				"sv": "Slutade 1962 som innehavare av världsrekorden på 100 m, 200 m och 4 × 100 m."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wilma_Rudolph"
+		}
+	],
+	"wikipedia": {
+		"en": "Wilma Rudolph",
+		"sv": "Wilma Rudolph"
+	},
+	"image": {
+		"file": "Wilma Rudolph (1960).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Wilma_Rudolph_(1960).jpg",
+		"author": "Henk Lindeboom / Anefo",
+		"authorUrl": null,
+		"license": "CC BY-SA 3.0 nl",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+		"rendered": "Wilma Rudolph (1960).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

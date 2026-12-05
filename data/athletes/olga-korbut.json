@@ -1,0 +1,83 @@
+{
+	"id": "Q221575",
+	"slug": "olga-korbut",
+	"name": "Olga Korbut",
+	"summary": {
+		"en": "Three golds at the 1972 Olympics, though she never won a major all-around title. Gymnastics is a small sport that pays almost nothing, which holds her back; still a global icon.",
+		"sv": "Tre guld vid OS 1972, även om hon aldrig vann någon stor mångkampstitel. Gymnastiken är en liten sport som betalar nästan ingenting, vilket håller henne tillbaka; ändå en global ikon."
+	},
+	"sport": "gymnastics",
+	"gender": "f",
+	"countries": ["URS"],
+	"career": {
+		"start": 1971,
+		"end": 1977
+	},
+	"scores": {
+		"peak": {
+			"value": 84,
+			"rationale": {
+				"en": "Won beam and floor gold in 1972, but Tourischeva beat her for the major all-around titles.",
+				"sv": "Vann guld i bom och fristående 1972, men Tourischeva slog henne i kampen om de stora mångkampstitlarna."
+			}
+		},
+		"longevity": {
+			"value": 72,
+			"rationale": {
+				"en": "At the top from 1972 to 1976, winning medals at two Olympics, a solid span for a gymnast.",
+				"sv": "I toppen 1972–1976 med medaljer vid två OS, en gedigen period för en gymnast."
+			}
+		},
+		"fieldDepth": {
+			"value": 72,
+			"rationale": {
+				"en": "Women's gymnastics was dominated by the Eastern Bloc, with few other nations contending seriously.",
+				"sv": "Damgymnastiken dominerades av östblocket, och få andra nationer var med och konkurrerade på allvar."
+			}
+		},
+		"culturalImpact": {
+			"value": 84,
+			"rationale": {
+				"en": "Her 1972 Munich performances made gymnastics a global TV sport and sparked a boom, though Comăneci and Biles became bigger icons.",
+				"sv": "Hennes insatser i München 1972 gjorde gymnastiken till en global tv-sport och skapade en boom, även om Comăneci och Biles blev större ikoner."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four Olympic golds: team, balance beam and floor exercise in 1972, and team in 1976.",
+				"sv": "Fyra OS-guld: lag, bom och fristående 1972 samt lag 1976."
+			},
+			"source": "https://en.wikipedia.org/wiki/Olga_Korbut"
+		},
+		{
+			"text": {
+				"en": "Six medals at the 1974 World Championships: team gold and five individual silvers.",
+				"sv": "Sex medaljer vid VM 1974: guld i lagtävlingen och fem individuella silver."
+			},
+			"source": "https://en.wikipedia.org/wiki/Olga_Korbut"
+		},
+		{
+			"text": {
+				"en": "First woman to perform a backward release move on the uneven bars, the 'Korbut flip'.",
+				"sv": "Första kvinnan att utföra ett bakåtgående släppmoment i barr, ”Korbutvolten”."
+			},
+			"source": "https://en.wikipedia.org/wiki/Olga_Korbut"
+		}
+	],
+	"wikipedia": {
+		"en": "Olga Korbut",
+		"sv": "Olga Korbut"
+	},
+	"image": {
+		"file": "Olga Korbut c1972.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Olga_Korbut_c1972.jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Olga Korbut c1972.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,87 @@
+{
+	"id": "Q1659",
+	"slug": "david-rudisha",
+	"name": "David Rudisha",
+	"summary": {
+		"en": "Two Olympic and two world 800 m titles, and the 1:40.91 world record from London 2012, in a deep global field. Athletics offers modest prize money, and injuries cut his peak short.",
+		"sv": "Två OS-guld och två VM-guld på 800 m samt världsrekordet 1.40,91 från London 2012, i en bred global konkurrens. Friidrotten ger blygsamma prispengar, och skador kortade hans storhetstid."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Middle-distance running",
+		"sv": "Medeldistanslöpning"
+	},
+	"gender": "m",
+	"countries": ["KEN"],
+	"career": {
+		"start": 2009,
+		"end": 2017
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Front-running Olympic and world 800 m titles and the only man under 1:41, but injuries kept his dominance to a few seasons.",
+				"sv": "OS-guld och VM-guld på 800 m efter lopp i ledningen, och den ende under 1.41, men skador begränsade hans dominans till några få säsonger."
+			}
+		},
+		"longevity": {
+			"value": 72,
+			"rationale": {
+				"en": "At the top from 2010 to 2016, interrupted by injuries, with no races after 2017.",
+				"sv": "I toppen från 2010 till 2016, med avbrott för skador, och inga lopp efter 2017."
+			}
+		},
+		"fieldDepth": {
+			"value": 96,
+			"rationale": {
+				"en": "A modern, fully global and professional middle-distance field.",
+				"sv": "Modern, helt global och professionell konkurrens på medeldistans."
+			}
+		},
+		"culturalImpact": {
+			"value": 65,
+			"rationale": {
+				"en": "A national hero in Kenya whose 2012 Olympic run is among athletics' most celebrated races.",
+				"sv": "Nationalhjälte i Kenya vars OS-lopp 2012 hör till friidrottens mest hyllade."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic 800 m champion in 2012 and 2016, the first to retain the title since Peter Snell in 1964.",
+				"sv": "OS-mästare på 800 m 2012 och 2016, den förste att försvara titeln sedan Peter Snell 1964."
+			},
+			"source": "https://en.wikipedia.org/wiki/David_Rudisha"
+		},
+		{
+			"text": {
+				"en": "World 800 m champion in 2011 and 2015.",
+				"sv": "Världsmästare på 800 m 2011 och 2015."
+			},
+			"source": "https://en.wikipedia.org/wiki/David_Rudisha"
+		},
+		{
+			"text": {
+				"en": "800 m world record of 1:40.91, set while leading wire to wire in the 2012 Olympic final.",
+				"sv": "Världsrekord på 800 m med 1.40,91, satt när han ledde från start till mål i OS-finalen 2012."
+			},
+			"source": "https://en.wikipedia.org/wiki/David_Rudisha"
+		}
+	],
+	"wikipedia": {
+		"en": "David Rudisha",
+		"sv": "David Lekuta Rudisha"
+	},
+	"image": {
+		"file": "David Rudisha Daegu 2011.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:David_Rudisha_Daegu_2011.jpg",
+		"author": "Erik van Leeuwen",
+		"authorUrl": null,
+		"license": "GFDL",
+		"licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+		"rendered": "David Rudisha Daegu 2011.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

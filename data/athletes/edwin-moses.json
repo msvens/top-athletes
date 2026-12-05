@@ -1,0 +1,87 @@
+{
+	"id": "Q52620",
+	"slug": "edwin-moses",
+	"name": "Edwin Moses",
+	"summary": {
+		"en": "Won 122 straight 400 m hurdles races over ten years, with two Olympic and two world titles. Athletics reaches nearly every nation, but its modest prize money holds him back.",
+		"sv": "Vann 122 raka lopp på 400 m häck under tio år och tog två OS-guld och två VM-guld. Friidrotten når nästan alla länder, men de blygsamma prispengarna håller honom tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "400 m hurdles",
+		"sv": "400 m häck"
+	},
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1976,
+		"end": 1988
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Unbeaten in 122 races from 1977 to 1987 with four world records; the most dominant hurdler ever, in the best-peak conversation.",
+				"sv": "Obesegrad i 122 lopp från 1977 till 1987 med fyra världsrekord; den mest dominanta häcklöparen genom tiderna och en kandidat till den bästa toppnivån någonsin."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "World-class from 1976 to 1988, still taking Olympic bronze at 33.",
+				"sv": "I världsklass från 1976 till 1988 och tog fortfarande OS-brons vid 33 års ålder."
+			}
+		},
+		"fieldDepth": {
+			"value": 82,
+			"rationale": {
+				"en": "A strong Cold War-era field, with the 1980 boycott costing him a likely Olympic title.",
+				"sv": "Stark konkurrens under kalla kriget, där bojkotten 1980 kostade honom ett troligt OS-guld."
+			}
+		},
+		"culturalImpact": {
+			"value": 68,
+			"rationale": {
+				"en": "Famous for his streak and a leader in athletes' rights and anti-doping reform.",
+				"sv": "Berömd för sin segersvit och en ledande gestalt i arbetet för idrottares rättigheter och reformer inom antidopning."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Olympic 400 m hurdles champion in 1976 and 1984, bronze in 1988.",
+				"sv": "Olympisk mästare på 400 m häck 1976 och 1984, brons 1988."
+			},
+			"source": "https://en.wikipedia.org/wiki/Edwin_Moses"
+		},
+		{
+			"text": {
+				"en": "World champion in 1983 and 1987.",
+				"sv": "Världsmästare 1983 och 1987."
+			},
+			"source": "https://en.wikipedia.org/wiki/Edwin_Moses"
+		},
+		{
+			"text": {
+				"en": "Won 107 consecutive finals (122 consecutive races) from 1977 to 1987.",
+				"sv": "Vann 107 raka finaler (122 raka lopp) från 1977 till 1987."
+			},
+			"source": "https://en.wikipedia.org/wiki/Edwin_Moses"
+		}
+	],
+	"wikipedia": {
+		"en": "Edwin Moses",
+		"sv": "Edwin Moses"
+	},
+	"image": {
+		"file": "Edwin Moses 2008 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Edwin_Moses_2008_(cropped).jpg",
+		"author": "Andy Miah from Liverpool, UK",
+		"authorUrl": "https://www.flickr.com/people/25272992@N00",
+		"license": "CC BY-SA 2.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+		"rendered": "Edwin Moses 2008 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

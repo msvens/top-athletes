@@ -1,0 +1,83 @@
+{
+	"id": "Q963129",
+	"slug": "lawrence-taylor",
+	"name": "Lawrence Taylor",
+	"summary": {
+		"en": "The only unanimous defensive NFL MVP (1986) and a three-time Defensive Player of the Year, in a sport with the most money. American football is played seriously in few nations, which caps his rank.",
+		"sv": "Den enda försvarsspelaren som enhälligt utsetts till MVP i NFL (1986) och tre gånger Defensive Player of the Year, i idrotten med mest pengar. Amerikansk fotboll spelas på allvar i få nationer, vilket begränsar hans placering."
+	},
+	"sport": "american-football",
+	"gender": "m",
+	"countries": ["USA"],
+	"career": {
+		"start": 1981,
+		"end": 1993
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Widely rated the greatest defensive player ever; unanimous 1986 MVP with 20.5 sacks.",
+				"sv": "Anses av många vara tidernas främsta försvarsspelare; enhälligt vald till MVP 1986 med 20,5 sacks."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "Pro Bowler in each of his first ten seasons (1981–1990), fading in his last three.",
+				"sv": "Uttagen till Pro Bowl under var och en av sina tio första säsonger (1981–1990), men tappade under de tre sista."
+			}
+		},
+		"fieldDepth": {
+			"value": 88,
+			"rationale": {
+				"en": "A fully integrated 1980s NFL with a deep American player pool.",
+				"sv": "1980-talets NFL var utan rasbarriärer och hade ett brett amerikanskt spelarunderlag."
+			}
+		},
+		"culturalImpact": {
+			"value": 66,
+			"rationale": {
+				"en": "Changed how defenses rush the passer and how offenses protect, famous mainly within American football.",
+				"sv": "Förändrade hur försvar pressar quarterbacken och hur anfall skyddar honom; känd främst inom amerikansk fotboll."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "NFL MVP in 1986, the only defensive player ever voted MVP unanimously.",
+				"sv": "MVP i NFL 1986, den enda försvarsspelaren som någonsin röstats fram enhälligt."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lawrence_Taylor"
+		},
+		{
+			"text": {
+				"en": "Defensive Player of the Year three times (1981, 1982, 1986), a record later tied by J.J. Watt and Aaron Donald.",
+				"sv": "Defensive Player of the Year tre gånger (1981, 1982, 1986), ett rekord som J.J. Watt och Aaron Donald senare tangerat."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lawrence_Taylor"
+		},
+		{
+			"text": {
+				"en": "Two Super Bowl titles with the New York Giants (XXI and XXV), 10 Pro Bowls and 8 first-team All-Pros.",
+				"sv": "Två Super Bowl-titlar med New York Giants (XXI och XXV), 10 Pro Bowl-uttagningar och 8 gånger i All-Pros förstalag."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lawrence_Taylor"
+		}
+	],
+	"wikipedia": {
+		"en": "Lawrence Taylor",
+		"sv": "Lawrence Taylor"
+	},
+	"image": {
+		"file": "Lawrence Taylor in 2025 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Lawrence_Taylor_in_2025_(cropped).jpg",
+		"author": "The White House",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Lawrence Taylor in 2025 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

@@ -1,0 +1,83 @@
+{
+	"id": "Q441135",
+	"slug": "formiga",
+	"name": "Formiga",
+	"summary": {
+		"en": "A record seven World Cups and seven Olympics over 26 years for Brazil, in women's football's large global field. She never won a global title, and the women's game pays far less than the men's.",
+		"sv": "Rekordmånga sju VM och sju OS under 26 år för Brasilien, i damfotbollens stora globala konkurrens. Hon vann aldrig någon global titel, och damfotbollen betalar långt sämre än herrfotbollen."
+	},
+	"sport": "football",
+	"gender": "f",
+	"countries": ["BRA"],
+	"career": {
+		"start": 1995,
+		"end": 2021
+	},
+	"scores": {
+		"peak": {
+			"value": 78,
+			"rationale": {
+				"en": "A world-class defensive midfielder in Brazil's best teams, with Olympic silvers and a World Cup final, but never the world's best player.",
+				"sv": "Defensiv mittfältare i världsklass i Brasiliens bästa lag, med OS-silver och en VM-final, men aldrig världens bästa spelare."
+			}
+		},
+		"longevity": {
+			"value": 99,
+			"rationale": {
+				"en": "26 years with Brazil's national team, from 1995 to 2021, the longest international career in football history.",
+				"sv": "26 år i Brasiliens landslag, från 1995 till 2021, den längsta landslagskarriären i fotbollshistorien."
+			}
+		},
+		"fieldDepth": {
+			"value": 75,
+			"rationale": {
+				"en": "Much of her career fell in the thinner, less professional era of women's football before its recent growth.",
+				"sv": "Stora delar av karriären inföll under damfotbollens tunnare och mindre professionella epok, före de senaste årens tillväxt."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "Revered in Brazil and across women's football as a symbol of endurance, but little known beyond the sport.",
+				"sv": "Vördad i Brasilien och inom hela damfotbollen som en symbol för uthållighet, men föga känd utanför sporten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Played at a record seven FIFA Women's World Cups (1995–2019) and seven Olympic tournaments (1996–2020).",
+				"sv": "Spelade rekordmånga sju VM (1995–2019) och sju OS-turneringar (1996–2020)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Formiga_(footballer,_born_1978)"
+		},
+		{
+			"text": {
+				"en": "Olympic silver medals in 2004 and 2008, and a World Cup runner-up in 2007.",
+				"sv": "OS-silver 2004 och 2008 samt VM-silver 2007."
+			},
+			"source": "https://en.wikipedia.org/wiki/Formiga_(footballer,_born_1978)"
+		},
+		{
+			"text": {
+				"en": "Oldest goalscorer in Women's World Cup history (aged 37, in 2015).",
+				"sv": "Äldsta målskytten i damernas VM-historia (37 år gammal, 2015)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Formiga_(footballer,_born_1978)"
+		}
+	],
+	"wikipedia": {
+		"en": "Formiga (footballer, born 1978)",
+		"sv": "Formiga (fotbollsspelare)"
+	},
+	"image": {
+		"file": "Formiga na NBR, preparação Rio 2016.png",
+		"page": "https://commons.wikimedia.org/wiki/File:Formiga_na_NBR,_prepara%C3%A7%C3%A3o_Rio_2016.png",
+		"author": "TV BrasilGov",
+		"authorUrl": "https://www.youtube.com/user/TVNBR",
+		"license": "CC BY 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+		"rendered": "Formiga na NBR, preparação Rio 2016.png|auto"
+	},
+	"researched": "2026-12-05"
+}

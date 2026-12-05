@@ -1,0 +1,76 @@
+{
+	"id": "Q234223",
+	"slug": "lidiya-skoblikova",
+	"name": "Lidiya Skoblikova",
+	"summary": {
+		"en": "Six Olympic golds, including a clean sweep of all four women's distances in 1964. Speed skating is a small, regional sport with few nations and little money, which holds her back.",
+		"sv": "Sex OS-guld, däribland full pott på damernas alla fyra distanser 1964. Hastighetsåkning på skridskor är en liten, regional idrott med få nationer och lite pengar, vilket håller henne tillbaka."
+	},
+	"sport": "speed-skating",
+	"gender": "f",
+	"countries": ["URS"],
+	"career": {
+		"start": 1959,
+		"end": 1969
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Won every distance at the 1963 and 1964 world allround championships and all four at the 1964 Olympics, a sweep no other woman has matched.",
+				"sv": "Vann samtliga distanser vid allround-VM 1963 och 1964 och alla fyra vid OS 1964, en storslam som ingen annan kvinna har matchat."
+			}
+		},
+		"longevity": {
+			"value": 66,
+			"rationale": {
+				"en": "At the very top from 1960 to 1964; later comeback seasons brought no major titles.",
+				"sv": "I absoluta toppen från 1960 till 1964; senare comebacksäsonger gav inga stora titlar."
+			}
+		},
+		"fieldDepth": {
+			"value": 60,
+			"rationale": {
+				"en": "Early 1960s women's skating was dominated by Soviet skaters, with a small international field.",
+				"sv": "Damernas skridskoåkning i början av 1960-talet dominerades av sovjetiska åkare, med ett litet internationellt startfält."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A celebrated Soviet sports heroine and Olympic record-holder, known mainly within the sport elsewhere.",
+				"sv": "En hyllad sovjetisk idrottshjältinna och OS-rekordhållare, på andra håll känd främst inom sin idrott."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Six Olympic gold medals: 1500 m and 3000 m in 1960, and all four distances in 1964.",
+				"sv": "Sex OS-guld: 1 500 m och 3 000 m 1960 och alla fyra distanserna 1964."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lidiya_Skoblikova"
+		},
+		{
+			"text": {
+				"en": "World Allround champion in 1963 and 1964.",
+				"sv": "Världsmästare i allround 1963 och 1964."
+			},
+			"source": "https://en.wikipedia.org/wiki/Lidiya_Skoblikova"
+		}
+	],
+	"wikipedia": {
+		"en": "Lidiya Skoblikova",
+		"sv": "Lidija Skoblikova"
+	},
+	"image": {
+		"file": "Lidiya Skoblikova 1967.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Lidiya_Skoblikova_1967.jpg",
+		"author": "Eric Koch for Anefo",
+		"authorUrl": "https://commons.wikimedia.org/wiki/Category:Eric_Koch",
+		"license": "CC BY-SA 3.0 nl",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+		"rendered": "Lidiya Skoblikova 1967.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

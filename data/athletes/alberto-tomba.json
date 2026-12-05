@@ -1,0 +1,83 @@
+{
+	"id": "Q1950",
+	"slug": "alberto-tomba",
+	"name": "Alberto Tomba",
+	"summary": {
+		"en": "Three Olympic golds and 50 World Cup wins, the dominant slalom and giant slalom skier of his era. Alpine skiing is raced seriously by few nations and pays modest money, which holds him back.",
+		"sv": "Tre OS-guld och 50 segrar i världscupen, sin tids dominant i slalom och storslalom. Alpin skidåkning utövas på allvar av få nationer och ger blygsamma pengar, vilket håller honom tillbaka."
+	},
+	"sport": "alpine-skiing",
+	"gender": "m",
+	"countries": ["ITA"],
+	"career": {
+		"start": 1985,
+		"end": 1998
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Swept the 1988 Olympic technical golds and won eight discipline titles, but never raced speed and won only one overall title.",
+				"sv": "Tog båda OS-gulden i teknikgrenarna 1988 och vann åtta grentitlar, men körde aldrig fartgrenarna och vann totalcupen bara en gång."
+			}
+		},
+		"longevity": {
+			"value": 85,
+			"rationale": {
+				"en": "Won Olympic or world medals from 1987 to 1996 and World Cup races across eleven seasons.",
+				"sv": "Tog OS- eller VM-medaljer från 1987 till 1996 och vann världscuptävlingar under elva säsonger."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A strong but narrower field dominated by Austria, Switzerland, Italy and Norway in the late Cold War years.",
+				"sv": "Stark men smalare konkurrens, dominerad av Österrike, Schweiz, Italien och Norge under det sena kalla kriget."
+			}
+		},
+		"culturalImpact": {
+			"value": 72,
+			"rationale": {
+				"en": "\"Tomba la Bomba\" was a flamboyant superstar in Italy and the most famous skier of his time.",
+				"sv": "\"Tomba la Bomba\" var en färgstark superstjärna i Italien och sin tids mest berömda skidåkare."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Three Olympic gold medals: slalom and giant slalom (1988) and giant slalom (1992), plus two slalom silvers.",
+				"sv": "Tre OS-guld: slalom och storslalom (1988) och storslalom (1992), samt två silver i slalom."
+			},
+			"source": "https://en.wikipedia.org/wiki/Alberto_Tomba"
+		},
+		{
+			"text": {
+				"en": "50 World Cup wins (35 slalom, 15 giant slalom), the 1995 overall title and eight discipline titles.",
+				"sv": "50 segrar i världscupen (35 i slalom, 15 i storslalom), totalsegern 1995 och åtta grentitlar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Alberto_Tomba"
+		},
+		{
+			"text": {
+				"en": "World champion in slalom and giant slalom at Sierra Nevada in 1996.",
+				"sv": "Världsmästare i slalom och storslalom i Sierra Nevada 1996."
+			},
+			"source": "https://en.wikipedia.org/wiki/Alberto_Tomba"
+		}
+	],
+	"wikipedia": {
+		"en": "Alberto Tomba",
+		"sv": "Alberto Tomba"
+	},
+	"image": {
+		"file": "Alberto Tomba.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Alberto_Tomba.jpg",
+		"author": "ATwiki1966",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:ATwiki1966&amp;action=edit&amp;redlink=1",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Alberto Tomba.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

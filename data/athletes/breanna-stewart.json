@@ -1,0 +1,83 @@
+{
+	"id": "Q2654539",
+	"slug": "breanna-stewart",
+	"name": "Breanna Stewart",
+	"summary": {
+		"en": "Two WNBA MVPs, three WNBA titles, three Olympic golds and four World Cup golds. Women's basketball has a big player pool but modest pay and fewer nations than the most global sports.",
+		"sv": "Två MVP-utmärkelser och tre titlar i WNBA, tre OS-guld och fyra VM-guld. Dambasketen har många utövare men blygsamma löner och färre nationer än de mest globala idrotterna."
+	},
+	"sport": "basketball",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 2016,
+		"end": null
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "MVP and Finals MVP in 2018 and MVP again in 2023, but shared the top with Wilson and others.",
+				"sv": "MVP och final-MVP 2018 och MVP igen 2023, men delade toppen med Wilson och andra."
+			}
+		},
+		"longevity": {
+			"value": 86,
+			"rationale": {
+				"en": "A league star from 2016, with a WNBA title in 2024 and World Cup gold in 2026, and still going.",
+				"sv": "Stjärna i ligan sedan 2016, med en WNBA-titel 2024 och VM-guld 2026, och karriären pågår fortfarande."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A professional WNBA and strong European leagues, though the women's game is narrower than the men's.",
+				"sv": "Ett professionellt WNBA och starka europeiska ligor, även om damsidan har en smalare bredd än herrsidan."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A leading WNBA figure and players' union voice, but modestly known beyond basketball.",
+				"sv": "En ledande profil i WNBA och en röst i spelarfacket, men måttligt känd utanför basketen."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "WNBA champion in 2018, 2020 and 2024, with MVP awards in 2018 and 2023 and two Finals MVPs.",
+				"sv": "WNBA-mästare 2018, 2020 och 2024, MVP 2018 och 2023 samt två gånger final-MVP."
+			},
+			"source": "https://en.wikipedia.org/wiki/Breanna_Stewart"
+		},
+		{
+			"text": {
+				"en": "Olympic gold in 2016, 2020 and 2024, and FIBA World Cup gold in 2014, 2018, 2022 and 2026.",
+				"sv": "OS-guld 2016, 2020 och 2024 samt VM-guld 2014, 2018, 2022 och 2026."
+			},
+			"source": "https://en.wikipedia.org/wiki/Breanna_Stewart"
+		},
+		{
+			"text": {
+				"en": "Four straight NCAA titles with UConn (2013–2016) and three EuroLeague titles.",
+				"sv": "Fyra raka NCAA-titlar med UConn (2013–2016) och tre Euroleague-titlar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Breanna_Stewart"
+		}
+	],
+	"wikipedia": {
+		"en": "Breanna Stewart",
+		"sv": "Breanna Stewart"
+	},
+	"image": {
+		"file": "Breanna Stewart 12 United States 20260910 (1) (cropped).JPG",
+		"page": "https://commons.wikimedia.org/wiki/File:Breanna_Stewart_12_United_States_20260910_(1)_(cropped).JPG",
+		"author": "User:Zafer",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Zafer",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Breanna Stewart 12 United States 20260910 (1) (cropped).JPG|auto"
+	},
+	"researched": "2026-12-05"
+}

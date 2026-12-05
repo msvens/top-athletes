@@ -1,0 +1,83 @@
+{
+	"id": "Q232508",
+	"slug": "michelle-akers",
+	"name": "Michelle Akers",
+	"summary": {
+		"en": "Ten goals to win the first Women's World Cup in 1991, then the 1999 title and Olympic gold. Women's football has a huge, global player pool but far less money than the men's game.",
+		"sv": "Tio mål på vägen till guld i det första dam-VM 1991, därefter VM-titeln 1999 och OS-guld. Damfotbollen har en enorm, global spelarbas men långt mindre pengar än herrfotbollen."
+	},
+	"sport": "football",
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1985,
+		"end": 2000
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "The dominant player of the early women's game, top scorer at the 1991 World Cup with 10 goals.",
+				"sv": "Den dominerande spelaren i damfotbollens tidiga år, skyttedrottning i VM 1991 med 10 mål."
+			}
+		},
+		"longevity": {
+			"value": 80,
+			"rationale": {
+				"en": "Elite from 1991 to 1999 despite chronic fatigue syndrome, reinventing herself as a midfielder.",
+				"sv": "I eliten från 1991 till 1999 trots kroniskt trötthetssyndrom, och omskolade sig framgångsrikt till mittfältare."
+			}
+		},
+		"fieldDepth": {
+			"value": 62,
+			"rationale": {
+				"en": "Women's international football was young, with few serious nations and almost no professional leagues.",
+				"sv": "Damernas landslagsfotboll var ung, med få seriöst satsande nationer och nästan inga proffsligor."
+			}
+		},
+		"culturalImpact": {
+			"value": 62,
+			"rationale": {
+				"en": "A pioneer of US women's soccer and named FIFA Female Player of the Century.",
+				"sv": "Pionjär inom amerikansk damfotboll och av Fifa utsedd till århundradets kvinnliga spelare."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Golden Shoe at the 1991 Women's World Cup with 10 goals, including both in the final.",
+				"sv": "Vann Guldskon i VM 1991 med 10 mål, varav båda i finalen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Michelle_Akers"
+		},
+		{
+			"text": {
+				"en": "World Cup winner in 1991 and 1999 and Olympic gold in 1996.",
+				"sv": "Världsmästare 1991 och 1999 samt OS-guld 1996."
+			},
+			"source": "https://en.wikipedia.org/wiki/Michelle_Akers"
+		},
+		{
+			"text": {
+				"en": "FIFA Female Player of the Century (2002), shared with Sun Wen.",
+				"sv": "Utsedd av Fifa till århundradets kvinnliga spelare (2002), delat med Sun Wen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Michelle_Akers"
+		}
+	],
+	"wikipedia": {
+		"en": "Michelle Akers",
+		"sv": "Michelle Akers"
+	},
+	"image": {
+		"file": "Michelle Akers USWNT v Colombia Mar 7 2026-54 (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Michelle_Akers_USWNT_v_Colombia_Mar_7_2026-54_(cropped).jpg",
+		"author": "Bryan Berlin",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Berlination",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Michelle Akers USWNT v Colombia Mar 7 2026-54 (cropped).jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

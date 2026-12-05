@@ -1,0 +1,86 @@
+{
+	"id": "Q6807995",
+	"slug": "meg-lanning",
+	"name": "Meg Lanning",
+	"summary": {
+		"en": "Record 15 ODI centuries and five world titles as Australia's captain. Women's cricket has a small player pool, few nations and modest pay, which holds her back.",
+		"sv": "Rekordet 15 centuries i ODI och fem VM-titlar som Australiens kapten. Damcricketen har få utövare, få nationer och blygsamma löner, vilket håller henne tillbaka."
+	},
+	"sport": "cricket",
+	"discipline": {
+		"en": "Batter",
+		"sv": "Slagkvinna"
+	},
+	"gender": "f",
+	"countries": ["AUS"],
+	"career": {
+		"start": 2010,
+		"end": 2023
+	},
+	"scores": {
+		"peak": {
+			"value": 90,
+			"rationale": {
+				"en": "The world's best batter for years and captain of an Australian side that won almost everything.",
+				"sv": "Världens bästa slagkvinna i flera år och kapten för ett australiskt landslag som vann nästan allt."
+			}
+		},
+		"longevity": {
+			"value": 84,
+			"rationale": {
+				"en": "Elite from her 2010 debut until retiring at 31 in 2023.",
+				"sv": "I eliten från debuten 2010 tills hon slutade som 31-åring 2023."
+			}
+		},
+		"fieldDepth": {
+			"value": 58,
+			"rationale": {
+				"en": "Few nations compete seriously in women's cricket, and full professionalism arrived only during her career.",
+				"sv": "Få nationer satsar seriöst på damcricket, och full professionalism kom först under hennes karriär."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "A leading figure of women's cricket's professional era, best known in Australia.",
+				"sv": "En förgrundsgestalt i damcricketens professionella era, mest känd i Australien."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Captained Australia to the 2022 ODI World Cup and the 2014, 2018, 2020 and 2023 T20 World Cups.",
+				"sv": "Förde som kapten Australien till VM-guld i ODI 2022 och i T20 2014, 2018, 2020 och 2023."
+			},
+			"source": "https://en.wikipedia.org/wiki/Meg_Lanning"
+		},
+		{
+			"text": {
+				"en": "Holds the record for most centuries in women's ODIs, with 15.",
+				"sv": "Har rekordet för flest centuries i damernas ODI, 15 stycken."
+			},
+			"source": "https://en.wikipedia.org/wiki/Meg_Lanning"
+		},
+		{
+			"text": {
+				"en": "Led Australia to Commonwealth Games gold in 2022.",
+				"sv": "Ledde Australien till guld i Samväldesspelen 2022."
+			},
+			"source": "https://en.wikipedia.org/wiki/Meg_Lanning"
+		}
+	],
+	"wikipedia": {
+		"en": "Meg Lanning"
+	},
+	"image": {
+		"file": "Meg Lanning playing at the 2025–26 WBBL Melbourne Stars v Perth Scorchers.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Meg_Lanning_playing_at_the_2025%E2%80%9326_WBBL_Melbourne_Stars_v_Perth_Scorchers.jpg",
+		"author": "Yu Chu Chin",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Pangalau",
+		"license": "CC BY-SA 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+		"rendered": "Meg Lanning playing at the 2025–26 WBBL Melbourne Stars v Perth Scorchers.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

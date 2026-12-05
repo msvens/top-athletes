@@ -1,0 +1,82 @@
+{
+	"id": "Q457648",
+	"slug": "paula-newby-fraser",
+	"name": "Paula Newby-Fraser",
+	"summary": {
+		"en": "Eight Ironman world titles at Kona and 24 Ironman wins, the most dominant long-distance triathlete ever. Triathlon is a young sport with a small player pool and modest prize money, which holds her back.",
+		"sv": "Åtta VM-titlar i Ironman på Kona och 24 Ironmansegrar, den mest dominanta långdistanstriatleten någonsin. Triathlon är en ung idrott med få utövare och blygsamma prispengar, vilket håller henne tillbaka."
+	},
+	"sport": "triathlon",
+	"gender": "f",
+	"countries": ["ZIM", "USA"],
+	"career": {
+		"start": 1985,
+		"end": 2002
+	},
+	"scores": {
+		"peak": {
+			"value": 95,
+			"rationale": {
+				"en": "Won eight Kona titles and 21 of the 26 Ironman races she entered over twelve years.",
+				"sv": "Vann åtta titlar på Kona och 21 av de 26 Ironmanlopp hon ställde upp i under tolv år."
+			}
+		},
+		"longevity": {
+			"value": 92,
+			"rationale": {
+				"en": "Won Kona from 1986 to 1996 and kept winning Ironman races until 2002.",
+				"sv": "Vann på Kona från 1986 till 1996 och fortsatte att vinna Ironmanlopp fram till 2002."
+			}
+		},
+		"fieldDepth": {
+			"value": 62,
+			"rationale": {
+				"en": "Early professional triathlon, with a small field long before the sport joined the Olympics.",
+				"sv": "Den professionella triathlonsportens tidiga år, med ett litet startfält långt innan sporten kom med i OS."
+			}
+		},
+		"culturalImpact": {
+			"value": 55,
+			"rationale": {
+				"en": "Known as the 'Queen of Kona', a defining figure of Ironman but little known outside endurance sport.",
+				"sv": "Känd som ”Queen of Kona”, en förgrundsgestalt inom Ironman men föga känd utanför uthållighetsidrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Eight Ironman World Championship titles (1986, 1988, 1989, 1991–1994, 1996), a record.",
+				"sv": "Åtta VM-titlar i Ironman (1986, 1988, 1989, 1991–1994, 1996), rekord."
+			},
+			"source": "https://en.wikipedia.org/wiki/Paula_Newby-Fraser"
+		},
+		{
+			"text": {
+				"en": "24 Ironman race wins between 1986 and 2002.",
+				"sv": "24 segrar i Ironmanlopp mellan 1986 och 2002."
+			},
+			"source": "https://en.wikipedia.org/wiki/Paula_Newby-Fraser"
+		},
+		{
+			"text": {
+				"en": "Held the women's Ironman-distance world best of 8:50:28 until 2008.",
+				"sv": "Hade damernas världsbästatid på Ironmandistansen, 8.50.28, fram till 2008."
+			},
+			"source": "https://en.wikipedia.org/wiki/Paula_Newby-Fraser"
+		}
+	],
+	"wikipedia": {
+		"en": "Paula Newby-Fraser"
+	},
+	"image": {
+		"file": "Paula Newby-Fraser Encinitas 1991 Photo by Patty Mooney2.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Paula_Newby-Fraser_Encinitas_1991_Photo_by_Patty_Mooney2.jpg",
+		"author": "Pattymooney",
+		"authorUrl": "https://commons.wikimedia.org/wiki/User:Pattymooney",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Paula Newby-Fraser Encinitas 1991 Photo by Patty Mooney2.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

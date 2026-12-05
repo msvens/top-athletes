@@ -1,0 +1,87 @@
+{
+	"id": "Q31082",
+	"slug": "florence-griffith-joyner",
+	"name": "Florence Griffith Joyner",
+	"summary": {
+		"en": "Three 1988 Olympic golds and 100 m and 200 m world records still unbroken. Athletics is contested by nearly every nation, but modest prize money and a short time at the top hold her back.",
+		"sv": "Tre OS-guld 1988 och världsrekord på 100 och 200 meter som fortfarande står sig. Friidrott utövas i nästan alla länder, men blygsamma prispengar och en kort tid på toppen håller henne tillbaka."
+	},
+	"sport": "athletics",
+	"discipline": {
+		"en": "Sprints (100 m and 200 m)",
+		"sv": "Sprint (100 och 200 meter)"
+	},
+	"gender": "f",
+	"countries": ["USA"],
+	"career": {
+		"start": 1982,
+		"end": 1988
+	},
+	"scores": {
+		"peak": {
+			"value": 88,
+			"rationale": {
+				"en": "Her 1988 season brought three Olympic golds and two world records that still stand, but it was one season, shadowed by doping suspicions.",
+				"sv": "Säsongen 1988 gav tre OS-guld och två världsrekord som fortfarande står sig, men det var en enda säsong, överskuggad av dopningsmisstankar."
+			}
+		},
+		"longevity": {
+			"value": 55,
+			"rationale": {
+				"en": "World-class from about 1984 to 1988 and retired early in 1989, with only one truly dominant season.",
+				"sv": "I världsklass från omkring 1984 till 1988 och slutade tidigt, 1989, med bara en verkligt dominant säsong."
+			}
+		},
+		"fieldDepth": {
+			"value": 82,
+			"rationale": {
+				"en": "A strong 1980s sprint field with East German rivals, though the 1984 boycott thinned that Olympics.",
+				"sv": "Stark sprintkonkurrens på 1980-talet med östtyska rivaler, även om bojkotten 1984 tunnade ut startfälten i det OS:et."
+			}
+		},
+		"culturalImpact": {
+			"value": 82,
+			"rationale": {
+				"en": "\"Flo-Jo\" became a global style icon with her long nails and one-legged suits, famous far beyond track.",
+				"sv": "\"Flo-Jo\" blev en global stilikon med sina långa naglar och enbenta tävlingsdräkter, känd långt utanför friidrotten."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Won the 100 m, 200 m and 4 × 100 m relay, plus 4 × 400 m relay silver, at the 1988 Seoul Olympics.",
+				"sv": "OS-guld på 100 meter, 200 meter och 4 × 100 meter stafett samt silver på 4 × 400 meter stafett i Seoul 1988."
+			},
+			"source": "https://en.wikipedia.org/wiki/Florence_Griffith_Joyner"
+		},
+		{
+			"text": {
+				"en": "Set world records of 10.49 s in the 100 m and 21.34 s in the 200 m in 1988, both still standing.",
+				"sv": "Satte 1988 världsrekord med 10,49 på 100 meter och 21,34 på 200 meter, båda står sig fortfarande."
+			},
+			"source": "https://en.wikipedia.org/wiki/Florence_Griffith_Joyner"
+		},
+		{
+			"text": {
+				"en": "Olympic 200 m silver in 1984 and world 4 × 100 m relay gold in 1987.",
+				"sv": "OS-silver på 200 meter 1984 och VM-guld på 4 × 100 meter stafett 1987."
+			},
+			"source": "https://en.wikipedia.org/wiki/Florence_Griffith_Joyner"
+		}
+	],
+	"wikipedia": {
+		"en": "Florence Griffith Joyner",
+		"sv": "Florence Griffith Joyner"
+	},
+	"image": {
+		"file": "Florence Griffith Joyner2.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Florence_Griffith_Joyner2.jpg",
+		"author": "All the photographs are in the public domain and may be credited \"Courtesy Ronald Reagan Library.",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"rendered": "Florence Griffith Joyner2.jpg|auto"
+	},
+	"researched": "2026-12-05"
+}

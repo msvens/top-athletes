@@ -1,0 +1,74 @@
+{
+	"id": "Q197335",
+	"slug": "zhang-yining",
+	"name": "Zhang Yining",
+	"summary": {
+		"en": "Olympic singles champion in 2004 and 2008 and world No. 1 for most of seven years. Table tennis has a big player pool, but moderate reach and little money hold her back.",
+		"sv": "OS-guld i singel 2004 och 2008 och världsetta under större delen av sju år. Bordtennis har många utövare, men måttlig spridning och lite pengar håller henne tillbaka."
+	},
+	"sport": "table-tennis",
+	"gender": "f",
+	"countries": ["CHN"],
+	"career": {
+		"start": 1998,
+		"end": 2009
+	},
+	"scores": {
+		"peak": {
+			"value": 94,
+			"rationale": {
+				"en": "Won two Olympic singles golds, two world titles and four World Cups, beating China's deep women's squad.",
+				"sv": "Vann två OS-guld i singel, två VM-guld och fyra World Cup-titlar, i konkurrens med Kinas breda damlandslag."
+			}
+		},
+		"longevity": {
+			"value": 82,
+			"rationale": {
+				"en": "World No. 1 almost without break from 2003 to 2009 after several years among the best.",
+				"sv": "Världsetta nästan utan avbrott från 2003 till 2009, efter flera år bland de bästa."
+			}
+		},
+		"fieldDepth": {
+			"value": 85,
+			"rationale": {
+				"en": "A global sport in the 2000s, though Chinese players dominated the women's top ranks.",
+				"sv": "En global idrott på 2000-talet, även om kinesiskorna dominerade den yttersta damtoppen."
+			}
+		},
+		"culturalImpact": {
+			"value": 50,
+			"rationale": {
+				"en": "A star in China and famous within table tennis; little known elsewhere.",
+				"sv": "Stjärna i Kina och berömd inom bordtennisen; föga känd i övrigt."
+			}
+		}
+	},
+	"achievements": [
+		{
+			"text": {
+				"en": "Four Olympic gold medals: singles and doubles in 2004, singles and team in 2008.",
+				"sv": "Fyra OS-guld: singel och dubbel 2004, singel och lag 2008."
+			},
+			"source": "https://en.wikipedia.org/wiki/Zhang_Yining"
+		},
+		{
+			"text": {
+				"en": "World singles champion in 2005 and 2009 and four-time World Cup singles winner.",
+				"sv": "Världsmästare i singel 2005 och 2009 och fyrfaldig vinnare av World Cup i singel."
+			},
+			"source": "https://en.wikipedia.org/wiki/Zhang_Yining"
+		},
+		{
+			"text": {
+				"en": "Ranked world No. 1 from 2003 to 2009, apart from about two months in 2008.",
+				"sv": "Rankad världsetta från 2003 till 2009, bortsett från omkring två månader 2008."
+			},
+			"source": "https://en.wikipedia.org/wiki/Zhang_Yining"
+		}
+	],
+	"wikipedia": {
+		"en": "Zhang Yining",
+		"sv": "Zhang Yining"
+	},
+	"researched": "2026-12-05"
+}

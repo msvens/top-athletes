@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Seo from '$lib/components/layout/Seo.svelte';
 	import AthletePhoto from '$lib/components/AthletePhoto.svelte';
 	import Flag from '$lib/components/Flag.svelte';
 	import { localeOf } from '$lib/i18n';
@@ -48,9 +49,10 @@
 	}
 </script>
 
-<svelte:head>
-	<title>{data.sport.name[data.lang]} · {t.meta.title}</title>
-</svelte:head>
+<Seo
+	title="{data.sport.name[data.lang]} · {t.meta.title}"
+	description={format(t.meta.sportDescription, { name: data.sport.name[data.lang] })}
+/>
 
 {#snippet bar(value: number)}
 	<div class="h-1.5 w-full rounded bg-neutral-200 dark:bg-neutral-800">

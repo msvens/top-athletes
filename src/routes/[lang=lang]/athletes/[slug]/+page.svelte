@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Seo from '$lib/components/layout/Seo.svelte';
 	import AthletePhoto from '$lib/components/AthletePhoto.svelte';
 	import Flag from '$lib/components/Flag.svelte';
 	import { localeOf } from '$lib/i18n';
@@ -39,10 +40,7 @@
 	);
 </script>
 
-<svelte:head>
-	<title>{a.name} · {t.meta.title}</title>
-	<meta name="description" content={localize(a.summary, data.lang)} />
-</svelte:head>
+<Seo title="{a.name} · {t.meta.title}" description={localize(a.summary, data.lang)} />
 
 {#snippet bar(value: number)}
 	<div class="h-1.5 w-full rounded bg-neutral-200 dark:bg-neutral-800">

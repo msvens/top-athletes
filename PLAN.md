@@ -15,8 +15,8 @@ This file is the source of truth for decisions and progress. Tick boxes as phase
 | 1     | Data foundations: schema, scoring model, rubric, 22 anchors, validate/rank | ✅    |
 | 2     | Thin UI: ranking list with sliders/toggles over the anchors (en/sv)        | ✅    |
 | 3     | Research tooling: Claude Code skills, `enrich` (images), `report`          | ✅    |
-| 4     | Bulk run to 500 athletes + sourcing the sport values                       | ⬜    |
-| 5     | Athlete pages, credits page, curated default-ranking text, polish, build   | ⬜    |
+| 4     | Bulk run to 500 athletes + sourcing the sport values                       | ✅    |
+| 5     | Table + filters, athlete, sport and method pages, career checks, launch    | ✅    |
 
 ## Decisions
 

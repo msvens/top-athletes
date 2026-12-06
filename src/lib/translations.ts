@@ -10,6 +10,9 @@ export interface Translations {
 	meta: {
 		title: string;
 		description: string;
+		/** `{name}` is the sport. */
+		sportDescription: string;
+		methodDescription: string;
 	};
 	topBar: {
 		switchTo: string;
@@ -147,7 +150,11 @@ const en: Translations = {
 	meta: {
 		title: 'Top Athletes',
 		description:
-			'The greatest athletes of all time, ranked by a transparent model you can re-weight yourself.'
+			'The greatest athletes of all time, ranked by a transparent model you can re-weight yourself.',
+		sportDescription:
+			'{name}: how many play it, in how many countries, how that values its athletes in the ranking, and its greatest athletes.',
+		methodDescription:
+			'How the ranking works: dominance scaled by the reach of the sport, every lever with its default, and why.'
 	},
 	topBar: {
 		switchTo: 'Svenska',
@@ -331,7 +338,11 @@ const sv: Translations = {
 	meta: {
 		title: 'Toppidrottare',
 		description:
-			'Tidernas största idrottare, rankade med en öppen modell där du själv väljer viktningen.'
+			'Tidernas största idrottare, rankade med en öppen modell där du själv väljer viktningen.',
+		sportDescription:
+			'{name}: hur många som utövar idrotten, i hur många länder, hur det värderar dess idrottare i rankningen, och dess största idrottare.',
+		methodDescription:
+			'Så fungerar rankningen: dominans viktad efter idrottens räckvidd, alla reglage med standardvärden, och varför.'
 	},
 	topBar: {
 		switchTo: 'English',

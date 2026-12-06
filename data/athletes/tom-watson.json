@@ -11,7 +11,7 @@
 	"countries": ["USA"],
 	"career": {
 		"start": 1974,
-		"end": 1998
+		"end": 1991
 	},
 	"scores": {
 		"peak": {
@@ -24,8 +24,8 @@
 		"longevity": {
 			"value": 87,
 			"rationale": {
-				"en": "Won majors from 1975 to 1983, led the money list as late as 1984 and still won on tour at 48.",
-				"sv": "Vann majors från 1975 till 1983, toppade penningligan så sent som 1984 och vann fortfarande på touren vid 48 års ålder."
+				"en": "Won majors from 1975 to 1983, led the money list in 1984 and contended at the Masters as late as 1991.",
+				"sv": "Vann majortitlar 1975–1983, toppade penningligan 1984 och var med i striden om Masters-titeln så sent som 1991."
 			}
 		},
 		"fieldDepth": {

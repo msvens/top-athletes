@@ -11,7 +11,11 @@
 	"countries": ["ENG"],
 	"career": {
 		"start": 1905,
-		"end": 1930
+		"end": 1930,
+		"note": {
+			"en": "Played Test cricket until 47 and scored 98 first-class centuries after turning 40.",
+			"sv": "Spelade Test-cricket till 47 års ålder och gjorde 98 centuries i first class-cricket efter att ha fyllt 40."
+		}
 	},
 	"scores": {
 		"peak": {

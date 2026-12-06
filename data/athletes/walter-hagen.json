@@ -3,15 +3,15 @@
 	"slug": "walter-hagen",
 	"name": "Walter Hagen",
 	"summary": {
-		"en": "11 majors, third all-time, including four straight PGA Championships. Golf pays richly and has many players, but he won in a small, mostly American and British field long before big prize money.",
-		"sv": "11 majorsegrar, trea genom tiderna, däribland fyra raka PGA Championship. Golfen är lukrativ och har många utövare, men han vann i ett litet, mestadels amerikanskt och brittiskt startfält långt före de stora prispengarna."
+		"en": "11 majors, the third most ever, including four straight PGA Championships. Golf's large player pool and rich prize money lift him, though amateur Bobby Jones shared the spotlight of his era.",
+		"sv": "11 majorsegrar, tredje flest genom tiderna, däribland fyra raka i PGA Championship. Golfens stora antal utövare och rika prispengar lyfter honom, även om amatören Bobby Jones delade rampljuset under hans epok."
 	},
 	"sport": "golf",
 	"gender": "m",
 	"countries": ["USA"],
 	"career": {
 		"start": 1912,
-		"end": 1939
+		"end": 1937
 	},
 	"scores": {
 		"peak": {

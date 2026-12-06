@@ -3,15 +3,15 @@
 	"slug": "arnold-palmer",
 	"name": "Arnold Palmer",
 	"summary": {
-		"en": "Seven majors from 1958 to 1964 and 62 PGA Tour wins, golf's best player before Nicklaus. Golf pays richly and has many players, but fewer nations take it seriously, and he played before big prize money.",
-		"sv": "Sju majorsegrar 1958–1964 och 62 segrar på PGA-touren, golfens bäste spelare före Nicklaus. Golfen betalar rikligt och har många utövare, men färre nationer satsar seriöst på den, och han spelade före de stora prispengarnas tid."
+		"en": "Seven majors from 1958 to 1964 and 62 PGA Tour wins, golf's leading player until Nicklaus arrived. Golf pays richly and has many players, but fewer nations take it seriously, and he played before big prize money.",
+		"sv": "Sju majortitlar från 1958 till 1964 och 62 segrar på PGA-touren, golfens ledande spelare tills Nicklaus kom. Golfen betalar rikligt och har många utövare, men färre nationer satsar seriöst på den, och han spelade före de stora prispengarnas tid."
 	},
 	"sport": "golf",
 	"gender": "m",
 	"countries": ["USA"],
 	"career": {
 		"start": 1955,
-		"end": 2006
+		"end": 1973
 	},
 	"scores": {
 		"peak": {
@@ -24,8 +24,8 @@
 		"longevity": {
 			"value": 80,
 			"rationale": {
-				"en": "A top contender from 1957 to the late 1960s, then a winner on the senior tour.",
-				"sv": "I den yttersta toppen från 1957 till slutet av 1960-talet, därefter segrare på seniortouren."
+				"en": "A top contender from 1957 to the late 1960s, with PGA Tour wins until 1973.",
+				"sv": "I den yttersta toppen från 1957 till slutet av 1960-talet, med segrar på PGA-touren fram till 1973."
 			}
 		},
 		"fieldDepth": {

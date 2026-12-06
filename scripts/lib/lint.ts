@@ -10,6 +10,10 @@ import { nameMatches } from './wikidataParse';
 export const SUMMARY_WORDS = { min: 10, max: 45 };
 /** One short sentence per score (rubric). */
 export const RATIONALE_MAX_WORDS = 30;
+/** Careers at the elite level longer than this are almost always mis-dated (rubric "Career"). */
+export const CAREER_MAX_YEARS = 25;
+/** Youngest plausible start and oldest plausible end of an elite career, by birth year. */
+export const CAREER_AGE = { minStart: 12, maxEnd: 45 };
 
 const words = (s: string) => s.trim().split(/\s+/).filter(Boolean).length;
 
@@ -20,6 +24,7 @@ export function athleteTexts(a: Athlete): [string, Text][] {
 	return [
 		['summary', a.summary],
 		...(a.discipline ? [['discipline', a.discipline] as [string, Text]] : []),
+		...(a.career.note ? [['career.note', a.career.note] as [string, Text]] : []),
 		...Object.entries(a.scores).map(
 			([k, s]) => [`scores.${k}.rationale`, s.rationale] as [string, Text]
 		),
@@ -34,8 +39,14 @@ export function untranslated(a: Athlete): string[] {
 		.map(([where]) => where);
 }
 
-export function lintAthlete(a: Athlete): string[] {
+export function lintAthlete(a: Athlete, now = new Date().getFullYear()): string[] {
 	const problems: string[] = [];
+	const span = (a.career.end ?? now) - a.career.start;
+	if (span > CAREER_MAX_YEARS && !a.career.note) {
+		problems.push(
+			`career spans ${span} years; elite careers over ${CAREER_MAX_YEARS} are almost always mis-dated (senior tours, exhibitions, comebacks below the elite level don't count). Shorten it, or add career.note saying why (rubric "Career")`
+		);
+	}
 	for (const lang of ['en', 'sv'] as const) {
 		const text = a.summary[lang];
 		if (text === undefined) continue;
@@ -80,11 +91,21 @@ export function lintAgainstWikidata(a: Athlete, p: PersonSummary): string[] {
 	if (p.gender && p.gender !== a.gender) {
 		problems.push(`gender "${a.gender}" differs from Wikidata (${p.gender}) for ${a.id}`);
 	}
-	if (p.born && a.career.start < p.born + 12) {
-		problems.push(`career starts ${a.career.start}, but Wikidata has them born ${p.born}`);
+	if (p.born && a.career.start < p.born + CAREER_AGE.minStart) {
+		problems.push(
+			`career starts ${a.career.start}, at age ${a.career.start - p.born} (Wikidata: born ${p.born}); elite careers start at ${CAREER_AGE.minStart} at the earliest`
+		);
+	}
+	const end = a.career.end ?? new Date().getFullYear();
+	if (p.born && end > p.born + CAREER_AGE.maxEnd && !a.career.note) {
+		problems.push(
+			`career ends ${end}, at age ${end - p.born} (Wikidata: born ${p.born}); elite careers past ${CAREER_AGE.maxEnd} are almost always veteran or senior events. Shorten it, or add career.note saying why (rubric "Identity")`
+		);
 	}
 	if (p.died && a.career.end === null) {
 		problems.push(`career.end is null (active) but Wikidata has them dying in ${p.died}`);
+	} else if (p.died && a.career.end !== null && a.career.end > p.died) {
+		problems.push(`career ends ${a.career.end}, after Wikidata has them dying in ${p.died}`);
 	}
 	if (!p.wikipedia.en) {
 		problems.push(

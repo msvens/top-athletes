@@ -10,8 +10,12 @@
 	"gender": "f",
 	"countries": ["FRA"],
 	"career": {
-		"start": 1975,
-		"end": 2012
+		"start": 1981,
+		"end": 2008,
+		"note": {
+			"en": "Won world championship medals from 1981 and finished fourth in the 2008 Olympic time trial at 49.",
+			"sv": "Vann VM-medaljer från 1981 och slutade fyra i OS-tempoloppet 2008, 49 år gammal."
+		}
 	},
 	"scores": {
 		"peak": {

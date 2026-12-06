@@ -15,7 +15,11 @@
 	"countries": ["ARG"],
 	"career": {
 		"start": 1950,
-		"end": 1958
+		"end": 1958,
+		"note": {
+			"en": "Started in F1 at 38 and won his fifth world title in 1957 at 46.",
+			"sv": "Debuterade i F1 vid 38 års ålder och vann sin femte VM-titel 1957 vid 46."
+		}
 	},
 	"scores": {
 		"peak": {

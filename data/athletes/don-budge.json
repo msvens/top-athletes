@@ -3,15 +3,15 @@
 	"slug": "don-budge",
 	"name": "Don Budge",
 	"summary": {
-		"en": "Won the first calendar Grand Slam in 1938 and six majors in a row, in a sport played in many countries with rich prize money. Pre-war split amateur and pro fields hold him back.",
-		"sv": "Vann den första Grand Slam under ett kalenderår 1938 och sex major-titlar i rad, i en idrott som spelas i många länder och har stora prispengar. Förkrigstidens uppdelning i amatörer och proffs håller honom tillbaka."
+		"en": "Won the first calendar Grand Slam in 1938 and six majors in a row, in a sport played in many countries with rich prize money. A dominant spell of only a few seasons holds him back.",
+		"sv": "Vann den första Grand Slam under ett kalenderår 1938 och sex major-titlar i rad, i en idrott som spelas i många länder och har stora prispengar. Att hans dominans bara varade några få säsonger håller honom tillbaka."
 	},
 	"sport": "tennis",
 	"gender": "m",
 	"countries": ["USA"],
 	"career": {
 		"start": 1932,
-		"end": 1961
+		"end": 1947
 	},
 	"scores": {
 		"peak": {

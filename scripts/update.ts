@@ -16,6 +16,8 @@
  *   --limit <n>         at most n new athletes this run (default: all that are needed)
  *   --concurrency <n>   parallel skill runs (default 8)
  *   --recalibrate       calibrate every sport, not just those that gained athletes
+ *   --recheck           send every athlete that fails data:check (incl. the Wikidata checks) back
+ *                       to the verifier
  *   --refresh-active    also re-research active athletes not researched for six months
  *   --no-find           only work through what is already queued
  *   --model <m>         model for the skill runs (default: Claude Code's default)
@@ -32,7 +34,8 @@ import { Sport, Sports } from '../src/lib/model/schema';
 import { coverage, coverageText } from './lib/coverage';
 import { loadDataset } from './lib/data';
 import { slugify } from '../src/lib/model/slug';
-import { untranslated } from './lib/lint';
+import { lintAgainstWikidata, lintAthlete, untranslated } from './lib/lint';
+import { peopleByIds } from './lib/wikidata';
 import {
 	afterResearch,
 	batchResults,
@@ -76,6 +79,7 @@ const { values: opt } = parseArgs({
 		limit: { type: 'string' },
 		concurrency: { type: 'string', default: '8' },
 		recalibrate: { type: 'boolean', default: false },
+		recheck: { type: 'boolean', default: false },
 		'refresh-active': { type: 'boolean', default: false },
 		'no-find': { type: 'boolean', default: false },
 		model: { type: 'string' },
@@ -308,6 +312,39 @@ async function verify() {
 	});
 }
 
+/**
+ * Existing athletes that fail a lint (e.g. a new rule such as the career red line) go back to
+ * the verifier to be fixed. A rejection here never deletes an established athlete: it is only
+ * reported.
+ */
+async function recheck() {
+	// The Wikidata facts (birth and death years, labels) are fetched once for the whole run.
+	const people = await peopleByIds(loadDataset().athletes.map((a) => a.athlete.id));
+	const failing = () =>
+		loadDataset()
+			.athletes.map((a) => a.athlete)
+			.filter((a) => {
+				const person = people.get(a.id);
+				return lintAthlete(a).length > 0 || (person && lintAgainstWikidata(a, person).length > 0);
+			})
+			.map((a) => a.slug);
+	const todo = failing();
+	if (todo.length === 0) return;
+	console.log(`recheck: ${todo.length} athletes fail a lint, in batches of ${BATCH}`);
+	if (dryRun) return;
+	await pool(chunk(todo, BATCH), async (slugs) => {
+		const res = await skill('verify-athlete', slugs.join(' '));
+		const bySlug = batchResults(parseResult(res.text), (e) => String(e.slug ?? ''));
+		for (const slug of slugs) {
+			const r = bySlug.get(slug);
+			if (r?.status === 'rejected')
+				run.failures.push(`recheck: verifier would reject ${slug}: ${r.reason}`);
+		}
+	});
+	const left = failing();
+	if (left.length) run.failures.push(`recheck: still failing a lint: ${left.join(', ')}`);
+}
+
 /** Add Swedish to every athlete text that lacks it (new, verified or calibrated). */
 async function translate() {
 	const todo = loadDataset()
@@ -365,6 +402,7 @@ if (queue.some((q) => q.status === 'blocked')) {
 	await research();
 }
 await verify();
+if (opt.recheck) await recheck();
 
 const newlyVerified = queue.filter((q) => q.status === 'verified' && !verifiedBefore.has(q.slug));
 await calibrate(

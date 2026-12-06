@@ -20,7 +20,7 @@ You work unattended. **No research:** translate only.
 1. **Read a few already-translated anchor files** to match tone and terms, e.g.
    `data/athletes/lionel-messi.json` and `michael-phelps.json`.
 2. **For every text object that has `en` but no `sv`**, add `sv`. That covers `summary`,
-   `discipline`, each `scores.*.rationale` and each `achievements[].text`.
+   `discipline`, `career.note`, each `scores.*.rationale` and each `achievements[].text`.
    - **Natural, idiomatic Swedish**, written for a Swedish sports reader. Don't translate word for
      word.
    - Use Swedish sports terms: VM, OS, OS-guld, världsrekord, mästare, säsong, landslag, dubbel,

@@ -15,7 +15,11 @@
 	"countries": ["USA"],
 	"career": {
 		"start": 1981,
-		"end": 2007
+		"end": 2007,
+		"note": {
+			"en": "Two elite careers back to back: the US indoor team through 1989, then the pro beach tour until 2007.",
+			"sv": "Två karriärer på elitnivå direkt efter varandra: i det amerikanska inomhuslandslaget till och med 1989, sedan på proffstouren i beachvolley fram till 2007."
+		}
 	},
 	"scores": {
 		"peak": {

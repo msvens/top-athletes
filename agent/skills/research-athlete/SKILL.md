@@ -52,7 +52,13 @@ Read the contract:
    will state. Don't search further unless it contradicts something important.
 3. **Write `data/athletes/<slug>.json`** in the anchor files' shape and key order, with every text
    field English only (`{ "en": "…" }`, no `sv`):
-   - `career`: senior elite years; `end` is null only if still competing.
+   - `career`: years at the elite level only (rubric "Identity": no senior tours, exhibitions or
+     late comebacks); `end` is null only if still competing at that level. Over 25 years needs
+     `career.note`.
+     **Don't copy the infobox span.** Wikipedia's "years active" often includes veteran, senior or
+     masters events and club play long after the international career (Waldner: Swedish article
+     to 2016, elite years to 2004). Date the career from the first and last seasons with results
+     at the top level: major championships, world tours, national team.
    - Two to four `achievements`. The source may be the Wikipedia article URL.
    - The scores `peak`, `longevity`, `fieldDepth` and `culturalImpact`, placed in the rubric bands
      and calibrated against the anchors. Each gets a rationale of **one short sentence

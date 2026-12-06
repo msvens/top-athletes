@@ -3,15 +3,15 @@
 	"slug": "pancho-gonzales",
 	"name": "Pancho Gonzales",
 	"summary": {
-		"en": "The dominant professional of the 1950s, with 13 pro majors and nine US Pro titles, in a sport played in many countries with rich prize money. Pre-Open-Era split fields cost him Grand Slams.",
-		"sv": "1950-talets dominerande proffs, med 13 majortitlar för proffs och nio US Pro-titlar, i en sport som spelas i många länder och har stora prispengar. Uppdelningen mellan amatörer och proffs före den öppna eran kostade honom Grand Slam-titlar."
+		"en": "World No. 1 professional for most of 1952–1961, with 13 pro majors including a record nine US Pro titles, in a well-paid sport played in many countries. Barred from the Grand Slams as a pro, he won only two.",
+		"sv": "Världsetta bland proffsen under större delen av 1952–1961, med 13 majortitlar som proffs, däribland rekordnoteringen nio US Pro-titlar, i en välbetald idrott som utövas i många länder. Som proffs var han utestängd från Grand Slam-turneringarna och vann bara två."
 	},
 	"sport": "tennis",
 	"gender": "m",
 	"countries": ["USA"],
 	"career": {
 		"start": 1947,
-		"end": 1974
+		"end": 1972
 	},
 	"scores": {
 		"peak": {

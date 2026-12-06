@@ -21,6 +21,22 @@ describe('lintAthlete', () => {
 		expect(lintAthlete(good)).toEqual([]);
 	});
 
+	it('flags careers over 25 years unless a note explains them', () => {
+		const long = { ...good, career: { start: 1953, end: 2009 } };
+		expect(lintAthlete(long)).toEqual([expect.stringContaining('career spans 56 years')]);
+		const explained = {
+			...long,
+			career: {
+				...long.career,
+				note: { en: 'Won majors across five decades.', sv: 'Vann majors under fem decennier.' }
+			}
+		};
+		expect(lintAthlete(explained)).toEqual([]);
+		const active = { ...good, career: { start: 2000, end: null } };
+		expect(lintAthlete(active, 2026)).toEqual([expect.stringContaining('career spans 26 years')]);
+		expect(lintAthlete(active, 2025)).toEqual([]);
+	});
+
 	it('flags summaries that are too short, too long or mention rank positions', () => {
 		const short = { ...good, summary: { en: 'Very good.', sv: good.summary.sv } };
 		expect(lintAthlete(short)).toEqual([expect.stringContaining('summary.en has 2 words')]);
@@ -77,6 +93,22 @@ describe('lintAgainstWikidata', () => {
 		expect(problems).toEqual([expect.stringContaining('no English Wikipedia article')]);
 	});
 
+	it('flags a career ending after 45 unless a note explains it', () => {
+		const late = { ...good, career: { start: 2000, end: 2027 } };
+		expect(lintAgainstWikidata(late, { ...person, born: 1980 })).toEqual([
+			expect.stringContaining('at age 47')
+		]);
+		const noted = { ...late, career: { ...late.career, note: { en: 'Still winning.' } } };
+		expect(lintAgainstWikidata(noted, { ...person, born: 1980 })).toEqual([]);
+	});
+
+	it('flags a career that ends after the athlete died', () => {
+		const dead = { ...good, career: { start: 1990, end: 2010 } };
+		expect(lintAgainstWikidata(dead, { ...person, born: 1970, died: 2005 })).toEqual([
+			expect.stringContaining('after Wikidata has them dying in 2005')
+		]);
+	});
+
 	it('catches the wrong person, gender, impossible careers and a dead "active" athlete', () => {
 		const active = { ...good, career: { start: 2000, end: null } };
 		const problems = lintAgainstWikidata(active, {
@@ -84,13 +116,15 @@ describe('lintAgainstWikidata', () => {
 			label: 'bertil',
 			gender: 'f',
 			born: 1995,
-			died: 2020
+			died: 2020,
+			wikipedia: { en: 'Bertil', sv: null }
 		});
 		expect(problems).toEqual([
 			expect.stringContaining('does not match Wikidata label'),
 			expect.stringContaining('gender'),
-			expect.stringContaining('born 1995'),
-			expect.stringContaining('dying in 2020')
+			expect.stringContaining('at age 5'),
+			expect.stringContaining('dying in 2020'),
+			expect.stringContaining('should be "Bertil"')
 		]);
 	});
 });

@@ -27,7 +27,13 @@ export interface Translations {
 		weightsHelp: string;
 		dimensions: Record<Dimension, Control>;
 		adjustments: string;
-		peakBalance: Control & { peak: string; longevity: string };
+		peakBalance: Control & {
+			peak: string;
+			longevity: string;
+			/** Longer names with a hint, for the athlete page. */
+			peakLong: string;
+			longevityLong: string;
+		};
 		eraCorrection: Control;
 		fieldDepth: Control;
 		filters: string;
@@ -152,10 +158,12 @@ const en: Translations = {
 		},
 		adjustments: 'Adjustments',
 		peakBalance: {
-			label: 'Peak vs longevity',
-			help: 'How dominance is measured: a peerless peak, or a long time at the top.',
+			label: 'Dominance: peak or longevity',
+			help: 'Peak is how dominant they were at their best: titles won against the chances their sport offers, and the margin over rivals. Longevity is how many years they stayed at the top.',
 			peak: 'Peak',
-			longevity: 'Longevity'
+			longevity: 'Longevity',
+			peakLong: 'Peak: at their best (titles, margin over rivals)',
+			longevityLong: 'Longevity: years at the top'
 		},
 		eraCorrection: {
 			label: 'Era correction',
@@ -219,7 +227,7 @@ const en: Translations = {
 			sport: 'Sport',
 			country: 'Country',
 			gender: 'Gender',
-			career: 'Career',
+			career: 'Elite years',
 			score: 'Score'
 		},
 		genderShort: { m: 'M', f: 'W' }
@@ -241,7 +249,7 @@ const en: Translations = {
 		back: '← The ranking',
 		rank: '#{rank} of {n} in the default ranking',
 		score: 'Score {score}',
-		career: 'Career',
+		career: 'Elite years',
 		active: 'active',
 		scores: 'How dominant',
 		sport: 'How far the sport reaches',
@@ -300,10 +308,12 @@ const sv: Translations = {
 		},
 		adjustments: 'Justeringar',
 		peakBalance: {
-			label: 'Topp eller uthållighet',
-			help: 'Hur dominans mäts: en oöverträffad topp, eller lång tid i toppen.',
+			label: 'Dominans: topp eller uthållighet',
+			help: 'Topp är hur dominanta de var när de var som bäst: titlar i förhållande till de chanser idrotten ger, och marginalen till rivalerna. Uthållighet är hur många år de höll sig i toppen.',
 			peak: 'Topp',
-			longevity: 'Uthållighet'
+			longevity: 'Uthållighet',
+			peakLong: 'Topp: när de var som bäst (titlar, marginal till rivalerna)',
+			longevityLong: 'Uthållighet: år i toppen'
 		},
 		eraCorrection: {
 			label: 'Epokjustering',
@@ -367,7 +377,7 @@ const sv: Translations = {
 			sport: 'Idrott',
 			country: 'Land',
 			gender: 'Kön',
-			career: 'Karriär',
+			career: 'Elitår',
 			score: 'Poäng'
 		},
 		genderShort: { m: 'M', f: 'K' }
@@ -389,7 +399,7 @@ const sv: Translations = {
 		back: '← Rankningen',
 		rank: 'Nr {rank} av {n} i standardrankningen',
 		score: 'Poäng {score}',
-		career: 'Karriär',
+		career: 'Elitår',
 		active: 'aktiv',
 		scores: 'Hur dominant',
 		sport: 'Hur långt idrotten når',

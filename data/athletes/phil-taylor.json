@@ -11,7 +11,11 @@
 	"countries": ["GBR"],
 	"career": {
 		"start": 1987,
-		"end": 2018
+		"end": 2018,
+		"note": {
+			"en": "Won world titles from 1990 to 2013 and reached the world final in 2018, his last season.",
+			"sv": "Vann VM-titlar från 1990 till 2013 och gick till VM-final 2018, under sin sista säsong."
+		}
 	},
 	"scores": {
 		"peak": {

@@ -11,7 +11,11 @@
 	"countries": ["USA"],
 	"career": {
 		"start": 1962,
-		"end": 2005
+		"end": 1986,
+		"note": {
+			"en": "Won the 1986 Masters at 46, his 18th major.",
+			"sv": "Vann Masters 1986 vid 46 års ålder, sin 18:e major."
+		}
 	},
 	"scores": {
 		"peak": {

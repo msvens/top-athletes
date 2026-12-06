@@ -15,7 +15,11 @@
 	"countries": ["USA"],
 	"career": {
 		"start": 1958,
-		"end": 1992
+		"end": 1984,
+		"note": {
+			"en": "Won Cup races from 1960 to 1984 and titles from 1964 to 1979; long careers are normal in NASCAR.",
+			"sv": "Vann Cup-lopp från 1960 till 1984 och titlar från 1964 till 1979; långa karriärer är normala i NASCAR."
+		}
 	},
 	"scores": {
 		"peak": {

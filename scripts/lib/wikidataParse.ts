@@ -101,10 +101,15 @@ export function countryCodes(
  */
 export function nameMatches(
 	name: string,
-	person: Pick<PersonSummary, 'label' | 'aliases'>
+	person: Pick<PersonSummary, 'label' | 'aliases'> & { wikipedia?: { en: string | null } }
 ): boolean {
 	const target = slugify(name);
-	const candidates = [person.label, ...person.aliases].filter((s): s is string => !!s).map(slugify);
+	// The English Wikipedia title counts too: it is patrolled far more closely than Wikidata
+	// labels, which do get vandalised ("Niki pls" for Niki Lauda).
+	const title = person.wikipedia?.en?.replace(/_/g, ' ').replace(/\s*\([^)]*\)$/, '');
+	const candidates = [person.label, ...person.aliases, title]
+		.filter((s): s is string => !!s)
+		.map(slugify);
 	if (candidates.includes(target)) return true;
 	const words = new Set(target.split('-'));
 	return candidates.some((c) => {

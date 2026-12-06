@@ -3,8 +3,8 @@
 	"slug": "edoardo-mangiarotti",
 	"name": "Edoardo Mangiarotti",
 	"summary": {
-		"en": "Won 13 Olympic medals, six of them gold, the most of any fencer, from 1936 to 1960. Fencing is a small sport with modest prize money, and his field was mostly European, which holds him back.",
-		"sv": "Tog 13 OS-medaljer, varav sex guld, flest av alla fäktare, mellan 1936 och 1960. Fäktning är en liten idrott med blygsamma prispengar och hans konkurrenter var främst européer, vilket håller honom tillbaka."
+		"en": "Won 13 Olympic medals, six of them gold, the most of any fencer, from 1936 to 1960. Fencing is a small sport with modest prize money, which holds him back.",
+		"sv": "Tog 13 OS-medaljer, varav sex guld, flest av alla fäktare, från 1936 till 1960. Fäktning är en liten idrott med blygsamma prispengar, vilket håller honom tillbaka."
 	},
 	"sport": "fencing",
 	"discipline": {
@@ -15,7 +15,7 @@
 	"countries": ["ITA"],
 	"career": {
 		"start": 1935,
-		"end": 1961
+		"end": 1960
 	},
 	"scores": {
 		"peak": {

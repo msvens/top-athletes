@@ -10,8 +10,12 @@
 	"gender": "f",
 	"countries": ["USA"],
 	"career": {
-		"start": 1958,
-		"end": 1991
+		"start": 1962,
+		"end": 1985,
+		"note": {
+			"en": "Kept winning LPGA events into her mid-40s; her 88th and last win came in 1985.",
+			"sv": "Fortsatte vinna LPGA-tävlingar till drygt 45 års ålder; hennes 88:e och sista seger kom 1985."
+		}
 	},
 	"scores": {
 		"peak": {

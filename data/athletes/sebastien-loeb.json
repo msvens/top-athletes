@@ -14,8 +14,12 @@
 	"gender": "m",
 	"countries": ["FRA"],
 	"career": {
-		"start": 1999,
-		"end": null
+		"start": 2001,
+		"end": null,
+		"note": {
+			"en": "Won a WRC rally at 47 in 2022 and was Dakar runner-up at 48 and 49, still a factory rally-raid contender.",
+			"sv": "Vann ett VM-rally i WRC som 47-åring 2022 och blev tvåa i Dakarrallyt som 48- och 49-åring, och är fortfarande en tät fabriksförare i rallyraid."
+		}
 	},
 	"scores": {
 		"peak": {

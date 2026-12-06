@@ -11,7 +11,11 @@
 	"countries": ["PHI"],
 	"career": {
 		"start": 1995,
-		"end": null
+		"end": null,
+		"note": {
+			"en": "World champion from 1998 to 2019; after retiring in 2021 he returned to fight Mario Barrios for a world title in 2025.",
+			"sv": "Världsmästare från 1998 till 2019; efter att ha slutat 2021 gjorde han comeback för att möta Mario Barrios i en VM-titelmatch 2025."
+		}
 	},
 	"scores": {
 		"peak": {

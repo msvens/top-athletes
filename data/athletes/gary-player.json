@@ -10,8 +10,8 @@
 	"gender": "m",
 	"countries": ["RSA"],
 	"career": {
-		"start": 1953,
-		"end": 2009
+		"start": 1956,
+		"end": 1980
 	},
 	"scores": {
 		"peak": {
@@ -24,8 +24,8 @@
 		"longevity": {
 			"value": 93,
 			"rationale": {
-				"en": "Won majors across two decades, from the 1959 Open to the 1978 Masters, then nine senior majors.",
-				"sv": "Vann majortävlingar under två decennier, från The Open 1959 till Masters 1978, och därefter nio majors på seniortouren."
+				"en": "Won majors across two decades, from the 1959 Open to the 1978 Masters.",
+				"sv": "Vann majortävlingar under två decennier, från The Open 1959 till Masters 1978."
 			}
 		},
 		"fieldDepth": {

@@ -11,7 +11,11 @@
 	"countries": ["BRA"],
 	"career": {
 		"start": 1995,
-		"end": 2021
+		"end": 2021,
+		"note": {
+			"en": "Played for Brazil from 1995 to 2021, at a record seven World Cups and seven Olympics.",
+			"sv": "Spelade för Brasilien från 1995 till 2021, i rekordmånga sju VM och sju OS."
+		}
 	},
 	"scores": {
 		"peak": {

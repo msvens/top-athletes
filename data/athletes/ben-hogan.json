@@ -10,8 +10,12 @@
 	"gender": "m",
 	"countries": ["USA"],
 	"career": {
-		"start": 1930,
-		"end": 1971
+		"start": 1938,
+		"end": 1960,
+		"note": {
+			"en": "Won the 1959 Colonial at 46 and contended for both the 1960 Masters and U.S. Open.",
+			"sv": "Vann Colonial 1959 vid 46 års ålder och var med i toppstriden i både Masters och US Open 1960."
+		}
 	},
 	"scores": {
 		"peak": {

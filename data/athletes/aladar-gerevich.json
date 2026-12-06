@@ -3,8 +3,8 @@
 	"slug": "aladar-gerevich",
 	"name": "Aladár Gerevich",
 	"summary": {
-		"en": "Won team sabre gold at six straight Olympics, 1932 to 1960, plus the 1948 individual title. Fencing is a small sport with modest prize money, and his field was mostly European, which holds him back.",
-		"sv": "Vann OS-guld i lagsabel vid sex raka OS, 1932 till 1960, plus det individuella guldet 1948. Fäktning är en liten idrott med blygsamma prispengar, och konkurrensen var mest europeisk, vilket håller honom tillbaka."
+		"en": "Won team sabre gold at six straight Olympics, 1932 to 1960, plus the 1948 individual title. Fencing is a small sport with modest prize money, which holds him back.",
+		"sv": "Tog OS-guld i lagsabel vid sex raka OS, 1932 till 1960, plus det individuella guldet 1948. Fäktning är en liten sport med blygsamma prispengar, vilket håller honom tillbaka."
 	},
 	"sport": "fencing",
 	"discipline": {
@@ -15,7 +15,11 @@
 	"countries": ["HUN"],
 	"career": {
 		"start": 1932,
-		"end": 1960
+		"end": 1960,
+		"note": {
+			"en": "Won Olympic medals across 28 years, from 1932 to 1960, an elite span then unmatched in Olympic history.",
+			"sv": "Tog OS-medaljer under 28 år, från 1932 till 1960, ett spann på elitnivå som då saknade motstycke i OS-historien."
+		}
 	},
 	"scores": {
 		"peak": {

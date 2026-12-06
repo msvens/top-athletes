@@ -3,15 +3,19 @@
 	"slug": "patty-berg",
 	"name": "Patty Berg",
 	"summary": {
-		"en": "15 majors, still the women's record, and around 60 tour wins. She played in a tiny, almost all-American field for little money, and women's golf still pays modestly and reaches fewer nations.",
-		"sv": "15 majorsegrar, fortfarande rekord på damsidan, och omkring 60 tourvinster. Hon spelade i ett litet, nästan helamerikanskt startfält för små pengar, och damgolfen ger än i dag blygsamt betalt och når färre nationer."
+		"en": "15 majors, still the women's record, and around 60 tour wins. Women's golf pays modestly and fewer nations take it seriously than the most global sports.",
+		"sv": "15 majorsegrar, fortfarande rekord på damsidan, och omkring 60 segrar på touren. Damgolfen betalar blygsamt, och färre nationer satsar seriöst på den än på de mest globala idrotterna."
 	},
 	"sport": "golf",
 	"gender": "f",
 	"countries": ["USA"],
 	"career": {
-		"start": 1934,
-		"end": 1980
+		"start": 1935,
+		"end": 1962,
+		"note": {
+			"en": "Contended for top amateur titles from 1935 and still won on the LPGA Tour in 1962, aged 44.",
+			"sv": "Slogs om de stora amatörtitlarna från 1935 och vann fortfarande på LPGA-touren 1962, 44 år gammal."
+		}
 	},
 	"scores": {
 		"peak": {

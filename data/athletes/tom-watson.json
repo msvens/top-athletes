@@ -10,8 +10,8 @@
 	"gender": "m",
 	"countries": ["USA"],
 	"career": {
-		"start": 1971,
-		"end": 2019
+		"start": 1974,
+		"end": 1991
 	},
 	"scores": {
 		"peak": {
@@ -22,10 +22,10 @@
 			}
 		},
 		"longevity": {
-			"value": 90,
+			"value": 87,
 			"rationale": {
-				"en": "Won majors from 1975 to 1983, won on tour at 48 and nearly won the 2009 Open at 59.",
-				"sv": "Vann majortävlingar från 1975 till 1983, vann på touren vid 48 års ålder och var nära att vinna The Open 2009 som 59-åring."
+				"en": "Won majors from 1975 to 1983, led the money list in 1984 and contended at the Masters as late as 1991.",
+				"sv": "Vann majortitlar 1975–1983, toppade penningligan 1984 och var med i striden om Masters-titeln så sent som 1991."
 			}
 		},
 		"fieldDepth": {

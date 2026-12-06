@@ -11,7 +11,11 @@
 	"countries": ["USA"],
 	"career": {
 		"start": 1990,
-		"end": null
+		"end": 2024,
+		"note": {
+			"en": "On the Championship Tour until the 2024 mid-season cut, winning world titles into 2011 and Pipeline at 49 in 2022.",
+			"sv": "Tävlade på Championship Tour fram till cutten i mitten av säsongen 2024, vann VM-titlar till och med 2011 och segrade i Pipeline 2022 vid 49 års ålder."
+		}
 	},
 	"scores": {
 		"peak": {

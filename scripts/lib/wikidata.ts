@@ -90,3 +90,8 @@ export async function lookupPeople(query: string): Promise<PersonLookup[]> {
 		countries: p.citizenship.map((qid) => ({ qid, ...(codes[qid] ?? { label: null, ioc: null }) }))
 	}));
 }
+
+/** Many entities at once (50 per request), keyed by QID; for whole-dataset checks. */
+export async function peopleByIds(ids: string[]): Promise<Map<string, PersonSummary>> {
+	return new Map((await getEntities(ids)).map((e) => [e.id, summarisePerson(e)]));
+}

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Seo from '$lib/components/layout/Seo.svelte';
 	import AthletePhoto from '$lib/components/AthletePhoto.svelte';
 	import { getTranslation } from '$lib/translations';
 
@@ -7,9 +8,11 @@
 	const t = $derived(getTranslation(data.lang).credits);
 </script>
 
-<svelte:head>
-	<title>{t.heading} · {getTranslation(data.lang).meta.title}</title>
-</svelte:head>
+<Seo
+	title="{t.heading} · {getTranslation(data.lang).meta.title}"
+	description={t.intro}
+	lang={data.lang}
+/>
 
 <main class="mx-auto max-w-3xl px-4 py-8">
 	<h1 class="text-2xl font-bold tracking-tight">{t.heading}</h1>

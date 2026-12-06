@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Seo from '$lib/components/layout/Seo.svelte';
 	import { goto } from '$app/navigation';
 	import Table from '$lib/components/ui/Table/Table.svelte';
 	import type { TableColumn } from '$lib/components/ui/Table/tableTypes';
@@ -49,9 +50,7 @@
 	]);
 </script>
 
-<svelte:head>
-	<title>{t.sports.heading} · {t.meta.title}</title>
-</svelte:head>
+<Seo title="{t.sports.heading} · {t.meta.title}" description={t.sports.intro} lang={data.lang} />
 
 {#snippet sportCell(row: Row)}
 	<a href={href(row)} class="font-semibold hover:underline">{sportName(row)}</a>

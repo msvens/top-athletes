@@ -14,6 +14,10 @@
 		<span>
 			{t.photos} · <a href="/{lang}/credits/" class="underline hover:no-underline">{t.credits}</a>
 		</span>
+		<span>
+			<a href="/{lang}/method/" class="underline hover:no-underline">{t.method}</a> ·
+			<a href="/{lang}/sports/" class="underline hover:no-underline">{t.sports}</a>
+		</span>
 		<a
 			href="https://github.com/msvens/top-athletes"
 			class="underline hover:no-underline"

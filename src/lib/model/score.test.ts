@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { athlete, sport, sportValues } from './fixtures';
-import { buildContext, combine, eraModernity, scoreAthlete, stretch } from './score';
+import { buildContext, combine, eraModernity, scoreAthlete, sportFactor, stretch } from './score';
 import { DEFAULT_SETTINGS, type Settings } from './settings';
 
 // Three sports so the E baseline (median) is the middle one.
@@ -110,5 +110,19 @@ describe('combine', () => {
 		expect(stretch(90)).toBeCloseTo(64);
 		expect(stretch(100)).toBeCloseTo(100);
 		expect(stretch(40)).toBe(0);
+	});
+});
+
+describe('sportFactor', () => {
+	const w = { D: 50, P: 25, B: 25, E: 0, C: 0 };
+
+	it('runs from 1 − k for no reach to 1 for the biggest sport', () => {
+		expect(sportFactor({ P: 100, B: 100, E: 0 }, w)).toBeCloseTo(1);
+		expect(sportFactor({ P: 0, B: 0, E: 0 }, w)).toBeCloseTo(0.5);
+		expect(sportFactor({ P: 60, B: 40, E: 0 }, w)).toBeCloseTo(0.75);
+	});
+
+	it('is 1 when the sport factors are switched off', () => {
+		expect(sportFactor({ P: 10, B: 10, E: 10 }, { ...w, P: 0, B: 0 })).toBe(1);
 	});
 });

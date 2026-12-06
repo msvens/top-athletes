@@ -44,6 +44,7 @@ export interface Translations {
 	};
 	explain: {
 		howHeading: string;
+		readMore: string;
 		bandsHeading: string;
 		how: string[];
 		/** Dimension names as used mid-sentence. */
@@ -63,6 +64,8 @@ export interface Translations {
 		photos: string;
 		credits: string;
 		source: string;
+		method: string;
+		sports: string;
 	};
 	list: {
 		up: string;
@@ -95,6 +98,33 @@ export interface Translations {
 		resultCount: string;
 		/** Under the filters when any is set. */
 		rankNote: string;
+	};
+	sports: {
+		heading: string;
+		intro: string;
+		back: string;
+		columns: {
+			sport: string;
+			athletes: string;
+			pool: string;
+			reach: string;
+			money: string;
+			factor: string;
+		};
+		/** Shown next to a sport × gender with estimated values. */
+		estimates: string;
+		regional: string;
+		factorLine: string;
+		scaleP: string;
+		scaleB: string;
+		scaleE: string;
+		raw: { practitioners: string; nations: string; earnings: string };
+		basis: string;
+		sources: string;
+		noSources: string;
+		confidence: { sourced: string; estimate: string };
+		athletes: string;
+		rank: string;
 	};
 	athlete: {
 		back: string;
@@ -184,6 +214,7 @@ const en: Translations = {
 	},
 	explain: {
 		howHeading: 'How the ranking works',
+		readMore: 'Every lever, its default and why →',
 		bandsHeading: 'What each part of the list has in common',
 		how: [
 			'Dominance: how far above their rivals the athlete was, both at their peak and over their career. Always judged within their own sport.',
@@ -214,7 +245,9 @@ const en: Translations = {
 	footer: {
 		photos: 'Photos: Wikimedia Commons',
 		credits: 'credits',
-		source: 'Source code and data on GitHub'
+		source: 'Source code and data on GitHub',
+		method: 'How the ranking works',
+		sports: 'Sports'
 	},
 	list: {
 		up: 'Up {n} from the default ranking',
@@ -244,6 +277,38 @@ const en: Translations = {
 		noResults: 'No matches',
 		resultCount: '{shown} of {total}',
 		rankNote: 'In brackets: the overall rank.'
+	},
+	sports: {
+		heading: 'Sports',
+		intro:
+			"Every sport in the ranking, for men and women separately, ordered by how much the sport's reach multiplies an athlete's score at the default settings. The best ever in the biggest sport keeps the whole score; the same dominance in a small, narrow sport keeps less.",
+		back: '← All sports',
+		columns: {
+			sport: 'Sport',
+			athletes: 'Athletes',
+			pool: 'Player pool',
+			reach: 'Global reach',
+			money: 'Money',
+			factor: 'Multiplier'
+		},
+		estimates: 'estimated values',
+		regional:
+			'Regional sport: played seriously in only a few countries, so it can be filtered out of the ranking.',
+		factorLine: "At the default settings, an athlete's score is multiplied by {factor}.",
+		scaleP: 'Log scale: 100,000 players score 0, 250 million score 100.',
+		scaleB: 'Linear: 200 nations (essentially every country) score 100.',
+		scaleE: 'Log scale: $20,000 scores 0, $20 million scores 100. Off by default.',
+		raw: {
+			practitioners: 'players worldwide',
+			nations: 'nations at the world championship',
+			earnings: 'a year for the ~50th best-paid athlete'
+		},
+		basis: 'How it is counted',
+		sources: 'Sources',
+		noSources: 'No sources yet.',
+		confidence: { sourced: 'sourced', estimate: 'estimate' },
+		athletes: 'Athletes in the ranking',
+		rank: 'Overall rank'
 	},
 	athlete: {
 		back: '← The ranking',
@@ -334,6 +399,7 @@ const sv: Translations = {
 	},
 	explain: {
 		howHeading: 'Så fungerar rankningen',
+		readMore: 'Alla reglage, standardvärden och varför →',
 		bandsHeading: 'Vad som utmärker varje del av listan',
 		how: [
 			'Dominans: hur långt över sina rivaler idrottaren var, både på toppen och över karriären. Bedöms alltid inom den egna idrotten.',
@@ -364,7 +430,9 @@ const sv: Translations = {
 	footer: {
 		photos: 'Foton: Wikimedia Commons',
 		credits: 'bildkällor',
-		source: 'Källkod och data på GitHub'
+		source: 'Källkod och data på GitHub',
+		method: 'Så fungerar rankningen',
+		sports: 'Idrotter'
 	},
 	list: {
 		up: 'Upp {n} jämfört med standardrankningen',
@@ -394,6 +462,39 @@ const sv: Translations = {
 		noResults: 'Inga träffar',
 		resultCount: '{shown} av {total}',
 		rankNote: 'Inom parentes: placeringen totalt.'
+	},
+	sports: {
+		heading: 'Idrotter',
+		intro:
+			'Alla idrotter i rankningen, för män och kvinnor var för sig, ordnade efter hur mycket idrottens räckvidd multiplicerar en idrottares poäng med standardinställningarna. Den bästa någonsin i den största idrotten behåller hela poängen; samma dominans i en liten, smal idrott behåller mindre.',
+		back: '← Alla idrotter',
+		columns: {
+			sport: 'Idrott',
+			athletes: 'Idrottare',
+			pool: 'Antal utövare',
+			reach: 'Global spridning',
+			money: 'Pengar',
+			factor: 'Multiplikator'
+		},
+		estimates: 'uppskattade värden',
+		regional:
+			'Regional idrott: utövas på allvar i bara några länder, så den kan filtreras bort ur rankningen.',
+		factorLine: 'Med standardinställningarna multipliceras en idrottares poäng med {factor}.',
+		scaleP: 'Logaritmisk skala: 100 000 utövare ger 0, 250 miljoner ger 100.',
+		scaleB: 'Linjär: 200 nationer (i princip alla länder) ger 100.',
+		scaleE:
+			'Logaritmisk skala: 20 000 dollar ger 0, 20 miljoner dollar ger 100. Avstängd som standard.',
+		raw: {
+			practitioners: 'utövare i världen',
+			nations: 'nationer på VM',
+			earnings: 'per år för ungefär den 50:e bäst betalda'
+		},
+		basis: 'Hur det räknas',
+		sources: 'Källor',
+		noSources: 'Inga källor ännu.',
+		confidence: { sourced: 'källbelagt', estimate: 'uppskattning' },
+		athletes: 'Idrottare i rankningen',
+		rank: 'Placering totalt'
 	},
 	athlete: {
 		back: '← Rankningen',

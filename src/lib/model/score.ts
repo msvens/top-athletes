@@ -63,13 +63,23 @@ export function stretch(score: number): number {
 
 export function combine(values: Record<Dimension, number>, w: Settings['weights']): number {
 	const mean = weightedMean(values, w, ATHLETE_DIMS);
-	const athlete = mean === null ? null : stretch(mean);
-	const sport = weightedMean(values, w, SPORT_DIMS);
-	if (athlete === null) return sport ?? 0;
-	if (sport === null) return athlete;
+	if (mean === null) return weightedMean(values, w, SPORT_DIMS) ?? 0;
+	return stretch(mean) * sportFactor(values, w);
+}
+
+/**
+ * The multiplier a sport applies to its athletes' score: 1 − k + k × sport/100, from 1 − k for a
+ * sport with no reach to 1 for the biggest. 1 when every sport weight is 0.
+ */
+export function sportFactor(
+	values: Pick<Record<Dimension, number>, (typeof SPORT_DIMS)[number]>,
+	w: Settings['weights']
+): number {
+	const sport = weightedMean(values as Record<Dimension, number>, w, SPORT_DIMS);
+	if (sport === null) return 1;
 	const sportWeight = SPORT_DIMS.reduce((a, d) => a + w[d], 0);
 	const k = sportWeight / (sportWeight + ATHLETE_DIMS.reduce((a, d) => a + w[d], 0));
-	return athlete * (1 - k + (k * sport) / 100);
+	return 1 - k + (k * sport) / 100;
 }
 
 export interface ScoringContext {

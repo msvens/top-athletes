@@ -72,6 +72,9 @@
 		<div class="mt-2 text-neutral-600 dark:text-neutral-400">
 			<RankingBands {rows} {settings} sports={data.sports} lang={data.lang} />
 		</div>
+		<p class="mt-3">
+			<a href="/{data.lang}/method/" class="underline hover:no-underline">{t.explain.readMore}</a>
+		</p>
 	</details>
 
 	<div class="mt-8 flex items-center justify-between gap-4 text-sm">

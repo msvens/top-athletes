@@ -70,7 +70,9 @@
 		<div class="min-w-0">
 			<h1 class="text-2xl font-bold tracking-tight sm:text-3xl">{a.name}</h1>
 			<p class="mt-1 text-neutral-600 dark:text-neutral-400">
-				{data.sport.name[data.lang]}{#if a.discipline}
+				<a href="/{data.lang}/sports/{data.sport.id}/" class="hover:underline">
+					{data.sport.name[data.lang]}
+				</a>{#if a.discipline}
 					· {localize(a.discipline, data.lang)}{/if}
 			</p>
 			<p

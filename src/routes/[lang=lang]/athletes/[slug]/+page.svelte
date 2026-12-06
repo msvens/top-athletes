@@ -12,8 +12,8 @@
 	const countryName = (code: string) => data.countries[code]?.[data.lang] ?? code;
 
 	const scoreRows = $derived([
-		{ label: t.controls.peakBalance.peak, score: a.scores.peak },
-		{ label: t.controls.peakBalance.longevity, score: a.scores.longevity },
+		{ label: t.controls.peakBalance.peakLong, score: a.scores.peak },
+		{ label: t.controls.peakBalance.longevityLong, score: a.scores.longevity },
 		{ label: t.controls.fieldDepth.label, score: a.scores.fieldDepth },
 		{ label: t.controls.dimensions.C.label, score: a.scores.culturalImpact }
 	]);

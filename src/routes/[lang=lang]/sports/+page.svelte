@@ -50,7 +50,7 @@
 	]);
 </script>
 
-<Seo title="{t.sports.heading} · {t.meta.title}" description={t.sports.intro} lang={data.lang} />
+<Seo title="{t.sports.heading} · {t.meta.title}" description={t.sports.intro} />
 
 {#snippet sportCell(row: Row)}
 	<a href={href(row)} class="font-semibold hover:underline">{sportName(row)}</a>

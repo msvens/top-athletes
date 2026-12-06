@@ -40,12 +40,7 @@
 	);
 </script>
 
-<Seo
-	title="{a.name} · {t.meta.title}"
-	description={localize(a.summary, data.lang)}
-	lang={data.lang}
-	image={a.image ? `/athletes/${a.slug}/portrait.webp` : undefined}
-/>
+<Seo title="{a.name} · {t.meta.title}" description={localize(a.summary, data.lang)} />
 
 {#snippet bar(value: number)}
 	<div class="h-1.5 w-full rounded bg-neutral-200 dark:bg-neutral-800">

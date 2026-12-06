@@ -54,7 +54,7 @@
 	const rows = $derived(buildRows(data.athletes, settings, filters, data.sports, data.ctx));
 </script>
 
-<Seo title={t.meta.title} description={t.meta.description} lang={data.lang} />
+<Seo title={t.meta.title} description={t.meta.description} />
 
 <main class="mx-auto max-w-5xl px-4 py-8">
 	<h1 class="text-3xl font-bold tracking-tight">{t.home.heading}</h1>

@@ -52,7 +52,6 @@
 <Seo
 	title="{data.sport.name[data.lang]} · {t.meta.title}"
 	description={format(t.meta.sportDescription, { name: data.sport.name[data.lang] })}
-	lang={data.lang}
 />
 
 {#snippet bar(value: number)}

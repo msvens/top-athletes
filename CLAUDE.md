@@ -40,9 +40,8 @@ data.
   `$lib/ranking/types.ts`).
 - Dynamic routes list their pages with `entries` (only valid in page files, not layouts).
 - **Head tags:** every page renders exactly one `Seo` component (`$lib/components/layout/Seo.svelte`):
-  title, description, canonical, language alternates and social preview. The layout sets none.
-  Absolute URLs come from `SITE_URL` in `$lib/site.ts`.
-- The only `+server.ts` is `sitemap.xml`, prerendered like the pages.
+  title, description and language alternates. The layout sets none. The repo holds no domain, so
+  there are no absolute URLs (canonical, social previews, sitemap).
 - No form actions or `+server.ts` endpoints that need a runtime: there is no server in
   production.
 - **URL state:** shareable settings live in the query string (`$lib/ranking/urlState.ts`).

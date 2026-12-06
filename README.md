@@ -59,8 +59,7 @@ ignored on purpose). It leaves its changes in the working tree; review them with
 
 ## Deploying
 
-`pnpm build` writes a fully static site to `build/`; serve it with nginx. The site's address is
-set in `src/lib/site.ts` (used by the sitemap, canonical links and social previews).
+`pnpm build` writes a fully static site to `build/`; serve it with nginx.
 
 ```nginx
 root /path/to/build;

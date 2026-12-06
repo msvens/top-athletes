@@ -8,11 +8,7 @@
 	const t = $derived(getTranslation(data.lang).credits);
 </script>
 
-<Seo
-	title="{t.heading} · {getTranslation(data.lang).meta.title}"
-	description={t.intro}
-	lang={data.lang}
-/>
+<Seo title="{t.heading} · {getTranslation(data.lang).meta.title}" description={t.intro} />
 
 <main class="mx-auto max-w-3xl px-4 py-8">
 	<h1 class="text-2xl font-bold tracking-tight">{t.heading}</h1>

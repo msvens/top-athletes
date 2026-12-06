@@ -164,14 +164,24 @@ Each value is `{ value, basis, sources, confidence }`. `basis` says what was cou
 number was reached. `confidence` is `sourced` only if `sources` actually support the number;
 otherwise it is `estimate`.
 
-- **practitioners**: people who regularly (at least monthly) play or train **the sport itself**,
-  organized or informal.
-  - Counts: pick-up football and recreational road races.
-  - Doesn't count: casual jogging, leisure swimming, cycling for transport.
-  - Source preference: federation census → national participation surveys extrapolated → credible
-    estimates. Federation marketing claims (often inflated) only as an upper bound.
+- **practitioners**: people who take part in the sport **in an organized setting**: club or
+  federation members, league and tournament players, school and university teams, entrants in
+  registered events. It measures how many people are seriously trying to get good at the sport,
+  so it is counted the same way for every sport.
+  - Counts: registered players, club members, licensed competitors, race or event entrants.
+  - Doesn't count: casual or pub play, leisure swimming, jogging, recreational rounds and
+    sessions without competition.
+  - Exception: where informal play is the real route to the elite (street football, pick-up
+    basketball), regular informal players count too, **for both genders of that sport**. Say so
+    in `basis`.
+  - Source preference: federation registration figures → national surveys of organized
+    participation, extrapolated → credible estimates. Federation marketing claims ("450 million
+    players") count only as an upper bound.
 - **nations**: the number of nations whose athletes or teams **entered** the latest world
   championship (or the sport's equivalent top global event), **including qualifying**.
+  Where the top level has no national entries (F1 grids are set by teams), use the world
+  championship of the sport's main feeder discipline (karting for motorsport), not a multi-event
+  showcase that adds up unrelated disciplines.
 - **earnings**: annual competition income (prize money and salary, not endorsements) of roughly
   the **50th-best-paid athlete** in the sport × gender, in current USD. This is the "talent
   magnet": what an elite athlete can realistically earn, not the size of the market.

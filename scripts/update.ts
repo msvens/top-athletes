@@ -16,6 +16,7 @@
  *   --limit <n>         at most n new athletes this run (default: all that are needed)
  *   --concurrency <n>   parallel skill runs (default 8)
  *   --recalibrate       calibrate every sport, not just those that gained athletes
+ *   --source-sports     research the values of every sport x gender again (after a rubric change)
  *   --recheck           send every athlete that fails data:check (incl. the Wikidata checks) back
  *                       to the verifier
  *   --refresh-active    also re-research active athletes not researched for six months
@@ -57,6 +58,8 @@ const REJECTED = join(DIR, 'rejected.json');
 const CANDIDATES = join(DIR, 'candidates.json');
 const LOG = join(DIR, 'log.jsonl');
 const SPORT_FRAGMENTS = join(DIR, 'sports');
+/** sport:gender rows already done by --source-sports; delete the file to source everything again. */
+const SOURCED = join(DIR, 'sourced-sports.json');
 
 /** Turn limits per skill: research and verify browse a lot; calibration only reads files. */
 const MAX_TURNS: Record<string, number> = {
@@ -80,6 +83,7 @@ const { values: opt } = parseArgs({
 		concurrency: { type: 'string', default: '8' },
 		recalibrate: { type: 'boolean', default: false },
 		recheck: { type: 'boolean', default: false },
+		'source-sports': { type: 'boolean', default: false },
 		'refresh-active': { type: 'boolean', default: false },
 		'no-find': { type: 'boolean', default: false },
 		model: { type: 'string' },
@@ -238,8 +242,12 @@ async function find() {
 	}
 }
 
-async function scoreSports() {
-	const todo = sportsToScore(queue, hasSportValues());
+async function scoreSports(
+	todo: { sport: string; gender: 'm' | 'f'; name?: string }[] = sportsToScore(
+		queue,
+		hasSportValues()
+	)
+) {
 	if (todo.length === 0) return;
 	console.log(`sports: ${todo.map((t) => `${t.sport}:${t.gender}`).join(', ')}`);
 	if (dryRun) return;
@@ -249,6 +257,7 @@ async function scoreSports() {
 		await skill('score-sport', [t.sport, t.gender, t.name ?? ''].join(' ').trim());
 	});
 	const path = join(ROOT, 'data', 'sports.json');
+	const merged: string[] = [];
 	let sports = Sports.parse(JSON.parse(readFileSync(path, 'utf8')));
 	for (const t of todo) {
 		const file = join(SPORT_FRAGMENTS, `${t.sport}-${t.gender}.json`);
@@ -259,8 +268,11 @@ async function scoreSports() {
 		}
 		sports = mergeSport(sports, fragment.data, t.gender);
 		rmSync(file);
+		merged.push(`${t.sport}:${t.gender}`);
 	}
 	writeJson(path, sports);
+	if (merged.length)
+		writeJson(SOURCED, [...new Set([...readJson<string[]>(SOURCED, []), ...merged])]);
 	const ok = hasSportValues();
 	queue = queue.map((q) =>
 		q.status === 'blocked' && ok(q.sport, q.gender) ? { ...q, status: 'queued' } : q
@@ -394,6 +406,17 @@ if (opt['refresh-active']) {
 
 const verifiedBefore = new Set(queue.filter((q) => q.status === 'verified').map((q) => q.slug));
 if (!opt['no-find']) await find();
+if (opt['source-sports']) {
+	// Resumable: rows sourced by an earlier (interrupted) run are skipped.
+	const done = new Set(readJson<string[]>(SOURCED, []));
+	await scoreSports(
+		loadDataset()
+			.sports.flatMap((s) =>
+				(['m', 'f'] as const).filter((g) => s.values[g]).map((gender) => ({ sport: s.id, gender }))
+			)
+			.filter((t) => !done.has(`${t.sport}:${t.gender}`))
+	);
+}
 await scoreSports();
 await research();
 // Candidates whose sport turned out to be missing: score it, then research them too.

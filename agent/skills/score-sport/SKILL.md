@@ -32,7 +32,10 @@ to the others.
 
 1. **Write one sport object** in the same shape as the entries in `data/sports.json`, with only the
    requested gender under `values`.
-   - If the sport already exists, copy its `id`, `name`, `category`, `regional` and `notes`.
+   - If the sport already exists, copy its `id`, `name`, `category`, `regional` and `notes`, and
+     **research all three values again** against the current rubric. Treat the old numbers as a
+     starting point only: the definitions may have changed since they were written (practitioners
+     now counts organized participation only).
    - If it is new, set:
      - `id`
      - `name` in en and sv (the Swedish sport name in normal use)
@@ -45,6 +48,8 @@ to the others.
    - Use `confidence: "sourced"` only when the sources support the number. Otherwise use
      `"estimate"` with an honest basis.
    - Federation marketing figures ("450 million players") are upper bounds, not values.
+   - Practitioners: count organized participants (rubric "Sport values"), the same way for every
+     sport. Write in `basis` what was counted, e.g. "IIHF registered players 2024".
 3. If this gender **doesn't exist at a competitive world level** for this sport (e.g. women's
    American football), write nothing and report `failed` with that reason.
 

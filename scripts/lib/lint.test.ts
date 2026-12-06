@@ -21,6 +21,22 @@ describe('lintAthlete', () => {
 		expect(lintAthlete(good)).toEqual([]);
 	});
 
+	it('flags careers over 25 years unless a note explains them', () => {
+		const long = { ...good, career: { start: 1953, end: 2009 } };
+		expect(lintAthlete(long)).toEqual([expect.stringContaining('career spans 56 years')]);
+		const explained = {
+			...long,
+			career: {
+				...long.career,
+				note: { en: 'Won majors across five decades.', sv: 'Vann majors under fem decennier.' }
+			}
+		};
+		expect(lintAthlete(explained)).toEqual([]);
+		const active = { ...good, career: { start: 2000, end: null } };
+		expect(lintAthlete(active, 2026)).toEqual([expect.stringContaining('career spans 26 years')]);
+		expect(lintAthlete(active, 2025)).toEqual([]);
+	});
+
 	it('flags summaries that are too short, too long or mention rank positions', () => {
 		const short = { ...good, summary: { en: 'Very good.', sv: good.summary.sv } };
 		expect(lintAthlete(short)).toEqual([expect.stringContaining('summary.en has 2 words')]);

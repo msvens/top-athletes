@@ -103,7 +103,9 @@ export const Athlete = z
 			.object({
 				start: z.number().int().min(1850),
 				/** null = still active */
-				end: z.number().int().min(1850).nullable()
+				end: z.number().int().min(1850).nullable(),
+				/** Why the years at the elite level really span more than 25 (rubric "Career"). */
+				note: Text.optional()
 			})
 			.strict(),
 		scores: z

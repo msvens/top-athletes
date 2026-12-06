@@ -21,6 +21,13 @@ every batch. When the rubric changes, re-check the anchor athletes first.
 - Mononyms keep their single name (`pele`, `marta`).
 - `countries`: the IOC codes the athlete competed for, **oldest first**. The ranking shows only the
   last one; the athlete page shows them all (`URS`, `RUS`; `NGR`, `USA`).
+- `career`: the years at the **elite level** of the sport: first and last season competing for
+  the top titles. Senior tours, exhibitions, legends events, comebacks below the elite level and
+  club play after the international career has ended don't count. `end` is null only if the
+  athlete still competes at that level.
+- **Red line:** a career over 25 years is almost always mis-dated, and `pnpm data:check` flags it.
+  Shorten it, or, if the athlete really was elite that long (Ronnie O'Sullivan, Isabell Werth), add
+  `career.note`: one sentence (≤25 words) saying why.
 
 ## Summary
 

@@ -83,6 +83,11 @@
 				{/each}
 				<span>· {t.athlete.career} {a.career.start}–{a.career.end ?? t.athlete.active}</span>
 			</p>
+			{#if a.career.note}
+				<p class="mt-1 text-xs text-neutral-500 dark:text-neutral-400">
+					{localize(a.career.note, data.lang)}
+				</p>
+			{/if}
 			<p class="mt-3 text-lg font-semibold">
 				{format(t.athlete.rank, { rank: data.rank, n: data.of })}
 			</p>

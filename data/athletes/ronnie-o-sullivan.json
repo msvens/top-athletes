@@ -11,7 +11,11 @@
 	"countries": ["GBR"],
 	"career": {
 		"start": 1992,
-		"end": null
+		"end": null,
+		"note": {
+			"en": "Won major titles from 1993 into the 2020s, including world titles in 2001 and 2022, and still competes at the top.",
+			"sv": "Har vunnit stora titlar från 1993 in på 2020-talet, däribland VM-titlar 2001 och 2022, och tävlar fortfarande i toppen."
+		}
 	},
 	"scores": {
 		"peak": {

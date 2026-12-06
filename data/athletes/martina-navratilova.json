@@ -3,15 +3,19 @@
 	"slug": "martina-navratilova",
 	"name": "Martina Navratilova",
 	"summary": {
-		"en": "18 Grand Slam singles titles, a record nine at Wimbledon, and an 86–1 season in 1983, in women's tennis, the best-paid women's sport. Her prime came in a narrower field than today's tour.",
-		"sv": "18 Grand Slam-titlar i singel, rekordmånga nio i Wimbledon, och 86–1 säsongen 1983, i damtennisen, den bäst betalda damidrotten. Hennes storhetstid kom dock i ett smalare fält än dagens tour."
+		"en": "18 Grand Slam singles titles, a record nine at Wimbledon, and an 86–1 season in 1983, in women's tennis, the best-paid women's sport, played seriously in over a hundred countries.",
+		"sv": "18 Grand Slam-titlar i singel, rekordmånga nio i Wimbledon och 86–1 under säsongen 1983, i damtennisen, den bäst betalda damidrotten, som utövas på allvar i över hundra länder."
 	},
 	"sport": "tennis",
 	"gender": "f",
 	"countries": ["TCH", "USA"],
 	"career": {
 		"start": 1975,
-		"end": 2006
+		"end": 2006,
+		"note": {
+			"en": "Singles until 1994, then Grand Slam doubles titles until the 2006 US Open mixed doubles at 49.",
+			"sv": "Spelade singel till 1994 och vann därefter Grand Slam-titlar i dubbel fram till mixedtiteln i US Open 2006, vid 49 års ålder."
+		}
 	},
 	"scores": {
 		"peak": {

@@ -11,7 +11,11 @@
 	"countries": ["CAN"],
 	"career": {
 		"start": 1946,
-		"end": 1980
+		"end": 1980,
+		"note": {
+			"en": "26 NHL and six WHA seasons; top five in NHL scoring 20 years running and WHA MVP at 46.",
+			"sv": "26 säsonger i NHL och sex i WHA; topp fem i NHL:s poängliga 20 år i rad och WHA:s mest värdefulla spelare vid 46 års ålder."
+		}
 	},
 	"scores": {
 		"peak": {

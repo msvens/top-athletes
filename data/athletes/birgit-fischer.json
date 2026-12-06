@@ -11,7 +11,11 @@
 	"countries": ["GDR", "GER"],
 	"career": {
 		"start": 1978,
-		"end": 2005
+		"end": 2005,
+		"note": {
+			"en": "Won world titles from 1978 and Olympic gold from 1980 to 2004, with world medals into 2005.",
+			"sv": "Vann VM-titlar från 1978 och OS-guld från 1980 till 2004, med VM-medaljer ända in i 2005."
+		}
 	},
 	"scores": {
 		"peak": {

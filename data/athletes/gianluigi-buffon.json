@@ -3,15 +3,19 @@
 	"slug": "gianluigi-buffon",
 	"name": "Gianluigi Buffon",
 	"summary": {
-		"en": "A World Cup winner, ten Serie A titles and 176 Italy caps across a 28-year career, in the world's biggest and richest sport. As a goalkeeper, his peak dominance is harder to stand out with.",
-		"sv": "VM-guld, tio Serie A-titlar och 176 landskamper för Italien under en 28 år lång karriär, i världens största och rikaste idrott. Som målvakt är det svårare för honom att sticka ut med sin toppnivå."
+		"en": "A World Cup winner, ten Serie A titles and 176 Italy caps over two decades at the top, in the world's biggest and richest sport. As a goalkeeper, his peak dominance is harder to stand out with.",
+		"sv": "Världsmästare, tio Serie A-titlar och 176 landskamper för Italien under två decennier i toppen, i världens största och rikaste idrott. Som målvakt har han svårare att utmärka sig genom dominans på toppen."
 	},
 	"sport": "football",
 	"gender": "m",
 	"countries": ["ITA"],
 	"career": {
 		"start": 1995,
-		"end": 2023
+		"end": 2021,
+		"note": {
+			"en": "Serie A debut in 1995 to his last Juventus season in 2021; the later Serie B years at Parma are excluded.",
+			"sv": "Från Serie A-debuten 1995 till den sista säsongen i Juventus 2021; de senare åren i Serie B med Parma är inte medräknade."
+		}
 	},
 	"scores": {
 		"peak": {

@@ -10,8 +10,8 @@
 	"gender": "f",
 	"countries": ["GBR"],
 	"career": {
-		"start": 1957,
-		"end": 1986
+		"start": 1959,
+		"end": 1973
 	},
 	"scores": {
 		"peak": {
@@ -24,8 +24,8 @@
 		"longevity": {
 			"value": 96,
 			"rationale": {
-				"en": "Best British all-rounder for 25 straight years and winning national titles for almost three decades.",
-				"sv": "British Best All-Rounder 25 år i rad och nationella mästartitlar under nästan tre decennier."
+				"en": "World championship medals from 1959 to 1973, and British Best All-Rounder for 25 straight years.",
+				"sv": "VM-medaljer från 1959 till 1973 och British Best All-Rounder 25 år i rad."
 			}
 		},
 		"fieldDepth": {

@@ -11,7 +11,11 @@
 	"countries": ["ENG"],
 	"career": {
 		"start": 1865,
-		"end": 1908
+		"end": 1899,
+		"note": {
+			"en": "Elite from his teens in the 1860s, he still scored 1,000 runs in May 1895 aged 46 and played his last Test in 1899.",
+			"sv": "I eliten sedan tonåren på 1860-talet; han gjorde fortfarande 1 000 runs i maj 1895 vid 46 års ålder och spelade sin sista testmatch 1899."
+		}
 	},
 	"scores": {
 		"peak": {

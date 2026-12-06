@@ -11,7 +11,11 @@
 	"countries": ["GBR"],
 	"career": {
 		"start": 1996,
-		"end": 2024
+		"end": 2024,
+		"note": {
+			"en": "Olympic classes from 1996 to 2012, then a top-level America's Cup and SailGP helmsman until 2024.",
+			"sv": "OS-klasser från 1996 till 2012, därefter rorsman på toppnivå i America's Cup och SailGP fram till 2024."
+		}
 	},
 	"scores": {
 		"peak": {

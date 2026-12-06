@@ -10,8 +10,12 @@
 	"gender": "m",
 	"countries": ["USA"],
 	"career": {
-		"start": 1934,
-		"end": 1979
+		"start": 1936,
+		"end": 1965,
+		"note": {
+			"en": "Won PGA Tour events from 1936 to 1965, finishing as the oldest Tour winner at 52.",
+			"sv": "Vann tävlingar på PGA-touren från 1936 till 1965 och blev till slut tourens äldste segrare, 52 år gammal."
+		}
 	},
 	"scores": {
 		"peak": {

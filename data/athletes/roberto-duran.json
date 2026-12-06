@@ -3,19 +3,19 @@
 	"slug": "roberto-duran",
 	"name": "Roberto Durán",
 	"summary": {
-		"en": "Widely rated the greatest lightweight ever, then beat Sugar Ray Leonard at welterweight, winning titles in four divisions, in a sport fought in many nations with big purses for stars.",
-		"sv": "Av många ansedd som den bäste lättviktaren genom tiderna, slog sedan Sugar Ray Leonard i weltervikt och tog titlar i fyra viktklasser, i en sport som utövas i många länder och ger stjärnorna stora prispengar."
+		"en": "Widely rated the greatest lightweight ever, then beat Sugar Ray Leonard and won titles in four divisions. Boxing reaches many nations and pays its stars well, but has a modest player pool.",
+		"sv": "Räknas av många som den främste lättviktaren genom tiderna, slog sedan Sugar Ray Leonard och vann titlar i fyra viktklasser. Boxningen når många nationer och betalar sina stjärnor väl, men har en blygsam bredd av utövare."
 	},
 	"sport": "boxing",
 	"gender": "m",
 	"countries": ["PAN"],
 	"career": {
 		"start": 1968,
-		"end": 2001
+		"end": 1989
 	},
 	"scores": {
 		"peak": {
-			"value": 93,
+			"value": 89,
 			"rationale": {
 				"en": "Ruled lightweight for six and a half years with twelve defences, then moved up and beat Leonard.",
 				"sv": "Härskade i lättvikt i sex och ett halvt år med tolv titelförsvar, gick sedan upp i vikt och slog Leonard."

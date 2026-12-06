@@ -14,8 +14,8 @@
 	"gender": "f",
 	"countries": ["GER"],
 	"career": {
-		"start": 1988,
-		"end": 2022
+		"start": 1992,
+		"end": 2017
 	},
 	"scores": {
 		"peak": {
@@ -28,8 +28,8 @@
 		"longevity": {
 			"value": 97,
 			"rationale": {
-				"en": "Won Olympic medals from 1992 to 2006 and kept skating at Olympic level until 2022.",
-				"sv": "Tog OS-medaljer från 1992 till 2006 och fortsatte att åka på OS-nivå till 2022."
+				"en": "Won Olympic medals from 1992 to 2006 and world championship medals until 2017, and skated an eighth Olympics in 2022.",
+				"sv": "Tog OS-medaljer från 1992 till 2006 och VM-medaljer fram till 2017, och åkte sitt åttonde OS 2022."
 			}
 		},
 		"fieldDepth": {

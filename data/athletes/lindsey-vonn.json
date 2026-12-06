@@ -11,7 +11,11 @@
 	"countries": ["USA"],
 	"career": {
 		"start": 2000,
-		"end": null
+		"end": null,
+		"note": {
+			"en": "Retired in 2019, then returned in 2024 and won World Cup downhills again in the 2025–26 season.",
+			"sv": "Slutade 2019, men gjorde comeback 2024 och vann åter störtlopp i världscupen säsongen 2025/26."
+		}
 	},
 	"scores": {
 		"peak": {

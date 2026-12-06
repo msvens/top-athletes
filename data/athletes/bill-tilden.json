@@ -3,22 +3,22 @@
 	"slug": "bill-tilden",
 	"name": "Bill Tilden",
 	"summary": {
-		"en": "Ten Grand Slam titles and world No. 1 every year from 1920 to 1925, with a 98-match winning streak. Tennis is played in many countries and pays well, though he competed long before the money arrived.",
-		"sv": "Tio Grand Slam-titlar och världsetta varje år från 1920 till 1925, med en segersvit på 98 matcher. Tennis spelas i många länder och ger bra betalt, men han tävlade långt innan pengarna kom."
+		"en": "Ten Grand Slam titles and world No. 1 every year from 1920 to 1925. Tennis is played in many countries and pays well, though he competed long before the money arrived.",
+		"sv": "Tio Grand Slam-titlar och världsetta varje år från 1920 till 1925. Tennis spelas i många länder och ger bra betalt, men han tävlade långt innan pengarna kom."
 	},
 	"sport": "tennis",
 	"gender": "m",
 	"countries": ["USA"],
 	"career": {
 		"start": 1918,
-		"end": 1946
+		"end": 1935
 	},
 	"scores": {
 		"peak": {
 			"value": 93,
 			"rationale": {
-				"en": "Six straight years as world No. 1, a 98-match winning streak and six US titles in a row, in a small early field.",
-				"sv": "Sex raka år som världsetta, en segersvit på 98 matcher och sex amerikanska titlar i rad, i en tidig era med litet startfält."
+				"en": "Six straight years as world No. 1, a winning streak of over 90 matches and six US titles in a row, in a small early field.",
+				"sv": "Världsetta sex år i rad, en segersvit på över 90 matcher och sex raka amerikanska titlar, i en tidig era med litet startfält."
 			}
 		},
 		"longevity": {

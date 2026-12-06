@@ -11,7 +11,11 @@
 	"countries": ["USA"],
 	"career": {
 		"start": 1992,
-		"end": null
+		"end": 2023,
+		"note": {
+			"en": "Over 700 weeks in the world top ten, majors from 2004 to 2021 and runner-up at the 2023 Masters.",
+			"sv": "Över 700 veckor bland världens tio bästa, majorsegrar från 2004 till 2021 och en andraplats i The Masters 2023."
+		}
 	},
 	"scores": {
 		"peak": {

@@ -11,7 +11,11 @@
 	"countries": ["DEN"],
 	"career": {
 		"start": 1948,
-		"end": 1988
+		"end": 1988,
+		"note": {
+			"en": "Won world titles from 1957 to 1981 and sailed at eight Olympics up to 1988.",
+			"sv": "Vann VM-titlar från 1957 till 1981 och seglade i åtta OS fram till 1988."
+		}
 	},
 	"scores": {
 		"peak": {

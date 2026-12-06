@@ -16,7 +16,8 @@
  *   --limit <n>         at most n new athletes this run (default: all that are needed)
  *   --concurrency <n>   parallel skill runs (default 8)
  *   --recalibrate       calibrate every sport, not just those that gained athletes
- *   --recheck           send every athlete that fails a lint (data:check) back to the verifier
+ *   --recheck           send every athlete that fails data:check (incl. the Wikidata checks) back
+ *                       to the verifier
  *   --refresh-active    also re-research active athletes not researched for six months
  *   --no-find           only work through what is already queued
  *   --model <m>         model for the skill runs (default: Claude Code's default)
@@ -33,7 +34,8 @@ import { Sport, Sports } from '../src/lib/model/schema';
 import { coverage, coverageText } from './lib/coverage';
 import { loadDataset } from './lib/data';
 import { slugify } from '../src/lib/model/slug';
-import { lintAthlete, untranslated } from './lib/lint';
+import { lintAgainstWikidata, lintAthlete, untranslated } from './lib/lint';
+import { peopleByIds } from './lib/wikidata';
 import {
 	afterResearch,
 	batchResults,
@@ -316,10 +318,15 @@ async function verify() {
  * reported.
  */
 async function recheck() {
+	// The Wikidata facts (birth and death years, labels) are fetched once for the whole run.
+	const people = await peopleByIds(loadDataset().athletes.map((a) => a.athlete.id));
 	const failing = () =>
 		loadDataset()
 			.athletes.map((a) => a.athlete)
-			.filter((a) => lintAthlete(a).length > 0)
+			.filter((a) => {
+				const person = people.get(a.id);
+				return lintAthlete(a).length > 0 || (person && lintAgainstWikidata(a, person).length > 0);
+			})
 			.map((a) => a.slug);
 	const todo = failing();
 	if (todo.length === 0) return;

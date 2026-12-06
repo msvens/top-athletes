@@ -32,9 +32,10 @@ Read:
 
 1. **Fetch the English Wikipedia article once** (`wikipedia.en` in the file). Check that the career
    years, the achievements and the summary's claims agree with it.
-   - **Career** means years at the elite level (rubric "Identity"). Over 25 years is almost always
-     wrong: cut senior tours, exhibitions and late comebacks. Keep a longer span only with a
-     `career.note` saying why.
+   - **Career** means years at the elite level (rubric "Identity"). Over 25 years, or ending after
+     age 45, is almost always wrong: cut senior tours, exhibitions and late comebacks. Keep it
+     only with a `career.note` saying why (a real late title, such as Nicklaus's 1986 Masters).
+     `pnpm data:check <slug> --network` checks the age.
      The infobox's "years active" is not the elite career: it often includes veteran or senior
      events and late club play. Check the years against the athlete's top-level results.
 2. **Check the scores** against the bands and the anchors. The most common error is an inflated

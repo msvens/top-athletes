@@ -89,6 +89,17 @@ describe('nameMatches', () => {
 		).toBe(true);
 	});
 
+	it('accepts the English Wikipedia title when the Wikidata label is vandalised', () => {
+		const vandalised = { label: 'Niki pls', aliases: [], wikipedia: { en: 'Niki Lauda' } };
+		expect(nameMatches('Niki Lauda', vandalised)).toBe(true);
+		const disambiguated = {
+			label: 'x',
+			aliases: [],
+			wikipedia: { en: 'Ronaldo (Brazilian footballer)' }
+		};
+		expect(nameMatches('Ronaldo', disambiguated)).toBe(true);
+	});
+
 	it('rejects a different person', () => {
 		expect(nameMatches('Serena Williams', { label: 'Venus Williams', aliases: [] })).toBe(false);
 	});

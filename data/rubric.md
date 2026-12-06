@@ -28,6 +28,9 @@ every batch. When the rubric changes, re-check the anchor athletes first.
 - **Red line:** a career over 25 years is almost always mis-dated, and `pnpm data:check` flags it.
   Shorten it, or, if the athlete really was elite that long (Ronnie O'Sullivan, Isabell Werth), add
   `career.note`: one sentence (≤25 words) saying why.
+- **Age check** (`pnpm data:check --network`, birth year from Wikidata): a career starting before
+  12 is impossible, and one ending after 45 needs `career.note` (Nicklaus won the 1986 Masters at
+  46; most such spans are veteran or senior events). A career can't end after the athlete died.
 
 ## Summary
 

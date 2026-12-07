@@ -16,6 +16,8 @@
  *   --limit <n>         at most n new athletes this run (default: all that are needed)
  *   --concurrency <n>   parallel skill runs (default 8)
  *   --recalibrate       calibrate every sport, not just those that gained athletes
+ *   --rewrite-texts     rewrite summaries (and field-depth rationales) that explain a rank through
+ *                       the sport; the check in data:check is the to-do list
  *   --source-sports     research the values of every sport x gender again (after a rubric change)
  *   --recheck           send every athlete that fails data:check (incl. the Wikidata checks) back
  *                       to the verifier
@@ -35,7 +37,13 @@ import { Sport, Sports } from '../src/lib/model/schema';
 import { coverage, coverageText } from './lib/coverage';
 import { loadDataset } from './lib/data';
 import { slugify } from '../src/lib/model/slug';
-import { lintAgainstWikidata, lintAthlete, untranslated, untranslatedSport } from './lib/lint';
+import {
+	lintAgainstWikidata,
+	lintAthlete,
+	sportFactorWord,
+	untranslated,
+	untranslatedSport
+} from './lib/lint';
 import { peopleByIds } from './lib/wikidata';
 import {
 	afterResearch,
@@ -68,6 +76,7 @@ const MAX_TURNS: Record<string, number> = {
 	'research-athlete': 120,
 	'verify-athlete': 80,
 	'calibrate-sport': 60,
+	'rewrite-summary': 60,
 	translate: 60
 };
 
@@ -84,6 +93,7 @@ const { values: opt } = parseArgs({
 		recalibrate: { type: 'boolean', default: false },
 		recheck: { type: 'boolean', default: false },
 		'source-sports': { type: 'boolean', default: false },
+		'rewrite-texts': { type: 'boolean', default: false },
 		'refresh-active': { type: 'boolean', default: false },
 		'no-find': { type: 'boolean', default: false },
 		model: { type: 'string' },
@@ -357,6 +367,32 @@ async function recheck() {
 	if (left.length) run.failures.push(`recheck: still failing a lint: ${left.join(', ')}`);
 }
 
+/** Batch size for rewrite-summary: no web research, so a run handles more athletes. */
+const REWRITE_BATCH = 10;
+
+/**
+ * Summaries and field-depth rationales that explain a rank through the sport (rubric "Summary")
+ * are rewritten from the files alone. Resumable: the check itself is the to-do list.
+ */
+async function rewriteTexts() {
+	const todo = loadDataset()
+		.athletes.map((a) => a.athlete)
+		.filter(
+			(a) =>
+				sportFactorWord(a.summary.en, 'summary') ||
+				sportFactorWord(a.scores.fieldDepth.rationale.en, 'fieldDepth')
+		)
+		.map((a) => a.slug);
+	if (todo.length === 0) return;
+	console.log(`rewrite: ${todo.length} athletes in batches of ${REWRITE_BATCH}`);
+	if (dryRun) return;
+	await pool(chunk(todo, REWRITE_BATCH), async (slugs) => {
+		const res = await skill('rewrite-summary', slugs.join(' '));
+		if (parseResult(res.text)?.status !== 'rewritten')
+			run.failures.push(`rewrite-summary ${slugs.join(' ')}`);
+	});
+}
+
 /**
  * Add Swedish to every text that lacks it: athlete texts (new, verified or calibrated) in
  * parallel, then sports' value notes one batch at a time, since every sport is in sports.json.
@@ -440,6 +476,7 @@ if (queue.some((q) => q.status === 'blocked')) {
 }
 await verify();
 if (opt.recheck) await recheck();
+if (opt['rewrite-texts']) await rewriteTexts();
 
 const newlyVerified = queue.filter((q) => q.status === 'verified' && !verifiedBefore.has(q.slug));
 await calibrate(

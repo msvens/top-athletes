@@ -3,8 +3,8 @@
 	"slug": "imran-khan",
 	"name": "Imran Khan",
 	"summary": {
-		"en": "362 Test wickets at 22.81 and 3,807 runs, then led Pakistan to the 1992 World Cup. Cricket has a large player pool and good pay, but few nations play it seriously, which holds him back.",
-		"sv": "362 wickets och 3 807 runs i testcricket, med ett bowlingsnitt på 22,81, och därefter kapten när Pakistan vann VM 1992. Cricket har många utövare och bra betalt, men få nationer spelar på allvar, vilket håller honom tillbaka."
+		"en": "362 Test wickets at 22.81 and 3,807 runs, then captained Pakistan to the 1992 World Cup. The world's most feared fast bowler of the early 1980s and one of cricket's great all-rounders.",
+		"sv": "362 wickets i testcricket med snittet 22,81 och 3 807 runs, och därefter kapten när Pakistan vann VM 1992. Världens mest fruktade snabba bowlare i början av 1980-talet och en av crickets stora allrounder."
 	},
 	"sport": "cricket",
 	"discipline": {
@@ -35,8 +35,8 @@
 		"fieldDepth": {
 			"value": 62,
 			"rationale": {
-				"en": "Only seven or eight Test nations, semi-professional pay for much of it, and South Africa isolated throughout.",
-				"sv": "Bara sju eller åtta testnationer, halvprofessionella villkor under stora delar av tiden och Sydafrika isolerat hela perioden."
+				"en": "Only seven or eight Test nations, with South Africa isolated throughout.",
+				"sv": "Bara sju eller åtta testnationer, och Sydafrika var isolerat hela perioden."
 			}
 		},
 		"culturalImpact": {

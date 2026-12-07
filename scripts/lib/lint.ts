@@ -11,6 +11,18 @@ export const SUMMARY_WORDS = { min: 10, max: 45 };
 /** One short sentence per score (rubric). */
 export const RATIONALE_MAX_WORDS = 30;
 /** Careers at the elite level longer than this are almost always mis-dated (rubric "Career"). */
+/**
+ * Words that explain a rank through the sport rather than the athlete (rubric "Summary": texts
+ * are lever-neutral). Money words also have no place in a field-depth rationale.
+ */
+const MONEY_WORDS = /\b(money|prize|paid|pays?|earn\w*|salar\w*|lucrative|commercial\w*|purse)\b/i;
+const REACH_WORDS = /\b(player pool|pool|reach|nations|niche|regional|global\w*|TV|television)\b/i;
+
+export function sportFactorWord(text: string, field: 'summary' | 'fieldDepth'): string | null {
+	const m = MONEY_WORDS.exec(text) ?? (field === 'summary' ? REACH_WORDS.exec(text) : null);
+	return m ? m[0] : null;
+}
+
 export const CAREER_MAX_YEARS = 25;
 /** Youngest plausible start and oldest plausible end of an elite career, by birth year. */
 export const CAREER_AGE = { minStart: 12, maxEnd: 45 };
@@ -72,6 +84,18 @@ export function lintAthlete(a: Athlete, now = new Date().getFullYear()): string[
 				`summary.${lang} mentions a rank position; the ranking moves (rubric "Summary")`
 			);
 		}
+	}
+	const summaryWord = sportFactorWord(a.summary.en, 'summary');
+	if (summaryWord) {
+		problems.push(
+			`summary.en mentions "${summaryWord}": summaries are lever-neutral, about the athlete's dominance only, never the sport's pool, reach or money (rubric "Summary")`
+		);
+	}
+	const depthWord = sportFactorWord(a.scores.fieldDepth.rationale.en, 'fieldDepth');
+	if (depthWord) {
+		problems.push(
+			`scores.fieldDepth.rationale.en mentions "${depthWord}": field depth is about the competition, never money (rubric "Field depth")`
+		);
 	}
 	for (const [k, s] of Object.entries(a.scores)) {
 		const n = words(s.rationale.en);

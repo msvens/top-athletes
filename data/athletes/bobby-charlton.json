@@ -3,8 +3,8 @@
 	"slug": "bobby-charlton",
 	"name": "Bobby Charlton",
 	"summary": {
-		"en": "Won the 1966 World Cup and Ballon d'Or, then the 1968 European Cup, in the sport with the most players, nations and money. A peak shared with Eusébio and Best keeps him below the very top.",
-		"sv": "Vann VM-guld och Ballon d'Or 1966 och sedan Europacupen 1968, i idrotten med flest utövare, flest nationer och mest pengar. Att han delade toppen med Eusébio och Best håller honom strax under de allra största."
+		"en": "Won the 1966 World Cup and Ballon d'Or, then the 1968 European Cup. One of England's greatest players, though he shared his era's top with Eusébio and Best.",
+		"sv": "Vann VM-guld och Ballon d'Or 1966 och därefter Europacupen 1968. En av Englands största spelare genom tiderna, även om han delade sin tids topp med Eusébio och Best."
 	},
 	"sport": "football",
 	"gender": "m",
@@ -31,8 +31,8 @@
 		"fieldDepth": {
 			"value": 70,
 			"rationale": {
-				"en": "A 1960s field centred on Europe and South America, with modest money and few strong nations.",
-				"sv": "1960-talets konkurrens var centrerad till Europa och Sydamerika, med blygsamma pengar och få starka nationer."
+				"en": "A 1960s field centred on Europe and South America, with few strong nations.",
+				"sv": "Konkurrens på 1960-talet med tyngdpunkten i Europa och Sydamerika och få starka nationer."
 			}
 		},
 		"culturalImpact": {

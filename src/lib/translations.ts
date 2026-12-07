@@ -181,6 +181,11 @@ export interface Translations {
 		scores: string;
 		sport: string;
 		sportHelp: string;
+		/** `{rank}` at the visitor's (customised) settings. */
+		atYourSettings: string;
+		/** `{sport}`, `{factor}` (e.g. ×0.89). */
+		factorLine: string;
+		notCounted: string;
 		achievements: string;
 		source: string;
 		wikipedia: string;
@@ -411,6 +416,9 @@ const en: Translations = {
 		scores: 'How dominant',
 		sport: 'How far the sport reaches',
 		sportHelp: 'Measured for the sport and gender, the same for every athlete in it.',
+		atYourSettings: '#{rank} at your settings',
+		factorLine: "At your settings, {sport} multiplies the athlete's score by {factor}.",
+		notCounted: 'not counted at your settings',
 		achievements: 'Achievements',
 		source: 'source',
 		wikipedia: 'Wikipedia',
@@ -643,6 +651,9 @@ const sv: Translations = {
 		scores: 'Hur dominant',
 		sport: 'Hur långt idrotten når',
 		sportHelp: 'Mäts för idrotten och könet, lika för alla idrottare i den.',
+		atYourSettings: 'Nr {rank} med dina inställningar',
+		factorLine: 'Med dina inställningar multiplicerar {sport} idrottarens poäng med {factor}.',
+		notCounted: 'räknas inte med dina inställningar',
 		achievements: 'Meriter',
 		source: 'källa',
 		wikipedia: 'Wikipedia',

@@ -63,7 +63,8 @@ Read the contract:
    - The scores `peak`, `longevity`, `fieldDepth` and `culturalImpact`, placed in the rubric bands
      and calibrated against the anchors. Each gets a rationale of **one short sentence
      (≤25 words)**. Use the full bands: most athletes here are great but not the greatest.
-   - `summary`: follow the rubric's Summary rules exactly (≤35 words).
+   - `summary`: follow the rubric's Summary rules exactly (≤35 words): lever-neutral, about
+     dominance only, never the sport's pool, reach or money.
    - `researched`: today's date.
 4. **Check:** run `pnpm data:check <slug> --network` and fix what it lists. If it still fails after
    two fixes, mark the athlete `failed`.

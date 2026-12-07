@@ -3,8 +3,8 @@
 	"slug": "eusebio",
 	"name": "Eusébio",
 	"summary": {
-		"en": "473 goals in 440 games for Benfica, the 1962 European Cup and the 1965 Ballon d'Or, in the sport with the most players, nations and money. He never won a World Cup, and played before TV money.",
-		"sv": "473 mål på 440 matcher för Benfica, Europacupen 1962 och Ballon d'Or 1965, i idrotten med flest utövare, nationer och mest pengar. Han vann aldrig VM och spelade före tv-pengarnas tid."
+		"en": "473 goals in 440 games for Benfica, the 1962 European Cup and the 1965 Ballon d'Or. One of the great goalscorers of the 1960s, though he never won a World Cup.",
+		"sv": "473 mål på 440 matcher för Benfica, Europacupen 1962 och Ballon d'Or 1965. En av 1960-talets stora målskyttar, även om han aldrig vann VM."
 	},
 	"sport": "football",
 	"gender": "m",
@@ -31,8 +31,8 @@
 		"fieldDepth": {
 			"value": 70,
 			"rationale": {
-				"en": "A 1960s field centred on Europe and South America, with limited player movement and money.",
-				"sv": "1960-talets konkurrens, koncentrerad till Europa och Sydamerika, med begränsad rörlighet för spelarna och begränsat med pengar."
+				"en": "A 1960s field centred on Europe and South America, with limited player movement between countries.",
+				"sv": "1960-talets konkurrens med tyngdpunkten i Europa och Sydamerika, och med begränsad rörlighet för spelare mellan länder."
 			}
 		},
 		"culturalImpact": {

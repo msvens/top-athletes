@@ -83,6 +83,9 @@ data.
 - **Sport values are per sport × gender**, stored in `data/sports.json` as raw numbers
   (`practitioners`, `nations`, `earnings`), each with a basis, sources and a `confidence`. They
   become P/B/E scores only through `src/lib/model/sportScores.ts`. Never store P/B/E per athlete.
+- **Written athlete texts are lever-neutral:** a summary describes the athlete's dominance, never
+  the sport's pool, reach or money (`data:check` flags it). Anything that depends on the settings
+  is computed on the page (`$lib/ranking/standing.ts`).
 - **Athlete scores** are `peak`, `longevity`, `fieldDepth` and `culturalImpact` (0–100, each
   with a rationale in English, Swedish optional). They are always relative to the athlete's own sport and gender, and
   judged against `data/rubric.md` and its anchor athletes.

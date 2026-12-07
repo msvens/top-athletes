@@ -3,8 +3,8 @@
 	"slug": "katinka-hosszu",
 	"name": "Katinka Hosszú",
 	"summary": {
-		"en": "Three Olympic golds in 2016 and nine world titles, once holding every individual medley world record at the same time. Swimming is contested by almost every nation, but it pays its stars little, which holds her back.",
-		"sv": "Tre OS-guld 2016 och nio VM-guld, och en gång innehavare av samtliga individuella världsrekord i medley på samma gång. Simning utövas på tävlingsnivå i nästan alla länder, men stjärnorna tjänar lite, vilket drar ner henne."
+		"en": "Three Olympic golds in 2016 and nine world titles, the first swimmer to hold all five individual medley world records at once. One of the greatest medley swimmers in history.",
+		"sv": "Tre OS-guld 2016 och nio VM-guld, och den första simmaren att samtidigt inneha världsrekorden på alla fem individuella medleydistanser. En av de största medleysimmarna genom tiderna."
 	},
 	"sport": "swimming",
 	"discipline": {
@@ -35,8 +35,8 @@
 		"fieldDepth": {
 			"value": 92,
 			"rationale": {
-				"en": "A modern, fully global and well-funded swimming field.",
-				"sv": "Modern, helt global och välfinansierad konkurrens i simningen."
+				"en": "A modern, fully global swimming field with deep competition from many nations.",
+				"sv": "Modern, helt global simkonkurrens med stor bredd från många länder."
 			}
 		},
 		"culturalImpact": {

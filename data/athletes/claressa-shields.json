@@ -3,8 +3,8 @@
 	"slug": "claressa-shields",
 	"name": "Claressa Shields",
 	"summary": {
-		"en": "Two Olympic golds, an unbeaten pro record and undisputed titles in three weight classes. Women's boxing has a small player pool, few nations and little money, which holds her back.",
-		"sv": "Två OS-guld, obesegrad som proffs och obestridd mästare i tre viktklasser. Damboxningen har få utövare, få nationer och lite pengar, vilket håller henne tillbaka."
+		"en": "Two Olympic golds, an unbeaten 19–0 pro record and undisputed titles in three weight classes. That record puts her among the greatest women's boxers of all time.",
+		"sv": "Två OS-guld, obesegrad som proffs med facit 19–0 och obestridda titlar i tre viktklasser. Det placerar henne bland de största kvinnliga boxarna genom tiderna."
 	},
 	"sport": "boxing",
 	"gender": "f",
@@ -31,8 +31,8 @@
 		"fieldDepth": {
 			"value": 55,
 			"rationale": {
-				"en": "Women's pro boxing is thin, with few genuine contenders in each division and small purses.",
-				"sv": "Konkurrensen i damernas proffsboxning är tunn, med få verkliga utmanare i varje viktklass och små prispengar."
+				"en": "Women's pro boxing is thin, with few genuine contenders in each division.",
+				"sv": "Konkurrensen i damernas proffsboxning är tunn, med få verkliga utmanare i varje viktklass."
 			}
 		},
 		"culturalImpact": {

@@ -3,8 +3,8 @@
 	"slug": "alfredo-di-stefano",
 	"name": "Alfredo Di Stéfano",
 	"summary": {
-		"en": "Led Real Madrid to the first five European Cups, scoring in every final, in the sport with the most players, nations and money. He never played at a World Cup.",
-		"sv": "Ledde Real Madrid till de fem första titlarna i Europacupen och gjorde mål i varje final, i idrotten med flest utövare, nationer och mest pengar. Han spelade aldrig i ett VM."
+		"en": "Led Real Madrid to the first five European Cups, scoring in every final, and won two Ballons d'Or. One of football's all-time greats, though he never played at a World Cup.",
+		"sv": "Ledde Real Madrid till de fem första titlarna i Europacupen, med mål i varje final, och vann Ballon d'Or två gånger. En av fotbollens största genom tiderna, trots att han aldrig spelade ett VM."
 	},
 	"sport": "football",
 	"gender": "m",
@@ -31,8 +31,8 @@
 		"fieldDepth": {
 			"value": 65,
 			"rationale": {
-				"en": "A 1950s field centred on Europe and South America, with limited television, money and international club competition.",
-				"sv": "1950-talets konkurrens var koncentrerad till Europa och Sydamerika, med begränsad tv-bevakning, lite pengar och få internationella klubbturneringar."
+				"en": "A 1950s field centred on Europe and South America, with little international club competition.",
+				"sv": "1950-talets konkurrens, koncentrerad till Europa och Sydamerika, med få internationella klubbtävlingar."
 			}
 		},
 		"culturalImpact": {

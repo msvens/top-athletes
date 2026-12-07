@@ -42,9 +42,8 @@ Read:
    peak: 95+ for someone who was not among the very few most dominant in their sport (see the
    rubric's Peak notes on multi-event sports).
 3. **Check the summary:**
-   - It follows the rubric: the achievement first, then the sport's pool, reach and money, and
-     only factors that count by default.
-   - It agrees with `data/sports.json`.
+   - It follows the rubric: lever-neutral, about dominance only. It never names the sport's
+     pool, reach, nations or money as what lifts or holds the athlete back.
 4. **Fix small things** in place: a wrong number, a score a band too high, a rule broken. When you
    change an English text, **delete its `sv`** so it is translated again. Then run
    `pnpm data:check <slug>`.

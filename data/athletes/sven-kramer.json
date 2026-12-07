@@ -3,8 +3,8 @@
 	"slug": "sven-kramer",
 	"name": "Sven Kramer",
 	"summary": {
-		"en": "A record nine World Allround titles and three straight Olympic 5000 m golds. Speed skating is raced in few nations for little money, which holds him back.",
-		"sv": "Rekordet nio VM-titlar allround och tre raka OS-guld på 5 000 m. Hastighetsåkning på skridskor utövas i få nationer och ger lite pengar, vilket håller honom tillbaka."
+		"en": "A record nine World Allround titles and three straight Olympic 5000 m golds. The dominant long-distance skater of his generation and among the greatest in the sport's history.",
+		"sv": "Rekordet nio VM-titlar allround och tre raka OS-guld på 5 000 m. Sin generations dominerande långdistansåkare och en av de största i sportens historia."
 	},
 	"sport": "speed-skating",
 	"gender": "m",
@@ -31,8 +31,8 @@
 		"fieldDepth": {
 			"value": 92,
 			"rationale": {
-				"en": "The modern professional field of the Dutch commercial teams, Norway, Korea, Russia and North America.",
-				"sv": "Modern, professionell konkurrens från de nederländska kommersiella stallen, Norge, Korea, Ryssland och Nordamerika."
+				"en": "A modern field led by the deep Dutch squads, with strong rivals from Norway, Korea, Russia and North America.",
+				"sv": "Modern konkurrens ledd av de breda nederländska trupperna, med starka rivaler från Norge, Sydkorea, Ryssland och Nordamerika."
 			}
 		},
 		"culturalImpact": {

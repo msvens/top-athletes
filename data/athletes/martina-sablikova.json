@@ -3,8 +3,8 @@
 	"slug": "martina-sablikova",
 	"name": "Martina Sáblíková",
 	"summary": {
-		"en": "Three Olympic golds and over a decade ruling the 3000 m and 5000 m, with five world allround titles. Speed skating is a small, regional sport with few nations and little money, which holds her back.",
-		"sv": "Tre OS-guld och över ett decennium som härskare på 3 000 m och 5 000 m, med fem VM-titlar i allround. Hastighetsåkning på skridskor är en liten, regional idrott med få nationer och lite pengar, vilket håller henne tillbaka."
+		"en": "Three Olympic golds, five world allround titles and the 3000 m and 5000 m world records. Over a decade ruling the long distances makes her one of the greatest women's distance skaters.",
+		"sv": "Tre OS-guld, fem VM-titlar i allround och världsrekorden på 3 000 m och 5 000 m. Mer än ett decenniums herravälde på långdistanserna gör henne till en av de största kvinnliga distansåkarna på skridskor."
 	},
 	"sport": "speed-skating",
 	"discipline": {
@@ -35,8 +35,8 @@
 		"fieldDepth": {
 			"value": 92,
 			"rationale": {
-				"en": "The modern, fully professional field of the Dutch commercial teams, Japan, Canada and Norway.",
-				"sv": "Modern, helt professionell konkurrens från de nederländska proffsstallen, Japan, Kanada och Norge."
+				"en": "A modern, open field led by the Netherlands, with strong rivals from Japan, Canada and Norway.",
+				"sv": "Modern, öppen konkurrens med Nederländerna i spetsen och starka rivaler från Japan, Kanada och Norge."
 			}
 		},
 		"culturalImpact": {

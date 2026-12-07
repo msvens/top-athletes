@@ -3,8 +3,8 @@
 	"slug": "ireen-wust",
 	"name": "Ireen Wüst",
 	"summary": {
-		"en": "Thirteen Olympic medals, the most of any speed skater, with gold at five straight Games. Speed skating is a small, regional sport with few nations and little money, which holds her back.",
-		"sv": "Tretton OS-medaljer, flest av alla skridskoåkare, med guld vid fem raka OS. Hastighetsåkning på skridskor är en liten, regional idrott med få nationer och lite pengar, vilket håller henne tillbaka."
+		"en": "Thirteen Olympic medals, the most of any speed skater, with gold at five straight Games. The most decorated Olympic speed skater ever and the sport's benchmark for longevity.",
+		"sv": "Tretton OS-medaljer, flest av alla i hastighetsåkning på skridskor, med guld vid fem raka spel. Den mest meriterade skridskoåkaren i OS-historien och sportens måttstock för lång karriär på toppnivå."
 	},
 	"sport": "speed-skating",
 	"discipline": {
@@ -35,8 +35,8 @@
 		"fieldDepth": {
 			"value": 92,
 			"rationale": {
-				"en": "The modern, fully professional field of the Dutch commercial teams, Japan, Norway, Czechia and North America.",
-				"sv": "Modern, helt professionell konkurrens med de nederländska kommersiella stallen, Japan, Norge, Tjeckien och Nordamerika."
+				"en": "A modern, open field led by the Netherlands, with strong rivals from Japan, Norway, Czechia and North America.",
+				"sv": "Modern, öppen konkurrens med Nederländerna i spetsen och starka rivaler från Japan, Norge, Tjeckien och Nordamerika."
 			}
 		},
 		"culturalImpact": {

@@ -3,8 +3,8 @@
 	"slug": "janja-garnbret",
 	"name": "Janja Garnbret",
 	"summary": {
-		"en": "Two Olympic golds, ten world titles and over 50 World Cup wins, including a perfect bouldering season. Climbing has many practitioners but few competing nations and tiny prize money, which holds her back.",
-		"sv": "Två OS-guld, tio VM-guld och över 50 världscupsegrar, däribland en perfekt säsong i bouldering. Klättring har många utövare men få tävlande nationer och mycket små prispengar, vilket håller henne tillbaka."
+		"en": "Two Olympic golds, ten world titles and over 50 World Cup wins, including a perfect bouldering season. The clearest dominance competition climbing has seen.",
+		"sv": "Två OS-guld, tio VM-titlar och över 50 världscupsegrar, däribland en perfekt säsong i bouldering. Den tydligaste dominans som tävlingsklättringen har sett."
 	},
 	"sport": "sport-climbing",
 	"gender": "f",
@@ -31,8 +31,8 @@
 		"fieldDepth": {
 			"value": 82,
 			"rationale": {
-				"en": "A professionalising young sport with strong Japanese, Korean and US rivals, but few nations and thin funding.",
-				"sv": "En ung idrott under professionalisering med starka rivaler från Japan, Sydkorea och USA, men få nationer och knapp finansiering."
+				"en": "A young, professionalising sport with strong Japanese, Korean and US rivals, but few nations competing seriously.",
+				"sv": "En ung sport på väg att professionaliseras, med starka rivaler från Japan, Sydkorea och USA men få nationer som satsar på allvar."
 			}
 		},
 		"culturalImpact": {

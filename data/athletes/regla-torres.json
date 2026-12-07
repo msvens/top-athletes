@@ -3,8 +3,8 @@
 	"slug": "regla-torres",
 	"name": "Regla Torres",
 	"summary": {
-		"en": "Three Olympic golds and two world titles with Cuba, and named the FIVB's best player of the 20th century. Volleyball has a broad base across many nations but modest pay, which holds her back.",
-		"sv": "Tre OS-guld och två VM-guld med Kuba, och utsedd av FIVB till 1900-talets bästa spelare. Volleybollen har en bred bas i många länder men blygsamma löner, vilket håller henne tillbaka."
+		"en": "Three Olympic golds with Cuba and two world titles, named MVP both times. The FIVB named her the best player of the 20th century.",
+		"sv": "Tre OS-guld med Kuba och två VM-guld, utsedd till MVP båda gångerna. FIVB utsåg henne till 1900-talets bästa spelare."
 	},
 	"sport": "volleyball",
 	"discipline": {
@@ -35,8 +35,8 @@
 		"fieldDepth": {
 			"value": 80,
 			"rationale": {
-				"en": "A strong 1990s field with China, Russia and Brazil, though fewer nations and less club money than today.",
-				"sv": "Stark konkurrens på 1990-talet med Kina, Ryssland och Brasilien, men färre nationer och mindre klubbpengar än i dag."
+				"en": "A strong 1990s field with China, Russia and Brazil, though fewer nations competed seriously than today.",
+				"sv": "Stark konkurrens på 1990-talet med Kina, Ryssland och Brasilien, även om färre nationer satsade på allvar än i dag."
 			}
 		},
 		"culturalImpact": {

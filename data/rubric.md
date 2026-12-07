@@ -34,30 +34,25 @@ every batch. When the rubric changes, re-check the anchor athletes first.
 
 ## Summary
 
-Every athlete has a `summary`, shown under their name in the ranking. Research writes it in
-English; the translate step adds the Swedish. It is the
-**reason for the ranking**, not a list of achievements. In one or two sentences it says:
+Every athlete has a `summary`, shown on their page. Research writes it in English; the translate
+step adds the Swedish. It is **lever-neutral**: it says only what does not change when a visitor
+moves the ranking's sliders. In one or two sentences:
 
 1. **What the athlete did, relative to their rivals**: the one or two achievements that best show
    their dominance (titles, records, margins, streaks).
-2. **How the sport and era place them** at default weights: the player pool, global reach and
-   money that lift or hold them back, and the era where relevant (pre-TV money).
-   - **Only credit factors that count by default.** Cultural impact and field depth are off by
-     default. They may appear as context ("a global icon"), never as what lifts or holds the
-     athlete back.
+2. **Where that puts them among their sport's all-time greats** ("the most decorated swimmer in
+   history", "the benchmark every sprinter is measured against").
+
+Never explain the rank through the sport: no player pool, global reach, nations, money, prize
+money, the TV era or cultural impact as what lifts or holds them back. Those depend on the
+visitor's settings, so the athlete page computes them (`pnpm data:check` flags such words).
 
 Rules:
 
-- Sport descriptions must agree with `data/sports.json` and use qualitative words ("the most
-  money", "modest prize money", "few nations"). No invented statistics about the sport, and no
-  rank positions ("rises to #3"), because the ranking moves.
-- Name what holds them back as plainly as what lifts them.
+- No rank positions ("rises to #3"): the ranking moves.
 - Plain language for a general reader, at most ~35 words per language.
-- Example: "23 Olympic golds, the most of any athlete, in a sport contested by almost every
-  nation. Swimming pays its stars little, which is what keeps him from the very top."
-
-The UI adds a computed "lifted by / held back by" line once a visitor changes the weights, so
-the summary only has to be right for the default ranking.
+- Example: "23 Olympic golds, the most of any athlete, and world records across four strokes. No
+  swimmer has come close to his peak in Beijing 2008."
 
 ## Athlete scores (0–100, each with a one-sentence rationale)
 
@@ -136,6 +131,9 @@ Lower it for:
 - split fields (pre-Open-era tennis, rival boxing bodies with no unification)
 - boycotts that removed the main rivals
 - a sport that was in its infancy
+
+The rationale describes the competition only, never money: field depth doesn't measure what the
+sport paid.
 
 | Band   | Meaning                                                                              |
 | ------ | ------------------------------------------------------------------------------------ |

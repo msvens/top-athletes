@@ -3,8 +3,8 @@
 	"slug": "ronaldo",
 	"name": "Ronaldo",
 	"summary": {
-		"en": "Two Ballons d'Or, three FIFA World Player awards and the 2002 World Cup with eight goals, in the sport with the most players, nations and money. Knee injuries cut short his time at the top.",
-		"sv": "Två Ballon d'Or, tre FIFA World Player-utmärkelser och VM-guldet 2002 med åtta mål, i idrotten med flest utövare, flest nationer och mest pengar. Knäskador förkortade hans tid på toppen."
+		"en": "Two Ballons d'Or, three FIFA World Player awards and the 2002 World Cup with eight goals. Among football's greatest centre-forwards at his peak, though knee injuries cut short his time at the top.",
+		"sv": "Två Ballon d'Or, tre utmärkelser som FIFA World Player och VM-guld 2002 med åtta mål. På sin höjdpunkt en av fotbollens främsta centerforwardar, även om knäskador förkortade hans tid i toppen."
 	},
 	"sport": "football",
 	"gender": "m",
@@ -31,8 +31,8 @@
 		"fieldDepth": {
 			"value": 96,
 			"rationale": {
-				"en": "A fully global, professional field after the Bosman ruling, slightly less wealthy and deep than today's game.",
-				"sv": "Helt global och professionell konkurrens efter Bosmandomen, något mindre penningstark och bred än dagens fotboll."
+				"en": "A fully global, professional field after the Bosman ruling, slightly less deep than today's game.",
+				"sv": "Helt global och professionell konkurrens efter Bosmandomen, med något mindre bredd än i dagens fotboll."
 			}
 		},
 		"culturalImpact": {

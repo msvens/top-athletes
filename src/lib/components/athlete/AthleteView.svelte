@@ -5,10 +5,11 @@
 	import Flag from '$lib/components/Flag.svelte';
 	import { localeOf } from '$lib/i18n';
 	import type { Athlete, Countries, Localized } from '$lib/model/schema';
-	import type { SportScores } from '$lib/model/sportScores';
 	import { localize } from '$lib/model/text';
 	import { countrySlug } from '$lib/ranking/countries';
+	import type { Standing } from '$lib/ranking/standing';
 	import { language } from '$lib/stores/language.svelte';
+	import { settings } from '$lib/stores/settings.svelte';
 	import { format, getTranslation } from '$lib/translations';
 
 	let {
@@ -16,11 +17,11 @@
 	}: {
 		data: {
 			athlete: Athlete;
-			/** Place and score in the default ranking, out of `of` athletes. */
-			rank: number;
+			/** Rank, score and the sport's multiplier at the visitor's settings. */
+			standing: Standing;
+			/** Number of athletes in the ranking. */
 			of: number;
-			total: number;
-			sport: { id: string; name: Localized; scores: SportScores };
+			sport: { id: string; name: Localized };
 			countries: Countries;
 		};
 	} = $props();
@@ -30,29 +31,27 @@
 	const a = $derived(data.athlete);
 	const countryName = (code: string) => data.countries[code]?.[lang] ?? code;
 
+	// Everything below that depends on the levers is computed from the visitor's settings; the
+	// written texts (summary, rationales) are lever-neutral by rule.
+	const w = $derived(settings.current.weights);
 	const scoreRows = $derived([
-		{ label: t.controls.peakBalance.peakLong, score: a.scores.peak },
-		{ label: t.controls.peakBalance.longevityLong, score: a.scores.longevity },
-		{ label: t.controls.fieldDepth.label, score: a.scores.fieldDepth },
-		{ label: t.controls.dimensions.C.label, score: a.scores.culturalImpact }
-	]);
-	const sportRows = $derived([
+		{ label: t.controls.peakBalance.peakLong, score: a.scores.peak, counted: w.D > 0 },
+		{ label: t.controls.peakBalance.longevityLong, score: a.scores.longevity, counted: w.D > 0 },
 		{
-			label: t.controls.dimensions.P.label,
-			help: t.controls.dimensions.P.help,
-			value: data.sport.scores.P
+			label: t.controls.fieldDepth.label,
+			score: a.scores.fieldDepth,
+			counted: settings.current.fieldDepth > 0
 		},
-		{
-			label: t.controls.dimensions.B.label,
-			help: t.controls.dimensions.B.help,
-			value: data.sport.scores.B
-		},
-		{
-			label: t.controls.dimensions.E.label,
-			help: t.controls.dimensions.E.help,
-			value: data.sport.scores.E
-		}
+		{ label: t.controls.dimensions.C.label, score: a.scores.culturalImpact, counted: w.C > 0 }
 	]);
+	const sportRows = $derived(
+		(['P', 'B', 'E'] as const).map((d) => ({
+			label: t.controls.dimensions[d].label,
+			help: t.controls.dimensions[d].help,
+			value: data.standing.values[d],
+			counted: w[d] > 0
+		}))
+	);
 	const researched = $derived(
 		new Date(a.researched).toLocaleDateString(localeOf(lang), { dateStyle: 'medium' })
 	);
@@ -110,10 +109,15 @@
 				</p>
 			{/if}
 			<p class="mt-3 text-lg font-semibold">
-				{format(t.athlete.rank, { rank: data.rank, n: data.of })}
+				{format(t.athlete.rank, { rank: data.standing.defaultRank, n: data.of })}
 			</p>
+			{#if !settings.isDefault}
+				<p class="font-semibold">
+					{format(t.athlete.atYourSettings, { rank: data.standing.rank })}
+				</p>
+			{/if}
 			<p class="text-sm text-neutral-500 tabular-nums dark:text-neutral-400">
-				{format(t.athlete.score, { score: data.total.toFixed(1) })}
+				{format(t.athlete.score, { score: data.standing.total.toFixed(1) })}
 			</p>
 		</div>
 	</header>
@@ -124,9 +128,14 @@
 		<h2 class="font-semibold">{t.athlete.scores}</h2>
 		<dl class="mt-3 space-y-4">
 			{#each scoreRows as row (row.label)}
-				<div>
+				<div class={row.counted ? '' : 'opacity-50'}>
 					<div class="flex items-baseline justify-between gap-4 text-sm">
-						<dt class="font-medium">{row.label}</dt>
+						<dt class="font-medium">
+							{row.label}
+							{#if !row.counted}
+								<span class="font-normal text-neutral-500">· {t.athlete.notCounted}</span>
+							{/if}
+						</dt>
 						<dd class="tabular-nums">{row.score.value}</dd>
 					</div>
 					{@render bar(row.score.value)}
@@ -140,12 +149,23 @@
 
 	<section class="mt-8">
 		<h2 class="font-semibold">{t.athlete.sport}</h2>
+		<p class="mt-1 text-sm">
+			{format(t.athlete.factorLine, {
+				sport: data.sport.name[lang],
+				factor: `×${data.standing.factor.toFixed(2)}`
+			})}
+		</p>
 		<p class="mt-1 text-sm text-neutral-500 dark:text-neutral-400">{t.athlete.sportHelp}</p>
 		<dl class="mt-3 space-y-4">
 			{#each sportRows as row (row.label)}
-				<div>
+				<div class={row.counted ? '' : 'opacity-50'}>
 					<div class="flex items-baseline justify-between gap-4 text-sm">
-						<dt class="font-medium">{row.label}</dt>
+						<dt class="font-medium">
+							{row.label}
+							{#if !row.counted}
+								<span class="font-normal text-neutral-500">· {t.athlete.notCounted}</span>
+							{/if}
+						</dt>
 						<dd class="tabular-nums">{Math.round(row.value)}</dd>
 					</div>
 					{@render bar(row.value)}

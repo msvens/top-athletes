@@ -3,8 +3,8 @@
 	"slug": "phil-mickelson",
 	"name": "Phil Mickelson",
 	"summary": {
-		"en": "Six majors and 45 PGA Tour wins, capped by the 2021 PGA Championship at 50, the oldest major winner. Golf pays richly, but fewer nations take it seriously, and Tiger Woods kept him second.",
-		"sv": "Sex majorsegrar och 45 segrar på PGA-touren, krönta av PGA Championship 2021 vid 50 års ålder, som äldste majorvinnare. Golfen betalar rikligt, men färre nationer satsar på allvar på den, och Tiger Woods höll honom kvar som tvåa."
+		"en": "Six majors and 45 PGA Tour wins, capped by the 2021 PGA Championship at 50, the oldest major winner. A great of his generation, but Tiger Woods kept him from world No. 1.",
+		"sv": "Sex majortitlar och 45 segrar på PGA-touren, med PGA Championship 2021 som kronan på verket när han vid 50 års ålder blev den äldste majorvinnaren någonsin. En av sin generations stora, men Tiger Woods stod i vägen för förstaplatsen på världsrankingen."
 	},
 	"sport": "golf",
 	"gender": "m",
@@ -35,8 +35,8 @@
 		"fieldDepth": {
 			"value": 95,
 			"rationale": {
-				"en": "The same deep, global, fully professional field as Tiger Woods, with the richest prize money in golf history.",
-				"sv": "Samma breda, globala och helt professionella konkurrens som Tiger Woods, med de största prispengarna i golfens historia."
+				"en": "The same deep, global, fully professional field that Tiger Woods faced.",
+				"sv": "Samma breda, globala och helt professionella konkurrens som Tiger Woods mötte."
 			}
 		},
 		"culturalImpact": {

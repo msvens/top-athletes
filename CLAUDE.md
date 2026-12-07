@@ -45,9 +45,15 @@ data.
 - **Head tags:** every page renders exactly one `PageHead` (title with the site suffix,
   description, noindex), ported from chess. Not-found states use `NotFound`, which adds noindex.
   While data loads, the title names the section, never "not found". The repo holds no domain.
-- **URL state:** shareable settings and filters live in the query string
-  (`$lib/ranking/urlState.ts`), applied in `afterNavigate`. Not `onMount`: `replaceState` throws
-  until the router is ready.
+- **Routes are plural** for the collection and the item: `/athletes`, `/athletes/<slug>`, and the
+  same for `/sports`, `/countries` (slug = English name) and `/decades` (`1990s`). `/` redirects
+  to `/athletes`.
+- **Navbar:** data-driven (`$lib/components/layout/nav.ts`), ported from chess: brand left,
+  sections in the middle, theme and language icon buttons right, a drawer on phones.
+- **No state in the URL.** Model settings live in the `settings` store
+  (`$lib/stores/settings.svelte.ts`), saved to localStorage only while they differ from the
+  defaults; the root layout persists them. Filters are page state, as on chess's results page:
+  not stored, reset when you leave the page.
 - **Languages:**
   - **Never in the URL.** The language is a preference in the `language` store
     (`$lib/stores/language.svelte.ts`, `localStorage.language`), so a shared link opens in the

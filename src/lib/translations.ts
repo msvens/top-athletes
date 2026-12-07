@@ -14,9 +14,17 @@ export interface Translations {
 		sportDescription: string;
 		methodDescription: string;
 	};
-	topBar: {
-		switchTo: string;
-		toggleTheme: string;
+	navbar: {
+		athletes: string;
+		sports: string;
+		countries: string;
+		decades: string;
+		darkMode: string;
+		lightMode: string;
+		swedish: string;
+		english: string;
+		menu: string;
+		closeMenu: string;
 	};
 	home: {
 		heading: string;
@@ -42,7 +50,6 @@ export interface Translations {
 		filters: string;
 		gender: { label: string; all: string; m: string; f: string };
 		regional: Control;
-		reset: string;
 		resetDefaults: string;
 	};
 	explain: {
@@ -68,7 +75,6 @@ export interface Translations {
 		credits: string;
 		source: string;
 		method: string;
-		sports: string;
 	};
 	list: {
 		up: string;
@@ -116,6 +122,28 @@ export interface Translations {
 		sport: string;
 		toRanking: string;
 		toSports: string;
+	};
+	groups: {
+		countries: string;
+		countriesIntro: string;
+		decades: string;
+		decadesIntro: string;
+		/** Ranks on the decade pages are for whole careers. */
+		decadesNote: string;
+		/** On a country or decade page: `{n}` athletes, `{m}` men, `{w}` women. */
+		counts: string;
+		columns: {
+			country: string;
+			decade: string;
+			athletes: string;
+			men: string;
+			women: string;
+			best: string;
+		};
+		backCountries: string;
+		backDecades: string;
+		noCountry: string;
+		noDecade: string;
 	};
 	sports: {
 		heading: string;
@@ -171,9 +199,17 @@ const en: Translations = {
 		methodDescription:
 			'How the ranking works: dominance scaled by the reach of the sport, every lever with its default, and why.'
 	},
-	topBar: {
-		switchTo: 'Svenska',
-		toggleTheme: 'Toggle dark mode'
+	navbar: {
+		athletes: 'Athletes',
+		sports: 'Sports',
+		countries: 'Countries',
+		decades: 'Decades',
+		darkMode: 'Dark mode',
+		lightMode: 'Light mode',
+		swedish: 'Svenska',
+		english: 'English',
+		menu: 'Menu',
+		closeMenu: 'Close menu'
 	},
 	home: {
 		heading: 'The greatest athletes of all time',
@@ -231,8 +267,7 @@ const en: Translations = {
 			label: 'Include regional sports',
 			help: 'Sports played seriously in only a few countries (American football, baseball, ice hockey, cricket).'
 		},
-		reset: 'reset',
-		resetDefaults: 'Reset to defaults'
+		resetDefaults: 'Restore default settings'
 	},
 	explain: {
 		howHeading: 'How the ranking works',
@@ -268,8 +303,7 @@ const en: Translations = {
 		photos: 'Photos: Wikimedia Commons',
 		credits: 'credits',
 		source: 'Source code and data on GitHub',
-		method: 'How the ranking works',
-		sports: 'Sports'
+		method: 'How the ranking works'
 	},
 	list: {
 		up: 'Up {n} from the default ranking',
@@ -312,6 +346,29 @@ const en: Translations = {
 		sport: 'No such sport',
 		toRanking: 'Back to the ranking',
 		toSports: 'All sports'
+	},
+	groups: {
+		countries: 'Countries',
+		countriesIntro:
+			'Every country with athletes in the ranking, ordered by its highest-ranked athlete. An athlete counts for every country they competed for.',
+		decades: 'Decades',
+		decadesIntro:
+			'Every decade, newest first. An athlete belongs to each decade their elite years overlap.',
+		decadesNote:
+			'Ranks are for whole careers, not for the decade: an athlete appears in every decade they were active with the same all-time rank. Messi leads the 2000s too, though his best years came later.',
+		counts: '{n} athletes · {m} men · {w} women',
+		columns: {
+			country: 'Country',
+			decade: 'Decade',
+			athletes: 'Athletes',
+			men: 'Men',
+			women: 'Women',
+			best: 'Highest ranked'
+		},
+		backCountries: '← All countries',
+		backDecades: '← All decades',
+		noCountry: 'No such country',
+		noDecade: 'No such decade'
 	},
 	sports: {
 		heading: 'Sports',
@@ -372,9 +429,17 @@ const sv: Translations = {
 		methodDescription:
 			'Så fungerar rankningen: dominans viktad efter idrottens räckvidd, alla reglage med standardvärden, och varför.'
 	},
-	topBar: {
-		switchTo: 'English',
-		toggleTheme: 'Växla mörkt läge'
+	navbar: {
+		athletes: 'Idrottare',
+		sports: 'Idrotter',
+		countries: 'Länder',
+		decades: 'Decennier',
+		darkMode: 'Mörkt läge',
+		lightMode: 'Ljust läge',
+		swedish: 'Svenska',
+		english: 'English',
+		menu: 'Meny',
+		closeMenu: 'Stäng menyn'
 	},
 	home: {
 		heading: 'Tidernas största idrottare',
@@ -433,8 +498,7 @@ const sv: Translations = {
 			label: 'Ta med regionala idrotter',
 			help: 'Idrotter som utövas seriöst i bara ett fåtal länder (amerikansk fotboll, baseboll, ishockey, cricket).'
 		},
-		reset: 'återställ',
-		resetDefaults: 'Återställ standardläget'
+		resetDefaults: 'Återställ standardinställningar'
 	},
 	explain: {
 		howHeading: 'Så fungerar rankningen',
@@ -470,8 +534,7 @@ const sv: Translations = {
 		photos: 'Foton: Wikimedia Commons',
 		credits: 'bildkällor',
 		source: 'Källkod och data på GitHub',
-		method: 'Så fungerar rankningen',
-		sports: 'Idrotter'
+		method: 'Så fungerar rankningen'
 	},
 	list: {
 		up: 'Upp {n} jämfört med standardrankningen',
@@ -514,6 +577,29 @@ const sv: Translations = {
 		sport: 'Idrotten finns inte',
 		toRanking: 'Tillbaka till rankningen',
 		toSports: 'Alla idrotter'
+	},
+	groups: {
+		countries: 'Länder',
+		countriesIntro:
+			'Alla länder med idrottare i rankningen, ordnade efter sin högst rankade idrottare. En idrottare räknas för varje land den tävlat för.',
+		decades: 'Decennier',
+		decadesIntro:
+			'Alla decennier, det senaste först. En idrottare hör till varje decennium som dess elitår överlappar.',
+		decadesNote:
+			'Placeringarna gäller hela karriären, inte decenniet: en idrottare visas i varje decennium den var aktiv, med samma placering totalt. Messi leder även 2000-talet, fast hans bästa år kom senare.',
+		counts: '{n} idrottare · {m} män · {w} kvinnor',
+		columns: {
+			country: 'Land',
+			decade: 'Decennium',
+			athletes: 'Idrottare',
+			men: 'Män',
+			women: 'Kvinnor',
+			best: 'Högst rankad'
+		},
+		backCountries: '← Alla länder',
+		backDecades: '← Alla decennier',
+		noCountry: 'Landet finns inte',
+		noDecade: 'Decenniet finns inte'
 	},
 	sports: {
 		heading: 'Idrotter',

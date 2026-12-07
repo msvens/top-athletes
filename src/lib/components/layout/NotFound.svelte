@@ -10,7 +10,7 @@
 	let {
 		title,
 		message,
-		href = '/',
+		href = '/athletes',
 		linkLabel
 	}: { title?: string; message?: string; href?: string; linkLabel?: string } = $props();
 

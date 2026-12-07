@@ -13,8 +13,7 @@
 			{t.photos} · <a href="/credits" class="underline hover:no-underline">{t.credits}</a>
 		</span>
 		<span>
-			<a href="/method" class="underline hover:no-underline">{t.method}</a> ·
-			<a href="/sports" class="underline hover:no-underline">{t.sports}</a>
+			<a href="/method" class="underline hover:no-underline">{t.method}</a>
 		</span>
 		<a
 			href="https://github.com/msvens/top-athletes"

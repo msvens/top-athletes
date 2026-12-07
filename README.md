@@ -5,8 +5,9 @@ how dominant each athlete was within their own sport, scaled by how many people 
 and in how many countries. Money and cultural impact are optional extras. Every factor can be
 re-weighted or switched off, and the ranking updates instantly. Available in English and Swedish.
 
-- **The ranking:** 500 athletes in a table you can filter by gender, decade, country and sport.
-  Settings and filters live in the URL, so any view can be shared as a link.
+- **The ranking** (`/athletes`): 500 athletes in a table you can filter by gender, decade,
+  country and sport. Your model settings are remembered in the browser.
+- **Countries and decades:** every country and decade with its athletes, ranked.
 - **Athlete pages:** every score with its reasoning, achievements with sources, photo credit.
 - **Sport pages:** the raw numbers behind each sport, with sources, and its athletes.
 - **How the ranking works:** every lever, its default and why (`/method`).

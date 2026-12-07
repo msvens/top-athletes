@@ -1,5 +1,8 @@
 <script lang="ts">
-	import { AdjustmentsHorizontal, Icon } from 'svelte-hero-icons';
+	import { AdjustmentsHorizontal, Icon, Share } from 'svelte-hero-icons';
+	import IconButton from '$lib/components/ui/IconButton.svelte';
+	import { afterNavigate, replaceState } from '$app/navigation';
+	import { page } from '$app/state';
 	import PageHead from '$lib/components/layout/PageHead.svelte';
 	import RankingControls from '$lib/components/ranking/RankingControls.svelte';
 	import RankingBands from '$lib/components/ranking/RankingBands.svelte';
@@ -10,6 +13,7 @@
 	import { language } from '$lib/stores/language.svelte';
 	import { settings } from '$lib/stores/settings.svelte';
 	import { buildRows, isFiltered } from '$lib/ranking/ranking';
+	import { decodeSettings, encodeSettings } from '$lib/ranking/shareSettings';
 	import { DEFAULT_FILTERS, type Filters } from '$lib/ranking/types';
 	import { format, getTranslation } from '$lib/translations';
 
@@ -22,6 +26,36 @@
 	let showControls = $state(false);
 
 	const customised = $derived(!settings.isDefault);
+
+	// A shared link (`/athletes?c=30&pk=90`) applies its settings, which then become the
+	// visitor's own, and the query is removed so the address is clean again. afterNavigate, not
+	// onMount: replaceState throws until the router is ready.
+	let fromLink = $state(false);
+	afterNavigate(() => {
+		const shared = decodeSettings(page.url.searchParams);
+		if (!shared) return;
+		settings.current = shared;
+		fromLink = true;
+		replaceState(page.url.pathname, page.state);
+	});
+
+	// "Share settings": copy a link carrying the current settings.
+	let shareStatus = $state<'idle' | 'copied' | 'failed'>('idle');
+	const shareUrl = $derived(`${location.origin}/athletes?${encodeSettings(settings.current)}`);
+	async function share() {
+		try {
+			await navigator.clipboard.writeText(shareUrl);
+			shareStatus = 'copied';
+		} catch {
+			// Clipboard blocked (e.g. not a secure context): show the link to copy by hand.
+			shareStatus = 'failed';
+		}
+	}
+	function restore() {
+		settings.reset();
+		fromLink = false;
+		shareStatus = 'idle';
+	}
 	// The defaults, not the visitor's settings: the text describes the published ranking.
 	const balance = {
 		peak: Math.round(DEFAULT_SETTINGS.peakBalance * 100),
@@ -65,10 +99,20 @@
 		<span class="text-neutral-500 dark:text-neutral-400">
 			{format(t.list.count, { n: rows.length })}
 			{#if customised}
-				· {t.controls.custom} ·
-				<button type="button" onclick={settings.reset} class="underline hover:no-underline">
+				· {fromLink ? t.controls.fromLink : t.controls.custom} ·
+				<button type="button" onclick={restore} class="underline hover:no-underline">
 					{t.controls.resetDefaults}
 				</button>
+				<IconButton
+					icon={Share}
+					title={t.controls.share}
+					onclick={share}
+					size="small"
+					class="align-middle"
+				/>
+				{#if shareStatus === 'copied'}
+					<span class="text-neutral-700 dark:text-neutral-300">✓ {t.controls.copied}</span>
+				{/if}
 			{/if}
 		</span>
 		<button
@@ -82,6 +126,18 @@
 			{showControls ? t.controls.hide : t.controls.show}
 		</button>
 	</div>
+
+	{#if customised && shareStatus === 'failed'}
+		<p class="mt-2 text-sm text-neutral-600 dark:text-neutral-400">
+			{t.controls.copyThis}
+			<input
+				readonly
+				value={shareUrl}
+				onfocus={(e) => e.currentTarget.select()}
+				class="ml-1 w-full max-w-md rounded border border-neutral-300 bg-transparent px-2 py-1 text-xs dark:border-neutral-700"
+			/>
+		</p>
+	{/if}
 
 	{#if showControls}
 		<div

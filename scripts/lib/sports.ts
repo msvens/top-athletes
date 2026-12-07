@@ -18,3 +18,26 @@ export function mergeSport(sports: Sport[], fragment: Sport, gender: 'm' | 'f'):
 		s === existing ? { ...s, values: { ...s.values, [gender]: values } } : s
 	);
 }
+
+/**
+ * Apply a review-sport-values fragment (research/sports/<id>.json) to the existing sport. A
+ * review may re-source the nations value entirely, but for practitioners and earnings it only
+ * relabels: the number stays, the confidence (and a clearer basis or sources) may change.
+ */
+export function mergeReview(sports: Sport[], fragment: Sport): Sport[] {
+	return sports.map((s) => {
+		if (s.id !== fragment.id) return s;
+		const values = { ...s.values };
+		for (const g of ['m', 'f'] as const) {
+			const old = s.values[g];
+			const next = fragment.values[g];
+			if (!old || !next) continue;
+			values[g] = {
+				nations: next.nations,
+				practitioners: { ...next.practitioners, value: old.practitioners.value },
+				earnings: { ...next.earnings, value: old.earnings.value }
+			};
+		}
+		return { ...s, values };
+	});
+}

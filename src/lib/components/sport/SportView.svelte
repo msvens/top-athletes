@@ -32,6 +32,12 @@
 			maximumFractionDigits: 1
 		})
 	);
+	// Written out so Tailwind sees every class.
+	const badge = {
+		sourced: 'bg-neutral-200 dark:bg-neutral-700',
+		derived: 'border border-neutral-400 dark:border-neutral-500',
+		estimate: 'border border-dashed border-neutral-300 text-neutral-500 dark:border-neutral-700'
+	} as const;
 	const latest = (codes: string[]) => codes[codes.length - 1];
 	const countryName = (code: string) => data.countries[code]?.[lang] ?? code;
 
@@ -101,9 +107,8 @@
 						<dd class="mt-1 text-sm">
 							{m.raw}
 							<span
-								class="ml-1 rounded px-1 text-xs {m.value.confidence === 'sourced'
-									? 'bg-neutral-200 dark:bg-neutral-700'
-									: 'border border-neutral-300 text-neutral-500 dark:border-neutral-700'}"
+								class="ml-1 rounded px-1 text-xs {badge[m.value.confidence]}"
+								title={t.sports.confidenceHelp[m.value.confidence]}
 							>
 								{t.sports.confidence[m.value.confidence]}
 							</span>

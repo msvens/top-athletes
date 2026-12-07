@@ -18,6 +18,8 @@
  *   --recalibrate       calibrate every sport, not just those that gained athletes
  *   --rewrite-texts     rewrite summaries (and field-depth rationales) that explain a rank through
  *                       the sport; the check in data:check is the to-do list
+ *   --review-sports     source estimated nation counts and label every sport value sourced,
+ *                       derived or estimate (resumable)
  *   --source-sports     research the values of every sport x gender again (after a rubric change)
  *   --recheck           send every athlete that fails data:check (incl. the Wikidata checks) back
  *                       to the verifier
@@ -32,7 +34,7 @@ import { existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync 
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { runSkill, type RunResult } from './lib/claude';
-import { mergeSport } from './lib/sports';
+import { mergeReview, mergeSport } from './lib/sports';
 import { Sport, Sports } from '../src/lib/model/schema';
 import { coverage, coverageText } from './lib/coverage';
 import { loadDataset } from './lib/data';
@@ -66,6 +68,8 @@ const REJECTED = join(DIR, 'rejected.json');
 const CANDIDATES = join(DIR, 'candidates.json');
 const LOG = join(DIR, 'log.jsonl');
 const SPORT_FRAGMENTS = join(DIR, 'sports');
+/** Sports already done by --review-sports; delete the file to review them all again. */
+const REVIEWED = join(DIR, 'reviewed-sports.json');
 /** sport:gender rows already done by --source-sports; delete the file to source everything again. */
 const SOURCED = join(DIR, 'sourced-sports.json');
 
@@ -77,6 +81,7 @@ const MAX_TURNS: Record<string, number> = {
 	'verify-athlete': 80,
 	'calibrate-sport': 60,
 	'rewrite-summary': 60,
+	'review-sport-values': 60,
 	translate: 60
 };
 
@@ -94,6 +99,7 @@ const { values: opt } = parseArgs({
 		recheck: { type: 'boolean', default: false },
 		'source-sports': { type: 'boolean', default: false },
 		'rewrite-texts': { type: 'boolean', default: false },
+		'review-sports': { type: 'boolean', default: false },
 		'refresh-active': { type: 'boolean', default: false },
 		'no-find': { type: 'boolean', default: false },
 		model: { type: 'string' },
@@ -367,6 +373,40 @@ async function recheck() {
 	if (left.length) run.failures.push(`recheck: still failing a lint: ${left.join(', ')}`);
 }
 
+/**
+ * Review every sport's values: estimated nation counts are re-sourced, and each value is labelled
+ * sourced, derived or estimate. Each run writes research/sports/<id>.json; merged here, one writer.
+ */
+async function reviewSports() {
+	const done = new Set(readJson<string[]>(REVIEWED, []));
+	const todo = loadDataset()
+		.sports.map((s) => s.id)
+		.filter((id) => !done.has(id));
+	if (todo.length === 0) return;
+	console.log(`review: ${todo.length} sports`);
+	if (dryRun) return;
+	mkdirSync(SPORT_FRAGMENTS, { recursive: true });
+	await pool(todo, async (id) => {
+		await skill('review-sport-values', id);
+	});
+	const path = join(ROOT, 'data', 'sports.json');
+	let sports = Sports.parse(JSON.parse(readFileSync(path, 'utf8')));
+	const merged: string[] = [];
+	for (const id of todo) {
+		const file = join(SPORT_FRAGMENTS, `${id}.json`);
+		const fragment = Sport.safeParse(readJson<unknown>(file, null));
+		if (!fragment.success || fragment.data.id !== id) {
+			run.failures.push(`review-sport-values ${id} wrote no valid fragment`);
+			continue;
+		}
+		sports = mergeReview(sports, fragment.data);
+		rmSync(file);
+		merged.push(id);
+	}
+	writeJson(path, sports);
+	writeJson(REVIEWED, [...done, ...merged]);
+}
+
 /** Batch size for rewrite-summary: no web research, so a run handles more athletes. */
 const REWRITE_BATCH = 10;
 
@@ -456,6 +496,7 @@ if (opt['refresh-active']) {
 
 const verifiedBefore = new Set(queue.filter((q) => q.status === 'verified').map((q) => q.slug));
 if (!opt['no-find']) await find();
+if (opt['review-sports']) await reviewSports();
 if (opt['source-sports']) {
 	// Resumable: rows sourced by an earlier (interrupted) run are skipped.
 	const done = new Set(readJson<string[]>(SOURCED, []));

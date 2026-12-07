@@ -160,8 +160,12 @@ changing how the sport is played or seen.
 
 Each value is `{ value, basis, sources, confidence }`. `basis` (`{ "en": "…" }`, English only; the
 translate step adds `sv`) says what was counted and how the
-number was reached. `confidence` is `sourced` only if `sources` actually support the number;
-otherwise it is `estimate`.
+number was reached. `confidence` is one of:
+
+- `sourced`: the sources state this number (an entry list, a census).
+- `derived`: calculated from cited figures, and the basis shows how (national registrations added
+  up, a share applied to a sourced total).
+- `estimate`: an informed judgement with little hard data behind it.
 
 - **practitioners**: people who take part in the sport **in an organized setting**: club or
   federation members, league and tournament players, school and university teams, entrants in

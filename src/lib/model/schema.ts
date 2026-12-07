@@ -45,7 +45,9 @@ export const SportValue = z
 		/** What was counted and how; English first, Swedish added by the translate step. */
 		basis: Text,
 		sources: z.array(z.url()),
-		confidence: z.enum(['sourced', 'estimate'])
+		/** sourced: the sources state the number. derived: calculated from cited figures.
+		 * estimate: an informed judgement with little hard data. */
+		confidence: z.enum(['sourced', 'derived', 'estimate'])
 	})
 	.strict();
 export type SportValue = z.infer<typeof SportValue>;

@@ -16,13 +16,13 @@ describe('RankingControls', () => {
 
 	it('disables reset while the ranking is the default', () => {
 		render(RankingControls, { ...props(), customised: false, onreset: vi.fn() });
-		expect(screen.getByRole('button', { name: 'Reset to defaults' })).toBeDisabled();
+		expect(screen.getByRole('button', { name: 'Restore default settings' })).toBeDisabled();
 	});
 
 	it('resets a customised ranking', async () => {
 		const onreset = vi.fn();
 		render(RankingControls, { ...props(), customised: true, onreset });
-		await userEvent.click(screen.getByRole('button', { name: 'Reset to defaults' }));
+		await userEvent.click(screen.getByRole('button', { name: 'Restore default settings' }));
 		expect(onreset).toHaveBeenCalledOnce();
 	});
 });

@@ -12,7 +12,7 @@ export interface RankingRow extends AthleteScore<RankingAthlete> {
 }
 
 /** Whether a career overlaps the decade starting `decade` (active careers run to `now`). */
-function activeIn(career: RankingAthlete['career'], decade: number, now: number): boolean {
+export function activeIn(career: RankingAthlete['career'], decade: number, now: number): boolean {
 	return career.start <= decade + 9 && (career.end ?? now) >= decade;
 }
 

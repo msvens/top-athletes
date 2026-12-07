@@ -7,6 +7,7 @@
 	import type { Athlete, Countries, Localized } from '$lib/model/schema';
 	import type { SportScores } from '$lib/model/sportScores';
 	import { localize } from '$lib/model/text';
+	import { countrySlug } from '$lib/ranking/countries';
 	import { language } from '$lib/stores/language.svelte';
 	import { format, getTranslation } from '$lib/translations';
 
@@ -66,7 +67,7 @@
 {/snippet}
 
 <main class="mx-auto max-w-3xl px-4 py-8">
-	<a href="/" class="text-sm text-neutral-500 hover:underline dark:text-neutral-400">
+	<a href="/athletes" class="text-sm text-neutral-500 hover:underline dark:text-neutral-400">
 		{t.athlete.back}
 	</a>
 
@@ -94,9 +95,12 @@
 				class="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-neutral-600 dark:text-neutral-400"
 			>
 				{#each a.countries as code (code)}
-					<span class="inline-flex items-center gap-1">
+					<a
+						href="/countries/{countrySlug(code, data.countries)}"
+						class="inline-flex items-center gap-1 hover:underline"
+					>
 						<Flag {code} name={countryName(code)} />{countryName(code)}
-					</span>
+					</a>
 				{/each}
 				<span>· {t.athlete.career} {a.career.start}–{a.career.end ?? t.athlete.active}</span>
 			</p>

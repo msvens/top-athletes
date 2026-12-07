@@ -1,58 +1,29 @@
 <script lang="ts">
 	import { AdjustmentsHorizontal, Icon } from 'svelte-hero-icons';
-	import { afterNavigate, replaceState } from '$app/navigation';
-	import { page } from '$app/state';
 	import PageHead from '$lib/components/layout/PageHead.svelte';
 	import RankingControls from '$lib/components/ranking/RankingControls.svelte';
 	import RankingBands from '$lib/components/ranking/RankingBands.svelte';
 	import RankingFilters from '$lib/components/ranking/RankingFilters.svelte';
 	import RankingTable from '$lib/components/ranking/RankingTable.svelte';
-	import { DEFAULT_SETTINGS, type Settings } from '$lib/model/settings';
 	import { dataset } from '$lib/stores/dataset.svelte';
 	import { language } from '$lib/stores/language.svelte';
+	import { settings } from '$lib/stores/settings.svelte';
 	import { buildRows, isFiltered } from '$lib/ranking/ranking';
 	import { DEFAULT_FILTERS, type Filters } from '$lib/ranking/types';
-	import { decodeState, encodeState } from '$lib/ranking/urlState';
 	import { format, getTranslation } from '$lib/translations';
 
 	const t = $derived(getTranslation(language.current));
 	const data = $derived(dataset.data);
 
-	const defaults = () => ({
-		settings: structuredClone(DEFAULT_SETTINGS),
-		filters: { ...DEFAULT_FILTERS }
-	});
-
-	// A shared link's settings and filters live in the query string.
-	let settings = $state<Settings>(defaults().settings);
-	let filters = $state<Filters>(defaults().filters);
-	let urlReady = $state(false);
+	// Filters are page state, as in chess: not stored, not in the URL. The model settings are
+	// global and kept in localStorage while they differ from the defaults (the settings store).
+	let filters = $state<Filters>({ ...DEFAULT_FILTERS });
 	let showControls = $state(false);
 
-	// Not onMount: replaceState throws until the router has finished hydrating, and the effect
-	// below would fire in the same flush. afterNavigate runs once that initial navigation is done.
-	afterNavigate(() => {
-		({ settings, filters } = decodeState(page.url.searchParams));
-		urlReady = true;
-	});
-
-	const query = $derived(encodeState(settings, filters).toString());
-	const customised = $derived(query !== '');
-
-	// Keep the URL in step with the controls, so the current ranking can be shared as a link.
-	$effect(() => {
-		if (!urlReady) return;
-		if (query !== location.search.slice(1)) {
-			replaceState(query ? `?${query}` : page.url.pathname, page.state);
-		}
-	});
-
-	function reset() {
-		({ settings, filters } = defaults());
-	}
+	const customised = $derived(!settings.isDefault);
 
 	const rows = $derived(
-		data ? buildRows(data.athletes, settings, filters, data.sports, data.ctx) : []
+		data ? buildRows(data.athletes, settings.current, filters, data.sports, data.ctx) : []
 	);
 </script>
 
@@ -76,7 +47,7 @@
 		</h2>
 		<div class="mt-2 text-neutral-600 dark:text-neutral-400">
 			{#if data}
-				<RankingBands {rows} {settings} sports={data.sports} />
+				<RankingBands {rows} settings={settings.current} sports={data.sports} />
 			{/if}
 		</div>
 		<p class="mt-3">
@@ -89,8 +60,8 @@
 			{format(t.list.count, { n: rows.length })}
 			{#if customised}
 				· {t.controls.custom} ·
-				<button type="button" onclick={reset} class="underline hover:no-underline">
-					{t.controls.reset}
+				<button type="button" onclick={settings.reset} class="underline hover:no-underline">
+					{t.controls.resetDefaults}
 				</button>
 			{/if}
 		</span>
@@ -111,7 +82,12 @@
 			id="ranking-controls"
 			class="mt-4 rounded border border-neutral-200 p-4 dark:border-neutral-800"
 		>
-			<RankingControls bind:settings bind:filters {customised} onreset={reset} />
+			<RankingControls
+				bind:settings={settings.current}
+				bind:filters
+				{customised}
+				onreset={settings.reset}
+			/>
 		</div>
 	{/if}
 

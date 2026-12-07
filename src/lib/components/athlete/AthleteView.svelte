@@ -1,16 +1,33 @@
 <script lang="ts">
-	import Seo from '$lib/components/layout/Seo.svelte';
+	/** Everything we have on one athlete. The route fetches the data; this only lays it out. */
+	import PageHead from '$lib/components/layout/PageHead.svelte';
 	import AthletePhoto from '$lib/components/AthletePhoto.svelte';
 	import Flag from '$lib/components/Flag.svelte';
 	import { localeOf } from '$lib/i18n';
+	import type { Athlete, Countries, Localized } from '$lib/model/schema';
+	import type { SportScores } from '$lib/model/sportScores';
 	import { localize } from '$lib/model/text';
+	import { language } from '$lib/stores/language.svelte';
 	import { format, getTranslation } from '$lib/translations';
 
-	let { data } = $props();
+	let {
+		data
+	}: {
+		data: {
+			athlete: Athlete;
+			/** Place and score in the default ranking, out of `of` athletes. */
+			rank: number;
+			of: number;
+			total: number;
+			sport: { id: string; name: Localized; scores: SportScores };
+			countries: Countries;
+		};
+	} = $props();
 
-	const t = $derived(getTranslation(data.lang));
+	const lang = $derived(language.current);
+	const t = $derived(getTranslation(lang));
 	const a = $derived(data.athlete);
-	const countryName = (code: string) => data.countries[code]?.[data.lang] ?? code;
+	const countryName = (code: string) => data.countries[code]?.[lang] ?? code;
 
 	const scoreRows = $derived([
 		{ label: t.controls.peakBalance.peakLong, score: a.scores.peak },
@@ -36,11 +53,11 @@
 		}
 	]);
 	const researched = $derived(
-		new Date(a.researched).toLocaleDateString(localeOf(data.lang), { dateStyle: 'medium' })
+		new Date(a.researched).toLocaleDateString(localeOf(lang), { dateStyle: 'medium' })
 	);
 </script>
 
-<Seo title="{a.name} · {t.meta.title}" description={localize(a.summary, data.lang)} />
+<PageHead title={a.name} description={localize(a.summary, lang)} />
 
 {#snippet bar(value: number)}
 	<div class="h-1.5 w-full rounded bg-neutral-200 dark:bg-neutral-800">
@@ -49,7 +66,7 @@
 {/snippet}
 
 <main class="mx-auto max-w-3xl px-4 py-8">
-	<a href="/{data.lang}/" class="text-sm text-neutral-500 hover:underline dark:text-neutral-400">
+	<a href="/" class="text-sm text-neutral-500 hover:underline dark:text-neutral-400">
 		{t.athlete.back}
 	</a>
 
@@ -68,10 +85,10 @@
 		<div class="min-w-0">
 			<h1 class="text-2xl font-bold tracking-tight sm:text-3xl">{a.name}</h1>
 			<p class="mt-1 text-neutral-600 dark:text-neutral-400">
-				<a href="/{data.lang}/sports/{data.sport.id}/" class="hover:underline">
-					{data.sport.name[data.lang]}
+				<a href="/sports/{data.sport.id}" class="hover:underline">
+					{data.sport.name[lang]}
 				</a>{#if a.discipline}
-					· {localize(a.discipline, data.lang)}{/if}
+					· {localize(a.discipline, lang)}{/if}
 			</p>
 			<p
 				class="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-neutral-600 dark:text-neutral-400"
@@ -85,7 +102,7 @@
 			</p>
 			{#if a.career.note}
 				<p class="mt-1 text-xs text-neutral-500 dark:text-neutral-400">
-					{localize(a.career.note, data.lang)}
+					{localize(a.career.note, lang)}
 				</p>
 			{/if}
 			<p class="mt-3 text-lg font-semibold">
@@ -97,7 +114,7 @@
 		</div>
 	</header>
 
-	<p class="mt-6 text-neutral-800 dark:text-neutral-200">{localize(a.summary, data.lang)}</p>
+	<p class="mt-6 text-neutral-800 dark:text-neutral-200">{localize(a.summary, lang)}</p>
 
 	<section class="mt-8">
 		<h2 class="font-semibold">{t.athlete.scores}</h2>
@@ -110,7 +127,7 @@
 					</div>
 					{@render bar(row.score.value)}
 					<dd class="mt-1 text-sm text-neutral-600 dark:text-neutral-400">
-						{localize(row.score.rationale, data.lang)}
+						{localize(row.score.rationale, lang)}
 					</dd>
 				</div>
 			{/each}
@@ -139,7 +156,7 @@
 		<ul class="mt-2 list-disc space-y-1 pl-5 text-sm">
 			{#each a.achievements as item, i (i)}
 				<li>
-					{localize(item.text, data.lang)}
+					{localize(item.text, lang)}
 					<a
 						href={item.source}
 						rel="external noopener"

@@ -1,10 +1,10 @@
 <script lang="ts">
+	import { language } from '$lib/stores/language.svelte';
 	import { goto } from '$app/navigation';
 	import AthletePhoto from '$lib/components/AthletePhoto.svelte';
 	import Flag from '$lib/components/Flag.svelte';
 	import Table from '$lib/components/ui/Table/Table.svelte';
 	import type { TableColumn } from '$lib/components/ui/Table/tableTypes';
-	import type { Language } from '$lib/i18n';
 	import { bandStarts } from '$lib/ranking/explain';
 	import type { RankingRow } from '$lib/ranking/ranking';
 	import type { Countries, SportInfo } from '$lib/ranking/types';
@@ -14,24 +14,23 @@
 		rows,
 		filtered = false,
 		sports,
-		countries,
-		lang
+		countries
 	}: {
 		rows: RankingRow[];
 		/** A filter narrows the list: show the overall rank in brackets after the filtered one. */
 		filtered?: boolean;
 		sports: Record<string, SportInfo>;
 		countries: Countries;
-		lang: Language;
 	} = $props();
 
+	const lang = $derived(language.current);
 	const t = $derived(getTranslation(lang));
 
 	// A heavier rule at the end of each band (25, 50, 75, 100, 200…), explained in "How the
 	// ranking works".
 	const bandEnds = $derived(new Set(bandStarts(rows.length).map((s) => s - 1)));
 
-	const href = (r: RankingRow) => `/${lang}/athletes/${r.athlete.slug}/`;
+	const href = (r: RankingRow) => `/athletes/${r.athlete.slug}`;
 	const sportName = (id: string) => sports[id]?.name[lang] ?? id;
 	const countryName = (code: string) => countries[code]?.[lang] ?? code;
 	/** The country the athlete competed for last; the athlete page lists them all. */

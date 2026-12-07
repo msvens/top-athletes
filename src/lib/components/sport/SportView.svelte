@@ -1,15 +1,27 @@
 <script lang="ts">
-	import Seo from '$lib/components/layout/Seo.svelte';
+	/** One sport: its values per gender, how they score, and its athletes. Data from the route. */
+	import PageHead from '$lib/components/layout/PageHead.svelte';
 	import AthletePhoto from '$lib/components/AthletePhoto.svelte';
 	import Flag from '$lib/components/Flag.svelte';
 	import { localeOf } from '$lib/i18n';
-	import type { SportValue } from '$lib/model/schema';
+	import type { Countries, Localized, SportValue } from '$lib/model/schema';
+	import type { SportGender } from '$lib/ranking/sports';
+	import { language } from '$lib/stores/language.svelte';
 	import { format, getTranslation } from '$lib/translations';
 
-	let { data } = $props();
+	let {
+		data
+	}: {
+		data: {
+			sport: { name: Localized; regional: boolean };
+			genders: SportGender[];
+			countries: Countries;
+		};
+	} = $props();
 
-	const t = $derived(getTranslation(data.lang));
-	const locale = $derived(localeOf(data.lang));
+	const lang = $derived(language.current);
+	const t = $derived(getTranslation(lang));
+	const locale = $derived(localeOf(lang));
 	const compact = $derived(new Intl.NumberFormat(locale, { notation: 'compact' }));
 	const dollars = $derived(
 		new Intl.NumberFormat(locale, {
@@ -19,9 +31,10 @@
 			maximumFractionDigits: 1
 		})
 	);
-	const countryName = (code: string) => data.countries[code]?.[data.lang] ?? code;
+	const latest = (codes: string[]) => codes[codes.length - 1];
+	const countryName = (code: string) => data.countries[code]?.[lang] ?? code;
 
-	type Gender = (typeof data.genders)[number];
+	type Gender = SportGender;
 	function measures(g: Gender) {
 		return [
 			{
@@ -49,9 +62,9 @@
 	}
 </script>
 
-<Seo
-	title="{data.sport.name[data.lang]} · {t.meta.title}"
-	description={format(t.meta.sportDescription, { name: data.sport.name[data.lang] })}
+<PageHead
+	title={data.sport.name[lang]}
+	description={format(t.meta.sportDescription, { name: data.sport.name[lang] })}
 />
 
 {#snippet bar(value: number)}
@@ -61,13 +74,10 @@
 {/snippet}
 
 <main class="mx-auto max-w-3xl px-4 py-8">
-	<a
-		href="/{data.lang}/sports/"
-		class="text-sm text-neutral-500 hover:underline dark:text-neutral-400"
-	>
+	<a href="/sports" class="text-sm text-neutral-500 hover:underline dark:text-neutral-400">
 		{t.sports.back}
 	</a>
-	<h1 class="mt-4 text-3xl font-bold tracking-tight">{data.sport.name[data.lang]}</h1>
+	<h1 class="mt-4 text-3xl font-bold tracking-tight">{data.sport.name[lang]}</h1>
 	{#if data.sport.regional}
 		<p class="mt-2 text-sm text-neutral-600 dark:text-neutral-400">{t.sports.regional}</p>
 	{/if}
@@ -122,7 +132,7 @@
 				{#each g.athletes as a (a.slug)}
 					<li>
 						<a
-							href="/{data.lang}/athletes/{a.slug}/"
+							href="/athletes/{a.slug}"
 							class="flex items-center gap-3 py-1.5 hover:bg-neutral-100 dark:hover:bg-neutral-800/50"
 						>
 							<span class="w-10 text-right font-semibold tabular-nums" title={t.sports.rank}>
@@ -130,7 +140,7 @@
 							</span>
 							<AthletePhoto slug={a.slug} name={a.name} photo={a.photo} size={28} />
 							<span class="min-w-0 flex-1 truncate font-medium">{a.name}</span>
-							<Flag code={a.country} name={countryName(a.country)} />
+							<Flag code={latest(a.countries)} name={countryName(latest(a.countries))} />
 							<span
 								class="w-24 text-right text-xs text-neutral-500 tabular-nums dark:text-neutral-400"
 							>

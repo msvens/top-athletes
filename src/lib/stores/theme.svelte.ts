@@ -6,29 +6,13 @@
  * app agree. State + actions only (no `$effect`), so it can be unit-tested by importing it
  * directly. The root layout owns the side effect of applying the class to `<html>`.
  */
+import { safeGetItem, safeSetItem } from '$lib/storage';
+
 export type Theme = 'light' | 'dark';
 
 const KEY = 'theme';
 
 let current = $state<Theme>('light');
-
-// localStorage can throw (storage disabled, sandboxed iframes); the theme then just isn't
-// remembered.
-function readStored(): string | null {
-	try {
-		return localStorage.getItem(KEY);
-	} catch {
-		return null;
-	}
-}
-
-function store(value: Theme): void {
-	try {
-		localStorage.setItem(KEY, value);
-	} catch {
-		// Not persisted; the choice still applies for this page view.
-	}
-}
 
 export const theme = {
 	/** The theme to apply right now. */
@@ -37,7 +21,7 @@ export const theme = {
 	},
 	set(next: Theme) {
 		current = next;
-		store(next);
+		safeSetItem(KEY, next);
 	},
 	toggle() {
 		theme.set(current === 'dark' ? 'light' : 'dark');
@@ -49,7 +33,7 @@ export const theme = {
  * applied the same result to `<html>` before first paint, so this only syncs the store to it.
  */
 export function initTheme(): void {
-	const saved = readStored();
+	const saved = safeGetItem(KEY);
 	if (saved === 'light' || saved === 'dark') {
 		current = saved;
 	} else {

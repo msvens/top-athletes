@@ -1,21 +1,32 @@
 <script lang="ts">
-	import Seo from '$lib/components/layout/Seo.svelte';
 	import AthletePhoto from '$lib/components/AthletePhoto.svelte';
+	import PageHead from '$lib/components/layout/PageHead.svelte';
+	import type { Credit } from '$lib/data/export';
+	import { language } from '$lib/stores/language.svelte';
 	import { getTranslation } from '$lib/translations';
 
-	let { data } = $props();
+	const t = $derived(getTranslation(language.current).credits);
+	const loading = $derived(getTranslation(language.current).notFound);
 
-	const t = $derived(getTranslation(data.lang).credits);
+	// Attribution for every photo on the site, as the Commons licences require.
+	let credits = $state.raw<Credit[] | null>(null);
+	let failed = $state(false);
+	$effect(() => {
+		fetch('/data/credits.json')
+			.then((res) => (res.ok ? (res.json() as Promise<Credit[]>) : Promise.reject()))
+			.then((list) => (credits = list))
+			.catch(() => (failed = true));
+	});
 </script>
 
-<Seo title="{t.heading} · {getTranslation(data.lang).meta.title}" description={t.intro} />
+<PageHead title={t.heading} description={t.intro} />
 
 <main class="mx-auto max-w-3xl px-4 py-8">
 	<h1 class="text-2xl font-bold tracking-tight">{t.heading}</h1>
 	<p class="mt-3 text-sm text-neutral-600 dark:text-neutral-400">{t.intro}</p>
 
 	<ul class="mt-6 divide-y divide-neutral-200 text-sm dark:divide-neutral-800">
-		{#each data.credits as c (c.slug)}
+		{#each credits ?? [] as c (c.slug)}
 			<li class="flex items-center gap-3 py-3">
 				<AthletePhoto slug={c.slug} name={c.name} photo={true} size={40} />
 				<div class="min-w-0">
@@ -40,4 +51,7 @@
 			</li>
 		{/each}
 	</ul>
+	{#if !credits}
+		<p class="py-8 text-center text-neutral-500">{failed ? loading.loadError : loading.loading}</p>
+	{/if}
 </main>

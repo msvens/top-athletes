@@ -1,6 +1,7 @@
 import { render, screen } from '@testing-library/svelte';
 import userEvent from '@testing-library/user-event';
-import { describe, expect, it } from 'vitest';
+import { beforeEach, describe, expect, it } from 'vitest';
+import { language } from '$lib/stores/language.svelte';
 import { rankingAthlete as athlete } from '$lib/model/fixtures';
 import { DEFAULT_FILTERS, type Filters } from '$lib/ranking/types';
 import RankingFilters from './RankingFilters.svelte';
@@ -32,12 +33,14 @@ const countries = {
 function setup() {
 	const filters: Filters = $state({ ...DEFAULT_FILTERS });
 	render(RankingFilters, {
-		props: { filters, athletes, sports, countries, currentYear: 2026, lang: 'en' as const }
+		props: { filters, athletes, sports, countries, currentYear: 2026 }
 	});
 	return filters;
 }
 
 describe('RankingFilters', () => {
+	beforeEach(() => language.set('en'));
+
 	it('narrows to a country picked by typing in the search box', async () => {
 		const filters = setup();
 		await userEvent.click(screen.getByRole('button', { name: 'All countries' }));

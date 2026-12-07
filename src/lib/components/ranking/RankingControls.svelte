@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Language } from '$lib/i18n';
+	import { language } from '$lib/stores/language.svelte';
 	import type { Settings } from '$lib/model/settings';
 	import type { Filters } from '$lib/ranking/types';
 	import { getTranslation } from '$lib/translations';
@@ -8,18 +8,17 @@
 	let {
 		settings = $bindable(),
 		filters = $bindable(),
-		lang,
 		customised,
 		onreset
 	}: {
 		settings: Settings;
 		filters: Filters;
-		lang: Language;
 		/** Whether anything differs from the defaults (enables the reset button). */
 		customised: boolean;
 		onreset: () => void;
 	} = $props();
 
+	const lang = $derived(language.current);
 	const t = $derived(getTranslation(lang).controls);
 
 	const weightSum = $derived(DIMENSIONS.reduce((sum, d) => sum + settings.weights[d], 0));

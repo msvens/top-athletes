@@ -1,20 +1,19 @@
 <script lang="ts">
-	import Seo from '$lib/components/layout/Seo.svelte';
+	import PageHead from '$lib/components/layout/PageHead.svelte';
 	import MethodEn from '$lib/components/method/MethodEn.svelte';
 	import MethodSv from '$lib/components/method/MethodSv.svelte';
+	import { language } from '$lib/stores/language.svelte';
 	import { getTranslation } from '$lib/translations';
 
-	let { data } = $props();
-
-	const t = $derived(getTranslation(data.lang));
-	const Method = $derived(data.lang === 'sv' ? MethodSv : MethodEn);
+	const t = $derived(getTranslation(language.current));
+	const Method = $derived(language.current === 'sv' ? MethodSv : MethodEn);
 </script>
 
-<Seo title="{t.explain.howHeading} · {t.meta.title}" description={t.meta.methodDescription} />
+<PageHead title={t.explain.howHeading} description={t.meta.methodDescription} />
 
 <main class="method mx-auto max-w-3xl px-4 py-8">
 	<h1 class="text-3xl font-bold tracking-tight">{t.explain.howHeading}</h1>
-	<Method sportsHref="/{data.lang}/sports/" />
+	<Method sportsHref="/sports" />
 </main>
 
 <style>

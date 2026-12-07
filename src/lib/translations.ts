@@ -102,6 +102,21 @@ export interface Translations {
 		/** Under the filters when any is set. */
 		rankNote: string;
 	};
+	notFound: {
+		title: string;
+		message: string;
+		home: string;
+		errorTitle: string;
+		errorMessage: string;
+		/** Shown while the data loads. */
+		loading: string;
+		/** Shown when the data can't be fetched. */
+		loadError: string;
+		athlete: string;
+		sport: string;
+		toRanking: string;
+		toSports: string;
+	};
 	sports: {
 		heading: string;
 		intro: string;
@@ -284,6 +299,19 @@ const en: Translations = {
 		noResults: 'No matches',
 		resultCount: '{shown} of {total}',
 		rankNote: 'In brackets: the overall rank.'
+	},
+	notFound: {
+		title: 'Page not found',
+		message: "This page doesn't exist, or it has moved.",
+		home: 'To the ranking',
+		errorTitle: 'Something went wrong',
+		errorMessage: 'The page could not be shown. Try reloading it.',
+		loading: 'Loading…',
+		loadError: 'The data could not be loaded. Try reloading the page.',
+		athlete: 'No such athlete',
+		sport: 'No such sport',
+		toRanking: 'Back to the ranking',
+		toSports: 'All sports'
 	},
 	sports: {
 		heading: 'Sports',
@@ -473,6 +501,19 @@ const sv: Translations = {
 		noResults: 'Inga träffar',
 		resultCount: '{shown} av {total}',
 		rankNote: 'Inom parentes: placeringen totalt.'
+	},
+	notFound: {
+		title: 'Sidan finns inte',
+		message: 'Sidan finns inte, eller så har den flyttats.',
+		home: 'Till rankningen',
+		errorTitle: 'Något gick fel',
+		errorMessage: 'Sidan kunde inte visas. Prova att ladda om den.',
+		loading: 'Laddar …',
+		loadError: 'Datan kunde inte hämtas. Prova att ladda om sidan.',
+		athlete: 'Idrottaren finns inte',
+		sport: 'Idrotten finns inte',
+		toRanking: 'Tillbaka till rankningen',
+		toSports: 'Alla idrotter'
 	},
 	sports: {
 		heading: 'Idrotter',

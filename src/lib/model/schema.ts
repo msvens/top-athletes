@@ -134,7 +134,7 @@ export const Athlete = z
 					.object({ x: z.number().min(0).max(1), y: z.number().min(0).max(1) })
 					.strict()
 					.optional(),
-				/** What the renditions in static/athletes/<slug>/ were made from (file + crop). */
+				/** What the renditions in static/photos/<slug>/ were made from (file + crop). */
 				rendered: z.string()
 			})
 			.strict()

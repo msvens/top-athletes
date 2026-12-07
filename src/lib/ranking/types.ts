@@ -9,7 +9,7 @@ export type RankingAthlete = ScoringInput & {
 	slug: string;
 	name: string;
 	countries: string[];
-	/** Has renditions in static/athletes/<slug>/ (see `pnpm data:enrich`). */
+	/** Has renditions in static/photos/<slug>/ (see `pnpm data:enrich`). */
 	photo: boolean;
 };
 

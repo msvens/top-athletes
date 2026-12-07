@@ -50,7 +50,7 @@ const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const cards = athletes
 	.map((a) =>
 		a.image
-			? `<figure><img src="../static/athletes/${a.slug}/thumb.webp" alt=""><img class="p" src="../static/athletes/${a.slug}/portrait.webp" alt=""><figcaption>${esc(a.name)}<br><small>${esc(a.image.file)}</small></figcaption></figure>`
+			? `<figure><img src="../static/photos/${a.slug}/thumb.webp" alt=""><img class="p" src="../static/photos/${a.slug}/portrait.webp" alt=""><figcaption>${esc(a.name)}<br><small>${esc(a.image.file)}</small></figcaption></figure>`
 			: `<figure class="none"><div>no photo</div><figcaption>${esc(a.name)}</figcaption></figure>`
 	)
 	.join('\n');

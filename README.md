@@ -75,6 +75,6 @@ Language and theme are browser preferences, so every URL is the same for every v
 
 ## Licence
 
-The code is MIT-licensed (see [LICENSE](LICENSE)). Athlete images in `static/athletes/` are **not**
+The code is MIT-licensed (see [LICENSE](LICENSE)). Athlete images in `static/photos/` are **not**
 covered by the MIT licence. Each comes from Wikimedia Commons under its own licence (shown with
 the image and on the site's credits page), and cropped versions keep that licence.

@@ -74,7 +74,7 @@
 	<header class="mt-4 flex gap-4 sm:gap-6">
 		{#if a.image}
 			<img
-				src="/athletes/{a.slug}/portrait.webp"
+				src="/photos/{a.slug}/portrait.webp"
 				alt={a.name}
 				width="480"
 				height="600"

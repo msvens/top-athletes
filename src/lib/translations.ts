@@ -13,6 +13,7 @@ export interface Translations {
 		/** `{name}` is the sport. */
 		sportDescription: string;
 		methodDescription: string;
+		aboutDescription: string;
 	};
 	navbar: {
 		athletes: string;
@@ -71,10 +72,9 @@ export interface Translations {
 		via: string;
 	};
 	footer: {
-		photos: string;
-		credits: string;
-		source: string;
+		about: string;
 		method: string;
+		github: string;
 	};
 	list: {
 		up: string;
@@ -197,7 +197,9 @@ const en: Translations = {
 		sportDescription:
 			'{name}: how many play it, in how many countries, how that values its athletes in the ranking, and its greatest athletes.',
 		methodDescription:
-			'How the ranking works: dominance scaled by the reach of the sport, every lever with its default, and why.'
+			'How the ranking works: dominance scaled by the reach of the sport, every lever with its default, and why.',
+		aboutDescription:
+			'About Top Athletes: why it exists, how the data is made, who is behind it and what it is built with.'
 	},
 	navbar: {
 		athletes: 'Athletes',
@@ -300,10 +302,9 @@ const en: Translations = {
 		via: 'via Wikimedia Commons'
 	},
 	footer: {
-		photos: 'Photos: Wikimedia Commons',
-		credits: 'credits',
-		source: 'Source code and data on GitHub',
-		method: 'How the ranking works'
+		about: 'About',
+		method: 'How it works',
+		github: 'GitHub'
 	},
 	list: {
 		up: 'Up {n} from the default ranking',
@@ -427,7 +428,9 @@ const sv: Translations = {
 		sportDescription:
 			'{name}: hur många som utövar idrotten, i hur många länder, hur det värderar dess idrottare i rankningen, och dess största idrottare.',
 		methodDescription:
-			'Så fungerar rankningen: dominans viktad efter idrottens räckvidd, alla reglage med standardvärden, och varför.'
+			'Så fungerar rankningen: dominans viktad efter idrottens räckvidd, alla reglage med standardvärden, och varför.',
+		aboutDescription:
+			'Om Top Athletes: varför sidan finns, hur datan tas fram, vem som står bakom den och vad den är byggd med.'
 	},
 	navbar: {
 		athletes: 'Idrottare',
@@ -531,10 +534,9 @@ const sv: Translations = {
 		via: 'via Wikimedia Commons'
 	},
 	footer: {
-		photos: 'Foton: Wikimedia Commons',
-		credits: 'bildkällor',
-		source: 'Källkod och data på GitHub',
-		method: 'Så fungerar rankningen'
+		about: 'Om',
+		method: 'Så fungerar det',
+		github: 'GitHub'
 	},
 	list: {
 		up: 'Upp {n} jämfört med standardrankningen',

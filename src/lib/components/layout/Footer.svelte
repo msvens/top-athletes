@@ -1,26 +1,29 @@
 <script lang="ts">
+	/**
+	 * Site footer: centred, uppercase links, as in msvens/chess. Photo credits live on the About
+	 * page.
+	 */
+	import Link from '$lib/components/ui/Link.svelte';
 	import { language } from '$lib/stores/language.svelte';
 	import { getTranslation } from '$lib/translations';
 
 	const t = $derived(getTranslation(language.current).footer);
+
+	const linkClass =
+		'mx-2 text-xs font-light uppercase text-neutral-600 transition-colors hover:text-neutral-900 sm:text-sm dark:text-neutral-400 dark:hover:text-white';
 </script>
 
-<footer
-	class="border-t border-neutral-200 text-xs text-neutral-500 dark:border-neutral-800 dark:text-neutral-400"
->
-	<div class="mx-auto flex max-w-3xl flex-wrap justify-between gap-2 px-4 py-4">
-		<span>
-			{t.photos} · <a href="/credits" class="underline hover:no-underline">{t.credits}</a>
-		</span>
-		<span>
-			<a href="/method" class="underline hover:no-underline">{t.method}</a>
-		</span>
-		<a
+<footer class="w-full">
+	<div class="mx-auto flex max-w-7xl items-center justify-center px-4 py-6">
+		<Link href="/about" color="gray" underline="never" class={linkClass}>{t.about}</Link>
+		<Link href="/method" color="gray" underline="never" class={linkClass}>{t.method}</Link>
+		<Link
 			href="https://github.com/msvens/top-athletes"
-			class="underline hover:no-underline"
-			rel="noopener"
+			color="gray"
+			underline="never"
+			class={linkClass}
 		>
-			{t.source}
-		</a>
+			{t.github}
+		</Link>
 	</div>
 </footer>

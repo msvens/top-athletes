@@ -274,11 +274,11 @@ const en: Translations = {
 		readMore: 'Every lever, its default and why →',
 		bandsHeading: 'What each part of the list has in common',
 		how: [
-			'Dominance: how far above their rivals the athlete was, both at their peak and over their career. Always judged within their own sport.',
-			'Player pool and global reach: how many people play the sport and how many nations compete at world level. Being the best of many is harder than being the best of few.',
-			"Money: how much the sport pays its top athletes, because money pulls talent in from other sports. Measured per sport, never from the athlete's own earnings.",
-			"Era correction: before the TV-money era sports paid much the same, so older careers aren't judged by today's money.",
-			"Men and women are measured against their own field: women's football has its own player pool and money."
+			'Dominance: how far above their rivals the athlete was, judged within their own sport and gender. It blends peak (titles and margin over rivals at their best) and longevity (years at the top), {peak}/{longevity} by default. Only the top of the scale really counts: a 97 is worth far more than a 90.',
+			"The sport's reach then scales that score: how many people play it in organized form and how many nations compete at world level. The best ever in the biggest sport keeps the whole score; the same dominance in a small, narrow sport keeps less.",
+			"Money and cultural impact are off by default. Switch them on to reward sports that pay their top athletes well (measured per sport, never from the athlete's own earnings) or athletes who mattered far beyond their sport.",
+			"Era correction and field depth adjust for history: older careers aren't judged by today's money, and eras with thin competition can be discounted (off by default).",
+			"Men and women are measured against their own field: women's football has its own player pool and reach."
 		],
 		nouns: {
 			D: 'dominance',
@@ -505,11 +505,11 @@ const sv: Translations = {
 		readMore: 'Alla reglage, standardvärden och varför →',
 		bandsHeading: 'Vad som utmärker varje del av listan',
 		how: [
-			'Dominans: hur långt över sina rivaler idrottaren var, både på toppen och över karriären. Bedöms alltid inom den egna idrotten.',
-			'Antal utövare och global spridning: hur många som utövar idrotten och hur många nationer som tävlar på världsnivå. Att bli bäst bland många är svårare än bland få.',
-			'Pengar: hur mycket idrotten betalar sina bästa, eftersom pengar lockar talang från andra idrotter. Mäts per idrott, aldrig utifrån idrottarens egna inkomster.',
-			'Epokjustering: före tv-pengarna betalade idrotterna ungefär lika, så äldre karriärer bedöms inte efter dagens pengar.',
-			'Män och kvinnor mäts mot sitt eget fält: damfotbollen har sitt eget antal utövare och sina egna pengar.'
+			'Dominans: hur långt över sina rivaler idrottaren var, bedömt inom den egna idrotten och det egna könet. Den väger samman topp (titlar och marginal till rivalerna när idrottaren var som bäst) och uthållighet (år i toppen), {peak}/{longevity} som standard. Bara toppen av skalan räknas egentligen: 97 är värt mycket mer än 90.',
+			'Idrottens räckvidd viktar sedan poängen: hur många som utövar den organiserat och hur många nationer som tävlar på världsnivå. Den bästa någonsin i den största idrotten behåller hela poängen; samma dominans i en liten, smal idrott behåller mindre.',
+			'Pengar och kulturell betydelse är avstängda som standard. Slå på dem för att belöna idrotter som betalar sina bästa bra (mätt per idrott, aldrig utifrån idrottarens egna inkomster) eller idrottare som betydde mycket utanför sin idrott.',
+			'Epokjustering och konkurrensdjup tar hänsyn till historien: äldre karriärer bedöms inte efter dagens pengar, och epoker med tunn konkurrens kan räknas ned (avstängt som standard).',
+			'Män och kvinnor mäts mot sitt eget fält: damfotboll har sitt eget antal utövare och sin egen räckvidd.'
 		],
 		nouns: {
 			D: 'dominans',

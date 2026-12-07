@@ -5,6 +5,7 @@
 	import RankingBands from '$lib/components/ranking/RankingBands.svelte';
 	import RankingFilters from '$lib/components/ranking/RankingFilters.svelte';
 	import RankingTable from '$lib/components/ranking/RankingTable.svelte';
+	import { DEFAULT_SETTINGS } from '$lib/model/settings';
 	import { dataset } from '$lib/stores/dataset.svelte';
 	import { language } from '$lib/stores/language.svelte';
 	import { settings } from '$lib/stores/settings.svelte';
@@ -21,6 +22,11 @@
 	let showControls = $state(false);
 
 	const customised = $derived(!settings.isDefault);
+	// The defaults, not the visitor's settings: the text describes the published ranking.
+	const balance = {
+		peak: Math.round(DEFAULT_SETTINGS.peakBalance * 100),
+		longevity: Math.round((1 - DEFAULT_SETTINGS.peakBalance) * 100)
+	};
 
 	const rows = $derived(
 		data ? buildRows(data.athletes, settings.current, filters, data.sports, data.ctx) : []
@@ -39,7 +45,7 @@
 		</summary>
 		<ul class="mt-2 list-disc space-y-1 pl-5 text-neutral-600 dark:text-neutral-400">
 			{#each t.explain.how as point (point)}
-				<li>{point}</li>
+				<li>{format(point, balance)}</li>
 			{/each}
 		</ul>
 		<h2 class="mt-4 font-medium text-neutral-800 dark:text-neutral-200">

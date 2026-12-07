@@ -3,8 +3,8 @@
 	"slug": "kristine-lilly",
 	"name": "Kristine Lilly",
 	"summary": {
-		"en": "354 caps over 23 years, the most of any footballer, with two World Cups and two Olympic golds. Women's football has a huge, global player pool but far less money than the men's game.",
-		"sv": "354 landskamper under 23 år, flest av alla fotbollsspelare, samt två VM-guld och två OS-guld. Damfotbollen har en enorm, global spelarbas men betydligt mindre pengar än herrfotbollen."
+		"en": "354 caps over 23 years, the most of any footballer, with two World Cups and two Olympic golds. No player has stayed at the top of international football longer.",
+		"sv": "354 landskamper under 23 år, flest av alla fotbollsspelare, samt två VM-guld och två OS-guld. Ingen spelare har hållit sig i den internationella fotbollstoppen längre."
 	},
 	"sport": "football",
 	"gender": "f",
@@ -31,8 +31,8 @@
 		"fieldDepth": {
 			"value": 70,
 			"rationale": {
-				"en": "Much of her career came when few nations invested seriously in women's football.",
-				"sv": "En stor del av karriären inföll när få nationer satsade seriöst på damfotboll."
+				"en": "Much of her career came when few nations fielded serious women's national teams.",
+				"sv": "En stor del av karriären inföll när få nationer ställde upp med seriösa damlandslag."
 			}
 		},
 		"culturalImpact": {

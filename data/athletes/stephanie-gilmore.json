@@ -3,8 +3,8 @@
 	"slug": "stephanie-gilmore",
 	"name": "Stephanie Gilmore",
 	"summary": {
-		"en": "Eight world titles, the women's record, spanning fifteen years from her 2007 rookie season to 2022. Women's surfing has a small player pool and very little prize money, which holds her back.",
-		"sv": "Åtta VM-titlar, rekord på damsidan, över femton år från debutsäsongen 2007 till 2022. Damernas surfing har en liten utövarskara och mycket små prispengar, vilket håller henne tillbaka."
+		"en": "Eight world titles, the women's record, spanning fifteen years from 2007 to 2022, starting with four in her first four seasons. The most successful women's surfer in history.",
+		"sv": "Åtta VM-titlar, rekord på damsidan, under femton år från 2007 till 2022, varav fyra under hennes fyra första säsonger. Historiens mest framgångsrika kvinnliga surfare."
 	},
 	"sport": "surfing",
 	"gender": "f",
@@ -31,8 +31,8 @@
 		"fieldDepth": {
 			"value": 80,
 			"rationale": {
-				"en": "A professional tour throughout, though thinner in her early years before equal prize money and Olympic inclusion deepened it.",
-				"sv": "En professionell tour hela vägen, om än med tunnare konkurrens under hennes tidiga år, innan lika prispengar och OS-status breddade den."
+				"en": "A professional tour throughout, though thinner in her early years before Olympic inclusion drew more surfers and nations.",
+				"sv": "En professionell tour hela vägen, om än med tunnare konkurrens under hennes första år, innan OS-inträdet lockade fler surfare och nationer."
 			}
 		},
 		"culturalImpact": {

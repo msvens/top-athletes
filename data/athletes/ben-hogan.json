@@ -3,8 +3,8 @@
 	"slug": "ben-hogan",
 	"name": "Ben Hogan",
 	"summary": {
-		"en": "Nine majors, six of them after a near-fatal 1949 car crash, including three in 1953. Golf pays richly and has many players, but fewer nations take it seriously, and he played before big prize money.",
-		"sv": "Nio majortitlar, sex av dem efter en nära nog dödlig bilolycka 1949, varav tre 1953. Golfen betalar rikligt och har många utövare, men färre nationer satsar seriöst på den, och han spelade före de stora prispengarnas tid."
+		"en": "Nine majors, six of them after a near-fatal 1949 car crash, including the first three-major season in 1953. One of golf's all-time greats, whose swing remains the technical benchmark.",
+		"sv": "Nio majortitlar, sex av dem efter en nära dödlig bilolycka 1949, däribland den första säsongen med tre majorsegrar 1953. En av golfens största genom tiderna, vars sving fortfarande är den tekniska måttstocken."
 	},
 	"sport": "golf",
 	"gender": "m",
@@ -35,8 +35,8 @@
 		"fieldDepth": {
 			"value": 55,
 			"rationale": {
-				"en": "A largely American field that barred Black players, with few international contenders and modest money.",
-				"sv": "Ett till stor del amerikanskt startfält som stängde ute svarta spelare, med få internationella utmanare och blygsamma pengar."
+				"en": "A largely American field that barred Black players, with few international contenders.",
+				"sv": "Ett till stor del amerikanskt startfält som stängde ute svarta spelare, med få internationella utmanare."
 			}
 		},
 		"culturalImpact": {

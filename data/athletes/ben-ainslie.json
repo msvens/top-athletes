@@ -3,8 +3,8 @@
 	"slug": "ben-ainslie",
 	"name": "Ben Ainslie",
 	"summary": {
-		"en": "Medals at five straight Olympics, including four golds, the best record in Olympic sailing. Sailing has few regular practitioners and modest pay, which holds him back.",
-		"sv": "Medaljer vid fem raka OS, varav fyra guld, den bästa meritlistan i OS-seglingens historia. Segling har få regelbundna utövare och blygsamma inkomster, vilket håller honom tillbaka."
+		"en": "Medals at five straight Olympics, including four golds, and six Finn Gold Cups. The best record in Olympic sailing and the most dominant Olympic sailor of the modern era.",
+		"sv": "Medaljer i fem raka OS, varav fyra guld, och sex segrar i Finn Gold Cup. Den främsta meritlistan i OS-seglingen och den mest dominanta OS-seglaren i modern tid."
 	},
 	"sport": "sailing",
 	"gender": "m",
@@ -35,8 +35,8 @@
 		"fieldDepth": {
 			"value": 85,
 			"rationale": {
-				"en": "A global Olympic field, though serious contenders come from a limited group of well-funded sailing nations.",
-				"sv": "Global OS-konkurrens, även om de verkliga utmanarna kommer från en begränsad grupp seglingsnationer med goda resurser."
+				"en": "A global Olympic field, though serious contenders come from a limited group of established sailing nations.",
+				"sv": "Global konkurrens i OS, även om de verkliga utmanarna kommer från en begränsad grupp etablerade seglarnationer."
 			}
 		},
 		"culturalImpact": {

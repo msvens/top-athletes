@@ -3,8 +3,8 @@
 	"slug": "zinedine-zidane",
 	"name": "Zinedine Zidane",
 	"summary": {
-		"en": "Won the 1998 World Cup, Euro 2000 and the Champions League as the best playmaker of his era, in the sport with the most players, nations and money. Rivals shared the top with him.",
-		"sv": "Vann VM 1998, EM 2000 och Champions League som sin tids främste spelfördelare, i idrotten med flest utövare, nationer och mest pengar. Han fick dock dela toppen med rivaler."
+		"en": "Won the 1998 World Cup, Euro 2000 and the Champions League as the best playmaker of his era, with a Ballon d'Or and three FIFA World Player awards. He shared the top with Ronaldo.",
+		"sv": "Vann VM 1998, EM 2000 och Champions League som sin tids främste speluppläggare, med en Ballon d'Or och tre FIFA World Player-utmärkelser. Han delade tronen med Ronaldo."
 	},
 	"sport": "football",
 	"gender": "m",
@@ -31,8 +31,8 @@
 		"fieldDepth": {
 			"value": 95,
 			"rationale": {
-				"en": "A fully global, professional field after the Bosman ruling, slightly less wealthy and deep than today's game.",
-				"sv": "Helt global och professionell konkurrens efter Bosmandomen, om än något mindre förmögen och bred än dagens fotboll."
+				"en": "A fully global, professional field after the Bosman ruling, only slightly less deep than today's game.",
+				"sv": "Helt global och professionell konkurrens efter Bosmandomen, bara något mindre bred än dagens fotboll."
 			}
 		},
 		"culturalImpact": {

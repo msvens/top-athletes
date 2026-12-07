@@ -3,8 +3,8 @@
 	"slug": "lothar-matthaus",
 	"name": "Lothar Matthäus",
 	"summary": {
-		"en": "Captained West Germany to the 1990 World Cup and won the Ballon d'Or, across five World Cups and 150 caps. Football's huge player pool, every nation competing and big salaries lift him.",
-		"sv": "Lagkapten när Västtyskland tog VM-guld 1990 och vinnare av Ballon d'Or, med fem VM och 150 landskamper. Fotbollens enorma mängd utövare, att alla nationer tävlar och de höga lönerna lyfter honom."
+		"en": "Captained West Germany to the 1990 World Cup and won the Ballon d'Or, across five World Cups and 150 caps. One of football's great midfielders, though he shared his peak with Maradona and Van Basten.",
+		"sv": "Lagkapten när Västtyskland tog VM-guld 1990 och vinnare av Ballon d'Or, med fem VM och 150 landskamper. En av fotbollens stora mittfältare, även om hans toppår sammanföll med Maradonas och Van Bastens."
 	},
 	"sport": "football",
 	"gender": "m",
@@ -31,8 +31,8 @@
 		"fieldDepth": {
 			"value": 88,
 			"rationale": {
-				"en": "A strong, televised 1980s–90s field, still somewhat narrower and poorer than today's fully global game.",
-				"sv": "Stark, tv-sänd konkurrens på 1980- och 90-talen, men ändå något smalare och fattigare än dagens helt globala fotboll."
+				"en": "A strong 1980s–90s field, though fewer nations produced top players than in today's fully global game.",
+				"sv": "Stark konkurrens på 1980- och 90-talen, även om färre nationer fick fram toppspelare än i dagens helt globala fotboll."
 			}
 		},
 		"culturalImpact": {

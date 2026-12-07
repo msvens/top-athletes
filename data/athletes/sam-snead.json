@@ -3,8 +3,8 @@
 	"slug": "sam-snead",
 	"name": "Sam Snead",
 	"summary": {
-		"en": "A record 82 PGA Tour wins and seven majors, still winning at 52. Golf pays richly and has many players, but fewer nations take it seriously, and he played before big prize money.",
-		"sv": "Rekordhöga 82 segrar på PGA-touren och sju majors, och han vann fortfarande vid 52. Golfen betalar rikligt och har många utövare, men färre nationer satsar seriöst på den, och han spelade före de stora prispengarnas tid."
+		"en": "A record 82 PGA Tour wins and seven majors, still winning at 52. Golf's most prolific winner, though he shared his era's top with Hogan and never won the U.S. Open.",
+		"sv": "Rekordet 82 segrar på PGA-touren och sju majors, och vann fortfarande vid 52 års ålder. Golfens flitigaste segrare, men delade toppen under sin epok med Hogan och vann aldrig US Open."
 	},
 	"sport": "golf",
 	"gender": "m",
@@ -35,8 +35,8 @@
 		"fieldDepth": {
 			"value": 53,
 			"rationale": {
-				"en": "A largely American field that barred Black players, with few international contenders and modest money.",
-				"sv": "Ett i huvudsak amerikanskt startfält som stängde ute svarta spelare, med få internationella utmanare och blygsamma pengar."
+				"en": "A largely American field that barred Black players, with few international contenders.",
+				"sv": "Ett till största delen amerikanskt startfält som stängde ute svarta spelare, med få internationella utmanare."
 			}
 		},
 		"culturalImpact": {

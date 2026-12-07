@@ -3,8 +3,8 @@
 	"slug": "diego-maradona",
 	"name": "Diego Maradona",
 	"summary": {
-		"en": "Won the 1986 World Cup almost single-handedly and made unfashionable Napoli champions of Italy, in the sport with the most players, nations and money. Drug bans cut short his time at the top.",
-		"sv": "Vann VM 1986 nästan på egen hand och gjorde Napoli till italienska mästare, i idrotten med flest utövare, flest nationer och mest pengar. Dopningsavstängningar kortade hans tid på toppen."
+		"en": "Won the 1986 World Cup almost single-handedly and carried unfashionable Napoli to two Serie A titles. Joint FIFA Player of the Century with Pelé, though drug bans cut short his time at the top.",
+		"sv": "Vann VM 1986 nästan på egen hand och förde doldisen Napoli till två ligatitlar i Serie A. Utsedd till århundradets spelare av Fifa tillsammans med Pelé, men drogrelaterade avstängningar förkortade hans tid i toppen."
 	},
 	"sport": "football",
 	"gender": "m",
@@ -31,8 +31,8 @@
 		"fieldDepth": {
 			"value": 85,
 			"rationale": {
-				"en": "A global, professional field in the 1980s, though less international and less wealthy than today's game.",
-				"sv": "En global och professionell konkurrens på 1980-talet, men mindre internationell och mindre penningstark än dagens fotboll."
+				"en": "A global, professional field in the 1980s, though fewer nations contended seriously than in today's game.",
+				"sv": "Global och professionell konkurrens på 1980-talet, även om färre nationer kunde utmana på allvar än i dagens fotboll."
 			}
 		},
 		"culturalImpact": {

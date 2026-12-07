@@ -3,8 +3,8 @@
 	"slug": "don-bradman",
 	"name": "Don Bradman",
 	"summary": {
-		"en": "A Test average of 99.94, the greatest statistical outlier in any sport. Cricket has a large player pool but is played seriously in few nations, and his 1930s field was thin.",
-		"sv": "Ett testgenomsnitt på 99,94, den största statistiska avvikelsen i någon idrott. Cricket har många utövare men spelas seriöst i få länder, och fältet på 1930-talet var tunt."
+		"en": "A Test batting average of 99.94, about 60% above anyone else with a long career. The greatest statistical outlier in major sport and the most famous name in cricket history.",
+		"sv": "Ett testgenomsnitt som slagman på 99,94, ungefär 60 % över alla andra med lång karriär. Den största statistiska avvikelsen i stor idrott och det mest kända namnet i crickethistorien."
 	},
 	"sport": "cricket",
 	"gender": "m",

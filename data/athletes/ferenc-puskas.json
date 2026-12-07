@@ -3,8 +3,8 @@
 	"slug": "ferenc-puskas",
 	"name": "Ferenc Puskás",
 	"summary": {
-		"en": "84 goals in 85 games for Hungary's Mighty Magyars, then three European Cups with Real Madrid, in the sport with the most players, nations and money. He lost the 1954 World Cup final.",
-		"sv": "84 mål på 85 matcher i Ungerns mäktiga landslag, därefter tre Europacuptitlar med Real Madrid, i idrotten med flest utövare, nationer och mest pengar. Han förlorade VM-finalen 1954."
+		"en": "84 goals in 85 games for Hungary's Mighty Magyars, then three European Cups with Real Madrid. One of football's greatest goalscorers, though he lost the 1954 World Cup final.",
+		"sv": "84 mål på 85 matcher för Ungerns \"Mighty Magyars\", därefter tre Europacuptitlar med Real Madrid. En av fotbollens största målskyttar, även om han förlorade VM-finalen 1954."
 	},
 	"sport": "football",
 	"gender": "m",
@@ -31,8 +31,8 @@
 		"fieldDepth": {
 			"value": 65,
 			"rationale": {
-				"en": "A mid-century field centred on Europe and South America, with limited money and international club competition.",
-				"sv": "En konkurrens vid mitten av seklet, koncentrerad till Europa och Sydamerika, med begränsat med pengar och internationellt klubbspel."
+				"en": "A mid-century field centred on Europe and South America, with little international club competition.",
+				"sv": "Konkurrens från mitten av seklet med tyngdpunkt i Europa och Sydamerika, med få internationella klubbturneringar."
 			}
 		},
 		"culturalImpact": {

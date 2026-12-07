@@ -3,8 +3,8 @@
 	"slug": "virat-kohli",
 	"name": "Virat Kohli",
 	"summary": {
-		"en": "The most ODI centuries ever and over 27,000 international runs, the leading batsman of his era. Cricket has a large player pool and good pay, but is played seriously in few nations.",
-		"sv": "Flest centuries i ODI-historien och över 27 000 internationella runs, sin epoks främsta slagman. Cricket har många utövare och betalar bra, men spelas på allvar i få nationer."
+		"en": "The most ODI centuries ever and ICC Cricketer of the Decade for 2011–2020. The leading all-format batsman of his era, though Smith and Root matched him in Tests.",
+		"sv": "Flest ODI-centuries genom tiderna och ICC Cricketer of the Decade för 2011–2020. Sin epoks främsta slagman över alla format, även om Smith och Root stod sig lika bra i testmatcher."
 	},
 	"sport": "cricket",
 	"discipline": {
@@ -35,8 +35,8 @@
 		"fieldDepth": {
 			"value": 80,
 			"rationale": {
-				"en": "A professional, well-funded modern era, but serious international cricket is still played by about a dozen nations.",
-				"sv": "En professionell och välfinansierad modern epok, men internationell cricket på allvar spelas fortfarande bara av omkring ett dussin nationer."
+				"en": "A fully professional modern era, but serious international cricket is still played by only about a dozen nations.",
+				"sv": "En helt professionell, modern epok, men internationell cricket på hög nivå spelas fortfarande bara av ett dussintal nationer."
 			}
 		},
 		"culturalImpact": {

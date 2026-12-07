@@ -161,7 +161,7 @@ The schema is `src/lib/model/schema.ts`. Example: `data/athletes/lionel-messi.js
   - Resolves the file and fetches its licence metadata (Commons `imageinfo` / `extmetadata`).
   - Strips the author HTML to text.
   - Downloads the original and writes two WebP renditions with `sharp` to
-    `static/athletes/<slug>/`: a square thumbnail (~160px, for lists) and a ~480px portrait (for
+    `static/photos/<slug>/`: a square thumbnail (~160px, for lists) and a ~480px portrait (for
     the athlete page).
   - Crops with sharp's attention strategy, unless the file sets a `crop` focal point.
   - Is idempotent: it skips athletes whose file and crop are unchanged.
@@ -171,7 +171,7 @@ The schema is `src/lib/model/schema.ts`. Example: `data/athletes/lionel-messi.js
   - The athlete page shows "Photo: Author, licence, via Wikimedia Commons", with links.
   - A `/credits` page lists every image, which covers the list thumbnails.
   - The crops are derivatives and keep the source licence (share-alike).
-- **Licensing in the repo:** code is MIT. `static/athletes/**` is excluded, and each image keeps its
+- **Licensing in the repo:** code is MIT. `static/photos/**` is excluded, and each image keeps its
   own licence, as stated in `LICENSE`/README.
 - **Fallback:** a neutral grey initials badge.
 - **Crop:** `image.crop` if set; otherwise the upper third of upright photos (where the face
@@ -180,7 +180,7 @@ The schema is `src/lib/model/schema.ts`. Example: `data/athletes/lionel-messi.js
   committed. Downloaded originals go to a gitignored cache (`.cache/images/`). `enrich` rewrites a
   rendition only when its source file or crop changes, and its encoder settings are fixed, so
   re-runs don't churn binaries into history. If size ever becomes an issue, move
-  `static/athletes/` to Git LFS.
+  `static/photos/` to Git LFS.
 
 ## Research pipeline (phase 3)
 

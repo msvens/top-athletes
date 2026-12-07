@@ -3,7 +3,7 @@
  *
  * Source: the athlete's Wikidata image (P18), or `image.file` when `image.override` is set.
  * Only freely licensed Commons files are used. Each photo becomes two WebP renditions in
- * static/athletes/<slug>/ (thumb 96×96, portrait 480×600), cropped around `image.crop`, or by
+ * static/photos/<slug>/ (thumb 96×96, portrait 480×600), cropped around `image.crop`, or by
  * default around the upper third of upright photos and with sharp's attention strategy otherwise. Credits go into the athlete file's `image` block.
  *
  * Idempotent: an athlete whose renditions were made from the same file and crop is skipped, and
@@ -21,7 +21,9 @@ import { getEntities } from './lib/wikidata';
 import { summarisePerson } from './lib/wikidataParse';
 
 const ROOT = join(import.meta.dirname, '..');
-const STATIC = join(ROOT, 'static', 'athletes');
+// Not static/athletes/: /athletes/<slug> is the athlete's page, and a folder at the same path
+// makes servers that try directories (nginx `$uri/`) answer 403 instead of serving the app.
+const STATIC = join(ROOT, 'static', 'photos');
 const CACHE = join(ROOT, '.cache', 'images');
 const USER_AGENT = 'top-athletes-data-scripts/0.1 (https://github.com/msvens/top-athletes)';
 

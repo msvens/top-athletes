@@ -30,7 +30,7 @@
 <!-- Decorative: the athlete's name is always printed next to it. -->
 {#if photo}
 	<img
-		src="/athletes/{slug}/thumb.webp"
+		src="/photos/{slug}/thumb.webp"
 		alt=""
 		width={size}
 		height={size}

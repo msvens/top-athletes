@@ -94,7 +94,11 @@ data.
   in `docs/methodology.md` (individual career earnings, raw or era-adjusted).
 - Athlete identity is the Wikidata QID. Country codes are IOC codes from `data/countries.json`.
   Images come only from Wikimedia Commons, self-hosted as WebP renditions with attribution
-  stored in the data. Never commit downloaded originals (they go in `.cache/`).
+  stored in the data, in `static/photos/<slug>/`. Never commit downloaded originals (they go in
+  `.cache/`).
+- **No static folder at a route's path.** `static/x/<slug>/` next to a `/x/<slug>` page makes nginx
+  (`try_files $uri $uri/`) answer 403 for the page; that is why photos live in `/photos`, not
+  `/athletes`.
 - After changing model code, defaults or anchors, run `pnpm data:rank` (with `--set`
   variants) and check that the anchors still look sane.
 

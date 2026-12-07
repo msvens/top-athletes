@@ -241,11 +241,12 @@ The owner wants new criteria raised proactively. Add them here with a one-line c
 
 ## Athlete text
 
-- `summary` `{en, sv?}` is the **reason for the ranking**, not a list of achievements: what they
-  did against their rivals, plus how the sport's pool, reach, money and era place them at the
-  default weights. Rules are in `data/rubric.md` "Summary".
-- The computed "lifted by / held back by" line appears only once the visitor changes the
-  settings, which is when the written summary can go stale.
+- **Written texts are lever-neutral** (decided 2026-12-07): `summary` says what the athlete did
+  against their rivals and where that puts them among the sport's all-time greats; never the
+  sport's pool, reach or money. Anything that depends on the sliders would be wrong for some
+  settings. Rules in `data/rubric.md` "Summary"; `data:check` flags sport-factor words.
+- **The athlete page computes the rest** from the visitor's settings: the sport's multiplier, which
+  factors count (others greyed out), and the rank at the visitor's settings next to the default.
 
 ## Open questions
 

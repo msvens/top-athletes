@@ -11,8 +11,8 @@ import type { PersonSummary } from './wikidataParse';
 
 const good = athlete('anna', {
 	summary: {
-		en: 'Won ten world titles in a row in a sport practised in every nation, though it pays little.',
-		sv: 'Vann tio raka VM-titlar i en idrott som utövas i alla länder, även om den betalar lite.'
+		en: 'Won ten world titles in a row and was unbeaten for six seasons, a run no rival came close to.',
+		sv: 'Vann tio raka VM-titlar och var obesegrad i sex säsonger, en svit ingen rival kom i närheten av.'
 	},
 	achievements: [
 		{ text: { en: 'Ten world titles', sv: 'Tio VM-titlar' }, source: 'https://example.org/1' },
@@ -25,6 +25,31 @@ for (const s of Object.values(good.scores)) s.rationale = { en: 'Because.', sv: 
 describe('lintAthlete', () => {
 	it('accepts a file that follows the rubric', () => {
 		expect(lintAthlete(good)).toEqual([]);
+	});
+
+	it('flags summaries that explain the rank through the sport, and money in field depth', () => {
+		const money = {
+			...good,
+			summary: {
+				en: 'Eight Olympic golds in a sport that pays its stars little and is played everywhere.'
+			}
+		};
+		expect(lintAthlete(money)).toEqual([expect.stringContaining('summary.en mentions "pays"')]);
+		const reach = {
+			...good,
+			summary: {
+				en: 'Eight Olympic golds, but the player pool of his sport is small and few compete.'
+			}
+		};
+		expect(lintAthlete(reach)).toEqual([expect.stringContaining('mentions "player pool"')]);
+		const depth = structuredClone(good);
+		depth.scores.fieldDepth.rationale = {
+			en: 'A thin field with modest money.',
+			sv: 'Ett tunt fält.'
+		};
+		expect(lintAthlete(depth)).toEqual([
+			expect.stringContaining('fieldDepth.rationale.en mentions "money"')
+		]);
 	});
 
 	it('flags careers over 25 years unless a note explains them', () => {

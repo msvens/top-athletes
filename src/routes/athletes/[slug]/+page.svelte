@@ -4,9 +4,10 @@
 	import NotFound from '$lib/components/layout/NotFound.svelte';
 	import PageHead from '$lib/components/layout/PageHead.svelte';
 	import type { Athlete } from '$lib/model/schema';
-	import { sportRow } from '$lib/ranking/sports';
+	import { athleteStanding } from '$lib/ranking/standing';
 	import { dataset } from '$lib/stores/dataset.svelte';
 	import { language } from '$lib/stores/language.svelte';
+	import { settings } from '$lib/stores/settings.svelte';
 	import { getTranslation } from '$lib/translations';
 
 	const t = $derived(getTranslation(language.current));
@@ -41,14 +42,13 @@
 		const data = dataset.data;
 		if (!data || !athlete || athlete === 'missing') return null;
 		const sport = data.sports[athlete.sport];
-		const row = sportRow(data.ctx, athlete.sport, athlete.gender);
-		if (!sport || !row) return null;
+		const standing = athleteStanding(data, athlete.slug, settings.current);
+		if (!sport || !standing) return null;
 		return {
 			athlete,
-			rank: data.defaultRank[athlete.slug] ?? 0,
+			standing,
 			of: data.athletes.length,
-			total: data.defaultTotal[athlete.slug] ?? 0,
-			sport: { id: sport.id, name: sport.name, scores: row.scores },
+			sport: { id: sport.id, name: sport.name },
 			countries: data.countries
 		};
 	});

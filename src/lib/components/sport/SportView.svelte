@@ -6,6 +6,7 @@
 	import { localeOf } from '$lib/i18n';
 	import type { Countries, Localized, SportValue } from '$lib/model/schema';
 	import type { SportGender } from '$lib/ranking/sports';
+	import { localize } from '$lib/model/text';
 	import { language } from '$lib/stores/language.svelte';
 	import { format, getTranslation } from '$lib/translations';
 
@@ -109,7 +110,7 @@
 						</dd>
 						<dd class="mt-1 text-xs text-neutral-600 dark:text-neutral-400">
 							<span class="font-medium">{t.sports.basis}:</span>
-							{m.value.basis}
+							{localize(m.value.basis, lang)}
 						</dd>
 						<dd class="text-xs text-neutral-500 dark:text-neutral-400">
 							{t.sports.sources}:

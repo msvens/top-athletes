@@ -8,7 +8,7 @@ import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { coverage, coverageText, ERAS } from './lib/coverage';
 import { loadDataset } from './lib/data';
-import { lintPeakScarcity, untranslated } from './lib/lint';
+import { lintPeakScarcity, untranslated, untranslatedSport } from './lib/lint';
 
 const { values: opt } = parseArgs({ options: { target: { type: 'string', default: '500' } } });
 const ROOT = join(import.meta.dirname, '..');
@@ -28,7 +28,10 @@ const estimates = data.sports.flatMap((s) =>
 );
 const noPhoto = athletes.filter((a) => !a.image).map((a) => a.slug);
 const scarcity = lintPeakScarcity(athletes);
-const noSwedish = athletes.filter((a) => untranslated(a).length > 0).map((a) => a.slug);
+const noSwedish = [
+	...athletes.filter((a) => untranslated(a).length > 0).map((a) => a.slug),
+	...data.sports.filter((s) => untranslatedSport(s).length > 0).map((s) => `sport:${s.id}`)
+];
 
 console.log(
 	[

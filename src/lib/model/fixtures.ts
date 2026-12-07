@@ -3,7 +3,7 @@ import type { Athlete, Sport, SportValues } from './schema';
 
 const value = (v: number) => ({
 	value: v,
-	basis: 'test',
+	basis: { en: 'test' },
 	sources: [],
 	confidence: 'estimate' as const
 });

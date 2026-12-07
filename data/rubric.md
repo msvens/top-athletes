@@ -160,7 +160,8 @@ changing how the sport is played or seen.
 
 ## Sport values (per sport × gender, raw numbers)
 
-Each value is `{ value, basis, sources, confidence }`. `basis` says what was counted and how the
+Each value is `{ value, basis, sources, confidence }`. `basis` (`{ "en": "…" }`, English only; the
+translate step adds `sv`) says what was counted and how the
 number was reached. `confidence` is `sourced` only if `sources` actually support the number;
 otherwise it is `estimate`.
 

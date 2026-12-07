@@ -35,7 +35,7 @@ import { Sport, Sports } from '../src/lib/model/schema';
 import { coverage, coverageText } from './lib/coverage';
 import { loadDataset } from './lib/data';
 import { slugify } from '../src/lib/model/slug';
-import { lintAgainstWikidata, lintAthlete, untranslated } from './lib/lint';
+import { lintAgainstWikidata, lintAthlete, untranslated, untranslatedSport } from './lib/lint';
 import { peopleByIds } from './lib/wikidata';
 import {
 	afterResearch,
@@ -357,20 +357,34 @@ async function recheck() {
 	if (left.length) run.failures.push(`recheck: still failing a lint: ${left.join(', ')}`);
 }
 
-/** Add Swedish to every athlete text that lacks it (new, verified or calibrated). */
+/**
+ * Add Swedish to every text that lacks it: athlete texts (new, verified or calibrated) in
+ * parallel, then sports' value notes one batch at a time, since every sport is in sports.json.
+ */
 async function translate() {
-	const todo = loadDataset()
-		.athletes.map((a) => a.athlete)
+	const data = loadDataset();
+	const athletes = data.athletes
+		.map((a) => a.athlete)
 		.filter((a) => untranslated(a).length > 0)
 		.map((a) => a.slug);
-	if (todo.length === 0) return;
-	console.log(`translate: ${todo.length} athletes in batches of ${TRANSLATE_BATCH}`);
+	const sports = data.sports
+		.filter((s) => untranslatedSport(s).length > 0)
+		.map((s) => `sport:${s.id}`);
+	if (athletes.length === 0 && sports.length === 0) return;
+	console.log(
+		`translate: ${athletes.length} athletes and ${sports.length} sports in batches of ${TRANSLATE_BATCH}`
+	);
 	if (dryRun) return;
-	await pool(chunk(todo, TRANSLATE_BATCH), async (slugs) => {
-		const res = await skill('translate', slugs.join(' '), opt['translate-model']);
+	const run1 = async (items: string[]) => {
+		const res = await skill('translate', items.join(' '), opt['translate-model']);
 		if (parseResult(res.text)?.status !== 'translated')
-			run.failures.push(`translate ${slugs.join(' ')}`);
-	});
+			run.failures.push(`translate ${items.join(' ')}`);
+	};
+	await pool(chunk(athletes, TRANSLATE_BATCH), run1);
+	for (const batch of chunk(sports, TRANSLATE_BATCH)) {
+		if (halted) break;
+		await run1(batch);
+	}
 }
 
 async function calibrate(sports: string[]) {

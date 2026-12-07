@@ -1,12 +1,17 @@
 # top-athletes
 
 Who are the greatest athletes of all time? This site ranks them with an open, multi-factor model:
-how dominant each athlete was, how many people play their sport, how many countries compete in
-it, and how much money the sport offers to pull talent in, with a correction for athletes from
-before the TV-money era. Every factor can be re-weighted or switched off, and the ranking updates
-instantly. Available in English and Swedish.
+how dominant each athlete was within their own sport, scaled by how many people play that sport
+and in how many countries. Money and cultural impact are optional extras. Every factor can be
+re-weighted or switched off, and the ranking updates instantly. Available in English and Swedish.
 
-Status: early development. See [PLAN.md](PLAN.md) for the roadmap and
+- **The ranking:** 500 athletes in a table you can filter by gender, decade, country and sport.
+  Settings and filters live in the URL, so any view can be shared as a link.
+- **Athlete pages:** every score with its reasoning, achievements with sources, photo credit.
+- **Sport pages:** the raw numbers behind each sport, with sources, and its athletes.
+- **How the ranking works:** every lever, its default and why (`/en/method/`).
+
+See [PLAN.md](PLAN.md) for decisions and what's next, and
 [docs/methodology.md](docs/methodology.md) for the model.
 
 ## Stack
@@ -39,12 +44,32 @@ Athletes are researched by Claude Code, unattended, with the skills in `agent/sk
 pnpm update-athletes --dry-run     # what would happen
 pnpm update-athletes --limit 10    # research up to 10 new athletes
 pnpm update-athletes               # fill up to 500 (~1.5 h the first time)
+pnpm update-athletes --refresh-active   # re-research athletes still competing
+pnpm update-athletes --recheck     # send athletes failing a check back to the verifier
+pnpm update-athletes --source-sports    # re-research every sport's values (resumable)
 pnpm data:report                   # coverage, missing photos, contact sheet
 ```
+
+Keep the Mac awake with the lid open: a sleeping machine stalls every Claude run. The pipeline
+stops cleanly after three empty runs or at a usage limit, and the same command resumes it.
 
 The run uses your Claude subscription through the `claude` CLI (an API key in the environment is
 ignored on purpose). It leaves its changes in the working tree; review them with `git diff` and
 `pnpm data:rank`, then commit, push and deploy.
+
+## Deploying
+
+`pnpm build` writes a fully static site to `build/`; serve it with nginx.
+
+```nginx
+root /path/to/build;
+error_page 404 /404/index.html;   # the prerendered not-found page
+gzip on;
+gzip_types text/css application/javascript application/json image/svg+xml application/xml;
+location /_app/immutable/ { expires 1y; add_header Cache-Control "public, immutable"; }
+```
+
+`/` picks the language in the browser, so it needs no rewrite rules.
 
 ## Licence
 

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Seo from '$lib/components/layout/Seo.svelte';
 	import { AdjustmentsHorizontal, Icon } from 'svelte-hero-icons';
 	import { afterNavigate, replaceState } from '$app/navigation';
 	import { page } from '$app/state';
@@ -52,6 +53,8 @@
 
 	const rows = $derived(buildRows(data.athletes, settings, filters, data.sports, data.ctx));
 </script>
+
+<Seo title={t.meta.title} description={t.meta.description} />
 
 <main class="mx-auto max-w-5xl px-4 py-8">
 	<h1 class="text-3xl font-bold tracking-tight">{t.home.heading}</h1>

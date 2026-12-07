@@ -1,6 +1,12 @@
 import { describe, expect, it } from 'vitest';
-import { athlete } from '../../src/lib/model/fixtures';
-import { lintAgainstWikidata, lintAthlete, lintPeakScarcity, peakCaps } from './lint';
+import { athlete, sport, sportValues } from '../../src/lib/model/fixtures';
+import {
+	lintAgainstWikidata,
+	lintAthlete,
+	lintPeakScarcity,
+	peakCaps,
+	untranslatedSport
+} from './lint';
 import type { PersonSummary } from './wikidataParse';
 
 const good = athlete('anna', {
@@ -149,5 +155,14 @@ describe('lintPeakScarcity', () => {
 		const a = many([97, 97], 'football');
 		const b = many([97, 97], 'tennis');
 		expect(lintPeakScarcity([...a, ...b])).toEqual([]);
+	});
+});
+
+describe('untranslatedSport', () => {
+	it('lists the value notes without Swedish', () => {
+		const s = sport('golf', sportValues(1e6, 50, 1e5));
+		s.values.m!.nations.basis = { en: 'Entries at the worlds.', sv: 'Anmälda till VM.' };
+		delete s.values.f;
+		expect(untranslatedSport(s)).toEqual(['m.practitioners.basis', 'm.earnings.basis']);
 	});
 });

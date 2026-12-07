@@ -44,7 +44,8 @@ to the others.
      - an optional `notes` field on scope, e.g. "Freestyle and Greco-Roman together"
 2. **For the requested gender**, research the three values with WebSearch and WebFetch. Prefer
    federation censuses, official entry lists and published pay data.
-   - Each value gets a `basis` (what was counted, and how) and `sources` (URLs).
+   - Each value gets a `basis` (what was counted, and how) as `{ "en": "…" }`, English only (a
+     separate step adds the Swedish), and `sources` (URLs).
    - Use `confidence: "sourced"` only when the sources support the number. Otherwise use
      `"estimate"` with an honest basis.
    - Federation marketing figures ("450 million players") are upper bounds, not values.

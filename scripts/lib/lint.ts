@@ -3,7 +3,7 @@
  * rubric's mechanical rules, so an unattended research run gets the same feedback a reviewer
  * would give. Pure: network-backed checks live in scripts/check.ts.
  */
-import type { Athlete } from '../../src/lib/model/schema';
+import type { Athlete, Sport } from '../../src/lib/model/schema';
 import type { PersonSummary } from './wikidataParse';
 import { nameMatches } from './wikidataParse';
 
@@ -30,6 +30,17 @@ export function athleteTexts(a: Athlete): [string, Text][] {
 		),
 		...a.achievements.map((x, i) => [`achievements[${i}]`, x.text] as [string, Text])
 	];
+}
+
+/** A sport's value notes still waiting for the translate step. */
+export function untranslatedSport(s: Sport): string[] {
+	return (['m', 'f'] as const).flatMap((g) => {
+		const values = s.values[g];
+		if (!values) return [];
+		return (['practitioners', 'nations', 'earnings'] as const)
+			.filter((k) => !values[k].basis.sv)
+			.map((k) => `${g}.${k}.basis`);
+	});
 }
 
 /** Texts still waiting for the translate step. */

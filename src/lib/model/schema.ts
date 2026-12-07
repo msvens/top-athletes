@@ -42,7 +42,8 @@ const slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'lowercase-kebab-case'
 export const SportValue = z
 	.object({
 		value: z.number().positive(),
-		basis: z.string().min(1),
+		/** What was counted and how; English first, Swedish added by the translate step. */
+		basis: Text,
 		sources: z.array(z.url()),
 		confidence: z.enum(['sourced', 'estimate'])
 	})

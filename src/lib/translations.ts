@@ -52,6 +52,10 @@ export interface Translations {
 		gender: { label: string; all: string; m: string; f: string };
 		regional: Control;
 		resetDefaults: string;
+		share: string;
+		copied: string;
+		copyThis: string;
+		fromLink: string;
 	};
 	explain: {
 		howHeading: string;
@@ -274,7 +278,11 @@ const en: Translations = {
 			label: 'Include regional sports',
 			help: 'Sports played seriously in only a few countries (American football, baseball, ice hockey, cricket).'
 		},
-		resetDefaults: 'Restore default settings'
+		resetDefaults: 'Restore default settings',
+		share: 'Share settings',
+		copied: 'Link copied',
+		copyThis: 'Copy this link:',
+		fromLink: 'settings from a shared link'
 	},
 	explain: {
 		howHeading: 'How the ranking works',
@@ -509,7 +517,11 @@ const sv: Translations = {
 			label: 'Ta med regionala idrotter',
 			help: 'Idrotter som utövas seriöst i bara ett fåtal länder (amerikansk fotboll, baseboll, ishockey, cricket).'
 		},
-		resetDefaults: 'Återställ standardinställningar'
+		resetDefaults: 'Återställ standardinställningar',
+		share: 'Dela inställningar',
+		copied: 'Länken är kopierad',
+		copyThis: 'Kopiera länken:',
+		fromLink: 'inställningar från en delad länk'
 	},
 	explain: {
 		howHeading: 'Så fungerar rankningen',

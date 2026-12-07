@@ -54,6 +54,9 @@ data.
   (`$lib/stores/settings.svelte.ts`), saved to localStorage only while they differ from the
   defaults; the root layout persists them. Filters are page state, as on chess's results page:
   not stored, reset when you leave the page.
+- **The one exception is a shared link:** "Share settings" copies `/athletes?c=30&pk=90`
+  (`$lib/ranking/shareSettings.ts`, non-default values only). Opening it applies the settings,
+  saves them, and strips the query from the address.
 - **Languages:**
   - **Never in the URL.** The language is a preference in the `language` store
     (`$lib/stores/language.svelte.ts`, `localStorage.language`), so a shared link opens in the

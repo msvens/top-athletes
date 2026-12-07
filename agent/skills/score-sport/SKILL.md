@@ -46,8 +46,9 @@ to the others.
    federation censuses, official entry lists and published pay data.
    - Each value gets a `basis` (what was counted, and how) as `{ "en": "…" }`, English only (a
      separate step adds the Swedish), and `sources` (URLs).
-   - Use `confidence: "sourced"` only when the sources support the number. Otherwise use
-     `"estimate"` with an honest basis.
+   - `confidence` (rubric "Sport values"): `"sourced"` when the sources state the number,
+     `"derived"` when it is calculated from cited figures and the basis shows how, `"estimate"`
+     otherwise, with an honest basis.
    - Federation marketing figures ("450 million players") are upper bounds, not values.
    - Practitioners: count organized participants (rubric "Sport values"), the same way for every
      sport. Write in `basis` what was counted, e.g. "IIHF registered players 2024".

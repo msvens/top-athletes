@@ -172,7 +172,8 @@ export interface Translations {
 		basis: string;
 		sources: string;
 		noSources: string;
-		confidence: { sourced: string; estimate: string };
+		confidence: { sourced: string; derived: string; estimate: string };
+		confidenceHelp: { sourced: string; derived: string; estimate: string };
 		athletes: string;
 		rank: string;
 	};
@@ -412,7 +413,12 @@ const en: Translations = {
 		basis: 'How it is counted',
 		sources: 'Sources',
 		noSources: 'No sources yet.',
-		confidence: { sourced: 'sourced', estimate: 'estimate' },
+		confidence: { sourced: 'sourced', derived: 'derived', estimate: 'estimate' },
+		confidenceHelp: {
+			sourced: 'The sources state this number.',
+			derived: 'Calculated from the cited figures, as described above.',
+			estimate: 'An informed judgement with little hard data behind it.'
+		},
 		athletes: 'Athletes in the ranking',
 		rank: 'Overall rank'
 	},
@@ -652,7 +658,12 @@ const sv: Translations = {
 		basis: 'Hur det räknas',
 		sources: 'Källor',
 		noSources: 'Inga källor ännu.',
-		confidence: { sourced: 'källbelagt', estimate: 'uppskattning' },
+		confidence: { sourced: 'källbelagt', derived: 'härlett', estimate: 'uppskattning' },
+		confidenceHelp: {
+			sourced: 'Källorna anger det här talet.',
+			derived: 'Beräknat från de angivna siffrorna, som beskrivs ovan.',
+			estimate: 'En kvalificerad bedömning med lite hårda data bakom.'
+		},
 		athletes: 'Idrottare i rankningen',
 		rank: 'Placering totalt'
 	},

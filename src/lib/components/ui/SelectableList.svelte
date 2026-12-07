@@ -2,7 +2,7 @@
 	/**
 	 * A list of options, rendered either inline (`vertical`) or as a dropdown.
 	 * Ported from msvens/chess (`ui/SelectableList`), with responsive classes instead of a
-	 * `MediaQuery` because this site is prerendered.
+	 * `MediaQuery`: the same result in CSS alone, and no `matchMedia` stub needed in tests.
 	 *
 	 * The `horizontal` variant is not carried over — no caller used it. Nor is the
 	 * deprecated `compact` boolean; `density="compact"` says the same thing.
@@ -113,8 +113,7 @@
 	// Only an explicit compact: a long list would otherwise turn small on its own.
 	let verticalText = $derived(density === 'compact' ? 'text-xs' : 'text-sm');
 	// Phones get small text and a tighter trigger whatever the density, so a dropdown sits level
-	// with the small controls beside it. Responsive classes rather than a media query: the page
-	// is prerendered. Every density's text is text-sm on desktop.
+	// with the small controls beside it. Every density's text is text-sm on desktop.
 	const fontSize = 'text-xs md:text-sm';
 	let triggerPadding = $derived(`px-2 py-1.5 ${d.triggerPadding}`);
 	const chevron = 'ml-1 h-4 w-4 md:ml-2 md:h-5 md:w-5';

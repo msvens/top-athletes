@@ -6,7 +6,7 @@ era correction). Visitors can re-weight or switch off each factor. **`PLAN.md` i
 truth for decisions and what's next. Read it before starting work.** The ranking methodology is
 in `docs/methodology.md`.
 
-It is a fully prerendered static SvelteKit site. All data lives as files in this repo
+It is a client-only SvelteKit SPA, like the owner's other apps (msvens/chess). All data lives as files in this repo
 (`data/`). There is no database, no backend and no admin UI. **Data is changed only through
 the repo**, by hand, with the Claude Code research skills (`agent/skills/`) or with the
 `pnpm data:*` scripts. Hosting is the owner's own nginx, which serves `build/`.
@@ -32,34 +32,35 @@ data.
 # Conventions
 
 - **Svelte 5 runes only.** Runes mode is forced in `vite.config.ts`.
-- **Rendering:** `adapter-static`, `prerender = true` and `trailingSlash = 'always'` in the root
-  `+layout.ts`. Every page is built to `<path>/index.html`.
-- **Data loading:** pages read `data/` in `+page.server.ts` `load` functions via
-  `$lib/server/data.ts`. These run at build time only and are serialised into the page, so zod
-  and the full athlete files never reach the browser. Ship slim shapes (see
-  `$lib/ranking/types.ts`).
-- Dynamic routes list their pages with `entries` (only valid in page files, not layouts).
-- **Head tags:** every page renders exactly one `Seo` component (`$lib/components/layout/Seo.svelte`):
-  title, description and language alternates. The layout sets none. The repo holds no domain, so
-  there are no absolute URLs (canonical, social previews, sitemap).
-- No form actions or `+server.ts` endpoints that need a runtime: there is no server in
-  production.
-- **URL state:** shareable settings live in the query string (`$lib/ranking/urlState.ts`).
-  Prerendered HTML can't read the query, so pages apply it in `afterNavigate`. Not `onMount`:
-  `replaceState` throws until the router has hydrated.
+- **Follow msvens/chess.** For architecture (rendering, routing, state, i18n, head tags), check
+  how `../chess` does it and match it, or raise the difference with the owner first.
+- **Rendering:** a client-only SPA. `adapter-static` with `fallback: 'index.html'`, and
+  `ssr = false`, `prerender = false` in the root `+layout.ts`. nginx serves the shell for every
+  path. No server `load`, `+page.server.ts` or `+server.ts`.
+- **Data loading:** `pnpm data:export` (run by `predev` and `prebuild`) validates `data/` with zod
+  and writes `static/data/` (gitignored): `ranking.json` (slim athletes, see
+  `$lib/ranking/types.ts`), `sports.json`, `credits.json` and `athletes/<slug>.json`. The
+  `dataset` store fetches `ranking.json` and `sports.json` once; athlete pages fetch their own
+  file. zod never reaches the browser.
+- **Head tags:** every page renders exactly one `PageHead` (title with the site suffix,
+  description, noindex), ported from chess. Not-found states use `NotFound`, which adds noindex.
+  While data loads, the title names the section, never "not found". The repo holds no domain.
+- **URL state:** shareable settings and filters live in the query string
+  (`$lib/ranking/urlState.ts`), applied in `afterNavigate`. Not `onMount`: `replaceState` throws
+  until the router is ready.
 - **Languages:**
-  - Every user-facing page lives under `src/routes/[lang=lang]/`, so URLs are `/en/...` and
-    `/sv/...`.
-  - `/` picks the language in the browser: a stored choice (`localStorage.lang`), then
-    `navigator.languages`, then `en`.
-  - `hooks.server.ts` sets `<html lang>` at prerender time.
+  - **Never in the URL.** The language is a preference in the `language` store
+    (`$lib/stores/language.svelte.ts`, `localStorage.language`), so a shared link opens in the
+    receiver's language: a stored choice, then `navigator.languages`, then `en`.
+  - The root layout calls `initLanguage()` before pages render and keeps `<html lang>` in sync.
+  - Components read `language.current`; they don't take a `lang` prop.
   - All UI strings go through `$lib/translations.ts`, with no inline `lang === 'sv' ? …`.
   - Translatable data fields are `{ en, sv }` objects. Athlete texts may lack `sv` (added by the
     pipeline's translate step); show them with `localize` from `$lib/model/text.ts`, which falls
     back to English.
-  - Internal links are built as `/{lang}/...`.
 - **Theme:** class-based dark mode. An explicit choice is stored in `localStorage.theme`;
-  otherwise the OS preference applies. The pre-paint script in `app.html` and
+  otherwise the OS preference applies (as in mphotos-svelte; chess defaults to dark).
+  localStorage goes through the safe wrappers in `$lib/storage.ts`. The pre-paint script in `app.html` and
   `$lib/stores/theme.svelte.ts` must agree.
 - **Stores hold state + actions only.** No `$effect` in stores, so they can be unit-tested. The
   root layout owns the side effects.

@@ -4,9 +4,8 @@
 	 * `tableView.ts` as pure functions; this file is layout.
 	 *
 	 * Differences from the chess original:
-	 *  - Density is set per breakpoint with Tailwind classes, not a `MediaQuery`: the page is
-	 *    prerendered, and a media query can't be read at build time, so the phone layout would
-	 *    flash in after hydration. Phones get chess's `micro` density (10px text, tight padding).
+	 *  - Density is set per breakpoint with Tailwind classes, not a `MediaQuery`: the same result
+	 *    in CSS alone. Phones get chess's `micro` density (10px text, tight padding).
 	 *  - No paging: every row is shown.
 	 *  - `rowDivider` applies only while unsorted: it marks cut-offs in the table's own order
 	 *    (the ranking bands), which mean nothing once the visitor sorts by another column.

@@ -1,5 +1,6 @@
 import { render, screen } from '@testing-library/svelte';
-import { describe, expect, it } from 'vitest';
+import { beforeEach, describe, expect, it } from 'vitest';
+import { language } from '$lib/stores/language.svelte';
 import { rankingAthlete as athlete } from '$lib/model/fixtures';
 import type { RankingRow } from '$lib/ranking/ranking';
 import RankingTable from './RankingTable.svelte';
@@ -27,12 +28,12 @@ const props = {
 };
 
 describe('RankingTable', () => {
+	beforeEach(() => language.set('en'));
+
 	it('shows name, sport and country in the page language, linking to the athlete', () => {
-		render(RankingTable, { ...props, rows: [row('anna', 1, 0)], lang: 'sv' });
-		expect(screen.getByRole('link', { name: 'anna' })).toHaveAttribute(
-			'href',
-			'/sv/athletes/anna/'
-		);
+		language.set('sv');
+		render(RankingTable, { ...props, rows: [row('anna', 1, 0)] });
+		expect(screen.getByRole('link', { name: 'anna' })).toHaveAttribute('href', '/athletes/anna');
 		expect(screen.getAllByText('Testidrott').length).toBeGreaterThan(0);
 		expect(screen.getByRole('img', { name: 'Sverige' })).toBeInTheDocument();
 		// The summary lives on the athlete page, not in the table.
@@ -42,28 +43,28 @@ describe('RankingTable', () => {
 	it('shows only the latest country', () => {
 		const moved = { ...row('anna', 1, 0) };
 		moved.athlete = { ...moved.athlete, countries: ['URS', 'SWE'] };
-		render(RankingTable, { ...props, rows: [moved], lang: 'en' });
+		render(RankingTable, { ...props, rows: [moved] });
 		expect(screen.getByRole('img', { name: 'Sweden' })).toBeInTheDocument();
 		expect(screen.queryByText('URS')).not.toBeInTheDocument();
 	});
 
 	it('shows the overall rank in brackets when the list is filtered', () => {
 		const r = { ...row('anna', 1, 0), overallRank: 17 };
-		const { unmount } = render(RankingTable, { ...props, rows: [r], lang: 'en' });
+		const { unmount } = render(RankingTable, { ...props, rows: [r] });
 		expect(screen.queryByText('(17)')).not.toBeInTheDocument();
 		unmount();
-		render(RankingTable, { ...props, rows: [r], filtered: true, lang: 'en' });
+		render(RankingTable, { ...props, rows: [r], filtered: true });
 		expect(screen.getByText('(17)')).toBeInTheDocument();
 	});
 
 	it('announces movement against the default ranking', () => {
-		render(RankingTable, { ...props, rows: [row('up', 1, 3), row('down', 2, -2)], lang: 'en' });
+		render(RankingTable, { ...props, rows: [row('up', 1, 3), row('down', 2, -2)] });
 		expect(screen.getByText('Up 3 from the default ranking')).toBeInTheDocument();
 		expect(screen.getByText('Down 2 from the default ranking')).toBeInTheDocument();
 	});
 
 	it('says so when nothing matches', () => {
-		render(RankingTable, { ...props, rows: [], lang: 'en' });
+		render(RankingTable, { ...props, rows: [] });
 		expect(screen.getByText('No athletes match these filters.')).toBeInTheDocument();
 	});
 });

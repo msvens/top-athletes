@@ -9,14 +9,14 @@ re-weighted or switched off, and the ranking updates instantly. Available in Eng
   Settings and filters live in the URL, so any view can be shared as a link.
 - **Athlete pages:** every score with its reasoning, achievements with sources, photo credit.
 - **Sport pages:** the raw numbers behind each sport, with sources, and its athletes.
-- **How the ranking works:** every lever, its default and why (`/en/method/`).
+- **How the ranking works:** every lever, its default and why (`/method`).
 
 See [PLAN.md](PLAN.md) for decisions and what's next, and
 [docs/methodology.md](docs/methodology.md) for the model.
 
 ## Stack
 
-- **Framework:** SvelteKit 2 + Svelte 5 (runes), TypeScript, fully prerendered with
+- **Framework:** SvelteKit 2 + Svelte 5 (runes), TypeScript, a client-only SPA built with
   `adapter-static`
 - **Styling:** Tailwind CSS v4
 - **Data:** JSON files in this repo, with no database. Researched by an unattended Claude Code
@@ -59,17 +59,18 @@ ignored on purpose). It leaves its changes in the working tree; review them with
 
 ## Deploying
 
-`pnpm build` writes a fully static site to `build/`; serve it with nginx.
+`pnpm build` writes a static SPA to `build/` (the data it fetches is in `build/data/`); serve it
+with nginx, answering every path with the app:
 
 ```nginx
 root /path/to/build;
-error_page 404 /404/index.html;   # the prerendered not-found page
+location / { try_files $uri $uri/ /index.html; }
 gzip on;
 gzip_types text/css application/javascript application/json image/svg+xml application/xml;
 location /_app/immutable/ { expires 1y; add_header Cache-Control "public, immutable"; }
 ```
 
-`/` picks the language in the browser, so it needs no rewrite rules.
+Language and theme are browser preferences, so every URL is the same for every visitor.
 
 ## Licence
 

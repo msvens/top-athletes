@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { language } from '$lib/stores/language.svelte';
 	/**
 	 * The filters above the table: gender, decade, country and sport. Each narrows the list; the
 	 * table then shows the rank within the filter with the overall rank in brackets.
@@ -6,7 +7,7 @@
 	import SearchableSelectableList from '$lib/components/ui/SearchableSelectableList.svelte';
 	import SelectableList from '$lib/components/ui/SelectableList.svelte';
 	import type { SelectableListItem } from '$lib/components/ui/listItems';
-	import { localeOf, type Language } from '$lib/i18n';
+	import { localeOf } from '$lib/i18n';
 	import type {
 		Countries,
 		Filters,
@@ -21,8 +22,7 @@
 		athletes,
 		sports,
 		countries,
-		currentYear,
-		lang
+		currentYear
 	}: {
 		filters: Filters;
 		/** All athletes, so the options list only what exists in the data. */
@@ -30,9 +30,9 @@
 		sports: Record<string, SportInfo>;
 		countries: Countries;
 		currentYear: number;
-		lang: Language;
 	} = $props();
 
+	const lang = $derived(language.current);
 	const t = $derived(getTranslation(lang));
 	const collator = $derived(new Intl.Collator(localeOf(lang)));
 	const ALL = 'all';

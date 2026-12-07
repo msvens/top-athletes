@@ -9,7 +9,9 @@
 		"pnpm": ">=11"
 	},
 	"scripts": {
+		"predev": "tsx scripts/export-data.ts",
 		"dev": "vite dev",
+		"prebuild": "tsx scripts/export-data.ts",
 		"build": "vite build",
 		"preview": "vite preview",
 		"prepare": "svelte-kit sync || echo ''",
@@ -20,6 +22,7 @@
 		"format": "prettier --write .",
 		"test": "TZ=Europe/Stockholm vitest run",
 		"test:watch": "TZ=Europe/Stockholm vitest",
+		"data:export": "tsx scripts/export-data.ts",
 		"data:validate": "tsx scripts/validate.ts",
 		"data:rank": "tsx scripts/rank.ts",
 		"data:check": "tsx scripts/check.ts",

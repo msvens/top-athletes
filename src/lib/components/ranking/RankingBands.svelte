@@ -1,5 +1,6 @@
 <script lang="ts">
-	import { localeOf, type Language } from '$lib/i18n';
+	import { language } from '$lib/stores/language.svelte';
+	import { localeOf } from '$lib/i18n';
 	import type { Dimension } from '$lib/model/score';
 	import type { Settings } from '$lib/model/settings';
 	import { bands, type Band } from '$lib/ranking/explain';
@@ -10,15 +11,14 @@
 	let {
 		rows,
 		settings,
-		sports,
-		lang
+		sports
 	}: {
 		rows: RankingRow[];
 		settings: Settings;
 		sports: Record<string, SportInfo>;
-		lang: Language;
 	} = $props();
 
+	const lang = $derived(language.current);
 	const t = $derived(getTranslation(lang));
 	const listFormat = $derived(new Intl.ListFormat(localeOf(lang), { type: 'conjunction' }));
 	const nouns = (dims: Dimension[]) => listFormat.format(dims.map((d) => t.explain.nouns[d]));

@@ -14,10 +14,9 @@ export default defineConfig({
 				runes: ({ filename }) =>
 					filename.split(/[/\\]/).includes('node_modules') ? undefined : true
 			},
-			// Fully prerendered static site (unlike chess/mphotos-svelte, which are client-only
-			// SPAs): all data is in the repo at build time, so every page is real HTML. No
-			// fallback page: a URL that wasn't prerendered is a genuine 404.
-			adapter: adapter()
+			// A client-only SPA like msvens/chess and mphotos-svelte: one shell served for every
+			// path, data fetched from /data/ at runtime (see `pnpm data:export`).
+			adapter: adapter({ fallback: 'index.html' })
 		}),
 		// Renders Svelte components into jsdom for @testing-library/svelte tests
 		// (resolve.conditions tweak + auto-cleanup between tests). Test-only.

@@ -74,5 +74,14 @@
 		"en": "Niki Lauda",
 		"sv": "Niki Lauda"
 	},
+	"image": {
+		"file": "Lauda at 1982 Dutch Grand Prix.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Lauda_at_1982_Dutch_Grand_Prix.jpg",
+		"author": "Hans van Dijk for Anefo / neg. stroken, 1945-1989, 2.24.01.05, item number 932-2315",
+		"authorUrl": "https://commons.wikimedia.org/wiki/Category:Hans_van_Dijk",
+		"license": "CC0",
+		"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+		"rendered": "Lauda at 1982 Dutch Grand Prix.jpg|auto"
+	},
 	"researched": "2026-12-05"
 }

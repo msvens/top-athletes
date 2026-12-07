@@ -3,8 +3,8 @@
 	"slug": "giacomo-agostini",
 	"name": "Giacomo Agostini",
 	"summary": {
-		"en": "15 Grand Prix world titles and 122 wins, both still records. Motorcycle racing has a small player pool and few nations, and his era paid far less, which holds him back.",
-		"sv": "15 VM-titlar i Grand Prix och 122 segrar, båda fortfarande rekord. Roadracing har få utövare och få nationer, och under hans epok var pengarna betydligt mindre, vilket håller honom tillbaka."
+		"en": "15 Grand Prix world titles and 122 wins, both still records, including 58 straight race wins. Motorcycle racing has a small player pool, few nations and modest prize money, which holds him back.",
+		"sv": "15 VM-titlar i Grand Prix-racing och 122 segrar, båda fortfarande rekord, däribland 58 raka loppsegrar. Roadracing har få utövare, få nationer och blygsamma prispengar, vilket håller honom tillbaka."
 	},
 	"sport": "motorcycle-racing",
 	"gender": "m",
@@ -69,6 +69,15 @@
 	"wikipedia": {
 		"en": "Giacomo Agostini",
 		"sv": "Giacomo Agostini"
+	},
+	"image": {
+		"file": "Giacomo Agostini (1968).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Giacomo_Agostini_(1968).jpg",
+		"author": "Jack de Nijs for Anefo",
+		"authorUrl": "https://commons.wikimedia.org/wiki/Category:Jack_de_Nijs",
+		"license": "CC BY-SA 3.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+		"rendered": "Giacomo Agostini (1968).jpg|auto"
 	},
 	"researched": "2026-12-05"
 }

@@ -69,41 +69,24 @@ describe('guidance', () => {
 		});
 	});
 
-	it('explains a lift from one of the biggest sports', () => {
-		expect(kinds(input({ D: 84, factor: 0.99, ranks: { dominance: 160 } }))).toEqual(['bigSport']);
-	});
-
-	it('notes a short career and a long one', () => {
+	it('notes a short career, an icon and a rich sport while their levers are off', () => {
 		const short = guidance(input({ peak: 89, longevity: 55, career: { start: 1933, end: 1936 } }));
 		expect(short[0]).toMatchObject({ kind: 'shortCareer', preset: 'peak', params: { years: 3 } });
-		expect(kinds(input({ peak: 88, longevity: 99, ranks: { peak: 300 } }))).toEqual(['longCareer']);
-	});
-
-	it('notes an icon, a thin field and a rich sport while their levers are off', () => {
 		expect(kinds(input({ impact: 98, D: 80 }))).toContain('icon');
-		const thin = guidance(input({ depth: 50, career: { start: 1933, end: 1936 } }));
-		expect(thin[0]).toMatchObject({ kind: 'thinField', params: { decade: 1930 } });
 		expect(kinds(input({ E: 95 }))).toEqual(['richSport']);
 	});
 
-	it('says nothing about a trait that barely moves the athlete', () => {
+	it('only points to a preset that ranks the athlete higher', () => {
 		// Messi: his sport pays well, but with money on he is #3 instead of #1.
 		expect(kinds(input({ E: 95, ranks: { default: 1, fame: 3 } }))).toEqual([]);
-		// A thin field that costs only a few places.
-		expect(kinds(input({ depth: 50, ranks: { depth: 105 } }))).toEqual([]);
+		// A preset that would rank them lower is never offered as an explanation.
+		expect(kinds(input({ D: 97, factor: 0.62, ranks: { dominance: 180 } }))).toEqual([]);
+		expect(kinds(input({ peak: 89, longevity: 55, ranks: { peak: 140 } }))).toEqual([]);
 	});
 
 	it('skips the note for the preset the visitor is on, and keeps at most three notes', () => {
 		expect(kinds(input({ peak: 94, longevity: 55, active: 'peak' }))).toEqual([]);
-		const many = input({
-			D: 97,
-			factor: 0.6,
-			peak: 95,
-			longevity: 50,
-			impact: 99,
-			depth: 40,
-			E: 95
-		});
+		const many = input({ D: 97, factor: 0.6, peak: 95, longevity: 50, impact: 99, E: 95 });
 		expect(guidance(many)).toHaveLength(3);
 	});
 });

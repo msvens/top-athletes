@@ -158,7 +158,10 @@
 									PRESETS.find((p) => p.id === note.preset)!.settings
 								))}
 						>
-							{format(t.athlete.presetRank, { preset: presetName(note.preset), rank: note.rank })}
+							{format(t.athlete.presetRank, {
+								preset: presetName(note.preset),
+								rank: note.rank
+							})}
 						</button>
 					</li>
 				{/each}

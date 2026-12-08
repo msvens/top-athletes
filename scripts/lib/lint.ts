@@ -111,8 +111,9 @@ export function lintAthlete(a: Athlete, now = new Date().getFullYear()): string[
 			problems.push(`${where}: sv is identical to en (not translated)`);
 		}
 	}
-	if (a.achievements.length < 2)
-		problems.push('achievements: list at least two, each with a source');
+	// The page's "career highlights": enough to show the career, few enough that each is checked.
+	if (a.achievements.length < 4)
+		problems.push('achievements: list at least four (four to six), each with a source');
 	return problems;
 }
 

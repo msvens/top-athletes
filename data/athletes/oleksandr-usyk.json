@@ -46,8 +46,8 @@
 	"achievements": [
 		{
 			"text": {
-				"en": "Olympic heavyweight champion in 2012 and amateur world champion in 2011.",
-				"sv": "Olympisk mästare i tungvikt 2012 och världsmästare som amatör 2011."
+				"en": "Undisputed heavyweight champion after beating Tyson Fury in 2024, and again after knocking out Daniel Dubois in 2025.",
+				"sv": "Obestridd mästare i tungvikt efter segern över Tyson Fury 2024, och på nytt efter att ha knockat Daniel Dubois 2025."
 			},
 			"source": "https://en.wikipedia.org/wiki/Oleksandr_Usyk"
 		},
@@ -60,8 +60,29 @@
 		},
 		{
 			"text": {
-				"en": "Undisputed heavyweight champion after beating Tyson Fury in 2024, and again after knocking out Daniel Dubois in 2025.",
-				"sv": "Obestridd mästare i tungvikt efter segern över Tyson Fury 2024, och på nytt efter att ha knockat Daniel Dubois 2025."
+				"en": "The first and only boxer to hold all four major belts at both cruiserweight and heavyweight in the four-belt era.",
+				"sv": "Den första och enda boxaren som har haft alla fyra stora bälten i både cruiservikt och tungvikt under fyrabälteseran."
+			},
+			"source": "https://en.wikipedia.org/wiki/Oleksandr_Usyk"
+		},
+		{
+			"text": {
+				"en": "Unbeaten in 25 professional fights, including two wins over Anthony Joshua in 2021 and 2022.",
+				"sv": "Obesegrad i 25 proffsmatcher, däribland två segrar över Anthony Joshua 2021 och 2022."
+			},
+			"source": "https://en.wikipedia.org/wiki/Oleksandr_Usyk"
+		},
+		{
+			"text": {
+				"en": "Fighter of the Year from The Ring and the Boxing Writers Association of America in 2018 and 2024.",
+				"sv": "Utsedd till årets boxare av The Ring och Boxing Writers Association of America 2018 och 2024."
+			},
+			"source": "https://en.wikipedia.org/wiki/Oleksandr_Usyk"
+		},
+		{
+			"text": {
+				"en": "Olympic heavyweight champion in 2012 and amateur world champion in 2011.",
+				"sv": "Olympisk mästare i tungvikt 2012 och världsmästare som amatör 2011."
 			},
 			"source": "https://en.wikipedia.org/wiki/Oleksandr_Usyk"
 		}

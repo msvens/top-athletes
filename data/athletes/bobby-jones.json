@@ -46,6 +46,13 @@
 	"achievements": [
 		{
 			"text": {
+				"en": "Won all four majors of his era in 1930, the only calendar-year Grand Slam in golf history.",
+				"sv": "Vann 1930 alla fyra av sin tids majortävlingar, den enda Grand Slam under ett och samma kalenderår i golfhistorien."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bobby_Jones_(golfer)"
+		},
+		{
+			"text": {
 				"en": "13 major championships: four U.S. Opens, three Open Championships, five U.S. Amateurs and one British Amateur.",
 				"sv": "13 majortitlar: fyra i US Open, tre i The Open Championship, fem i U.S. Amateur och en i British Amateur."
 			},
@@ -53,8 +60,22 @@
 		},
 		{
 			"text": {
-				"en": "Won all four majors of his era in 1930, the only calendar-year Grand Slam in golf history.",
-				"sv": "Vann 1930 alla fyra av sin tids majortävlingar, den enda Grand Slam under ett och samma kalenderår i golfhistorien."
+				"en": "Made 21 consecutive cuts in majors (1916–1930), with a run of 14 straight top-10 finishes.",
+				"sv": "Klarade kvalgränsen i 21 majortävlingar i följd (1916–1930), med en svit på 14 raka topp 10-placeringar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bobby_Jones_(golfer)"
+		},
+		{
+			"text": {
+				"en": "Won nine of his ten Walker Cup matches, and the U.S. won all five times he played, twice with him as playing captain.",
+				"sv": "Vann nio av sina tio matcher i Walker Cup, och USA segrade alla fem gånger han deltog, två av dem med honom som spelande kapten."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bobby_Jones_(golfer)"
+		},
+		{
+			"text": {
+				"en": "First winner of the James E. Sullivan Award, in 1930.",
+				"sv": "Den förste att tilldelas James E. Sullivan Award, 1930."
 			},
 			"source": "https://en.wikipedia.org/wiki/Bobby_Jones_(golfer)"
 		},

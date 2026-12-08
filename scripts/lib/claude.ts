@@ -112,6 +112,8 @@ export interface RunResult {
 	error?: string;
 	/** The run ended without a result (killed, timed out, crashed): say nothing about the items. */
 	aborted?: boolean;
+	/** The model the run used, from its init event (runs without --model use the account default). */
+	model?: string;
 }
 
 export type SkillRunner = (skill: string, args: string, opts: RunOptions) => Promise<RunResult>;
@@ -152,6 +154,7 @@ export const runSkill: SkillRunner = (skill, args, opts) => {
 		let refusedApiKey = false;
 		let limited: string | undefined;
 		let result: Omit<RunResult, 'error'> | undefined;
+		let model: string | undefined;
 		let resultError: string | undefined;
 
 		child.stderr.setEncoding('utf8').on('data', (d: string) => (stderr += d));
@@ -162,6 +165,8 @@ export const runSkill: SkillRunner = (skill, args, opts) => {
 			} catch {
 				return;
 			}
+			if (event.type === 'system' && event.subtype === 'init' && typeof event.model === 'string')
+				model = event.model;
 			if (event.type === 'system' && event.subtype === 'init' && event.apiKeySource !== 'none') {
 				refusedApiKey = true;
 				child.kill('SIGTERM');
@@ -175,6 +180,7 @@ export const runSkill: SkillRunner = (skill, args, opts) => {
 			}
 			if (event.type === 'result') {
 				result = {
+					model,
 					ok: !event.is_error,
 					text: typeof event.result === 'string' ? event.result : '',
 					costUsd: typeof event.total_cost_usd === 'number' ? event.total_cost_usd : 0,

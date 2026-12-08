@@ -46,6 +46,13 @@
 	"achievements": [
 		{
 			"text": {
+				"en": "FIFA Female Player of the Century in 2000, shared with Michelle Akers.",
+				"sv": "Utsedd till FIFA Female Player of the Century 2000, delat med Michelle Akers."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sun_Wen_(footballer)"
+		},
+		{
+			"text": {
 				"en": "Golden Ball and joint Golden Boot at the 1999 FIFA Women's World Cup.",
 				"sv": "Guldbollen och delad Guldsko vid VM 1999."
 			},
@@ -62,6 +69,13 @@
 			"text": {
 				"en": "Olympic silver medal in 1996 and four Asian Cup titles in the 1990s.",
 				"sv": "OS-silver 1996 och fyra titlar i asiatiska mästerskapen på 1990-talet."
+			},
+			"source": "https://en.wikipedia.org/wiki/Sun_Wen_(footballer)"
+		},
+		{
+			"text": {
+				"en": "Asian Games gold medals in 1994 and 1998.",
+				"sv": "Guld i asiatiska spelen 1994 och 1998."
 			},
 			"source": "https://en.wikipedia.org/wiki/Sun_Wen_(footballer)"
 		}

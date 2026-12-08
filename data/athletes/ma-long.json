@@ -46,6 +46,20 @@
 	"achievements": [
 		{
 			"text": {
+				"en": "Six Olympic gold medals (2012–2024), the most of any table tennis player and of any Chinese athlete.",
+				"sv": "Sex OS-guld (2012–2024), flest av alla bordtennisspelare och av alla kinesiska idrottare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ma_Long"
+		},
+		{
+			"text": {
+				"en": "The only man to complete a career double Grand Slam of Olympic, World Championship and World Cup singles titles.",
+				"sv": "Den ende herrspelaren med dubbel karriär-Grand Slam, det vill säga singeltitlar i OS, VM och världscupen."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ma_Long"
+		},
+		{
+			"text": {
 				"en": "Olympic singles champion in 2016 and 2020.",
 				"sv": "Olympisk mästare i singel 2016 och 2020."
 			},
@@ -55,6 +69,20 @@
 			"text": {
 				"en": "Three-time world singles champion (2015, 2017, 2019).",
 				"sv": "Trefaldig världsmästare i singel (2015, 2017, 2019)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ma_Long"
+		},
+		{
+			"text": {
+				"en": "World No. 1 for 64 months, including 34 in a row from March 2015, the most by any man.",
+				"sv": "Världsetta i 64 månader, varav 34 i följd från mars 2015, flest av alla på herrsidan."
+			},
+			"source": "https://en.wikipedia.org/wiki/Ma_Long"
+		},
+		{
+			"text": {
+				"en": "World Cup singles champion in 2012, 2015 and 2024, and a record six World Tour Grand Finals titles.",
+				"sv": "Segrare i världscupen i singel 2012, 2015 och 2024 samt rekordmånga sex titlar i World Tour Grand Finals."
 			},
 			"source": "https://en.wikipedia.org/wiki/Ma_Long"
 		}

@@ -60,8 +60,29 @@
 		},
 		{
 			"text": {
+				"en": "Four NBA rebounding titles and 21,620 career rebounds (22.5 per game), with an NBA Finals record 40 in one game.",
+				"sv": "Vann NBA:s returliga fyra gånger och tog 21 620 returer under karriären (22,5 per match), med finalrekordet 40 i en och samma match."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bill_Russell"
+		},
+		{
+			"text": {
+				"en": "12 NBA All-Star selections and 11 All-NBA team selections.",
+				"sv": "Uttagen till NBA:s All Star-match 12 gånger och till All-NBA Team 11 gånger."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bill_Russell"
+		},
+		{
+			"text": {
 				"en": "Olympic gold in 1956 as US captain and two NCAA titles with San Francisco (1955, 1956).",
 				"sv": "OS-guld 1956 som kapten för USA och två NCAA-titlar med San Francisco (1955, 1956)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Bill_Russell"
+		},
+		{
+			"text": {
+				"en": "The NBA renamed its Finals MVP Award in his honour in 2009.",
+				"sv": "NBA döpte 2009 om sitt MVP-pris för finalserien till hans ära."
 			},
 			"source": "https://en.wikipedia.org/wiki/Bill_Russell"
 		}

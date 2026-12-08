@@ -203,7 +203,7 @@ export interface Translations {
 		atYourSettings: string;
 		why: string;
 		byPreset: string;
-		/** After a note: `{preset}` and `{rank}`. */
+		/** After a note: the preset that ranks the athlete higher, `{preset}` and `{rank}`. */
 		presetRank: string;
 		note: Record<GuidanceKind, string>;
 		/** `{sport}`, `{factor}` (e.g. ×0.89). */
@@ -479,16 +479,12 @@ const en: Translations = {
 		atYourSettings: '#{rank} at your settings',
 		why: 'Why this rank',
 		byPreset: 'Rank by preset',
-		presetRank: 'With {preset}: #{rank}.',
+		presetRank: '{preset} ranks them higher: #{rank}.',
 		note: {
 			smallSport:
 				'Among the most dominant athletes in their sport, which has a smaller reach than the biggest sports: at your settings it multiplies the score by ×{factor}.',
-			bigSport:
-				'Lifted by one of the biggest sports: at your settings it multiplies the score by ×{factor}.',
 			shortCareer: 'An exceptional peak over a short career ({years} years at the elite level).',
-			longCareer: 'A very long time at the top lifts them.',
 			icon: 'Mattered far beyond their sport, which cultural impact (off at your settings) would reward.',
-			thinField: 'Competed in a thinner field than today (the {decade}s).',
 			richSport: 'Their sport pays its stars well, which money (off at your settings) would reward.'
 		},
 		factorLine: "At your settings, {sport} multiplies the athlete's score by {factor}.",
@@ -768,16 +764,12 @@ const sv: Translations = {
 		atYourSettings: 'Nr {rank} med dina inställningar',
 		why: 'Varför den här placeringen',
 		byPreset: 'Placering per förval',
-		presetRank: 'Med {preset}: nr {rank}.',
+		presetRank: '{preset} rankar dem högre: nr {rank}.',
 		note: {
 			smallSport:
 				'En av de mest dominanta i sin idrott, som har mindre räckvidd än de största idrotterna: med dina inställningar multipliceras poängen med ×{factor}.',
-			bigSport:
-				'Lyfts av en av de största idrotterna: med dina inställningar multipliceras poängen med ×{factor}.',
 			shortCareer: 'En exceptionell topp under en kort karriär ({years} år på elitnivå).',
-			longCareer: 'Väldigt lång tid i toppen lyfter dem.',
 			icon: 'Betydde mycket utanför sin idrott, vilket kulturell betydelse (av med dina inställningar) skulle belöna.',
-			thinField: 'Tävlade i ett tunnare fält än i dag ({decade}-talet).',
 			richSport:
 				'Idrotten betalar sina stjärnor bra, vilket pengar (av med dina inställningar) skulle belöna.'
 		},

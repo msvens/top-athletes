@@ -132,7 +132,8 @@ The schema is `src/lib/model/schema.ts`. Example: `data/athletes/lionel-messi.js
 - `id` (QID), `slug`, `name`, `sport`, optional `discipline` `{en, sv?}`
 - `gender` (`m`/`f`), `countries` (IOC codes), `career` `{start, end | null}`
 - `scores.{peak, longevity, fieldDepth, culturalImpact}` = `{value, rationale: {en, sv?}}`
-- `achievements[]` = `{text: {en, sv?}, source}`
+- `achievements[]` = `{text: {en, sv?}, source}`: four to six career highlights, most significant first, each checked against
+  Wikipedia (raised from two to four on 2026-12-08, for the athlete page; scores don't use them)
 - `summary` `{en, sv?}`
 - Athlete texts are written in English; `sv` is added by the translate step and the site falls
   back to English while it is missing. Sport and country names need both languages.
@@ -251,8 +252,8 @@ The owner wants new criteria raised proactively. Add them here with a one-line c
 - **The athlete page computes the rest** from the visitor's settings: the sport's multiplier, which
   factors count (others greyed out), and the rank at the visitor's settings next to the default.
 - **"Why this rank"** notes are generated too (`$lib/ranking/guidance.ts`): dominance held down by a
-  small sport, a short or very long career, an icon, a thin field, a rich sport. Each points to the
-  preset that shows the effect, and "Rank by preset" lists the athlete's rank under every preset.
+  small sport, a short career, an icon, a rich sport. Each points to a preset that ranks the
+  athlete clearly higher, never to one that would lower them (decided 2026-12-08), and "Rank by preset" lists the athlete's rank under every preset.
 - **Multi-event sports** (`multiEvent` in `sports.json`: athletics, swimming, boxing…) have wider
   peak caps, so the best ever in each event can sit at 90–95 (decided 2026-12-08).
 - **Longevity is relative to the sport's normal elite career** (rubric "Longevity"), and
@@ -261,6 +262,13 @@ The owner wants new criteria raised proactively. Add them here with a one-line c
   (decided 2026-12-08).
 
 ## Open questions
+
+- **Recheck the research with a stronger model.** Runs now log their model (`research/log.jsonl`,
+  run summary). If research, verify or calibrate ran on a weaker model than the best available
+  (or a stronger one comes out), recheck: recalibrate every sport (~51 runs, judgement
+  consistency), re-verify the top 100–200 (~20–40 runs, facts where visitors look), or re-verify
+  all 500 (~100 runs). Needs a `--model` for the recheck and a way to pick athletes. Translation
+  stays on Sonnet.
 
 - **Revisit peak vs longevity.** The owner's ideal is a 50/50 default: staying at the top should
   count as much as how high the top was. Today longevity is judged too unevenly for that: a

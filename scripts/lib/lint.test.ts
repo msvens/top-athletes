@@ -17,7 +17,12 @@ const good = athlete('anna', {
 	},
 	achievements: [
 		{ text: { en: 'Ten world titles', sv: 'Tio VM-titlar' }, source: 'https://example.org/1' },
-		{ text: { en: 'Olympic gold', sv: 'OS-guld' }, source: 'https://example.org/2' }
+		{ text: { en: 'Olympic gold', sv: 'OS-guld' }, source: 'https://example.org/2' },
+		{ text: { en: 'World record', sv: 'Världsrekord' }, source: 'https://example.org/3' },
+		{
+			text: { en: 'Unbeaten for six years', sv: 'Obesegrad i sex år' },
+			source: 'https://example.org/4'
+		}
 	]
 });
 // The fixture's score rationales are the same in both languages; give them real translations.
@@ -91,10 +96,10 @@ describe('lintAthlete', () => {
 
 	it('flags untranslated text and too few achievements', () => {
 		const a = { ...good, summary: { en: good.summary.en, sv: good.summary.en } };
-		a.achievements = a.achievements.slice(0, 1);
+		a.achievements = a.achievements.slice(0, 3);
 		expect(lintAthlete(a)).toEqual([
 			expect.stringContaining('summary: sv is identical to en'),
-			expect.stringContaining('at least two')
+			expect.stringContaining('at least four')
 		]);
 	});
 });

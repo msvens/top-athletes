@@ -112,6 +112,7 @@ score   = athlete × sport multiplier</pre>
 <p>
 	The presets above the sliders are ready-made lenses: <em>Pure dominance</em> (only how far above
 	their rivals each athlete was), <em>Peak performers</em> (only their best years),
+	<em>Deepest fields</em> (field depth on, so early eras with thin competition count for less),
 	<em>Biggest stage</em> (more weight on sports the whole world plays), <em>Icons</em> (cultural
 	impact turned up) and <em>Money and fame</em> (money and cultural impact on). Pick one and adjust from
 	there. A lever that acts through one that is off (field depth with player pool and reach off, the era

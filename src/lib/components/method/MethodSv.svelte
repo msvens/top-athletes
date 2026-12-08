@@ -111,7 +111,9 @@ poäng     = idrottare × idrottens multiplikator</pre>
 <h2>Förval</h2>
 <p>
 	Förvalen ovanför reglagen är färdiga perspektiv: <em>Ren dominans</em> (bara hur långt över sina
-	rivaler varje idrottare var), <em>Toppformen</em> (bara deras bästa år), <em>Största scenen</em>
+	rivaler varje idrottare var), <em>Toppformen</em> (bara deras bästa år),
+	<em>Djupast konkurrens</em>
+	(konkurrensdjup på, så tidiga epoker med tunn konkurrens räknas lägre), <em>Största scenen</em>
 	(mer vikt på idrotter som hela världen utövar), <em>Ikoner</em> (kulturell betydelse uppskruvad)
 	och <em>Pengar och berömmelse</em> (pengar och kulturell betydelse på). Välj ett och justera därifrån.
 	Ett reglage som verkar genom ett som är avstängt (konkurrensdjup när antal utövare och spridning är

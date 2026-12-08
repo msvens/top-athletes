@@ -5,7 +5,7 @@
  */
 import { DEFAULT_SETTINGS, type Settings } from './settings';
 
-export type PresetId = 'default' | 'dominance' | 'peak' | 'stage' | 'icons' | 'fame';
+export type PresetId = 'default' | 'dominance' | 'peak' | 'depth' | 'stage' | 'icons' | 'fame';
 
 const lens = (weights: Settings['weights'], peakBalance = 0.75): Settings => ({
 	...DEFAULT_SETTINGS,
@@ -17,6 +17,8 @@ export const PRESETS: { id: PresetId; settings: Settings }[] = [
 	{ id: 'default', settings: DEFAULT_SETTINGS },
 	{ id: 'dominance', settings: lens({ D: 100, P: 0, B: 0, E: 0, C: 0 }) },
 	{ id: 'peak', settings: lens({ D: 100, P: 0, B: 0, E: 0, C: 0 }, 1) },
+	// The default weights with field depth on: greatness against the deepest competition.
+	{ id: 'depth', settings: { ...DEFAULT_SETTINGS, fieldDepth: 1 } },
 	{ id: 'stage', settings: lens({ D: 40, P: 30, B: 30, E: 0, C: 0 }) },
 	{ id: 'icons', settings: lens({ D: 40, P: 15, B: 15, E: 0, C: 50 }) },
 	{ id: 'fame', settings: lens({ D: 40, P: 10, B: 10, E: 40, C: 40 }) }

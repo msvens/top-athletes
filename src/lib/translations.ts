@@ -309,6 +309,10 @@ const en: Translations = {
 				hint: 'Only how far above their rivals each athlete was, whatever the sport.'
 			},
 			peak: { label: 'Peak performers', hint: 'Only how dominant they were at their best.' },
+			depth: {
+				label: 'Deepest fields',
+				hint: 'The default, with field depth on: eras with thin competition count for less.'
+			},
 			stage: {
 				label: 'Biggest stage',
 				hint: 'Dominance, with more weight on sports the whole world plays.'
@@ -576,6 +580,10 @@ const sv: Translations = {
 				hint: 'Bara hur långt över sina rivaler varje idrottare var, oavsett idrott.'
 			},
 			peak: { label: 'Toppformen', hint: 'Bara hur dominanta de var när de var som bäst.' },
+			depth: {
+				label: 'Djupast konkurrens',
+				hint: 'Standard, med konkurrensdjup på: epoker med tunn konkurrens räknas lägre.'
+			},
 			stage: {
 				label: 'Största scenen',
 				hint: 'Dominans, med mer vikt på idrotter som hela världen utövar.'

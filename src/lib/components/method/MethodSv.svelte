@@ -129,6 +129,16 @@ poäng     = idrottare × idrottens multiplikator</pre>
 		öppen idrott.
 	</li>
 	<li>Idrottarnas egna inkomster: de mäter marknaden, inte idrottaren.</li>
+	<li>
+		Publik: hur många som tittar på eller följer en idrott. Ingen källa mäter det på samma sätt för
+		alla idrotter. Globala siffror är rättighetsinnehavarnas egna ”kumulativa räckvidd” (alla som
+		såg en minut), nationella tittarsiffror gäller ett land i taget, och ett publiktal skulle mest
+		mäta befolkningen i Indien (cricket) och Kina (snooker, bordtennis). Mycket av det finns ändå i
+		modellen: mediepengar följer tittarna, så pengareglaget speglar det, och spridning räknar
+		nationer, inte människor. Golf har till exempel en måttlig publik, mest i USA och
+		Storbritannien, men betalar sina toppspelare bra, vilket pengareglaget belönar. Motorsportens
+		publik är verkligen bredare än antalet förare och nationer antyder.
+	</li>
 	<li>Den som saknar en engelsk Wikipedia-artikel: knappast en av tidernas största.</li>
 </ul>
 

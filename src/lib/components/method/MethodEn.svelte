@@ -128,6 +128,16 @@ score   = athlete × sport multiplier</pre>
 		sport.
 	</li>
 	<li>Athletes' own earnings: they measure the market, not the athlete.</li>
+	<li>
+		Audience: how many people watch or follow a sport. No source measures it the same way across
+		sports. Global figures are the rights holders' own "cumulative reach" (anyone who saw a minute),
+		national ratings cover one country each, and an audience number would mostly measure the
+		populations of India (cricket) and China (snooker, table tennis). Much of it is in the model
+		anyway: media money follows viewers, so the money lever reflects it, and reach counts nations,
+		not people. Golf, for example, has a modest, mostly American and British audience but pays its
+		top players well, which the money lever credits. Motorsport's following is genuinely broader
+		than its number of drivers and nations suggest.
+	</li>
 	<li>Anyone without an English Wikipedia article: not a plausible all-time great.</li>
 </ul>
 

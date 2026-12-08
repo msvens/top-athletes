@@ -54,6 +54,32 @@ When building the app or prompting an LLM, explicitly avoid these previously tes
 3. **Zero Money Component (Pure Dominance + Participation + Breadth)**
    - _Why abandoned:_ Treated a low-payout sport (e.g., Badminton, Table Tennis) as identically competitive to a high-payout sport of similar size, ignoring how modern prize money acts as a magnet that concentrates elite global athletes into lucrative sports.
 
+4. **Audience size per sport (viewers, followers, fans)** — researched 2026-12, not added.
+   - _Why not:_ no source measures it with one method across ~50 sports.
+     - **Fan counts are the rights holders' own.** FIFA's "3.5bn" is anyone who saw any World Cup
+       coverage; FIBA's "3.3bn" is a commissioned projection; cricket's "2.5bn" is unsourced.
+     - **Event audiences don't compare.** Global figures are cumulative reach (one minute counts,
+       live + delayed + highlights; the Tour de France "3.5bn" is debunked, ~150M in Europe).
+       National ratings (Nielsen, BARB, BARC) are real but cover one country each, and free vs pay
+       TV changes them severalfold (Wimbledon final 2025: 8.8M BBC peak vs 2.9M US average).
+       Season series, two-week events and one-off finals can't be normalised.
+     - **Cross-country surveys** (YouGov Global Fan Profiles, Nielsen Fan Insights) are paid, not
+       citable, and sample few, mostly online markets (Nielsen 2024 put cricket last of 17).
+     - **Social media** measures stars more than sports, misses China and includes bought followers.
+     - **Population would dominate:** India (cricket) and China (snooker, table tennis, badminton).
+   - _Already covered in part:_ media money follows viewers, so E reflects audience and its value;
+     B measures geographic breadth without one large country dominating.
+   - _Worked examples:_ golf's audience is modest and narrow (Masters 2025 final round 12.7M US
+     average; Ryder Cup 2025 Sunday 3.2M US; below a PDC darts final in the UK); its "bigness" is
+     money, which E credits. F1's audience is genuinely large and global (Nielsen for F1 2025: 76M
+     average per Grand Prix, a commissioned figure), roughly level with tennis; motorsport's P and B
+     understate it.
+   - _Sources:_ fifa.com (2022 commercial report), icc-cricket.com (2023 World Cup broadcast
+     release; 2018 fan research), FIBA/Nielsen Fan Insights 2023, Nielsen Sports Japan 2024 (17
+     sports, 21 countries), YouGov Global Sport whitepaper 2022, Nielsen Super Bowl LIX 2025, Golf
+     Digest (Masters 2025), Front Office Sports (Ryder Cup 2025), IBC (Wimbledon 2025), Escape
+     Collective (Tour de France), Advanced Television (PDC 2025), WST (snooker in China 2025).
+
 ---
 
 ## 5. App Design Recommendations (Interactive Sliders)

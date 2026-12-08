@@ -19,17 +19,17 @@
 	},
 	"scores": {
 		"peak": {
-			"value": 92,
+			"value": 91,
 			"rationale": {
-				"en": "Three Olympic golds in 2024 and four individual world titles in 2025 with world records: already among the best medley swimmers ever.",
-				"sv": "Tre OS-guld 2024 och fyra individuella VM-guld 2025, med världsrekord: redan en av de bästa medleysimmarna genom tiderna."
+				"en": "Three Olympic golds in 2024 and four individual world titles in 2025 with world records, though her peak spans only two seasons so far.",
+				"sv": "Tre OS-guld 2024 och fyra individuella VM-guld 2025 med världsrekord, även om toppnivån hittills bara sträcker sig över två säsonger."
 			}
 		},
 		"longevity": {
-			"value": 66,
+			"value": 72,
 			"rationale": {
-				"en": "Long-course world champion in 2022, 2023 and 2025, but only about five seasons at the top so far.",
-				"sv": "Världsmästare i långbana 2022, 2023 och 2025, men hittills bara omkring fem säsonger i toppen."
+				"en": "Long-course world champion in 2022, 2023 and 2025: about five seasons at the top so far, the low end of normal for swimming.",
+				"sv": "Världsmästare i långbana 2022, 2023 och 2025: omkring fem säsonger i toppen hittills, i den nedre delen av det normala för simning."
 			}
 		},
 		"fieldDepth": {

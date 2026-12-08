@@ -26,10 +26,10 @@
 			}
 		},
 		"longevity": {
-			"value": 80,
+			"value": 85,
 			"rationale": {
-				"en": "World champion in 1991 and Olympic champion in 2000, despite a two-year retirement after 1996.",
-				"sv": "Världsmästare 1991 och olympisk mästare 2000, trots att hon lade av i två år efter 1996."
+				"en": "World champion in 1991 and Olympic champion at three Games to 2000, long for diving despite a two-year break.",
+				"sv": "Världsmästare 1991 och olympisk mästare vid tre OS fram till 2000, en lång karriär för att vara i simhopp trots ett tvåårigt uppehåll."
 			}
 		},
 		"fieldDepth": {

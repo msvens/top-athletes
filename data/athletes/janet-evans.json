@@ -26,10 +26,10 @@
 			}
 		},
 		"longevity": {
-			"value": 74,
+			"value": 80,
 			"rationale": {
-				"en": "World-leading distance swimmer from 1987 to 1994, fading before her 1996 farewell.",
-				"sv": "Världsledande distanssimmare från 1987 till 1994, men på nedgång före avskedet 1996."
+				"en": "World-leading distance swimmer from 1987 to 1994, a normal elite swimming span, fading before her 1996 farewell.",
+				"sv": "Världsledande distanssimmare från 1987 till 1994, ett normalt spann för en simmare på elitnivå, med dalande form före avskedet 1996."
 			}
 		},
 		"fieldDepth": {

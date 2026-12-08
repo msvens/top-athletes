@@ -22,10 +22,10 @@
 			}
 		},
 		"longevity": {
-			"value": 72,
+			"value": 66,
 			"rationale": {
-				"en": "World-class from about 2001 to 2007, then declined quickly despite winning the 2013 Copa Libertadores.",
-				"sv": "I världsklass från omkring 2001 till 2007, därefter snabbt på nedgång trots segern i Copa Libertadores 2013."
+				"en": "World-class for about seven years, 2001 to 2007, then a quick decline: shorter than a normal elite football career despite the 2013 Copa Libertadores.",
+				"sv": "I världsklass i omkring sju år, 2001 till 2007, följt av en snabb nedgång: kortare än en normal elitkarriär i fotboll, trots segern i Copa Libertadores 2013."
 			}
 		},
 		"fieldDepth": {

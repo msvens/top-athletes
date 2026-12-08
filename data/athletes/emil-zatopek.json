@@ -26,10 +26,10 @@
 			}
 		},
 		"longevity": {
-			"value": 78,
+			"value": 82,
 			"rationale": {
-				"en": "The world's best distance runner from 1948 to 1954, with Olympic and European titles across that span.",
-				"sv": "Världens bästa långdistanslöpare från 1948 till 1954, med OS- och EM-guld under hela den perioden."
+				"en": "The world's best distance runner from 1948 to 1954, a full normal elite span with Olympic and European titles throughout.",
+				"sv": "Världens bästa långdistanslöpare från 1948 till 1954, en fullt normal tid i eliten, med OS- och EM-guld under hela perioden."
 			}
 		},
 		"fieldDepth": {

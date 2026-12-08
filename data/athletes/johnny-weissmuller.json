@@ -26,10 +26,10 @@
 			}
 		},
 		"longevity": {
-			"value": 74,
+			"value": 80,
 			"rationale": {
-				"en": "The world's best freestyler from 1921 to 1928, across two Olympics, before turning to film.",
-				"sv": "Världens bästa frisimmare från 1921 till 1928, över två OS, innan han övergick till filmen."
+				"en": "The world's best freestyler from 1921 to 1928, across two Olympics: a full elite swimming career before turning to film.",
+				"sv": "Världens bästa frisimmare från 1921 till 1928, över två olympiska spel: en fullständig elitkarriär i simning innan han gick över till filmen."
 			}
 		},
 		"fieldDepth": {

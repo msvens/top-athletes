@@ -19,17 +19,17 @@
 	},
 	"scores": {
 		"peak": {
-			"value": 89,
+			"value": 88,
 			"rationale": {
 				"en": "The world's most feared bowler through the 1990s, a status he shared with Muttiah Muralitharan, whose wicket rate was higher.",
-				"sv": "Världens mest fruktade kastare under 1990-talet, en status han delade med Muttiah Muralitharan, som tog wickets i högre takt."
+				"sv": "Världens mest fruktade kastare under 1990-talet, en status som han delade med Muttiah Muralitharan, som tog wickets i högre takt."
 			}
 		},
 		"longevity": {
-			"value": 90,
+			"value": 84,
 			"rationale": {
-				"en": "Match-winning Test bowler for 15 years, still among the best when he retired in 2007.",
-				"sv": "Matchvinnande kastare i testcricket i 15 år, fortfarande bland de bästa när han slutade 2007."
+				"en": "Match-winning Test bowler for 15 years, the long end of a normal elite cricket career, still among the best in 2007.",
+				"sv": "Matchvinnande kastare i testcricket i 15 år, i den övre delen av en normal elitkarriär i cricket, och fortfarande bland de bästa 2007."
 			}
 		},
 		"fieldDepth": {

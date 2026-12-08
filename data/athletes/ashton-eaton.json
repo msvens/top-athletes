@@ -26,10 +26,10 @@
 			}
 		},
 		"longevity": {
-			"value": 72,
+			"value": 74,
 			"rationale": {
-				"en": "World-class from 2011 to 2016, then retired at 28 after his second Olympic title.",
-				"sv": "I världsklass 2011–2016, slutade sedan vid 28 års ålder efter sitt andra OS-guld."
+				"en": "World-class from 2011 to 2016, the short end of a normal span, then retired at 28 after his second Olympic title.",
+				"sv": "I världsklass från 2011 till 2016, i underkant av en normal toppkarriär, och slutade sedan vid 28 års ålder efter sitt andra OS-guld."
 			}
 		},
 		"fieldDepth": {

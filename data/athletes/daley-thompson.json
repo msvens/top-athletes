@@ -19,17 +19,17 @@
 	},
 	"scores": {
 		"peak": {
-			"value": 89,
+			"value": 90,
 			"rationale": {
-				"en": "Held Olympic, world, European and Commonwealth decathlon titles at once and set four world records; among the best decathletes ever.",
-				"sv": "Höll OS-, VM-, EM- och samväldesspelstiteln i tiokamp samtidigt och satte fyra världsrekord; en av de bästa tiokamparna någonsin."
+				"en": "Held Olympic, world, European and Commonwealth decathlon titles at once, set four world records and went nine years unbeaten; level with Eaton as the best.",
+				"sv": "Innehade OS-, VM-, EM- och samväldesspelstitlarna i tiokamp samtidigt, satte fyra världsrekord och var obesegrad i nio år; jämbördig med Eaton som den bäste."
 			}
 		},
 		"longevity": {
-			"value": 84,
+			"value": 88,
 			"rationale": {
-				"en": "Unbeaten in the decathlon from 1978 to 1987, a long reign in a gruelling event.",
-				"sv": "Obesegrad i tiokamp från 1978 till 1987, ett långt herravälde i en slitsam gren."
+				"en": "Unbeaten in the decathlon from 1978 to 1987, a reign clearly longer than normal in a gruelling event.",
+				"sv": "Obesegrad i tiokamp från 1978 till 1987, ett herravälde klart längre än normalt i en slitsam gren."
 			}
 		},
 		"fieldDepth": {

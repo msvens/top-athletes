@@ -22,10 +22,10 @@
 			}
 		},
 		"longevity": {
-			"value": 90,
+			"value": 88,
 			"rationale": {
-				"en": "Olympic medals from 1968 to 1980 and Holmenkollen wins nine years apart.",
-				"sv": "OS-medaljer från 1968 till 1980 och segrar i Holmenkollen med nio års mellanrum."
+				"en": "Olympic medals from 1968 to 1980 and Holmenkollen wins nine years apart, well beyond a normal elite career.",
+				"sv": "OS-medaljer från 1968 till 1980 och segrar i Holmenkollen med nio års mellanrum, långt utöver en normal elitkarriär."
 			}
 		},
 		"fieldDepth": {

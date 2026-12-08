@@ -22,17 +22,17 @@
 			}
 		},
 		"longevity": {
-			"value": 84,
+			"value": 80,
 			"rationale": {
-				"en": "World-class from about 1999 to 2009, adding a Champions League with Barcelona before winding down in MLS.",
-				"sv": "I världsklass från omkring 1999 till 2009, och lade till en Champions League-titel med Barcelona innan karriären trappades ned i MLS."
+				"en": "World-class for about a decade, from 1999 to the 2009 Champions League with Barcelona: a normal elite football career.",
+				"sv": "I världsklass i omkring ett decennium, från 1999 till Champions League-titeln 2009 med Barcelona: en normal elitkarriär i fotboll."
 			}
 		},
 		"fieldDepth": {
-			"value": 100,
+			"value": 97,
 			"rationale": {
-				"en": "The modern, fully global and fully professional men's game.",
-				"sv": "Den moderna, helt globala och helt professionella herrfotbollen."
+				"en": "A fully global, professional men's game from the late 1990s, near today's depth, as for Zidane, Ronaldo and Ronaldinho.",
+				"sv": "En helt global och professionell herrfotboll från sent 1990-tal, nära dagens bredd, liksom för Zidane, Ronaldo och Ronaldinho."
 			}
 		},
 		"culturalImpact": {

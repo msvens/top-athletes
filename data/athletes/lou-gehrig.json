@@ -22,10 +22,10 @@
 			}
 		},
 		"longevity": {
-			"value": 86,
+			"value": 82,
 			"rationale": {
-				"en": "Elite from 1926 to 1938 and played 2,130 consecutive games, until ALS ended his career.",
-				"sv": "I eliten 1926–1938 och spelade 2 130 matcher i följd, tills ALS satte stopp för karriären."
+				"en": "Elite from 1926 to 1938, a normal span for baseball, playing 2,130 consecutive games until ALS ended his career.",
+				"sv": "I toppklass 1926–1938, en normal period för baseboll, och spelade 2 130 matcher i följd tills ALS satte stopp för karriären."
 			}
 		},
 		"fieldDepth": {

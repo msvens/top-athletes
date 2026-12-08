@@ -26,10 +26,10 @@
 			}
 		},
 		"longevity": {
-			"value": 88,
+			"value": 80,
 			"rationale": {
-				"en": "Two decades in Test cricket, world-class from the late 1970s until the 1992 World Cup despite a long shin injury.",
-				"sv": "Två decennier i testcricket, i världsklass från slutet av 1970-talet till VM 1992 trots en långvarig skenbensskada."
+				"en": "World-class from the late 1970s to the 1992 World Cup, a normal elite span for cricket, broken by a long shin injury.",
+				"sv": "I världsklass från slutet av 1970-talet till VM 1992, en normal tid i eliten för cricket, med avbrott för en långvarig skada i skenbenet."
 			}
 		},
 		"fieldDepth": {

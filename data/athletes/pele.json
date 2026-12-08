@@ -22,10 +22,10 @@
 			}
 		},
 		"longevity": {
-			"value": 85,
+			"value": 82,
 			"rationale": {
-				"en": "Elite from age 17 in 1958 to the 1970 World Cup, about 13 years at the top.",
-				"sv": "I eliten från 17 års ålder 1958 till VM 1970, cirka 13 år i toppen."
+				"en": "About 13 years at the top, from the 1958 World Cup at 17 to the 1970 title: the upper end of a normal elite football career.",
+				"sv": "Omkring 13 år i toppen, från VM 1958 som 17-åring till VM-guldet 1970: i övre delen av vad en normal elitkarriär i fotboll brukar omfatta."
 			}
 		},
 		"fieldDepth": {

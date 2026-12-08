@@ -26,10 +26,10 @@
 			}
 		},
 		"longevity": {
-			"value": 64,
+			"value": 72,
 			"rationale": {
-				"en": "World champion every year since 2022, but only about five seasons at the top so far.",
-				"sv": "Världsmästare varje år sedan 2022, men hittills bara omkring fem säsonger i toppen."
+				"en": "World champion every year since 2022: about five seasons at the top so far, the low end of a normal swimming career.",
+				"sv": "Världsmästare varje år sedan 2022: hittills omkring fem säsonger på toppen, i underkant av en normal simkarriär."
 			}
 		},
 		"fieldDepth": {

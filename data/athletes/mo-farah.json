@@ -26,10 +26,10 @@
 			}
 		},
 		"longevity": {
-			"value": 80,
+			"value": 85,
 			"rationale": {
-				"en": "World-class on the track from 2010 to 2017, then a top marathoner for a few more years.",
-				"sv": "I världsklass på bana 2010–2017, därefter en toppmaratonlöpare i ytterligare några år."
+				"en": "World-class on the track from 2010 to 2017, then a top marathoner for a few more years: longer than a normal elite span.",
+				"sv": "I världsklass på bana från 2010 till 2017, därefter maratonlöpare i toppklass i ytterligare några år: längre än en normal elitkarriär."
 			}
 		},
 		"fieldDepth": {

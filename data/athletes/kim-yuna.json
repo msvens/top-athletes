@@ -15,21 +15,21 @@
 	},
 	"scores": {
 		"peak": {
-			"value": 90,
+			"value": 89,
 			"rationale": {
-				"en": "Won 2010 Olympic gold by a record margin and two world titles, though with fewer major titles than Witt.",
-				"sv": "Vann OS-guld 2010 med rekordmarginal och två VM-guld, men har färre stora titlar än Witt."
+				"en": "Won 2010 Olympic gold by a record margin and two world titles, just below Witt, who won more major titles.",
+				"sv": "Vann OS-guld 2010 med rekordmarginal och två VM-titlar, strax under Witt, som vann fler stora titlar."
 			}
 		},
 		"longevity": {
-			"value": 72,
+			"value": 76,
 			"rationale": {
-				"en": "On every podium from 2006 to 2014, though she skipped much of two seasons after Vancouver.",
-				"sv": "På pallen i alla tävlingar från 2006 till 2014, även om hon stod över stora delar av två säsonger efter Vancouver."
+				"en": "On every podium from 2006 to 2014, a normal elite span for skating, though she skipped much of two seasons.",
+				"sv": "På pallen i varje tävling från 2006 till 2014, en normal elitkarriär i konståkning, även om hon stod över stora delar av två säsonger."
 			}
 		},
 		"fieldDepth": {
-			"value": 88,
+			"value": 90,
 			"rationale": {
 				"en": "A modern global field, with deep Japanese, Russian and American rivals such as Mao Asada.",
 				"sv": "Modern global konkurrens, med många starka japanska, ryska och amerikanska rivaler som Mao Asada."

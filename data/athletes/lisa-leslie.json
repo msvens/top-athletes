@@ -22,10 +22,10 @@
 			}
 		},
 		"longevity": {
-			"value": 90,
+			"value": 84,
 			"rationale": {
-				"en": "Elite from the 1996 Olympics to 2009, winning Olympic gold four times across 12 years.",
-				"sv": "I eliten från OS 1996 till 2009, med fyra OS-guld under loppet av 12 år."
+				"en": "Elite from the 1996 Olympics to 2009, with four Olympic golds across 12 years, the long end of a normal elite basketball career.",
+				"sv": "I eliten från OS 1996 till 2009, med fyra OS-guld under 12 år, i det övre spannet för en normal elitkarriär i basket."
 			}
 		},
 		"fieldDepth": {

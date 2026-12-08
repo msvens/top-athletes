@@ -22,10 +22,10 @@
 			}
 		},
 		"longevity": {
-			"value": 80,
+			"value": 86,
 			"rationale": {
-				"en": "Won Grand Tours from 1940 to 1953, though the war took away several of his best years.",
-				"sv": "Vann Grand Tour-lopp från 1940 till 1953, trots att kriget tog ifrån honom flera av hans bästa år."
+				"en": "Won Grand Tours from 1940 to 1953, a span clearly longer than a normal elite cycling career even though the war took several of his best years.",
+				"sv": "Vann Grand Tour-lopp från 1940 till 1953, en period klart längre än en normal elitkarriär i cykling, trots att kriget tog flera av hans bästa år."
 			}
 		},
 		"fieldDepth": {

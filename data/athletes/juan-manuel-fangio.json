@@ -30,10 +30,10 @@
 			}
 		},
 		"longevity": {
-			"value": 80,
+			"value": 67,
 			"rationale": {
-				"en": "The best driver in the world through most of seven F1 seasons, despite starting at 38 and missing 1952.",
-				"sv": "Världens bästa förare under större delen av sju F1-säsonger, trots att han debuterade vid 38 års ålder och missade 1952."
+				"en": "The best driver in the world for seven F1 seasons (1950–1957, missing 1952), shorter than motorsport's normal 10–15 years at the top after starting at 38.",
+				"sv": "Världens bästa förare under sju F1-säsonger (1950–1957, med undantag för 1952), kortare än motorsportens normala 10–15 år i toppen efter att ha debuterat vid 38."
 			}
 		},
 		"fieldDepth": {

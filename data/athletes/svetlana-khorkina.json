@@ -22,10 +22,10 @@
 			}
 		},
 		"longevity": {
-			"value": 90,
+			"value": 94,
 			"rationale": {
-				"en": "World and Olympic medals from 1995 to 2004, across three Olympic Games, a very long run for a gymnast.",
-				"sv": "VM- och OS-medaljer från 1995 till 2004, över tre olympiska spel, en mycket lång tid i toppen för en gymnast."
+				"en": "World and Olympic medals from 1995 to 2004 across three Olympic Games, with world all-around titles six years apart; about a decade at the top, well beyond a normal gymnastics career of four to eight years.",
+				"sv": "VM- och OS-medaljer från 1995 till 2004 över tre olympiska spel, med sex år mellan VM-titlar i mångkamp; omkring ett decennium i toppen, långt mer än en normal gymnastikkarriär på fyra till åtta år."
 			}
 		},
 		"fieldDepth": {

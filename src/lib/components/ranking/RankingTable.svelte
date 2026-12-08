@@ -5,7 +5,7 @@
 	import Flag from '$lib/components/Flag.svelte';
 	import Table from '$lib/components/ui/Table/Table.svelte';
 	import type { TableColumn } from '$lib/components/ui/Table/tableTypes';
-	import { bandStarts } from '$lib/ranking/explain';
+	import { bandLineAfter } from '$lib/ranking/explain';
 	import type { RankingRow } from '$lib/ranking/ranking';
 	import type { Countries, SportInfo } from '$lib/ranking/types';
 	import { format, getTranslation } from '$lib/translations';
@@ -28,7 +28,7 @@
 
 	// A heavier rule at the end of each band (25, 50, 75, 100, 200…), explained in "How the
 	// ranking works".
-	const bandEnds = $derived(new Set(bandStarts(rows.length).map((s) => s - 1)));
+	const bandEnds = $derived(bandLineAfter(rows));
 
 	const href = (r: RankingRow) => `/athletes/${r.athlete.slug}`;
 	const sportName = (id: string) => sports[id]?.name[lang] ?? id;
@@ -141,6 +141,6 @@
 	emptyMessage={t.list.empty}
 	getRowKey={(r) => r.athlete.slug}
 	onRowClick={(r) => goto(href(r))}
-	rowDivider={(r) => bandEnds.has(r.rank)}
+	rowDivider={(r) => bandEnds.has(r.athlete.slug)}
 	class="mt-4"
 />

@@ -24,7 +24,7 @@ describe('Navbar', () => {
 		// Desktop and phone rows are both in the DOM, switched by breakpoint classes.
 		const home = screen.getAllByRole('link', { name: 'top athletes' });
 		expect(home).toHaveLength(2);
-		expect(home[0]).toHaveAttribute('href', '/athletes');
+		expect(home[0]).toHaveAttribute('href', '/');
 	});
 
 	it('renders every section', () => {

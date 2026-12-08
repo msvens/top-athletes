@@ -33,6 +33,19 @@ export interface Translations {
 		heading: string;
 		intro: string;
 	};
+	/** The front page. `{n}` is the number of athletes, `{sports}` of sports. */
+	front: {
+		title: string;
+		intro: string;
+		top: string;
+		/** After the top five when the visitor's settings aren't the default. */
+		atYourSettings: string;
+		seeAll: string;
+		sections: Record<
+			'ranking' | 'sports' | 'countries' | 'decades' | 'method',
+			{ title: string; description: string }
+		>;
+	};
 	controls: {
 		show: string;
 		hide: string;
@@ -245,6 +258,33 @@ const en: Translations = {
 		english: 'English',
 		menu: 'Menu',
 		closeMenu: 'Close menu'
+	},
+	front: {
+		title: 'Who is the greatest athlete of all time?',
+		intro:
+			'Messi or Phelps? Bolt or Bradman? It depends on what you value, so here you decide. Weigh dominance against the size of the sport, throw in money or fame, and watch {n} athletes from {sports} sports reshuffle in front of you.',
+		top: 'The top five right now',
+		atYourSettings: 'at your settings',
+		seeAll: 'See all {n}',
+		sections: {
+			ranking: {
+				title: 'The top {n}',
+				description: 'The full ranking, with filters, search and the dials to re-weight it'
+			},
+			sports: {
+				title: 'Sports',
+				description: '{sports} sports: how many play them, where, and who ruled them'
+			},
+			countries: {
+				title: 'Countries',
+				description: 'Find your country and its greatest athletes'
+			},
+			decades: { title: 'Decades', description: 'Who ruled the 1930s, or the 2010s?' },
+			method: {
+				title: 'How it works',
+				description: 'The model, every dial, and what is deliberately left out'
+			}
+		}
 	},
 	home: {
 		heading: 'The greatest athletes of all time',
@@ -530,6 +570,33 @@ const sv: Translations = {
 		english: 'English',
 		menu: 'Meny',
 		closeMenu: 'Stäng menyn'
+	},
+	front: {
+		title: 'Vem är tidernas största idrottare?',
+		intro:
+			'Messi eller Phelps? Bolt eller Bradman? Det beror på vad du värderar, så här bestämmer du. Väg dominans mot idrottens storlek, släng in pengar eller berömmelse, och se {n} idrottare från {sports} idrotter byta plats framför dig.',
+		top: 'Topp fem just nu',
+		atYourSettings: 'med dina inställningar',
+		seeAll: 'Se alla {n}',
+		sections: {
+			ranking: {
+				title: 'Topp {n}',
+				description: 'Hela rankningen, med filter, sökning och rattarna för att vikta om den'
+			},
+			sports: {
+				title: 'Idrotter',
+				description: '{sports} idrotter: hur många som utövar dem, var, och vem som dominerade'
+			},
+			countries: {
+				title: 'Länder',
+				description: 'Hitta ditt land och dess största idrottare'
+			},
+			decades: { title: 'Decennier', description: 'Vem dominerade 1930-talet, eller 2010-talet?' },
+			method: {
+				title: 'Så fungerar det',
+				description: 'Modellen, varje ratt och vad som medvetet lämnats utanför'
+			}
+		}
 	},
 	home: {
 		heading: 'Tidernas största idrottare',

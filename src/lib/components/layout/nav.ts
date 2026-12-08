@@ -11,7 +11,7 @@ import { getTranslation } from '$lib/translations';
 import type { NavBrand, NavIconAction, NavLinkItem } from './navTypes';
 
 /** The site's name, the same in both languages. */
-export const brand: NavBrand = { href: '/athletes', lines: ['top', 'athletes'] };
+export const brand: NavBrand = { href: '/', lines: ['top', 'athletes'] };
 
 /**
  * Is `href` the section the current path is in? An exact hit or a path below it; the `+ '/'`

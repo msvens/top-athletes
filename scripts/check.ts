@@ -55,7 +55,9 @@ const problems: string[] = [];
 if (args.sport) {
 	const sport = data.athletes.map((a) => a.athlete).filter((a) => a.sport === args.sport);
 	if (sport.length === 0) problems.push(`no athletes in sport ${args.sport}`);
-	problems.push(...lintPeakScarcity(sport));
+	problems.push(
+		...lintPeakScarcity(sport, new Set(data.sports.filter((s) => s.multiEvent).map((s) => s.id)))
+	);
 }
 for (const slug of slugs) {
 	const where = `athletes/${slug}.json`;

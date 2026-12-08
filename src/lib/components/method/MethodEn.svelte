@@ -99,8 +99,10 @@ score   = athlete × sport multiplier</pre>
 <p>
 	Scores are written against a rubric with fixed anchor athletes in each sport (Bolt, Messi,
 	Phelps…). Peak is scarce by rule: in each sport and gender at most two athletes can have 97 or
-	more, and only a capped share can reach 90. A career counts only its years at the elite level, and
-	anything longer than 25 years, or ending after 45, has to be explained.
+	more, and only a capped share can reach 90. In sports with many events or weight classes
+	(athletics, swimming, boxing…) the share is wider, so the best ever in each event can rank high. A
+	career counts only its years at the elite level, and anything longer than 25 years, or ending
+	after 45, has to be explained.
 </p>
 <p>
 	Because the scores are judgements, totals that show the same are a tie: tied athletes share a rank

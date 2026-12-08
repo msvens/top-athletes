@@ -27,7 +27,10 @@ const estimates = data.sports.flatMap((s) =>
 	)
 );
 const noPhoto = athletes.filter((a) => !a.image).map((a) => a.slug);
-const scarcity = lintPeakScarcity(athletes);
+const scarcity = lintPeakScarcity(
+	athletes,
+	new Set(data.sports.filter((s) => s.multiEvent).map((s) => s.id))
+);
 const noSwedish = [
 	...athletes.filter((a) => untranslated(a).length > 0).map((a) => a.slug),
 	...data.sports.filter((s) => untranslatedSport(s).length > 0).map((s) => `sport:${s.id}`)

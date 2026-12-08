@@ -158,15 +158,21 @@ export function lintAgainstWikidata(a: Athlete, p: PersonSummary): string[] {
  * athletes are in the dataset. Without this, independently researched files drift upwards
  * until dominance no longer separates anyone.
  */
-export function peakCaps(n: number) {
+export function peakCaps(n: number, multiEvent = false) {
+	// 97+ stays a handful across the whole sport. In multi-event sports (each event is almost a
+	// sport of its own) the best ever in each event belongs at 90–95, so those bands are wider.
 	return [
 		{ min: 97, max: 2 },
-		{ min: 94, max: Math.max(3, Math.ceil(n * 0.15)) },
-		{ min: 90, max: Math.max(5, Math.ceil(n * 0.3)) }
+		{ min: 94, max: Math.max(3, Math.ceil(n * (multiEvent ? 0.35 : 0.15))) },
+		{ min: 90, max: Math.max(5, Math.ceil(n * (multiEvent ? 0.6 : 0.3))) }
 	];
 }
 
-export function lintPeakScarcity(athletes: Athlete[]): string[] {
+/** `multiEvent`: the ids of sports flagged `multiEvent` in data/sports.json. */
+export function lintPeakScarcity(
+	athletes: Athlete[],
+	multiEvent: Set<string> = new Set()
+): string[] {
 	const groups = new Map<string, Athlete[]>();
 	for (const a of athletes) {
 		const key = `${a.sport} (${a.gender})`;
@@ -174,7 +180,7 @@ export function lintPeakScarcity(athletes: Athlete[]): string[] {
 	}
 	const problems: string[] = [];
 	for (const [key, group] of groups) {
-		for (const cap of peakCaps(group.length)) {
+		for (const cap of peakCaps(group.length, multiEvent.has(group[0].sport))) {
 			const over = group.filter((a) => a.scores.peak.value >= cap.min);
 			if (over.length > cap.max)
 				problems.push(

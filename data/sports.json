@@ -95,6 +95,7 @@
 		},
 		"category": "athletics",
 		"regional": false,
+		"multiEvent": true,
 		"values": {
 			"m": {
 				"nations": {
@@ -187,6 +188,7 @@
 		},
 		"category": "aquatics",
 		"regional": false,
+		"multiEvent": true,
 		"values": {
 			"m": {
 				"nations": {
@@ -473,6 +475,7 @@
 		},
 		"category": "combat",
 		"regional": false,
+		"multiEvent": true,
 		"values": {
 			"m": {
 				"nations": {
@@ -752,6 +755,7 @@
 		},
 		"category": "combat",
 		"regional": false,
+		"multiEvent": true,
 		"values": {
 			"m": {
 				"nations": {
@@ -874,6 +878,7 @@
 		},
 		"category": "winter",
 		"regional": true,
+		"multiEvent": true,
 		"values": {
 			"m": {
 				"nations": {
@@ -1127,6 +1132,7 @@
 		},
 		"category": "gymnastics",
 		"regional": false,
+		"multiEvent": true,
 		"values": {
 			"m": {
 				"nations": {
@@ -1418,6 +1424,7 @@
 		},
 		"category": "other",
 		"regional": false,
+		"multiEvent": true,
 		"values": {
 			"f": {
 				"nations": {
@@ -1576,6 +1583,7 @@
 		},
 		"category": "winter",
 		"regional": true,
+		"multiEvent": true,
 		"values": {
 			"m": {
 				"nations": {
@@ -1777,6 +1785,7 @@
 		},
 		"category": "winter",
 		"regional": true,
+		"multiEvent": true,
 		"values": {
 			"m": {
 				"nations": {
@@ -1873,6 +1882,7 @@
 		},
 		"category": "combat",
 		"regional": false,
+		"multiEvent": true,
 		"values": {
 			"m": {
 				"nations": {
@@ -2343,6 +2353,7 @@
 		},
 		"category": "other",
 		"regional": false,
+		"multiEvent": true,
 		"values": {
 			"m": {
 				"nations": {
@@ -2520,6 +2531,7 @@
 		},
 		"category": "combat",
 		"regional": false,
+		"multiEvent": true,
 		"values": {
 			"m": {
 				"nations": {
@@ -2629,6 +2641,7 @@
 		},
 		"category": "other",
 		"regional": false,
+		"multiEvent": true,
 		"values": {
 			"m": {
 				"nations": {
@@ -2806,6 +2819,7 @@
 		},
 		"category": "winter",
 		"regional": true,
+		"multiEvent": true,
 		"values": {
 			"m": {
 				"nations": {

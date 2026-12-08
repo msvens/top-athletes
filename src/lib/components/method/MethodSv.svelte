@@ -99,8 +99,10 @@ poäng     = idrottare × idrottens multiplikator</pre>
 <p>
 	Poängen sätts efter en bedömningsmall med fasta referensidrottare i varje idrott (Bolt, Messi,
 	Phelps …). Topp är knappt med flit: i varje idrott och kön kan högst två idrottare ha 97 eller
-	mer, och bara en begränsad andel kan nå 90. En karriär räknar bara åren på elitnivå, och allt
-	längre än 25 år, eller som slutar efter 45 års ålder, måste motiveras.
+	mer, och bara en begränsad andel kan nå 90. I idrotter med många grenar eller viktklasser
+	(friidrott, simning, boxning …) är andelen större, så den bästa någonsin i varje gren kan rankas
+	högt. En karriär räknar bara åren på elitnivå, och allt längre än 25 år, eller som slutar efter 45
+	års ålder, måste motiveras.
 </p>
 <p>
 	Eftersom poängen är bedömningar räknas summor som visas lika som delad placering: de delar

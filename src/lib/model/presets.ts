@@ -7,7 +7,10 @@ import { DEFAULT_SETTINGS, type Settings } from './settings';
 
 export type PresetId = 'default' | 'dominance' | 'peak' | 'depth' | 'stage' | 'icons' | 'fame';
 
-const lens = (weights: Settings['weights'], peakBalance = 0.75): Settings => ({
+const lens = (
+	weights: Settings['weights'],
+	peakBalance = DEFAULT_SETTINGS.peakBalance
+): Settings => ({
 	...DEFAULT_SETTINGS,
 	weights,
 	peakBalance

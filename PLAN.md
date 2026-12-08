@@ -88,7 +88,7 @@ score  = A · (1 − k + k·S/100)
 - **Peak scarcity** per sport × gender (rubric "Scarcity", `pnpm data:check --sport`): at most 2
   at 97+, and capped counts at 94+ and 90+. Independently researched files drifted to 332 of 500
   at 90+.
-- **Defaults** (`settings.ts`): wD 50, wP 25, wB 25, wE 0, wC 0, b .75, era correction 1, field
+- **Defaults** (`settings.ts`): wD 50, wP 25, wB 25, wE 0, wC 0, b .85, era correction 1, field
   depth 0.
 
 UI controls: weight sliders (D, P, B, E, C), peak/longevity balance, era correction, field depth.
@@ -262,10 +262,13 @@ The owner wants new criteria raised proactively. Add them here with a one-line c
 
 ## Open questions
 
-- **Longevity is partly sport-dependent** (normal career length differs: gymnastics vs golf, team
-  sports with long careers). The rubric only says to adjust by one band. Revisit after the sport
-  values are sourced. (LeBron #7 above Jordan #15 comes from longevity 100 vs 82; Jordan's 82 is
-  an anchor and stays unless changed on purpose.)
+- **Revisit peak vs longevity.** The owner's ideal is a 50/50 default: staying at the top should
+  count as much as how high the top was. Today longevity is judged too unevenly for that: a
+  quarter of the weight already let Kipchoge (peak 96, longevity 96) pass Bolt (99, 86), whose 86
+  is low next to his own rationale ("long for a sprinter"). So the default is 85% peak (decided
+  2026-12-08), and longevity is relative to each sport's normal career with a balance check
+  (rubric "Longevity"). Raise longevity's weight only once its values are consistent enough to
+  carry it, and fix outliers through the rubric or a re-score, never by hand-tuning athletes.
 
 - The era correction works within a sport, so Pelé (#7) lands below Cruyff and football holds 5 of
   the top 7. Revisit once the 500 exist.

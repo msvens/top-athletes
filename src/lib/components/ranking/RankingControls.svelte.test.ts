@@ -49,9 +49,9 @@ describe('RankingControls levers', () => {
 	it('runs peak to longevity from left to right and shows the split', () => {
 		setup();
 		const slider = screen.getByRole('slider', { name: /peak or longevity/i });
-		// 75% peak sits a quarter of the way from the left (Peak) end.
-		expect((slider as HTMLInputElement).value).toBe('25');
-		expect(screen.getByText('75% peak · 25% longevity')).toBeInTheDocument();
+		// 85% peak sits 15% of the way from the left (Peak) end.
+		expect((slider as HTMLInputElement).value).toBe('15');
+		expect(screen.getByText('85% peak · 15% longevity')).toBeInTheDocument();
 	});
 
 	it('marks the era correction as having no effect while money is off', () => {

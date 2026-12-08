@@ -1,12 +1,15 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
 	import PageHead from '$lib/components/layout/PageHead.svelte';
+	import SearchField from '$lib/components/ui/SearchField.svelte';
 	import Table from '$lib/components/ui/Table/Table.svelte';
+	import { localeOf } from '$lib/i18n';
+	import { matchesQuery } from '$lib/search';
 	import type { TableColumn } from '$lib/components/ui/Table/tableTypes';
 	import { sportsTable } from '$lib/ranking/sports';
 	import { dataset } from '$lib/stores/dataset.svelte';
 	import { language } from '$lib/stores/language.svelte';
-	import { getTranslation } from '$lib/translations';
+	import { format, getTranslation } from '$lib/translations';
 
 	const lang = $derived(language.current);
 	const t = $derived(getTranslation(lang));
@@ -16,6 +19,10 @@
 			: []
 	);
 	type Row = ReturnType<typeof sportsTable>[number];
+	let query = $state('');
+	// Either language's name: "friidrott" and "athletics" both find athletics.
+	const shown = $derived(rows.filter((r) => matchesQuery(query, r.name.en, r.name.sv)));
+	const collator = $derived(new Intl.Collator(localeOf(lang)));
 
 	const href = (r: Row) => `/sports/${r.id}`;
 	const sportName = (r: Row) =>
@@ -24,12 +31,27 @@
 			: `${r.name[lang]} (${t.controls.gender.m.toLowerCase()})`;
 
 	const columns: TableColumn<Row>[] = $derived([
-		{ id: 'sport', header: t.sports.columns.sport, cell: sportCell },
-		{ id: 'athletes', header: t.sports.columns.athletes, accessor: 'athletes', align: 'right' },
+		{
+			id: 'sport',
+			header: t.sports.columns.sport,
+			cell: sportCell,
+			sortValue: (r) => sportName(r),
+			compare: (a, b) => collator.compare(sportName(a), sportName(b))
+		},
+		{
+			id: 'athletes',
+			header: t.sports.columns.athletes,
+			accessor: 'athletes',
+			align: 'right',
+			sortValue: (r) => r.athletes,
+			firstSort: 'desc'
+		},
 		{
 			id: 'pool',
 			header: t.sports.columns.pool,
 			accessor: (r) => Math.round(r.scores.P),
+			sortValue: (r) => r.scores.P,
+			firstSort: 'desc',
 			align: 'right',
 			cellClassName: 'tabular-nums'
 		},
@@ -37,6 +59,8 @@
 			id: 'reach',
 			header: t.sports.columns.reach,
 			accessor: (r) => Math.round(r.scores.B),
+			sortValue: (r) => r.scores.B,
+			firstSort: 'desc',
 			align: 'right',
 			cellClassName: 'tabular-nums'
 		},
@@ -44,6 +68,8 @@
 			id: 'money',
 			header: t.sports.columns.money,
 			accessor: (r) => Math.round(r.scores.E),
+			sortValue: (r) => r.scores.E,
+			firstSort: 'desc',
 			align: 'right',
 			cellClassName: 'tabular-nums text-neutral-400 dark:text-neutral-500'
 		},
@@ -51,6 +77,8 @@
 			id: 'factor',
 			header: t.sports.columns.factor,
 			accessor: (r) => `×${r.factor.toFixed(2)}`,
+			sortValue: (r) => r.factor,
+			firstSort: 'desc',
 			align: 'right',
 			cellClassName: 'tabular-nums font-semibold'
 		}
@@ -72,13 +100,23 @@
 	{#if dataset.status === 'error'}
 		<p class="mt-8 text-center text-neutral-500">{t.notFound.loadError}</p>
 	{/if}
+	<SearchField
+		bind:value={query}
+		placeholder={t.filters.findSport}
+		clearLabel={t.filters.clearSearch}
+		class="mt-6 max-w-sm"
+	/>
 	<Table
-		data={rows}
+		data={shown}
 		{columns}
-		emptyMessage={dataset.status === 'loading' ? t.notFound.loading : ''}
+		emptyMessage={dataset.status === 'loading'
+			? t.notFound.loading
+			: query.trim()
+				? format(t.filters.noMatches, { query })
+				: ''}
 		getRowKey={(r) => `${r.id}:${r.gender}`}
 		onRowClick={(r) => goto(href(r))}
-		class="mt-6"
+		class="mt-4"
 	/>
 	<p class="mt-3 text-xs text-neutral-500 dark:text-neutral-400">* {t.sports.estimates}</p>
 </main>

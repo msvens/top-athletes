@@ -12,7 +12,7 @@
 <PageHead title={t.explain.howHeading} description={t.meta.methodDescription} />
 
 <main class="method mx-auto max-w-3xl px-4 py-8">
-	<h1 class="text-3xl font-bold tracking-tight">{t.explain.howHeading}</h1>
+	<h1 class="text-2xl font-bold tracking-tight sm:text-3xl">{t.explain.howHeading}</h1>
 	<Method sportsHref="/sports" />
 </main>
 

@@ -27,7 +27,7 @@
 		<a href="/decades" class="text-sm text-neutral-500 hover:underline dark:text-neutral-400">
 			{t.groups.backDecades}
 		</a>
-		<h1 class="mt-4 text-3xl font-bold tracking-tight">{label}</h1>
+		<h1 class="mt-4 text-2xl font-bold tracking-tight sm:text-3xl">{label}</h1>
 		<p class="mt-2 text-sm text-neutral-500 dark:text-neutral-400">{t.groups.decadesNote}</p>
 		<FilteredRanking {data} filter={{ decade }} />
 	</main>

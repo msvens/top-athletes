@@ -6,7 +6,9 @@
 	import Link from '$lib/components/ui/Link.svelte';
 </script>
 
-<h1 class="mb-6 text-3xl font-light text-neutral-900 dark:text-neutral-200">Om Top Athletes</h1>
+<h1 class="mb-6 text-2xl font-light text-neutral-900 sm:text-3xl dark:text-neutral-200">
+	Om Top Athletes
+</h1>
 
 <div class="space-y-4 text-neutral-600 dark:text-neutral-400">
 	<p>

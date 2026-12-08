@@ -76,8 +76,10 @@
 {/snippet}
 
 <main class="mx-auto max-w-5xl px-4 py-8">
-	<h1 class="text-3xl font-bold tracking-tight">{t.groups.countries}</h1>
-	<p class="mt-3 text-neutral-600 dark:text-neutral-400">{t.groups.countriesIntro}</p>
+	<h1 class="text-2xl font-bold tracking-tight sm:text-3xl">{t.groups.countries}</h1>
+	<p class="mt-3 text-sm text-neutral-600 sm:text-base dark:text-neutral-400">
+		{t.groups.countriesIntro}
+	</p>
 	{#if dataset.status === 'error'}
 		<p class="mt-8 text-center text-neutral-500">{t.notFound.loadError}</p>
 	{/if}

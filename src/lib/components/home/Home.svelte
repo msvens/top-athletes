@@ -59,7 +59,9 @@
 
 <div class="text-center">
 	<h1 class="text-2xl font-bold tracking-tight sm:text-3xl">{t.title}</h1>
-	<p class="mx-auto mt-4 max-w-2xl text-base text-neutral-600 md:text-lg dark:text-neutral-400">
+	<p
+		class="mx-auto mt-4 max-w-2xl text-sm text-neutral-600 sm:text-base md:text-lg dark:text-neutral-400"
+	>
 		{format(t.intro, counts)}
 	</p>
 </div>

@@ -47,6 +47,27 @@
 	</div>
 
 	<div class="pt-6">
+		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">
+			Thank you, Wikimedia
+		</h2>
+		<p>
+			This site could not exist without the volunteers of
+			<Link href="https://www.wikipedia.org">Wikipedia</Link>,
+			<Link href="https://www.wikidata.org">Wikidata</Link> and
+			<Link href="https://commons.wikimedia.org">Wikimedia Commons</Link>, and the
+			<Link href="https://wikimediafoundation.org">Wikimedia Foundation</Link> that keeps them running.
+			Wikidata gives every athlete an identity and the basic facts: birth, nationality, career. Wikipedia,
+			in many languages, is where every claim about an athlete's titles and records is checked before
+			it reaches the site. And every photo here is the work of a photographer or an archive that chose
+			to share it freely on Commons.
+		</p>
+		<p class="mt-3">
+			If you find Top Athletes useful, please consider
+			<Link href="https://donate.wikimedia.org">supporting Wikimedia</Link>.
+		</p>
+	</div>
+
+	<div class="pt-6">
 		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Who's behind it</h2>
 		<p>
 			Top Athletes is built and maintained by Martin Svensson. You can find me on

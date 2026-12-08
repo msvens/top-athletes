@@ -57,7 +57,12 @@ async function render(source: Buffer, slug: string, crop: ImageBlock['crop']) {
 	const dir = join(STATIC, slug);
 	mkdirSync(dir, { recursive: true });
 	// Apply EXIF orientation first, so crops and focal points refer to the upright image.
-	const upright = await sharp(source).rotate().toBuffer();
+	// Some Commons JPEGs have minor header flaws ("Invalid SOS parameters") that browsers ignore but
+	// libvips rejects in its default strict mode; decode those leniently instead.
+	const upright = await sharp(source)
+		.rotate()
+		.toBuffer()
+		.catch(() => sharp(source, { failOn: 'none' }).rotate().toBuffer());
 	const { width = 0, height = 0 } = await sharp(upright).metadata();
 	// Upright photos of a person almost always have the face in the upper third, and the attention
 	// strategy is easily drawn to a bright shirt instead; landscape shots are left to attention.
@@ -111,7 +116,8 @@ for (const file of files) {
 		continue;
 	}
 
-	const key = `${source}|${current?.crop ? `${current.crop.x},${current.crop.y}` : 'auto'}`;
+	const crop = current?.crop;
+	const key = `${source}|${crop ? `${crop.x},${crop.y}${crop.zoom ? `,${crop.zoom}` : ''}` : 'auto'}`;
 	const haveFiles = RENDITIONS.every((r) => existsSync(join(STATIC, slug, r.name)));
 	// Same file and crop: keep the renditions (no binary churn), but still refresh the credits.
 	const unchanged = current?.rendered === key && haveFiles;

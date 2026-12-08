@@ -57,6 +57,20 @@ describe('parseImageInfo', () => {
 		});
 	});
 
+	it('accepts the other free licences Commons uses', () => {
+		for (const license of [
+			'No restrictions',
+			'OGL v1.0',
+			'Copyrighted free use',
+			'Attribution',
+			'GODL-India'
+		]) {
+			expect(
+				parseImageInfo('X.jpg', response({ LicenseShortName: { value: license } }))?.free
+			).toBe(true);
+		}
+	});
+
 	it('rejects non-free and unknown licences', () => {
 		expect(
 			parseImageInfo(
@@ -65,6 +79,11 @@ describe('parseImageInfo', () => {
 			)?.free
 		).toBe(false);
 		expect(parseImageInfo('X.jpg', response({}))?.free).toBe(false);
+		// Only the exact short names: a non-commercial or no-derivatives variant is not free.
+		for (const license of ['Attribution-NonCommercial', 'CC BY-NC 2.0', 'All rights reserved'])
+			expect(
+				parseImageInfo('X.jpg', response({ LicenseShortName: { value: license } }))?.free
+			).toBe(false);
 	});
 
 	it('returns null for a missing file', () => {
@@ -82,6 +101,16 @@ describe('stripHtml / firstHref', () => {
 });
 
 describe('focalRegion', () => {
+	it('zooms in on the focal point', () => {
+		// The largest 4:5 region of a 1000×1000 image is 800×1000; zoom 4 makes it 200×250.
+		expect(focalRegion(1000, 1000, { x: 0.3, y: 0.2, zoom: 4 }, 0.8)).toEqual({
+			left: 200,
+			top: 75,
+			width: 200,
+			height: 250
+		});
+	});
+
 	it('takes the largest square around the focus, clamped to the image', () => {
 		expect(focalRegion(1000, 600, { x: 0.5, y: 0.3 }, 1)).toEqual({
 			left: 200,

@@ -74,5 +74,14 @@
 		"en": "Anton Geesink",
 		"sv": "Anton Geesink"
 	},
+	"image": {
+		"file": "Anton Geesink 1961.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Anton_Geesink_1961.jpg",
+		"author": "Jack de Nijs for Anefo",
+		"authorUrl": "https://commons.wikimedia.org/wiki/Category:Jack_de_Nijs",
+		"license": "No restrictions",
+		"licenseUrl": "https://www.flickr.com/commons/usage/",
+		"rendered": "Anton Geesink 1961.jpg|auto"
+	},
 	"researched": "2026-12-05"
 }

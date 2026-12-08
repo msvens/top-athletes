@@ -135,9 +135,15 @@ export const Athlete = z
 				authorUrl: z.url().nullable(),
 				license: z.string().min(1),
 				licenseUrl: z.url().nullable(),
-				/** Focal point for the crops (fractions of width and height); default: attention crop. */
+				/** Focal point for the crops (fractions of width and height), and how far to zoom in on
+				 * it (2 = half the largest crop; for a small figure or one face in a group); default:
+				 * attention crop. */
 				crop: z
-					.object({ x: z.number().min(0).max(1), y: z.number().min(0).max(1) })
+					.object({
+						x: z.number().min(0).max(1),
+						y: z.number().min(0).max(1),
+						zoom: z.number().min(1).max(10).optional()
+					})
 					.strict()
 					.optional(),
 				/** What the renditions in static/photos/<slug>/ were made from (file + crop). */

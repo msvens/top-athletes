@@ -174,6 +174,14 @@ describe('lintPeakScarcity', () => {
 	it('scales the 94+ and 90+ caps with the number of athletes', () => {
 		expect(peakCaps(10).map((c) => c.max)).toEqual([2, 3, 5]);
 		expect(peakCaps(40).map((c) => c.max)).toEqual([2, 6, 12]);
+		// Multi-event sports (athletics, swimming…) allow the best in each event to rank high.
+		expect(peakCaps(34, true).map((c) => c.max)).toEqual([2, 12, 21]);
+	});
+
+	it('uses the wider caps for multi-event sports', () => {
+		const event = many([96, 95, 95, 94, 80, 80, 80, 80, 80, 80], 'athletics');
+		expect(lintPeakScarcity(event)).toHaveLength(1);
+		expect(lintPeakScarcity(event, new Set(['athletics']))).toEqual([]);
 	});
 
 	it('judges each sport and gender separately', () => {

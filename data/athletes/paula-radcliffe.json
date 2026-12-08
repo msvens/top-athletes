@@ -19,10 +19,10 @@
 	},
 	"scores": {
 		"peak": {
-			"value": 89,
+			"value": 91,
 			"rationale": {
-				"en": "Ran the marathon minutes faster than any rival; world champion in the marathon, half marathon and cross country, but no Olympic medal.",
-				"sv": "Sprang maraton flera minuter snabbare än någon konkurrent; världsmästare i maraton, halvmaraton och terränglöpning, men ingen OS-medalj."
+				"en": "Ran the marathon minutes faster than any rival, a record that stood 16 years; world champion on road and country, but no Olympic medal.",
+				"sv": "Sprang maraton flera minuter snabbare än alla konkurrenter, ett rekord som stod sig i 16 år; världsmästare på landsväg och i terräng, men utan OS-medalj."
 			}
 		},
 		"longevity": {

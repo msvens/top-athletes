@@ -71,6 +71,9 @@ export const Sport = z
 		category: z.enum(CATEGORIES),
 		/** Played seriously in only a few countries (NFL, MLB, NHL, cricket...): filterable. */
 		regional: z.boolean(),
+		/** Athletes compete in separate events or weight classes (athletics, swimming, boxing…):
+		 * the best ever in each event can rank high, so peak caps are wider (rubric "Scarcity"). */
+		multiEvent: z.boolean().optional(),
 		values: z
 			.object({ m: SportValues.optional(), f: SportValues.optional() })
 			.strict()

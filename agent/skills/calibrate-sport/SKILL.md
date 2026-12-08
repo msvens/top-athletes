@@ -34,12 +34,20 @@ For each score (`peak`, `longevity`, `fieldDepth`, `culturalImpact`):
 2. **Bands:** does each value sit in the rubric band its rationale describes? A sport should not
    have five athletes at 98–100 peak, because that band means "the undisputed best ever".
 3. **Field depth:** same era, same sport and similar exclusions should give similar values.
-4. **Scarcity:** run `pnpm data:check --sport $ARGUMENTS` first. It lists every band with too
+4. **Multi-event sports** (`multiEvent: true` in `data/sports.json`: athletics, swimming,
+   boxing…): judge peak **within the athlete's event or weight class**. The best ever in an
+   event belongs at 90–95 (rubric "Scarcity"). Restore event greats who were cut below 90 by
+   the old, stricter caps; keep 97+ for the handful who stand out across the whole sport.
+   If `research/calibration-hints/$ARGUMENTS.json` exists, it lists athletes whose peak an earlier,
+   stricter calibration cut (`before` → `now`). **Reconsider each one**: where they were the best
+   ever, or among the very best, in their event, restore the peak (usually to `before`) and update
+   the rationale. Don't restore anyone who wasn't.
+5. **Scarcity:** run `pnpm data:check --sport $ARGUMENTS` first. It lists every band with too
    many athletes for each gender. Bring each band within its cap by lowering the athletes with
    the weakest claim to it (titles relative to opportunities, margin over rivals), until the
    command passes. Rank peak by standing among the sport's all-time greats, not by how good the
    athlete was in absolute terms.
-5. **Anchors are fixed points.** Never change an anchor athlete's file; move the others around
+6. **Anchors are fixed points.** Never change an anchor athlete's file; move the others around
    them.
 
 When you change a value, update its English rationale to match and **delete its `sv`**, so the

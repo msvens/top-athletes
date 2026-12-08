@@ -19,10 +19,10 @@
 	},
 	"scores": {
 		"peak": {
-			"value": 89,
+			"value": 90,
 			"rationale": {
-				"en": "Beat world-record holders at four Olympics running, though others often led between Games.",
-				"sv": "Besegrade världsrekordhållare vid fyra OS i rad, även om andra ofta var ledande mellan spelen."
+				"en": "Beat world-record holders at four Olympics running; the greatest discus thrower, though others often led between Games.",
+				"sv": "Slog världsrekordhållare vid fyra OS i rad; den främste diskuskastaren, även om andra ofta låg före mellan spelen."
 			}
 		},
 		"longevity": {

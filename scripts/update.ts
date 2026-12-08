@@ -16,6 +16,7 @@
  *   --limit <n>         at most n new athletes this run (default: all that are needed)
  *   --concurrency <n>   parallel skill runs (default 8)
  *   --recalibrate       calibrate every sport, not just those that gained athletes
+ *   --sports <a,b>      limit --recalibrate to these sport ids
  *   --rewrite-texts     rewrite summaries (and field-depth rationales) that explain a rank through
  *                       the sport; the check in data:check is the to-do list
  *   --review-sports     source estimated nation counts and label every sport value sourced,
@@ -96,6 +97,7 @@ const { values: opt } = parseArgs({
 		limit: { type: 'string' },
 		concurrency: { type: 'string', default: '8' },
 		recalibrate: { type: 'boolean', default: false },
+		sports: { type: 'string' },
 		recheck: { type: 'boolean', default: false },
 		'source-sports': { type: 'boolean', default: false },
 		'rewrite-texts': { type: 'boolean', default: false },
@@ -522,7 +524,9 @@ if (opt['rewrite-texts']) await rewriteTexts();
 const newlyVerified = queue.filter((q) => q.status === 'verified' && !verifiedBefore.has(q.slug));
 await calibrate(
 	opt.recalibrate
-		? [...new Set(loadDataset().athletes.map((a) => a.athlete.sport))].sort()
+		? [...new Set(loadDataset().athletes.map((a) => a.athlete.sport))]
+				.filter((id) => !opt.sports || opt.sports.split(',').includes(id))
+				.sort()
 		: [...new Set(newlyVerified.filter((q) => !q.refresh).map((q) => q.sport))]
 );
 

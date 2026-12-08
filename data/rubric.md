@@ -88,11 +88,15 @@ athlete's event, **but keep the bands scarce across the sport.**
 the sport's **all-time** greats, so the top bands stay rare however many of the sport's athletes
 are in the dataset. Per sport × gender with _n_ athletes:
 
-| Peak | At most                  |
-| ---- | ------------------------ |
-| 97+  | 2                        |
-| 94+  | 3, or 15% of _n_ if more |
-| 90+  | 5, or 30% of _n_ if more |
+| Peak | At most                  | Multi-event sports (`multiEvent` in `sports.json`) |
+| ---- | ------------------------ | -------------------------------------------------- |
+| 97+  | 2                        | 2                                                  |
+| 94+  | 3, or 15% of _n_ if more | 3, or 35% of _n_ if more                           |
+| 90+  | 5, or 30% of _n_ if more | 5, or 60% of _n_ if more                           |
+
+In a multi-event sport (athletics, swimming, boxing, wrestling…) each event or weight class is
+almost a sport of its own: the best ever in an event (the 800 m, the shot put, heavyweight)
+belongs at 90–95, and 97+ stays for the handful who stand out across the whole sport.
 
 Everyone else is below 90, however good. A Ballon d'Or winner who shared his era with greater
 players is in the 80s. The ranking model stretches the top of the scale, so one point of peak

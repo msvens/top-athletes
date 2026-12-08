@@ -250,6 +250,11 @@ The owner wants new criteria raised proactively. Add them here with a one-line c
   settings. Rules in `data/rubric.md` "Summary"; `data:check` flags sport-factor words.
 - **The athlete page computes the rest** from the visitor's settings: the sport's multiplier, which
   factors count (others greyed out), and the rank at the visitor's settings next to the default.
+- **"Why this rank"** notes are generated too (`$lib/ranking/guidance.ts`): dominance held down by a
+  small sport, a short or very long career, an icon, a thin field, a rich sport. Each points to the
+  preset that shows the effect, and "Rank by preset" lists the athlete's rank under every preset.
+- **Multi-event sports** (`multiEvent` in `sports.json`: athletics, swimming, boxing…) have wider
+  peak caps, so the best ever in each event can sit at 90–95 (decided 2026-12-08).
 
 ## Open questions
 

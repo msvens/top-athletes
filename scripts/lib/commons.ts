@@ -54,7 +54,14 @@ export function firstHref(html: string): string | null {
 			: href;
 }
 
-const FREE_LICENSE = /^(cc[ -]by(-sa)?\b|cc0|cc-zero|public domain|pd\b|gfdl)/i;
+/**
+ * Free licences Commons uses, by their short name. Besides Creative Commons, public domain and
+ * GFDL: "No restrictions" (Flickr Commons archives such as the Dutch Nationaal Archief),
+ * "Copyrighted free use", plain "Attribution", and government open licences (UK OGL, India GODL).
+ * All allow reuse with attribution, which the credits page gives.
+ */
+const FREE_LICENSE =
+	/^(cc[ -]by(-sa)?(?![ -]?n[cd])\b|cc0|cc-zero|public domain|pd\b|gfdl|no restrictions$|copyrighted free use$|attribution$|ogl\b|godl\b)/i;
 
 interface ImageInfoResponse {
 	query?: {
@@ -114,21 +121,25 @@ export interface Region {
 }
 
 /**
- * The largest region with the given aspect ratio (width/height) centred as close as possible to
- * the focal point (x, y as fractions of the image), staying inside the image.
+ * The largest region with the given aspect ratio (width/height), shrunk by `focus.zoom` (default
+ * 1), centred as close as possible to the focal point (x, y as fractions of the image), staying
+ * inside the image.
  */
 export function focalRegion(
 	imgWidth: number,
 	imgHeight: number,
-	focus: { x: number; y: number },
+	focus: { x: number; y: number; zoom?: number },
 	aspect: number
 ): Region {
 	let width = imgWidth;
-	let height = Math.round(width / aspect);
+	let height = width / aspect;
 	if (height > imgHeight) {
 		height = imgHeight;
-		width = Math.round(height * aspect);
+		width = height * aspect;
 	}
+	const zoom = focus.zoom ?? 1;
+	width = Math.round(width / zoom);
+	height = Math.round(height / zoom);
 	const clamp = (v: number, max: number) => Math.min(Math.max(0, v), max);
 	return {
 		left: clamp(Math.round(focus.x * imgWidth - width / 2), imgWidth - width),

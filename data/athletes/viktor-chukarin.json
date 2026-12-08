@@ -69,5 +69,20 @@
 	"wikipedia": {
 		"en": "Viktor Chukarin"
 	},
+	"image": {
+		"file": "Helsinki Olympic Games 1952 (Numeroimaton; JOKAHBL3D C01-225).tif",
+		"override": true,
+		"page": "https://commons.wikimedia.org/wiki/File:Helsinki_Olympic_Games_1952_(Numeroimaton;_JOKAHBL3D_C01-225).tif",
+		"author": "Hugo Sundström",
+		"authorUrl": "https://www.wikidata.org/wiki/Q63370083",
+		"license": "CC BY 4.0",
+		"licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+		"crop": {
+			"x": 0.63,
+			"y": 0.55,
+			"zoom": 3
+		},
+		"rendered": "Helsinki Olympic Games 1952 (Numeroimaton; JOKAHBL3D C01-225).tif|0.63,0.55,3"
+	},
 	"researched": "2026-12-05"
 }

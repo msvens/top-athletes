@@ -74,5 +74,20 @@
 		"en": "Ivan Yarygin",
 		"sv": "Ivan Jarigin"
 	},
+	"image": {
+		"file": "USSR championship in Minsk in 1975.jpg",
+		"override": true,
+		"page": "https://commons.wikimedia.org/wiki/File:USSR_championship_in_Minsk_in_1975.jpg",
+		"author": "Mprokopchuk",
+		"authorUrl": "https://commons.wikimedia.org/w/index.php?title=User:Mprokopchuk&amp;action=edit&amp;redlink=1",
+		"license": "CC0",
+		"licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+		"crop": {
+			"x": 0.63,
+			"y": 0.27,
+			"zoom": 2.6
+		},
+		"rendered": "USSR championship in Minsk in 1975.jpg|0.63,0.27,2.6"
+	},
 	"researched": "2026-12-05"
 }

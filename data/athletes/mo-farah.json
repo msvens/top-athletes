@@ -67,5 +67,14 @@
 		"en": "Mo Farah",
 		"sv": "Mo Farah"
 	},
+	"image": {
+		"file": "Mo Farah (cropped).jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Mo_Farah_(cropped).jpg",
+		"author": "Foreign and Commonwealth Office",
+		"authorUrl": null,
+		"license": "OGL v1.0",
+		"licenseUrl": "http://NationalArchives.gov.uk/doc/open-government-licence/version/1/",
+		"rendered": "Mo Farah (cropped).jpg|auto"
+	},
 	"researched": "2026-12-05"
 }

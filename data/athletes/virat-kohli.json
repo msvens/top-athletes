@@ -74,5 +74,14 @@
 		"en": "Virat Kohli",
 		"sv": "Virat Kohli"
 	},
+	"image": {
+		"file": "Virat Kohli in PMO New Delhi.jpg",
+		"page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_in_PMO_New_Delhi.jpg",
+		"author": "Prime Minister's Office",
+		"authorUrl": "https://en.wikipedia.org/wiki/en:Prime_Minister%27s_Office_(India)",
+		"license": "GODL-India",
+		"licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+		"rendered": "Virat Kohli in PMO New Delhi.jpg|auto"
+	},
 	"researched": "2026-12-05"
 }

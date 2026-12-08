@@ -73,5 +73,20 @@
 	"wikipedia": {
 		"en": "Matt Biondi"
 	},
+	"image": {
+		"file": "1984 US Olympic swim team.jpg",
+		"override": true,
+		"page": "https://commons.wikimedia.org/wiki/File:1984_US_Olympic_swim_team.jpg",
+		"author": "Unknown author",
+		"authorUrl": null,
+		"license": "Public domain",
+		"licenseUrl": null,
+		"crop": {
+			"x": 0.48,
+			"y": 0.72,
+			"zoom": 3
+		},
+		"rendered": "1984 US Olympic swim team.jpg|0.48,0.72,3"
+	},
 	"researched": "2026-12-05"
 }

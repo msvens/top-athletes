@@ -47,6 +47,25 @@
 	</div>
 
 	<div class="pt-6">
+		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Tack, Wikimedia</h2>
+		<p>
+			Sajten hade inte funnits utan de frivilliga bakom
+			<Link href="https://www.wikipedia.org">Wikipedia</Link>,
+			<Link href="https://www.wikidata.org">Wikidata</Link> och
+			<Link href="https://commons.wikimedia.org">Wikimedia Commons</Link>, och
+			<Link href="https://wikimediafoundation.org">Wikimedia Foundation</Link> som håller dem igång. Wikidata
+			ger varje idrottare en identitet och grundfakta: födelse, nationalitet, karriär. Wikipedia, på många
+			språk, är där varje påstående om en idrottares titlar och rekord kontrolleras innan det hamnar på
+			sajten. Och varje foto här är verk av en fotograf eller ett arkiv som valt att dela det fritt på
+			Commons.
+		</p>
+		<p class="mt-3">
+			Om du har nytta av Top Athletes, överväg gärna att
+			<Link href="https://donate.wikimedia.org">stödja Wikimedia</Link>.
+		</p>
+	</div>
+
+	<div class="pt-6">
 		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Vem står bakom</h2>
 		<p>
 			Top Athletes byggs och underhålls av Martin Svensson. Du hittar mig på

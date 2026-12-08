@@ -72,11 +72,11 @@
 	const shown = $derived(rows.filter((r) => matchesQuery(query, r.athlete.name)));
 </script>
 
-<PageHead description={t.meta.description} />
+<PageHead title={t.navbar.athletes} description={t.meta.description} />
 
 <main class="mx-auto max-w-5xl px-4 py-8">
-	<h1 class="text-3xl font-bold tracking-tight">{t.home.heading}</h1>
-	<p class="mt-3 text-neutral-600 dark:text-neutral-400">{t.home.intro}</p>
+	<h1 class="text-2xl font-bold tracking-tight sm:text-3xl">{t.home.heading}</h1>
+	<p class="mt-3 text-sm text-neutral-600 sm:text-base dark:text-neutral-400">{t.home.intro}</p>
 
 	<details class="mt-4 text-sm">
 		<summary class="cursor-pointer text-neutral-600 hover:underline dark:text-neutral-400">

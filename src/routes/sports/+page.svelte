@@ -95,8 +95,8 @@
 {/snippet}
 
 <main class="mx-auto max-w-5xl px-4 py-8">
-	<h1 class="text-3xl font-bold tracking-tight">{t.sports.heading}</h1>
-	<p class="mt-3 text-neutral-600 dark:text-neutral-400">{t.sports.intro}</p>
+	<h1 class="text-2xl font-bold tracking-tight sm:text-3xl">{t.sports.heading}</h1>
+	<p class="mt-3 text-sm text-neutral-600 sm:text-base dark:text-neutral-400">{t.sports.intro}</p>
 	{#if dataset.status === 'error'}
 		<p class="mt-8 text-center text-neutral-500">{t.notFound.loadError}</p>
 	{/if}

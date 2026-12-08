@@ -84,7 +84,7 @@
 	<a href="/sports" class="text-sm text-neutral-500 hover:underline dark:text-neutral-400">
 		{t.sports.back}
 	</a>
-	<h1 class="mt-4 text-3xl font-bold tracking-tight">{data.sport.name[lang]}</h1>
+	<h1 class="mt-4 text-2xl font-bold tracking-tight sm:text-3xl">{data.sport.name[lang]}</h1>
 	{#if data.sport.regional}
 		<p class="mt-2 text-sm text-neutral-600 dark:text-neutral-400">{t.sports.regional}</p>
 	{/if}

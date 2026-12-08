@@ -46,8 +46,8 @@ data.
   description, noindex), ported from chess. Not-found states use `NotFound`, which adds noindex.
   While data loads, the title names the section, never "not found". The repo holds no domain.
 - **Routes are plural** for the collection and the item: `/athletes`, `/athletes/<slug>`, and the
-  same for `/sports`, `/countries` (slug = English name) and `/decades` (`1990s`). `/` redirects
-  to `/athletes`.
+  same for `/sports`, `/countries` (slug = English name) and `/decades` (`1990s`). `/` is the front
+  page (`$lib/components/home/Home.svelte`); the navbar brand links to it.
 - **Navbar:** data-driven (`$lib/components/layout/nav.ts`), ported from chess: brand left,
   sections in the middle, theme and language icon buttons right, a drawer on phones.
 - **Levers:** era correction and field depth are on/off switches (stored as 1/0); `$lib/model/levers.ts`

@@ -16,8 +16,8 @@ describe('isActiveRoute', () => {
 });
 
 describe('nav structure', () => {
-	it('brands to the ranking with the stacked name', () => {
-		expect(brand.href).toBe('/athletes');
+	it('brands to the front page with the stacked name', () => {
+		expect(brand.href).toBe('/');
 		expect(brand.lines).toEqual(['top', 'athletes']);
 	});
 

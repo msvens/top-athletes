@@ -24,7 +24,7 @@
 		<a href="/countries" class="text-sm text-neutral-500 hover:underline dark:text-neutral-400">
 			{t.groups.backCountries}
 		</a>
-		<h1 class="mt-4 flex items-center gap-3 text-3xl font-bold tracking-tight">
+		<h1 class="mt-4 flex items-center gap-3 text-2xl font-bold tracking-tight sm:text-3xl">
 			<Flag {code} {name} />{name}
 		</h1>
 		<FilteredRanking {data} filter={{ country: code }} />

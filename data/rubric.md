@@ -110,18 +110,32 @@ Evidence, in order of weight:
 
 ### Longevity
 
-How long they stayed at or near the top. This is not career length.
+How long they stayed at or near the top, **compared with a normal elite career in their sport**.
+This is not career length: ten years at the top is extraordinary in gymnastics and ordinary in
+cricket.
 
-| Band   | Meaning                                                                                  |
-| ------ | ---------------------------------------------------------------------------------------- |
-| 95–100 | World-class for 15+ years, or elite across what is normally two careers' worth of cycles |
-| 85–94  | 10–15 years at or near the top                                                           |
-| 70–84  | 6–10 years                                                                               |
-| 50–69  | 3–5 years (short peak, e.g. injury, early retirement, or a sport with short careers)     |
-| < 50   | A brief flash                                                                            |
+| Band   | Meaning                                                        |
+| ------ | -------------------------------------------------------------- |
+| 95–100 | One of the longest elite spans the sport has ever seen         |
+| 85–94  | Clearly longer at the top than the sport's normal elite career |
+| 70–84  | About a normal elite career for the sport                      |
+| 50–69  | Shorter than normal (injury, early retirement, a short peak)   |
+| < 50   | A brief flash                                                  |
 
-Adjust for the sport's normal career length. Ten years at the top in gymnastics is worth more
-than ten years in golf, so score gymnastics one band higher.
+A normal elite career, in years at or near the top:
+
+| Careers | Years | Sports                                                                             |
+| ------- | ----- | ---------------------------------------------------------------------------------- |
+| Short   | 4–8   | gymnastics, swimming, figure skating, diving, sprinting                            |
+| Medium  | 6–10  | most of athletics, alpine and cross-country skiing, cycling, boxing, combat sports |
+| Long    | 10–15 | football, basketball, ice hockey, baseball, cricket, golf, tennis, motorsport      |
+
+So Phelps (16 years, five Olympic Games) is at the very top of swimming's scale, while 16 years
+is a long but not unusual career for a great cricketer.
+
+**Balance (checked by `pnpm data:check --sport <id>`):** in each sport × gender with at least 6
+athletes, the average longevity must be 80–88. A sport averaging above that is scoring its normal
+long careers as exceptional; below it, it is scoring its normal short careers as short.
 
 ### Field depth
 
@@ -204,24 +218,24 @@ and re-check that sport when you do.
 | Athlete           | Sport                        | Peak | Longevity | Field depth | Cultural impact |
 | ----------------- | ---------------------------- | ---- | --------- | ----------- | --------------- |
 | Lionel Messi      | Football                     | 97   | 97        | 100         | 90              |
-| Pelé              | Football                     | 97   | 85        | 70          | 98              |
-| Marta             | Football (women)             | 93   | 90        | 80          | 72              |
+| Pelé              | Football                     | 97   | 82        | 70          | 98              |
+| Marta             | Football (women)             | 93   | 93        | 80          | 72              |
 | Usain Bolt        | Athletics                    | 99   | 86        | 98          | 92              |
-| Eliud Kipchoge    | Athletics                    | 96   | 92        | 98          | 75              |
-| Paavo Nurmi       | Athletics                    | 97   | 85        | 45          | 70              |
-| Michael Phelps    | Swimming                     | 99   | 88        | 95          | 85              |
+| Eliud Kipchoge    | Athletics                    | 96   | 96        | 98          | 75              |
+| Paavo Nurmi       | Athletics                    | 97   | 90        | 45          | 70              |
+| Michael Phelps    | Swimming                     | 99   | 97        | 95          | 85              |
 | Katie Ledecky     | Swimming (women)             | 98   | 95        | 92          | 60              |
 | Michael Jordan    | Basketball                   | 98   | 82        | 90          | 98              |
 | Serena Williams   | Tennis (women)               | 96   | 96        | 95          | 92              |
 | Roger Federer     | Tennis                       | 95   | 95        | 100         | 90              |
 | Muhammad Ali      | Boxing                       | 95   | 85        | 85          | 100             |
-| Don Bradman       | Cricket                      | 100  | 90        | 60          | 80              |
+| Don Bradman       | Cricket                      | 100  | 86        | 60          | 80              |
 | Wayne Gretzky     | Ice hockey                   | 99   | 90        | 85          | 75              |
-| Larisa Latynina   | Gymnastics (women)           | 94   | 88        | 70          | 55              |
-| Simone Biles      | Gymnastics (women)           | 99   | 92        | 95          | 85              |
-| Aleksandr Karelin | Wrestling                    | 99   | 88        | 85          | 55              |
+| Larisa Latynina   | Gymnastics (women)           | 94   | 92        | 70          | 55              |
+| Simone Biles      | Gymnastics (women)           | 99   | 97        | 95          | 85              |
+| Aleksandr Karelin | Wrestling                    | 99   | 95        | 85          | 55              |
 | Marit Bjørgen     | Cross-country skiing (women) | 95   | 97        | 95          | 50              |
 | Babe Ruth         | Baseball                     | 99   | 88        | 45          | 92              |
 | Tom Brady         | American football            | 92   | 100       | 95          | 80              |
-| Lewis Hamilton    | Motorsport                   | 94   | 94        | 98          | 82              |
-| Ma Long           | Table tennis                 | 98   | 92        | 92          | 55              |
+| Lewis Hamilton    | Motorsport                   | 94   | 95        | 98          | 82              |
+| Ma Long           | Table tennis                 | 98   | 95        | 92          | 55              |

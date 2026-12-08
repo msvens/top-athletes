@@ -16,7 +16,9 @@
  *   --limit <n>         at most n new athletes this run (default: all that are needed)
  *   --concurrency <n>   parallel skill runs (default 8)
  *   --recalibrate       calibrate every sport, not just those that gained athletes
- *   --sports <a,b>      limit --recalibrate to these sport ids
+ *   --sports <a,b>      limit --recalibrate and --rescore-longevity to these sport ids
+ *   --rescore-longevity re-judge every athlete's longevity against the sport's normal elite career
+ *                       (after the rubric change of 2026-12; resumable)
  *   --rewrite-texts     rewrite summaries (and field-depth rationales) that explain a rank through
  *                       the sport; the check in data:check is the to-do list
  *   --review-sports     source estimated nation counts and label every sport value sourced,
@@ -73,6 +75,7 @@ const SPORT_FRAGMENTS = join(DIR, 'sports');
 const REVIEWED = join(DIR, 'reviewed-sports.json');
 /** sport:gender rows already done by --source-sports; delete the file to source everything again. */
 const SOURCED = join(DIR, 'sourced-sports.json');
+const RESCORED = join(DIR, 'rescored-longevity.json');
 
 /** Turn limits per skill: research and verify browse a lot; calibration only reads files. */
 const MAX_TURNS: Record<string, number> = {
@@ -81,6 +84,8 @@ const MAX_TURNS: Record<string, number> = {
 	'research-athlete': 120,
 	'verify-athlete': 80,
 	'calibrate-sport': 60,
+	// One Edit per athlete, and athletics has 70+.
+	'rescore-longevity': 200,
 	'rewrite-summary': 60,
 	'review-sport-values': 60,
 	translate: 60
@@ -97,6 +102,7 @@ const { values: opt } = parseArgs({
 		limit: { type: 'string' },
 		concurrency: { type: 'string', default: '8' },
 		recalibrate: { type: 'boolean', default: false },
+		'rescore-longevity': { type: 'boolean', default: false },
 		sports: { type: 'string' },
 		recheck: { type: 'boolean', default: false },
 		'source-sports': { type: 'boolean', default: false },
@@ -465,6 +471,27 @@ async function translate() {
 	}
 }
 
+/** Re-judge longevity sport by sport (rubric "Longevity"). Resumable: finished sports are recorded. */
+async function rescoreLongevity() {
+	const done = new Set(readJson<string[]>(RESCORED, []));
+	const todo = [...new Set(loadDataset().athletes.map((a) => a.athlete.sport))]
+		.filter((id) => !done.has(id) && (!opt.sports || opt.sports.split(',').includes(id)))
+		.sort();
+	if (todo.length === 0) return;
+	console.log(`rescore longevity: ${todo.join(', ')}`);
+	if (dryRun) return;
+	// Parallel across sports: each run edits only its own sport's files.
+	await pool(todo, async (sport) => {
+		const res = await skill('rescore-longevity', sport);
+		if (parseResult(res.text)?.status !== 'rescored') {
+			run.failures.push(`rescore-longevity ${sport}`);
+			return;
+		}
+		done.add(sport);
+		writeJson(RESCORED, [...done]);
+	});
+}
+
 async function calibrate(sports: string[]) {
 	if (sports.length === 0) return;
 	console.log(`calibrate: ${sports.join(', ')}`);
@@ -520,6 +547,7 @@ if (queue.some((q) => q.status === 'blocked')) {
 await verify();
 if (opt.recheck) await recheck();
 if (opt['rewrite-texts']) await rewriteTexts();
+if (opt['rescore-longevity']) await rescoreLongevity();
 
 const newlyVerified = queue.filter((q) => q.status === 'verified' && !verifiedBefore.has(q.slug));
 await calibrate(

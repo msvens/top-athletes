@@ -3,13 +3,19 @@
  * about the athlete files it just wrote. Schema and cross-file checks (as data:validate) plus
  * the rubric lints; with --network also the Wikidata identity (one lookup), and with --sources
  * whether every source URL answers (slow; not used by the pipeline).
- * `--sport` instead checks peak scarcity across that sport's athletes (rubric "Scarcity").
+ * `--sport` instead checks peak scarcity and longevity balance across that sport's athletes
+ * (rubric "Scarcity" and "Longevity").
  * Exits 1 with a list of problems, so a skill can fix them and run it again.
  */
 import { parseArgs } from 'node:util';
 import { crossCheck } from '../src/lib/model/validate';
 import { loadDatasetLenient } from './lib/data';
-import { lintAgainstWikidata, lintAthlete, lintPeakScarcity } from './lib/lint';
+import {
+	lintAgainstWikidata,
+	lintAthlete,
+	lintLongevityBalance,
+	lintPeakScarcity
+} from './lib/lint';
 import { lookupPeople } from './lib/wikidata';
 
 const { values: args, positionals: slugs } = parseArgs({
@@ -58,6 +64,7 @@ if (args.sport) {
 	problems.push(
 		...lintPeakScarcity(sport, new Set(data.sports.filter((s) => s.multiEvent).map((s) => s.id)))
 	);
+	problems.push(...lintLongevityBalance(sport));
 }
 for (const slug of slugs) {
 	const where = `athletes/${slug}.json`;

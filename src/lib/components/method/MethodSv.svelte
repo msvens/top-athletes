@@ -37,8 +37,9 @@ poäng     = idrottare × idrottens multiplikator</pre>
 		Hur långt över sina rivaler idrottaren var, alltid bedömt inom den egna idrotten och det egna
 		könet. Den väger samman två poäng från idrottarens researchfil: <strong>topp</strong>, hur
 		dominant idrottaren var när den var som bäst (titlar i förhållande till de chanser idrotten ger,
-		marginal till rivalerna, inbördes möten), och <strong>uthållighet</strong>, hur många år den
-		höll sig i toppen.
+		marginal till rivalerna, inbördes möten), och <strong>uthållighet</strong>, hur länge den höll
+		sig i toppen jämfört med en normal elitkarriär i idrotten (tio år är extraordinärt i gymnastik
+		och vanligt i cricket).
 	</dd>
 
 	<dt>Topp eller uthållighet (standard {pct(S.peakBalance)} topp)</dt>

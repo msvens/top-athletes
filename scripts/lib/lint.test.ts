@@ -3,6 +3,7 @@ import { athlete, sport, sportValues } from '../../src/lib/model/fixtures';
 import {
 	lintAgainstWikidata,
 	lintAthlete,
+	lintLongevityBalance,
 	lintPeakScarcity,
 	peakCaps,
 	untranslatedSport
@@ -197,5 +198,28 @@ describe('untranslatedSport', () => {
 		s.values.m!.nations.basis = { en: 'Entries at the worlds.', sv: 'Anmälda till VM.' };
 		delete s.values.f;
 		expect(untranslatedSport(s)).toEqual(['m.practitioners.basis', 'm.earnings.basis']);
+	});
+});
+
+describe('lintLongevityBalance', () => {
+	const group = (values: number[], sport = 'cricket') =>
+		values.map((longevity, i) => {
+			const a = athlete(`l${i}`, { sport });
+			return {
+				...a,
+				scores: { ...a.scores, longevity: { ...a.scores.longevity, value: longevity } }
+			};
+		});
+
+	it('flags a sport whose average longevity is outside 80–88, either way', () => {
+		expect(lintLongevityBalance(group([95, 93, 92, 94, 90, 96]))[0]).toMatch(
+			/cricket \(m\): average longevity 93\.3 over 6 athletes.*long careers are normal/
+		);
+		expect(lintLongevityBalance(group([75, 70, 80, 78, 76, 72], 'swimming'))).toHaveLength(1);
+		expect(lintLongevityBalance(group([90, 80, 85, 84, 88, 82]))).toEqual([]);
+	});
+
+	it('leaves groups of fewer than six athletes alone', () => {
+		expect(lintLongevityBalance(group([99, 99, 99, 99, 99]))).toEqual([]);
 	});
 });

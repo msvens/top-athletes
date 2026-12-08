@@ -168,6 +168,35 @@ export function peakCaps(n: number, multiEvent = false) {
 	];
 }
 
+/**
+ * Longevity balance per sport × gender (rubric "Longevity"). Longevity is judged against the
+ * sport's normal elite career, so no sport should score long careers higher across the board
+ * just because careers there are long (cricket, baseball) or short (swimming). Groups too small
+ * for a stable average are not checked.
+ */
+export const LONGEVITY_BALANCE = { min: 80, max: 88, minAthletes: 6 };
+
+export function lintLongevityBalance(athletes: Athlete[]): string[] {
+	const groups = new Map<string, number[]>();
+	for (const a of athletes) {
+		const key = `${a.sport} (${a.gender})`;
+		groups.set(key, [...(groups.get(key) ?? []), a.scores.longevity.value]);
+	}
+	const { min, max, minAthletes } = LONGEVITY_BALANCE;
+	const problems: string[] = [];
+	for (const [key, values] of groups) {
+		if (values.length < minAthletes) continue;
+		const mean = values.reduce((s, v) => s + v, 0) / values.length;
+		if (mean < min || mean > max)
+			problems.push(
+				`${key}: average longevity ${mean.toFixed(1)} over ${values.length} athletes; must be ${min}–${max}. ` +
+					`Score longevity against this sport's normal elite career (rubric "Longevity"): ` +
+					(mean > max ? 'long careers are normal here.' : 'careers here are normally short.')
+			);
+	}
+	return problems;
+}
+
 /** `multiEvent`: the ids of sports flagged `multiEvent` in data/sports.json. */
 export function lintPeakScarcity(
 	athletes: Athlete[],

@@ -38,8 +38,9 @@ score   = athlete × sport multiplier</pre>
 		How far above their rivals the athlete was, always judged within their own sport and gender. It
 		blends two scores from the athlete's research file:
 		<strong>peak</strong>, how dominant they were at their best (titles won against the chances
-		their sport offers, margin over rivals, head-to-head), and <strong>longevity</strong>, how many
-		years they stayed at the top.
+		their sport offers, margin over rivals, head-to-head), and <strong>longevity</strong>, how long
+		they stayed at the top compared with a normal elite career in their sport (ten years is
+		extraordinary in gymnastics and ordinary in cricket).
 	</dd>
 
 	<dt>Peak vs longevity (default {pct(S.peakBalance)} peak)</dt>

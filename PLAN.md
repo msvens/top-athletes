@@ -255,6 +255,10 @@ The owner wants new criteria raised proactively. Add them here with a one-line c
   preset that shows the effect, and "Rank by preset" lists the athlete's rank under every preset.
 - **Multi-event sports** (`multiEvent` in `sports.json`: athletics, swimming, boxing…) have wider
   peak caps, so the best ever in each event can sit at 90–95 (decided 2026-12-08).
+- **Longevity is relative to the sport's normal elite career** (rubric "Longevity"), and
+  `data:check --sport` keeps each sport × gender with 6+ athletes at an average of 80–88, so long-
+  career sports (cricket, baseball) don't get a free lift over short-career ones (swimming)
+  (decided 2026-12-08).
 
 ## Open questions
 

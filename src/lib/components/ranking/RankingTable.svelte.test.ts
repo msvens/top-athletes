@@ -60,7 +60,7 @@ describe('RankingTable', () => {
 
 	it('marks a shared rank with an equals sign', () => {
 		render(RankingTable, { ...props, rows: [{ ...row('anna', 2, 0), tied: true }] });
-		expect(screen.getByText('=2')).toBeInTheDocument();
+		expect(screen.getByText('T2')).toBeInTheDocument();
 	});
 
 	it('announces movement against the default ranking', () => {

@@ -81,7 +81,7 @@
 
 {#snippet rankCell(row: RankingRow)}
 	<div class="font-semibold whitespace-nowrap tabular-nums md:text-base">
-		{row.tied ? `=${row.rank}` : row.rank}
+		{row.tied ? `T${row.rank}` : row.rank}
 		{#if filtered}
 			<!-- Filtered: the rank within the filter, then the overall rank in brackets. -->
 			<span class="text-[8px] font-normal text-neutral-500 md:text-xs dark:text-neutral-400">

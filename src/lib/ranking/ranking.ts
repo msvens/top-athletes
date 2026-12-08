@@ -9,7 +9,7 @@ export interface RankingRow extends AthleteScore<RankingAthlete> {
 	overallRank: number;
 	/** Places gained (+) or lost (−) compared with the default settings, same filters. */
 	change: number;
-	/** Shares its rank with another athlete (shown as "=2"). */
+	/** Shares its rank with another athlete (shown as "T2", as on golf leaderboards). */
 	tied: boolean;
 }
 
@@ -17,7 +17,7 @@ export interface RankingRow extends AthleteScore<RankingAthlete> {
 const sameShown = (a: number, b: number) => a.toFixed(1) === b.toFixed(1);
 
 /**
- * Order scored athletes and give them competition ranks (1, =2, =2, 4). Ties are broken by
+ * Order scored athletes and give them competition ranks (1, T2, T2, 4). Ties are broken by
  * `tieBreak` (the default ranking's total) and then by name, never by input order, and tied
  * athletes share the rank of the first of them.
  */

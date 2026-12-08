@@ -104,7 +104,8 @@ score   = athlete × sport multiplier</pre>
 </p>
 <p>
 	Because the scores are judgements, totals that show the same are a tie: tied athletes share a rank
-	(=2), and their order comes from the default ranking, never from the alphabet.
+	(T2, as on golf leaderboards), and their order comes from the default ranking, never from the
+	alphabet.
 </p>
 
 <h2>Presets</h2>

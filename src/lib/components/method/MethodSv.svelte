@@ -104,7 +104,8 @@ poäng     = idrottare × idrottens multiplikator</pre>
 </p>
 <p>
 	Eftersom poängen är bedömningar räknas summor som visas lika som delad placering: de delar
-	placering (=2), och ordningen mellan dem kommer från standardrankningen, aldrig från alfabetet.
+	placering (T2, som på golftavlor), och ordningen mellan dem kommer från standardrankningen, aldrig
+	från alfabetet.
 </p>
 
 <h2>Förval</h2>

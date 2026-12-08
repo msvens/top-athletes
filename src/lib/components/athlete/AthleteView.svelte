@@ -8,6 +8,8 @@
 	import { localize } from '$lib/model/text';
 	import { countrySlug } from '$lib/ranking/countries';
 	import type { Standing } from '$lib/ranking/standing';
+	import { guidance } from '$lib/ranking/guidance';
+	import { matchingPreset, PRESETS, type PresetId } from '$lib/model/presets';
 	import { language } from '$lib/stores/language.svelte';
 	import { settings } from '$lib/stores/settings.svelte';
 	import { format, getTranslation } from '$lib/translations';
@@ -19,6 +21,9 @@
 			athlete: Athlete;
 			/** Rank, score and the sport's multiplier at the visitor's settings. */
 			standing: Standing;
+			/** The athlete's rank under every preset. */
+			ranks: Record<PresetId, number>;
+			currentYear: number;
 			/** Number of athletes in the ranking. */
 			of: number;
 			sport: { id: string; name: Localized };
@@ -30,6 +35,19 @@
 	const t = $derived(getTranslation(lang));
 	const a = $derived(data.athlete);
 	const countryName = (code: string) => data.countries[code]?.[lang] ?? code;
+
+	const activePreset = $derived(matchingPreset(settings.current));
+	const notes = $derived(
+		guidance({
+			athlete: a,
+			standing: data.standing,
+			settings: settings.current,
+			ranks: data.ranks,
+			activePreset,
+			currentYear: data.currentYear
+		})
+	);
+	const presetName = (id: PresetId) => t.controls.preset[id].label;
 
 	// Everything below that depends on the levers is computed from the visitor's settings; the
 	// written texts (summary, rationales) are lever-neutral by rule.
@@ -123,6 +141,45 @@
 	</header>
 
 	<p class="mt-6 text-neutral-800 dark:text-neutral-200">{localize(a.summary, lang)}</p>
+
+	<!-- Generated from the numbers and the visitor's settings, never written by hand. -->
+	<section class="mt-6">
+		{#if notes.length}
+			<h2 class="font-semibold">{t.athlete.why}</h2>
+			<ul class="mt-2 list-disc space-y-1 pl-5 text-sm text-neutral-700 dark:text-neutral-300">
+				{#each notes as note (note.kind)}
+					<li>
+						{format(t.athlete.note[note.kind], note.params)}
+						<button
+							type="button"
+							class="underline hover:no-underline"
+							onclick={() =>
+								(settings.current = structuredClone(
+									PRESETS.find((p) => p.id === note.preset)!.settings
+								))}
+						>
+							{format(t.athlete.presetRank, { preset: presetName(note.preset), rank: note.rank })}
+						</button>
+					</li>
+				{/each}
+			</ul>
+		{/if}
+		<p class="mt-3 text-xs text-neutral-500 dark:text-neutral-400">
+			<span class="font-medium">{t.athlete.byPreset}:</span>
+			{#each PRESETS as preset, i (preset.id)}
+				{#if i > 0}<span aria-hidden="true">&nbsp;· </span>{/if}
+				<button
+					type="button"
+					onclick={() => (settings.current = structuredClone(preset.settings))}
+					class="hover:underline {activePreset === preset.id
+						? 'font-semibold text-neutral-900 dark:text-neutral-100'
+						: ''}"
+				>
+					{presetName(preset.id)} #{data.ranks[preset.id]}
+				</button>
+			{/each}
+		</p>
+	</section>
 
 	<section class="mt-8">
 		<h2 class="font-semibold">{t.athlete.scores}</h2>

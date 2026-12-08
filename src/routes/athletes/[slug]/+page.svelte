@@ -5,6 +5,7 @@
 	import PageHead from '$lib/components/layout/PageHead.svelte';
 	import type { Athlete } from '$lib/model/schema';
 	import { athleteStanding } from '$lib/ranking/standing';
+	import { presetRanks } from '$lib/ranking/guidance';
 	import { dataset } from '$lib/stores/dataset.svelte';
 	import { language } from '$lib/stores/language.svelte';
 	import { settings } from '$lib/stores/settings.svelte';
@@ -38,15 +39,25 @@
 		};
 	});
 
+	// Ranks under every preset: independent of the visitor's settings, so a separate derived
+	// that only recomputes when the athlete changes, not on every slider move.
+	const ranks = $derived(
+		dataset.data && athlete && athlete !== 'missing'
+			? presetRanks(dataset.data, athlete.slug)
+			: null
+	);
+
 	const view = $derived.by(() => {
 		const data = dataset.data;
 		if (!data || !athlete || athlete === 'missing') return null;
 		const sport = data.sports[athlete.sport];
 		const standing = athleteStanding(data, athlete.slug, settings.current);
-		if (!sport || !standing) return null;
+		if (!sport || !standing || !ranks) return null;
 		return {
 			athlete,
 			standing,
+			ranks,
+			currentYear: data.ctx.currentYear,
 			of: data.athletes.length,
 			sport: { id: sport.id, name: sport.name },
 			countries: data.countries

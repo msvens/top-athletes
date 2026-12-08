@@ -1,6 +1,7 @@
 import type { Language } from '$lib/i18n';
 import type { PresetId } from '$lib/model/presets';
 import type { Dimension } from '$lib/model/score';
+import type { GuidanceKind } from '$lib/ranking/guidance';
 
 interface Control {
 	label: string;
@@ -200,6 +201,11 @@ export interface Translations {
 		sportHelp: string;
 		/** `{rank}` at the visitor's (customised) settings. */
 		atYourSettings: string;
+		why: string;
+		byPreset: string;
+		/** After a note: `{preset}` and `{rank}`. */
+		presetRank: string;
+		note: Record<GuidanceKind, string>;
 		/** `{sport}`, `{factor}` (e.g. ×0.89). */
 		factorLine: string;
 		notCounted: string;
@@ -471,6 +477,20 @@ const en: Translations = {
 		sport: 'How far the sport reaches',
 		sportHelp: 'Measured for the sport and gender, the same for every athlete in it.',
 		atYourSettings: '#{rank} at your settings',
+		why: 'Why this rank',
+		byPreset: 'Rank by preset',
+		presetRank: 'With {preset}: #{rank}.',
+		note: {
+			smallSport:
+				'Among the most dominant athletes in their sport, which has a smaller reach than the biggest sports: at your settings it multiplies the score by ×{factor}.',
+			bigSport:
+				'Lifted by one of the biggest sports: at your settings it multiplies the score by ×{factor}.',
+			shortCareer: 'An exceptional peak over a short career ({years} years at the elite level).',
+			longCareer: 'A very long time at the top lifts them.',
+			icon: 'Mattered far beyond their sport, which cultural impact (off at your settings) would reward.',
+			thinField: 'Competed in a thinner field than today (the {decade}s).',
+			richSport: 'Their sport pays its stars well, which money (off at your settings) would reward.'
+		},
 		factorLine: "At your settings, {sport} multiplies the athlete's score by {factor}.",
 		notCounted: 'not counted at your settings',
 		achievements: 'Achievements',
@@ -746,6 +766,21 @@ const sv: Translations = {
 		sport: 'Hur långt idrotten når',
 		sportHelp: 'Mäts för idrotten och könet, lika för alla idrottare i den.',
 		atYourSettings: 'Nr {rank} med dina inställningar',
+		why: 'Varför den här placeringen',
+		byPreset: 'Placering per förval',
+		presetRank: 'Med {preset}: nr {rank}.',
+		note: {
+			smallSport:
+				'En av de mest dominanta i sin idrott, som har mindre räckvidd än de största idrotterna: med dina inställningar multipliceras poängen med ×{factor}.',
+			bigSport:
+				'Lyfts av en av de största idrotterna: med dina inställningar multipliceras poängen med ×{factor}.',
+			shortCareer: 'En exceptionell topp under en kort karriär ({years} år på elitnivå).',
+			longCareer: 'Väldigt lång tid i toppen lyfter dem.',
+			icon: 'Betydde mycket utanför sin idrott, vilket kulturell betydelse (av med dina inställningar) skulle belöna.',
+			thinField: 'Tävlade i ett tunnare fält än i dag ({decade}-talet).',
+			richSport:
+				'Idrotten betalar sina stjärnor bra, vilket pengar (av med dina inställningar) skulle belöna.'
+		},
 		factorLine: 'Med dina inställningar multiplicerar {sport} idrottarens poäng med {factor}.',
 		notCounted: 'räknas inte med dina inställningar',
 		achievements: 'Meriter',

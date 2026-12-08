@@ -74,14 +74,14 @@ score   = athlete × sport multiplier</pre>
 		because it measures fame rather than sporting greatness.
 	</dd>
 
-	<dt>Era correction (default {pct(S.eraCorrection)})</dt>
+	<dt>Era correction (a switch, default {S.eraCorrection ? 'on' : 'off'})</dt>
 	<dd>
 		Before the television era, sports paid much the same, so money didn't concentrate talent. The
 		correction pulls an old career's money score towards the middle of all sports. It acts only on
 		money, so it changes nothing while money is off.
 	</dd>
 
-	<dt>Field depth (default {pct(S.fieldDepth)}: off)</dt>
+	<dt>Field depth (a switch, default {S.fieldDepth ? 'on' : 'off'})</dt>
 	<dd>
 		Discounts the player pool and reach of eras with thin competition: few nations, segregation,
 		amateur rules, boycotts. Off by default because it works against the era correction; switch it
@@ -101,6 +101,20 @@ score   = athlete × sport multiplier</pre>
 	Phelps…). Peak is scarce by rule: in each sport and gender at most two athletes can have 97 or
 	more, and only a capped share can reach 90. A career counts only its years at the elite level, and
 	anything longer than 25 years, or ending after 45, has to be explained.
+</p>
+<p>
+	Because the scores are judgements, totals that show the same are a tie: tied athletes share a rank
+	(=2), and their order comes from the default ranking, never from the alphabet.
+</p>
+
+<h2>Presets</h2>
+<p>
+	The presets above the sliders are ready-made lenses: <em>Pure dominance</em> (only how far above
+	their rivals each athlete was), <em>Peak performers</em> (only their best years),
+	<em>Biggest stage</em> (more weight on sports the whole world plays), <em>Icons</em> (cultural
+	impact turned up) and <em>Money and fame</em> (money and cultural impact on). Pick one and adjust from
+	there. A lever that acts through one that is off (field depth with player pool and reach off, the era
+	correction with money off) says it has no effect.
 </p>
 
 <h2>What is left out</h2>

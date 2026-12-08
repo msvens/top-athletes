@@ -50,6 +50,10 @@ data.
   to `/athletes`.
 - **Navbar:** data-driven (`$lib/components/layout/nav.ts`), ported from chess: brand left,
   sections in the middle, theme and language icon buttons right, a drawer on phones.
+- **Levers:** era correction and field depth are on/off switches (stored as 1/0); `$lib/model/levers.ts`
+  says which levers are inert at the current settings, `$lib/model/presets.ts` holds the presets.
+  Ranks are competition ranks: totals that show the same are a tie (`=2`), ordered by the default
+  ranking (`rankWithTies` in `$lib/ranking/ranking.ts`).
 - **No state in the URL.** Model settings live in the `settings` store
   (`$lib/stores/settings.svelte.ts`), saved to localStorage only while they differ from the
   defaults; the root layout persists them. Filters are page state, as on chess's results page:

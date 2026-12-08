@@ -11,6 +11,7 @@ function row(slug: string, rank: number, values: Partial<Record<Dimension, numbe
 		athlete: athlete(slug, { sport }),
 		rank,
 		overallRank: rank,
+		tied: false,
 		change: 0,
 		total: 0,
 		values: v

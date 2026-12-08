@@ -13,12 +13,18 @@
 	let {
 		rows,
 		filtered = false,
+		bands = true,
+		emptyMessage,
 		sports,
 		countries
 	}: {
 		rows: RankingRow[];
 		/** A filter narrows the list: show the overall rank in brackets after the filtered one. */
 		filtered?: boolean;
+		/** Draw the band lines; off while a name search shows only some of the rows. */
+		bands?: boolean;
+		/** Shown when there are no rows; default: no athletes match the filters. */
+		emptyMessage?: string;
 		sports: Record<string, SportInfo>;
 		countries: Countries;
 	} = $props();
@@ -28,7 +34,7 @@
 
 	// A heavier rule at the end of each band (25, 50, 75, 100, 200…), explained in "How the
 	// ranking works".
-	const bandEnds = $derived(bandLineAfter(rows));
+	const bandEnds = $derived(bands ? bandLineAfter(rows) : new Set<string>());
 
 	const href = (r: RankingRow) => `/athletes/${r.athlete.slug}`;
 	const sportName = (id: string) => sports[id]?.name[lang] ?? id;
@@ -138,7 +144,7 @@
 <Table
 	data={rows}
 	{columns}
-	emptyMessage={t.list.empty}
+	emptyMessage={emptyMessage ?? t.list.empty}
 	getRowKey={(r) => r.athlete.slug}
 	onRowClick={(r) => goto(href(r))}
 	rowDivider={(r) => bandEnds.has(r.athlete.slug)}

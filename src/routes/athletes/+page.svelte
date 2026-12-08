@@ -8,6 +8,8 @@
 	import RankingBands from '$lib/components/ranking/RankingBands.svelte';
 	import RankingFilters from '$lib/components/ranking/RankingFilters.svelte';
 	import RankingTable from '$lib/components/ranking/RankingTable.svelte';
+	import SearchField from '$lib/components/ui/SearchField.svelte';
+	import { matchesQuery } from '$lib/search';
 	import { DEFAULT_SETTINGS } from '$lib/model/settings';
 	import { dataset } from '$lib/stores/dataset.svelte';
 	import { language } from '$lib/stores/language.svelte';
@@ -23,6 +25,8 @@
 	// Filters are page state, as in chess: not stored, not in the URL. The model settings are
 	// global and kept in localStorage while they differ from the defaults (the settings store).
 	let filters = $state<Filters>({ ...DEFAULT_FILTERS });
+	// Page state like the filters: only hides rows, so every athlete keeps their rank.
+	let query = $state('');
 	let showControls = $state(false);
 
 	const customised = $derived(!settings.isDefault);
@@ -65,6 +69,7 @@
 	const rows = $derived(
 		data ? buildRows(data.athletes, settings.current, filters, data.sports, data.ctx) : []
 	);
+	const shown = $derived(rows.filter((r) => matchesQuery(query, r.athlete.name)));
 </script>
 
 <PageHead description={t.meta.description} />
@@ -155,6 +160,12 @@
 
 	{#if data}
 		<div class="mt-6">
+			<SearchField
+				bind:value={query}
+				placeholder={t.filters.findAthlete}
+				clearLabel={t.filters.clearSearch}
+				class="mb-2"
+			/>
 			<RankingFilters
 				bind:filters
 				athletes={data.athletes}
@@ -166,7 +177,9 @@
 				<p class="mt-2 text-xs text-neutral-500 dark:text-neutral-400">{t.filters.rankNote}</p>
 			{/if}
 			<RankingTable
-				{rows}
+				rows={shown}
+				bands={!query.trim()}
+				emptyMessage={query.trim() ? format(t.filters.noMatches, { query }) : undefined}
 				filtered={isFiltered(filters)}
 				sports={data.sports}
 				countries={data.countries}

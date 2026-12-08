@@ -121,6 +121,11 @@ export interface Translations {
 		allSports: string;
 		search: string;
 		noResults: string;
+		findAthlete: string;
+		findCountry: string;
+		findSport: string;
+		clearSearch: string;
+		noMatches: string;
 		resultCount: string;
 		/** Under the filters when any is set. */
 		rankNote: string;
@@ -390,6 +395,11 @@ const en: Translations = {
 		sport: 'Sport',
 		allSports: 'All sports',
 		search: 'Search…',
+		findAthlete: 'Find an athlete',
+		findCountry: 'Find a country',
+		findSport: 'Find a sport',
+		clearSearch: 'Clear search',
+		noMatches: 'Nothing matches “{query}”.',
 		noResults: 'No matches',
 		resultCount: '{shown} of {total}',
 		rankNote: 'In brackets: the overall rank.'
@@ -674,6 +684,11 @@ const sv: Translations = {
 		sport: 'Idrott',
 		allSports: 'Alla idrotter',
 		search: 'Sök…',
+		findAthlete: 'Hitta en idrottare',
+		findCountry: 'Hitta ett land',
+		findSport: 'Hitta en idrott',
+		clearSearch: 'Rensa sökningen',
+		noMatches: 'Inget matchar ”{query}”.',
 		noResults: 'Inga träffar',
 		resultCount: '{shown} av {total}',
 		rankNote: 'Inom parentes: placeringen totalt.'

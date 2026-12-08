@@ -46,6 +46,13 @@
 	"achievements": [
 		{
 			"text": {
+				"en": "Eight Olympic medals and six golds, both the most in short track, and the only short-track skater to win Olympic gold in every distance.",
+				"sv": "Åtta OS-medaljer och sex guld, båda flest i short track, och den enda short track-åkaren som har vunnit OS-guld på samtliga distanser."
+			},
+			"source": "https://en.wikipedia.org/wiki/Viktor_An"
+		},
+		{
+			"text": {
 				"en": "Olympic champion in the 1000 m, 1500 m and 5000 m relay for South Korea at Turin 2006.",
 				"sv": "Olympisk mästare på 1 000 m, 1 500 m och i stafetten 5 000 m för Sydkorea i Turin 2006."
 			},
@@ -62,6 +69,20 @@
 			"text": {
 				"en": "Six overall world titles: 2003–2007 and 2014.",
 				"sv": "Sex VM-guld i sammandraget: 2003–2007 och 2014."
+			},
+			"source": "https://en.wikipedia.org/wiki/Viktor_An"
+		},
+		{
+			"text": {
+				"en": "35 World Championship medals, 20 of them gold.",
+				"sv": "35 VM-medaljer, varav 20 guld."
+			},
+			"source": "https://en.wikipedia.org/wiki/Viktor_An"
+		},
+		{
+			"text": {
+				"en": "Set world records in the 1500 m and 3000 m in 2003, and won the overall World Cup in 2003–04 and 2005–06.",
+				"sv": "Satte världsrekord på 1 500 m och 3 000 m 2003 och vann den totala världscupen 2003/04 och 2005/06."
 			},
 			"source": "https://en.wikipedia.org/wiki/Viktor_An"
 		}

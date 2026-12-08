@@ -22,8 +22,7 @@ export function presetRanks(data: Dataset, slug: string): Record<PresetId, numbe
 	return out;
 }
 
-export type GuidanceKind =
-	'smallSport' | 'bigSport' | 'shortCareer' | 'longCareer' | 'icon' | 'thinField' | 'richSport';
+export type GuidanceKind = 'smallSport' | 'shortCareer' | 'icon' | 'richSport';
 
 export interface Note {
 	kind: GuidanceKind;
@@ -47,23 +46,13 @@ export interface GuidanceInput {
 const MAX_NOTES = 3;
 
 /**
- * Whether each note says the preset would lift the athlete ('up') or lower them ('down'). A note
- * is shown only when the preset really moves them that way: a trait that doesn't change the rank
- * (Messi's sport pays well, but money on or off he is near the top) explains nothing.
+ * A note is shown only when its preset ranks the athlete clearly higher: at least 10 places and
+ * 30% of their current rank. Every note points to a setting that would lift the athlete, never to
+ * one that would lower them, and a trait that barely changes the rank (Messi's sport pays well,
+ * but money on or off he is near the top) explains nothing.
  */
-const DIRECTION: Record<GuidanceKind, 'up' | 'down'> = {
-	smallSport: 'up',
-	bigSport: 'down',
-	shortCareer: 'up',
-	longCareer: 'down',
-	icon: 'up',
-	thinField: 'down',
-	richSport: 'up'
-};
-
-/** A clear move: at least 10 places and 30% of the current rank. */
-function moves(direction: 'up' | 'down', rank: number, presetRank: number): boolean {
-	const gain = direction === 'up' ? rank - presetRank : presetRank - rank;
+function lifts(rank: number, presetRank: number): boolean {
+	const gain = rank - presetRank;
 	return gain >= 10 && gain >= 0.3 * rank;
 }
 
@@ -73,24 +62,20 @@ export function guidance(input: GuidanceInput): Note[] {
 	const dominance = s.values.D;
 	const notes: Note[] = [];
 	const add = (kind: GuidanceKind, preset: PresetId, params: Note['params'] = {}) => {
-		if (activePreset !== preset && moves(DIRECTION[kind], s.rank, ranks[preset]))
+		if (activePreset !== preset && lifts(s.rank, ranks[preset]))
 			notes.push({ kind, preset, rank: ranks[preset], params });
 	};
 	const factor = s.factor.toFixed(2);
 	const years = (a.career.end ?? currentYear) - a.career.start;
 
 	if (dominance >= 90 && s.factor <= 0.8) add('smallSport', 'dominance', { factor });
-	if (dominance < 88 && s.factor >= 0.97) add('bigSport', 'dominance', { factor });
 	if (s_.peak.value >= 88 && s_.longevity.value <= 65) add('shortCareer', 'peak', { years });
-	if (s_.longevity.value >= 95 && s_.peak.value <= 92) add('longCareer', 'peak');
 	if (
 		s_.culturalImpact.value >= 90 &&
 		settings.weights.C === 0 &&
 		s_.culturalImpact.value - dominance >= 8
 	)
 		add('icon', 'icons');
-	if (s_.fieldDepth.value <= 60 && settings.fieldDepth === 0)
-		add('thinField', 'depth', { decade: Math.floor(a.career.start / 10) * 10 });
 	if (s.values.E >= 80 && settings.weights.E === 0) add('richSport', 'fame');
 
 	return notes.slice(0, MAX_NOTES);

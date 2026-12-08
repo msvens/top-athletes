@@ -64,8 +64,29 @@
 		},
 		{
 			"text": {
+				"en": "Record 10 consecutive Grand Prix wins.",
+				"sv": "Rekordet tio raka Grand Prix-segrar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Max_Verstappen"
+		},
+		{
+			"text": {
 				"en": "75 Grand Prix wins through 2026; the youngest Grand Prix winner, at 18 in 2016.",
 				"sv": "75 Grand Prix-segrar till och med 2026; den yngste segraren i ett Grand Prix, som 18-åring 2016."
+			},
+			"source": "https://en.wikipedia.org/wiki/Max_Verstappen"
+		},
+		{
+			"text": {
+				"en": "51 pole positions and 141 podium finishes in Formula One.",
+				"sv": "51 pole position och 141 pallplatser i Formel 1."
+			},
+			"source": "https://en.wikipedia.org/wiki/Max_Verstappen"
+		},
+		{
+			"text": {
+				"en": "The youngest driver in Formula One history, debuting at 17 in the 2015 Australian Grand Prix.",
+				"sv": "Den yngste föraren i Formel 1:s historia, med debut som 17-åring i Australiens Grand Prix 2015."
 			},
 			"source": "https://en.wikipedia.org/wiki/Max_Verstappen"
 		}

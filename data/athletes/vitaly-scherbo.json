@@ -53,15 +53,29 @@
 		},
 		{
 			"text": {
-				"en": "Four bronze medals for Belarus at the 1996 Olympics.",
-				"sv": "Fyra bronsmedaljer för Belarus vid OS 1996."
+				"en": "12 World Championship gold medals.",
+				"sv": "12 VM-guld."
 			},
 			"source": "https://en.wikipedia.org/wiki/Vitaly_Scherbo"
 		},
 		{
 			"text": {
-				"en": "12 World Championship gold medals.",
-				"sv": "12 VM-guld."
+				"en": "The only male gymnast to have won a world title in all eight events.",
+				"sv": "Den ende manlige gymnasten som vunnit VM-guld i alla åtta grenar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Vitaly_Scherbo"
+		},
+		{
+			"text": {
+				"en": "Nine European Championship gold medals between 1990 and 1996.",
+				"sv": "Nio EM-guld mellan 1990 och 1996."
+			},
+			"source": "https://en.wikipedia.org/wiki/Vitaly_Scherbo"
+		},
+		{
+			"text": {
+				"en": "Four bronze medals for Belarus at the 1996 Olympics.",
+				"sv": "Fyra bronsmedaljer för Belarus vid OS 1996."
 			},
 			"source": "https://en.wikipedia.org/wiki/Vitaly_Scherbo"
 		}

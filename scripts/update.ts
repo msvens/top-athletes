@@ -17,6 +17,8 @@
  *   --concurrency <n>   parallel skill runs (default 8)
  *   --recalibrate       calibrate every sport, not just those that gained athletes
  *   --sports <a,b>      limit --recalibrate and --rescore-longevity to these sport ids
+ *   --expand-achievements  add achievements to every athlete with fewer than four (four to six,
+ *                       from Wikipedia; resumable: the check is the to-do list)
  *   --rescore-longevity re-judge every athlete's longevity against the sport's normal elite career
  *                       (after the rubric change of 2026-12; resumable)
  *   --rewrite-texts     rewrite summaries (and field-depth rationales) that explain a rank through
@@ -84,6 +86,7 @@ const MAX_TURNS: Record<string, number> = {
 	'research-athlete': 120,
 	'verify-athlete': 80,
 	'calibrate-sport': 60,
+	'expand-achievements': 120,
 	// One Edit per athlete, and athletics has 70+.
 	'rescore-longevity': 200,
 	'rewrite-summary': 60,
@@ -103,6 +106,7 @@ const { values: opt } = parseArgs({
 		concurrency: { type: 'string', default: '8' },
 		recalibrate: { type: 'boolean', default: false },
 		'rescore-longevity': { type: 'boolean', default: false },
+		'expand-achievements': { type: 'boolean', default: false },
 		sports: { type: 'string' },
 		recheck: { type: 'boolean', default: false },
 		'source-sports': { type: 'boolean', default: false },
@@ -137,7 +141,14 @@ const rejected = readJson<Rejection[]>(REJECTED, []);
 const saveQueue = () => writeJson(QUEUE, queue);
 const today = new Date().toISOString().slice(0, 10);
 
-const run = { started: new Date(), calls: 0, costUsd: 0, failures: [] as string[] };
+const run = {
+	started: new Date(),
+	calls: 0,
+	costUsd: 0,
+	failures: [] as string[],
+	/** Runs per skill and model, for the summary: which model did the judging. */
+	models: new Map<string, number>()
+};
 
 /**
  * Set when the run should stop scheduling work: the usage limit was hit, or several runs in a row
@@ -163,10 +174,15 @@ async function skill(name: string, args: string, model = opt.model): Promise<Run
 	});
 	run.calls++;
 	run.costUsd += res.costUsd;
+	if (res.model) {
+		const key = `${name}: ${res.model}`;
+		run.models.set(key, (run.models.get(key) ?? 0) + 1);
+	}
 	const seconds = Math.round((Date.now() - started) / 1000);
 	log({
 		skill: name,
 		args,
+		model: res.model,
 		seconds,
 		ok: res.ok,
 		error: res.error,
@@ -471,6 +487,26 @@ async function translate() {
 	}
 }
 
+/** Athletes per expand-achievements run: one Wikipedia article each. */
+const EXPAND_BATCH = 10;
+
+/** Bring every athlete to four to six achievements (rubric check). Resumable: the check is the to-do list. */
+async function expandAchievements() {
+	const todo = loadDataset()
+		.athletes.map((a) => a.athlete)
+		.filter((a) => a.achievements.length < 4)
+		.map((a) => a.slug)
+		.sort();
+	if (todo.length === 0) return;
+	console.log(`expand achievements: ${todo.length} athletes in batches of ${EXPAND_BATCH}`);
+	if (dryRun) return;
+	await pool(chunk(todo, EXPAND_BATCH), async (slugs) => {
+		const res = await skill('expand-achievements', slugs.join(' '));
+		if (parseResult(res.text)?.status !== 'expanded')
+			run.failures.push(`expand-achievements ${slugs.join(' ')}`);
+	});
+}
+
 /** Re-judge longevity sport by sport (rubric "Longevity"). Resumable: finished sports are recorded. */
 async function rescoreLongevity() {
 	const done = new Set(readJson<string[]>(RESCORED, []));
@@ -548,6 +584,7 @@ await verify();
 if (opt.recheck) await recheck();
 if (opt['rewrite-texts']) await rewriteTexts();
 if (opt['rescore-longevity']) await rescoreLongevity();
+if (opt['expand-achievements']) await expandAchievements();
 
 const newlyVerified = queue.filter((q) => q.status === 'verified' && !verifiedBefore.has(q.slug));
 await calibrate(
@@ -582,6 +619,9 @@ const summary = [
 	`- Athletes: ${before.size} → ${after.length} (+${added.length})`,
 	`- Queue: ${counts('queued')} queued, ${counts('blocked')} blocked, ${counts('verified')} verified, ${counts('rejected')} rejected, ${counts('duplicate')} duplicates, ${counts('failed')} failed`,
 	`- ${run.calls} Claude runs in ${minutes} min (notional API cost $${run.costUsd.toFixed(2)}; billed to the subscription)`,
+	...(run.models.size
+		? [`- Models: ${[...run.models].map(([k, n]) => `${k} (${n})`).join(', ')}`]
+		: []),
 	...(run.failures.length ? ['', '## Problems', ...run.failures.map((f) => `- ${f}`)] : []),
 	...(added.length ? ['', '## Added', ...added.map((s) => `- ${s}`)] : []),
 	'',

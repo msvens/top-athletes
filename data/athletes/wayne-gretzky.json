@@ -46,6 +46,13 @@
 	"achievements": [
 		{
 			"text": {
+				"en": "NHL career leader in goals (894 when he retired), assists and points.",
+				"sv": "Bäst i NHL-historien på mål (894 när han slutade), assist och poäng."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wayne_Gretzky"
+		},
+		{
+			"text": {
 				"en": "Four Stanley Cup titles and nine Hart Trophies as NHL MVP.",
 				"sv": "Fyra Stanley Cup-titlar och nio Hart Trophy som NHL:s mest värdefulle spelare."
 			},
@@ -53,8 +60,29 @@
 		},
 		{
 			"text": {
-				"en": "NHL career leader in goals (894 when he retired), assists and points.",
-				"sv": "Bäst i NHL-historien på mål (894 när han slutade), assist och poäng."
+				"en": "NHL single-season records of 92 goals, 163 assists and 215 points, and the only player to score 200 points in a season, which he did four times.",
+				"sv": "NHL-rekorden för en säsong med 92 mål, 163 assist och 215 poäng, och den ende spelaren som gjort 200 poäng under en säsong, vilket han lyckades med fyra gånger."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wayne_Gretzky"
+		},
+		{
+			"text": {
+				"en": "Ten Art Ross Trophies as the league's top scorer and five Lester B. Pearson Awards as the players' choice for most outstanding player.",
+				"sv": "Tio Art Ross Trophy som ligans bästa poängplockare och fem Lester B. Pearson Award som spelarnas val till främste spelare."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wayne_Gretzky"
+		},
+		{
+			"text": {
+				"en": "Two Conn Smythe Trophies as playoff MVP and three Canada Cup wins with Canada (1984, 1987, 1991).",
+				"sv": "Två Conn Smythe Trophy som slutspelets mest värdefulle spelare och tre segrar i Canada Cup med Kanada (1984, 1987, 1991)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Wayne_Gretzky"
+		},
+		{
+			"text": {
+				"en": "Scored 50 goals in his first 39 games of 1981–82, the fastest ever.",
+				"sv": "Gjorde 50 mål på de första 39 matcherna 1981–82, snabbast genom tiderna."
 			},
 			"source": "https://en.wikipedia.org/wiki/Wayne_Gretzky"
 		}

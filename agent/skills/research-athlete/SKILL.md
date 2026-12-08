@@ -59,7 +59,9 @@ Read the contract:
      masters events and club play long after the international career (Waldner: Swedish article
      to 2016, elite years to 2004). Date the career from the first and last seasons with results
      at the top level: major championships, world tours, national team.
-   - Two to four `achievements`. The source may be the Wikipedia article URL.
+   - Four to six `achievements`, the most significant first: the career highlights shown on the
+     athlete's page. Each is one fact or a tight group ("Eight Ballon d'Or awards, the most in
+     history"), confirmed in the Wikipedia article, which may be the source URL.
    - The scores `peak`, `longevity`, `fieldDepth` and `culturalImpact`, placed in the rubric bands
      and calibrated against the anchors. Each gets a rationale of **one short sentence
      (≤25 words)**. Use the full bands: most athletes here are great but not the greatest.

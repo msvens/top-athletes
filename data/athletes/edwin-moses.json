@@ -50,8 +50,22 @@
 	"achievements": [
 		{
 			"text": {
+				"en": "Won 107 consecutive finals (122 consecutive races) from 1977 to 1987.",
+				"sv": "Vann 107 raka finaler (122 raka lopp) från 1977 till 1987."
+			},
+			"source": "https://en.wikipedia.org/wiki/Edwin_Moses"
+		},
+		{
+			"text": {
 				"en": "Olympic 400 m hurdles champion in 1976 and 1984, bronze in 1988.",
 				"sv": "Olympisk mästare på 400 m häck 1976 och 1984, brons 1988."
+			},
+			"source": "https://en.wikipedia.org/wiki/Edwin_Moses"
+		},
+		{
+			"text": {
+				"en": "Set four world records in the 400 m hurdles, the first (47.63 s) in 1976.",
+				"sv": "Satte fyra världsrekord på 400 m häck, det första (47,63) 1976."
 			},
 			"source": "https://en.wikipedia.org/wiki/Edwin_Moses"
 		},
@@ -64,8 +78,8 @@
 		},
 		{
 			"text": {
-				"en": "Won 107 consecutive finals (122 consecutive races) from 1977 to 1987.",
-				"sv": "Vann 107 raka finaler (122 raka lopp) från 1977 till 1987."
+				"en": "IAAF World Cup 400 m hurdles winner in 1977, 1979 and 1981.",
+				"sv": "Segrare på 400 m häck i IAAF World Cup 1977, 1979 och 1981."
 			},
 			"source": "https://en.wikipedia.org/wiki/Edwin_Moses"
 		}

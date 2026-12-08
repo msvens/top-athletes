@@ -46,6 +46,13 @@
 	"achievements": [
 		{
 			"text": {
+				"en": "Ranked world No. 1 professional from 1952 to 1960, according to the International Tennis Hall of Fame.",
+				"sv": "Rankad som världsetta bland proffsen 1952–1960, enligt International Tennis Hall of Fame."
+			},
+			"source": "https://en.wikipedia.org/wiki/Pancho_Gonzales"
+		},
+		{
+			"text": {
 				"en": "US Championships singles titles in 1948 and 1949 as an amateur.",
 				"sv": "Singeltitlar i US Championships 1948 och 1949 som amatör."
 			},
@@ -62,6 +69,20 @@
 			"text": {
 				"en": "At 41, beat Charlie Pasarell at 1969 Wimbledon in a 112-game match, saving seven match points.",
 				"sv": "Besegrade vid 41 års ålder Charlie Pasarell i Wimbledon 1969 i en match på 112 game, där han räddade sju matchbollar."
+			},
+			"source": "https://en.wikipedia.org/wiki/Pancho_Gonzales"
+		},
+		{
+			"text": {
+				"en": "Won seven World Pro Tours, plus four Wembley Pro titles (1950, 1951, 1952, 1956).",
+				"sv": "Vann sju World Pro Tours samt fyra titlar i Wembley Pro (1950, 1951, 1952, 1956)."
+			},
+			"source": "https://en.wikipedia.org/wiki/Pancho_Gonzales"
+		},
+		{
+			"text": {
+				"en": "Became the oldest player to win a professional tournament, the 1972 Des Moines Open, at nearly 44.",
+				"sv": "Blev den äldste spelaren att vinna en proffsturnering, Des Moines Open 1972, vid nästan 44 års ålder."
 			},
 			"source": "https://en.wikipedia.org/wiki/Pancho_Gonzales"
 		}

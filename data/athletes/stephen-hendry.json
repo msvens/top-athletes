@@ -53,6 +53,13 @@
 		},
 		{
 			"text": {
+				"en": "The youngest world champion in snooker history, aged 21 years and 106 days in 1990.",
+				"sv": "Den yngste världsmästaren i snookerns historia, 21 år och 106 dagar gammal 1990."
+			},
+			"source": "https://en.wikipedia.org/wiki/Stephen_Hendry"
+		},
+		{
+			"text": {
 				"en": "36 ranking titles and 18 Triple Crown titles, including six Masters and five UK Championships.",
 				"sv": "36 rankingtitlar och 18 Triple Crown-titlar, däribland sex i Masters och fem i UK Championship."
 			},
@@ -62,6 +69,20 @@
 			"text": {
 				"en": "World number one for nine seasons; 777 century breaks and 11 maximums.",
 				"sv": "Världsetta under nio säsonger; 777 centurybreaks och 11 maximumserier."
+			},
+			"source": "https://en.wikipedia.org/wiki/Stephen_Hendry"
+		},
+		{
+			"text": {
+				"en": "The only player to win all three Triple Crown events in one season twice, in 1989–90 and 1995–96.",
+				"sv": "Den ende spelaren som två gånger vunnit alla tre Triple Crown-turneringarna under samma säsong, 1989–90 och 1995–96."
+			},
+			"source": "https://en.wikipedia.org/wiki/Stephen_Hendry"
+		},
+		{
+			"text": {
+				"en": "Won 29 consecutive matches at the Crucible from 1992 to 1997, a modern-era record.",
+				"sv": "Vann 29 matcher i rad på Crucible från 1992 till 1997, rekord i modern tid."
 			},
 			"source": "https://en.wikipedia.org/wiki/Stephen_Hendry"
 		}

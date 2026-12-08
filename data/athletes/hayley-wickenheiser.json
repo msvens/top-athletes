@@ -60,8 +60,29 @@
 		},
 		{
 			"text": {
+				"en": "All-time leading scorer in Olympic women's hockey, with 18 goals and 51 points.",
+				"sv": "Främsta poängplockaren genom tiderna i damhockeyn vid OS, med 18 mål och 51 poäng."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hayley_Wickenheiser"
+		},
+		{
+			"text": {
+				"en": "Canada's career points leader, with 168 goals and 211 assists in 276 games.",
+				"sv": "Kanadas bästa poänggörare genom tiderna, med 168 mål och 211 assist på 276 matcher."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hayley_Wickenheiser"
+		},
+		{
+			"text": {
 				"en": "First woman to play full-time professional men's hockey at a position other than goaltender.",
 				"sv": "Första kvinnan att spela professionell herrhockey på heltid på en annan position än målvakt."
+			},
+			"source": "https://en.wikipedia.org/wiki/Hayley_Wickenheiser"
+		},
+		{
+			"text": {
+				"en": "Inducted into the Hockey Hall of Fame and the IIHF Hall of Fame in 2019, her first year of eligibility.",
+				"sv": "Invald i Hockey Hall of Fame och IIHF Hall of Fame 2019, det första året hon var valbar."
 			},
 			"source": "https://en.wikipedia.org/wiki/Hayley_Wickenheiser"
 		}

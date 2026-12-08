@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { rankingAthlete as athlete, sport, sportValues } from '$lib/model/fixtures';
 import { buildContext } from '$lib/model/score';
 import { DEFAULT_SETTINGS } from '$lib/model/settings';
-import { buildRows, isFiltered } from './ranking';
+import { buildRows, isFiltered, rankWithTies } from './ranking';
 import { DEFAULT_FILTERS, type SportInfo } from './types';
 
 const rich = sport('rich', sportValues(1e6, 20, 2e7), { regional: true });
@@ -118,5 +118,27 @@ describe('isFiltered', () => {
 		expect(isFiltered(DEFAULT_FILTERS)).toBe(false);
 		expect(isFiltered({ ...DEFAULT_FILTERS, sport: 'x' })).toBe(true);
 		expect(isFiltered({ ...DEFAULT_FILTERS, regional: false })).toBe(true);
+	});
+});
+
+describe('rankWithTies', () => {
+	const row = (slug: string, total: number) => ({ athlete: { slug, name: slug }, total });
+
+	it('gives tied totals a shared competition rank and breaks the order by the default ranking', () => {
+		const tieBreak = new Map([
+			['z', 90],
+			['a', 50],
+			['m', 70]
+		]);
+		const ranked = rankWithTies(
+			[row('a', 80), row('z', 80.04), row('top', 95), row('m', 70)],
+			tieBreak
+		);
+		expect(ranked.map((r) => [r.athlete.slug, r.rank, r.tied])).toEqual([
+			['top', 1, false],
+			['z', 2, true],
+			['a', 2, true],
+			['m', 4, false]
+		]);
 	});
 });

@@ -74,14 +74,14 @@ poäng     = idrottare × idrottens multiplikator</pre>
 		standard eftersom den mäter berömmelse snarare än idrottslig storhet.
 	</dd>
 
-	<dt>Epokjustering (standard {pct(S.eraCorrection)})</dt>
+	<dt>Epokjustering (av/på, standard {S.eraCorrection ? 'på' : 'av'})</dt>
 	<dd>
 		Före tv-eran betalade idrotterna ungefär lika, så pengar samlade inte talangen. Justeringen drar
 		en gammal karriärs pengapoäng mot mitten av alla idrotter. Den påverkar bara pengar, så den gör
 		ingenting så länge pengar är avstängt.
 	</dd>
 
-	<dt>Konkurrensdjup (standard {pct(S.fieldDepth)}: avstängd)</dt>
+	<dt>Konkurrensdjup (av/på, standard {S.fieldDepth ? 'på' : 'av'})</dt>
 	<dd>
 		Räknar ned antal utövare och spridning för epoker med tunn konkurrens: få nationer, segregation,
 		amatörregler, bojkotter. Avstängd som standard eftersom den motverkar epokjusteringen; slå på
@@ -101,6 +101,23 @@ poäng     = idrottare × idrottens multiplikator</pre>
 	Phelps …). Topp är knappt med flit: i varje idrott och kön kan högst två idrottare ha 97 eller
 	mer, och bara en begränsad andel kan nå 90. En karriär räknar bara åren på elitnivå, och allt
 	längre än 25 år, eller som slutar efter 45 års ålder, måste motiveras.
+</p>
+<p>
+	Eftersom poängen är bedömningar räknas summor som visas lika som delad placering: de delar
+	placering (T2, som på golftavlor), och ordningen mellan dem kommer från standardrankningen, aldrig
+	från alfabetet.
+</p>
+
+<h2>Förval</h2>
+<p>
+	Förvalen ovanför reglagen är färdiga perspektiv: <em>Ren dominans</em> (bara hur långt över sina
+	rivaler varje idrottare var), <em>Toppformen</em> (bara deras bästa år),
+	<em>Djupast konkurrens</em>
+	(konkurrensdjup på, så tidiga epoker med tunn konkurrens räknas lägre), <em>Största scenen</em>
+	(mer vikt på idrotter som hela världen utövar), <em>Ikoner</em> (kulturell betydelse uppskruvad)
+	och <em>Pengar och berömmelse</em> (pengar och kulturell betydelse på). Välj ett och justera därifrån.
+	Ett reglage som verkar genom ett som är avstängt (konkurrensdjup när antal utövare och spridning är
+	av, epokjusteringen när pengar är av) visar att det inte påverkar.
 </p>
 
 <h2>Vad som inte är med</h2>

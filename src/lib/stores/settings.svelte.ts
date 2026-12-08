@@ -6,6 +6,7 @@
  * State and actions only; the root layout calls `initSettings()` once and `persistSettings()`
  * whenever the settings change.
  */
+import { asSwitch } from '$lib/model/levers';
 import { DEFAULT_SETTINGS, type Settings } from '$lib/model/settings';
 import { safeGetItem, safeRemoveItem, safeSetItem } from '$lib/storage';
 
@@ -33,8 +34,10 @@ export function parseSettings(raw: string | null): Settings {
 			if (inRange(w[dim], 100)) out.weights[dim] = w[dim];
 		}
 	}
-	for (const key of ['peakBalance', 'eraCorrection', 'fieldDepth'] as const) {
-		if (inRange(v[key], 1)) out[key] = v[key];
+	if (inRange(v.peakBalance, 1)) out.peakBalance = v.peakBalance;
+	// Switches now; an older stored partial value snaps to on or off.
+	for (const key of ['eraCorrection', 'fieldDepth'] as const) {
+		if (inRange(v[key], 1)) out[key] = asSwitch(v[key]);
 	}
 	return out;
 }

@@ -10,6 +10,7 @@ const row = (slug: string, rank: number, change: number): RankingRow => ({
 	athlete: athlete(slug, { sport: 'test', countries: ['SWE'] }),
 	rank,
 	overallRank: rank,
+	tied: false,
 	change,
 	total: 90 - rank,
 	values: zero
@@ -55,6 +56,11 @@ describe('RankingTable', () => {
 		unmount();
 		render(RankingTable, { ...props, rows: [r], filtered: true });
 		expect(screen.getByText('(17)')).toBeInTheDocument();
+	});
+
+	it('marks a shared rank with an equals sign', () => {
+		render(RankingTable, { ...props, rows: [{ ...row('anna', 2, 0), tied: true }] });
+		expect(screen.getByText('T2')).toBeInTheDocument();
 	});
 
 	it('announces movement against the default ranking', () => {

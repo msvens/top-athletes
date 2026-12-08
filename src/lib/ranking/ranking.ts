@@ -9,6 +9,36 @@ export interface RankingRow extends AthleteScore<RankingAthlete> {
 	overallRank: number;
 	/** Places gained (+) or lost (−) compared with the default settings, same filters. */
 	change: number;
+	/** Shares its rank with another athlete (shown as "T2", as on golf leaderboards). */
+	tied: boolean;
+}
+
+/** Totals that show the same (one decimal) are a tie: the scores are judgements, not measurements. */
+const sameShown = (a: number, b: number) => a.toFixed(1) === b.toFixed(1);
+
+/**
+ * Order scored athletes and give them competition ranks (1, T2, T2, 4). Ties are broken by
+ * `tieBreak` (the default ranking's total) and then by name, never by input order, and tied
+ * athletes share the rank of the first of them.
+ */
+export function rankWithTies<T extends { athlete: { slug: string; name: string }; total: number }>(
+	scored: T[],
+	tieBreak: Map<string, number>
+): (T & { rank: number; tied: boolean })[] {
+	const sorted = [...scored].sort(
+		(a, b) =>
+			(sameShown(a.total, b.total) ? 0 : b.total - a.total) ||
+			(tieBreak.get(b.athlete.slug) ?? 0) - (tieBreak.get(a.athlete.slug) ?? 0) ||
+			a.athlete.name.localeCompare(b.athlete.name)
+	);
+	return sorted.map((s, i) => {
+		let first = i;
+		while (first > 0 && sameShown(sorted[first - 1].total, s.total)) first--;
+		const tied =
+			(i > 0 && sameShown(sorted[i - 1].total, s.total)) ||
+			(i + 1 < sorted.length && sameShown(sorted[i + 1].total, s.total));
+		return { ...s, rank: first + 1, tied };
+	});
 }
 
 /** Whether a career overlaps the decade starting `decade` (active careers run to `now`). */
@@ -47,16 +77,25 @@ export function buildRows(
 	ctx: ScoringContext
 ): RankingRow[] {
 	const shown = applyFilters(athletes, filters, sports, ctx.currentYear);
+	// The default ranking breaks ties under custom settings; its own ties fall back to the name.
+	const defaultTotal = new Map(
+		rankAthletes(athletes, DEFAULT_SETTINGS, ctx).map((s) => [s.athlete.slug, s.total])
+	);
 	const overall = new Map(
-		rankAthletes(athletes, settings, ctx).map((s, i) => [s.athlete.slug, i + 1])
+		rankWithTies(rankAthletes(athletes, settings, ctx), defaultTotal).map((s) => [
+			s.athlete.slug,
+			s.rank
+		])
 	);
 	const defaultRank = new Map(
-		rankAthletes(shown, DEFAULT_SETTINGS, ctx).map((s, i) => [s.athlete.slug, i + 1])
+		rankWithTies(rankAthletes(shown, DEFAULT_SETTINGS, ctx), defaultTotal).map((s) => [
+			s.athlete.slug,
+			s.rank
+		])
 	);
-	return rankAthletes(shown, settings, ctx).map((s, i) => ({
+	return rankWithTies(rankAthletes(shown, settings, ctx), defaultTotal).map((s) => ({
 		...s,
-		rank: i + 1,
-		overallRank: overall.get(s.athlete.slug) ?? i + 1,
-		change: (defaultRank.get(s.athlete.slug) ?? i + 1) - (i + 1)
+		overallRank: overall.get(s.athlete.slug) ?? s.rank,
+		change: (defaultRank.get(s.athlete.slug) ?? s.rank) - s.rank
 	}));
 }

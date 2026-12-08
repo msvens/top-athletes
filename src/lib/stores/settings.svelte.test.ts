@@ -39,6 +39,6 @@ describe('parseSettings', () => {
 		);
 		expect(parsed.weights).toEqual({ ...DEFAULT_SETTINGS.weights, E: 40 });
 		expect(parsed.peakBalance).toBe(DEFAULT_SETTINGS.peakBalance);
-		expect(parsed.fieldDepth).toBe(0.5);
+		expect(parsed.fieldDepth).toBe(1); // a switch now: older partial values snap
 	});
 });

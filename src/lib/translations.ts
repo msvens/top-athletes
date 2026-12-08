@@ -1,4 +1,5 @@
 import type { Language } from '$lib/i18n';
+import type { PresetId } from '$lib/model/presets';
 import type { Dimension } from '$lib/model/score';
 
 interface Control {
@@ -56,6 +57,17 @@ export interface Translations {
 		copied: string;
 		copyThis: string;
 		fromLink: string;
+		/** Shown instead of a weight's share when it is switched off. */
+		off: string;
+		on: string;
+		/** A lever that acts through one that is switched off. */
+		noEffect: string;
+		/** `{peak}` and `{longevity}` percentages under the peak/longevity slider. */
+		split: string;
+		presets: string;
+		/** The presets dropdown when the settings match none of them. */
+		customPreset: string;
+		preset: Record<PresetId, { label: string; hint: string }>;
 	};
 	explain: {
 		howHeading: string;
@@ -233,7 +245,7 @@ const en: Translations = {
 		hide: 'Hide adjustments',
 		custom: 'custom ranking (▲▼ places moved vs. default)',
 		weights: 'Weights',
-		weightsHelp: 'Only the balance between the weights matters. Set one to 0 to switch it off.',
+		weightsHelp: 'Only the balance between the weights matters. The switch turns a weight off.',
 		dimensions: {
 			D: {
 				label: 'Dominance',
@@ -283,7 +295,34 @@ const en: Translations = {
 		share: 'Share settings',
 		copied: 'Link copied',
 		copyThis: 'Copy this link:',
-		fromLink: 'settings from a shared link'
+		fromLink: 'settings from a shared link',
+		off: 'off',
+		on: 'on',
+		noEffect: 'No effect at these settings.',
+		split: '{peak}% peak · {longevity}% longevity',
+		presets: 'Presets',
+		customPreset: 'Custom',
+		preset: {
+			default: { label: 'Default', hint: 'The published ranking.' },
+			dominance: {
+				label: 'Pure dominance',
+				hint: 'Only how far above their rivals each athlete was, whatever the sport.'
+			},
+			peak: { label: 'Peak performers', hint: 'Only how dominant they were at their best.' },
+			depth: {
+				label: 'Deepest fields',
+				hint: 'The default, with field depth on: eras with thin competition count for less.'
+			},
+			stage: {
+				label: 'Biggest stage',
+				hint: 'Dominance, with more weight on sports the whole world plays.'
+			},
+			icons: {
+				label: 'Icons',
+				hint: 'Cultural impact turned up: who mattered far beyond their sport.'
+			},
+			fame: { label: 'Money and fame', hint: 'Money and cultural impact on: the commercial lens.' }
+		}
 	},
 	explain: {
 		howHeading: 'How the ranking works',
@@ -477,7 +516,7 @@ const sv: Translations = {
 		custom: 'egen rankning (▲▼ placeringar flyttade mot standard)',
 		weights: 'Vikter',
 		weightsHelp:
-			'Det är bara balansen mellan vikterna som spelar roll. Sätt en till 0 för att stänga av den.',
+			'Det är bara balansen mellan vikterna som spelar roll. Reglaget stänger av en vikt.',
 		dimensions: {
 			D: {
 				label: 'Dominans',
@@ -527,7 +566,37 @@ const sv: Translations = {
 		share: 'Dela inställningar',
 		copied: 'Länken är kopierad',
 		copyThis: 'Kopiera länken:',
-		fromLink: 'inställningar från en delad länk'
+		fromLink: 'inställningar från en delad länk',
+		off: 'av',
+		on: 'på',
+		noEffect: 'Påverkar inte med de här inställningarna.',
+		split: '{peak} % topp · {longevity} % uthållighet',
+		presets: 'Förval',
+		customPreset: 'Eget',
+		preset: {
+			default: { label: 'Standard', hint: 'Den publicerade rankningen.' },
+			dominance: {
+				label: 'Ren dominans',
+				hint: 'Bara hur långt över sina rivaler varje idrottare var, oavsett idrott.'
+			},
+			peak: { label: 'Toppformen', hint: 'Bara hur dominanta de var när de var som bäst.' },
+			depth: {
+				label: 'Djupast konkurrens',
+				hint: 'Standard, med konkurrensdjup på: epoker med tunn konkurrens räknas lägre.'
+			},
+			stage: {
+				label: 'Största scenen',
+				hint: 'Dominans, med mer vikt på idrotter som hela världen utövar.'
+			},
+			icons: {
+				label: 'Ikoner',
+				hint: 'Kulturell betydelse uppskruvad: vilka som betydde mycket utanför sin idrott.'
+			},
+			fame: {
+				label: 'Pengar och berömmelse',
+				hint: 'Pengar och kulturell betydelse på: den kommersiella blicken.'
+			}
+		}
 	},
 	explain: {
 		howHeading: 'Så fungerar rankningen',

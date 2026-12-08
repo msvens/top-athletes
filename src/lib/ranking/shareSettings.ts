@@ -6,6 +6,7 @@
  * Decoding validates like the settings store: anything missing or out of range keeps its default.
  */
 import type { Dimension } from '$lib/model/score';
+import { asSwitch } from '$lib/model/levers';
 import { DEFAULT_SETTINGS, type Settings } from '$lib/model/settings';
 
 const WEIGHTS: Record<Dimension, string> = { D: 'd', P: 'p', B: 'b', E: 'e', C: 'c' };
@@ -45,7 +46,8 @@ export function decodeSettings(params: URLSearchParams): Settings | null {
 	for (const [field, key] of Object.entries(FRACTIONS) as [keyof typeof FRACTIONS, string][]) {
 		const v = readPercent(params, key);
 		if (v !== undefined) {
-			s[field] = v / 100;
+			// Era correction and field depth are switches; older links may carry a percentage.
+			s[field] = field === 'peakBalance' ? v / 100 : asSwitch(v / 100);
 			found = true;
 		}
 	}

@@ -22,10 +22,10 @@
 			}
 		},
 		"longevity": {
-			"value": 85,
+			"value": 82,
 			"rationale": {
-				"en": "A major winner from 1985 to 1996 and a top-ten player for most of those years.",
-				"sv": "Vann Grand Slam-titlar från 1985 till 1996 och tillhörde världens topp tio under större delen av den tiden."
+				"en": "A major winner from 1985 to 1996 and top ten for most of those years, about a normal elite span for tennis.",
+				"sv": "Grand Slam-mästare från 1985 till 1996 och topp tio under större delen av de åren, ungefär en normal tid i eliten för tennis."
 			}
 		},
 		"fieldDepth": {

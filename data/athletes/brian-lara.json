@@ -19,17 +19,17 @@
 	},
 	"scores": {
 		"peak": {
-			"value": 89,
+			"value": 88,
 			"rationale": {
 				"en": "Produced the era's biggest innings and carried a weak side, but shared the top batting tier with Tendulkar, Ponting and Kallis.",
-				"sv": "Stod för epokens största innings och bar ett svagt lag, men delade den översta nivån bland slagmännen med Tendulkar, Ponting och Kallis."
+				"sv": "Stod för epokens största innings och bar ett svagt lag, men delade toppskiktet bland slagmännen med Tendulkar, Ponting och Kallis."
 			}
 		},
 		"longevity": {
-			"value": 88,
+			"value": 82,
 			"rationale": {
-				"en": "A world-class Test batter from 1993 until his retirement in 2007.",
-				"sv": "Slagman i världsklass i testcricket från 1993 tills karriären avslutades 2007."
+				"en": "A world-class Test batter from 1993 to 2007, about a normal elite span for a great cricketer.",
+				"sv": "En testslagman i världsklass från 1993 till 2007, ungefär en normal tid i eliten för en stor cricketspelare."
 			}
 		},
 		"fieldDepth": {

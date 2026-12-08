@@ -22,17 +22,17 @@
 			}
 		},
 		"longevity": {
-			"value": 86,
+			"value": 84,
 			"rationale": {
-				"en": "Won Grand Slams across thirteen years, from the 1990 US Open to the 2002 US Open.",
-				"sv": "Vann Grand Slam-titlar under ett spann på tretton år, från US Open 1990 till US Open 2002."
+				"en": "Won Grand Slams across thirteen years, from the 1990 US Open to the 2002 US Open, the upper end of a normal elite tennis career.",
+				"sv": "Vann Grand Slam-titlar under tretton år, från US Open 1990 till US Open 2002, i övre delen av vad en normal elitkarriär i tennis brukar omfatta."
 			}
 		},
 		"fieldDepth": {
-			"value": 95,
+			"value": 97,
 			"rationale": {
 				"en": "A fully professional, global 1990s men's field, slightly less deep than today's.",
-				"sv": "Helt professionell och global herrkonkurrens på 1990-talet, med något mindre bredd än dagens."
+				"sv": "Helt professionell, global konkurrens på herrsidan under 1990-talet, med något mindre bredd än dagens."
 			}
 		},
 		"culturalImpact": {

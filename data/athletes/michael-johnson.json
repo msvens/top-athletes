@@ -26,10 +26,10 @@
 			}
 		},
 		"longevity": {
-			"value": 84,
+			"value": 88,
 			"rationale": {
-				"en": "World-class from 1990 to 2000, taking global titles in 1991 and still winning Olympic gold in 2000.",
-				"sv": "I världsklass från 1990 till 2000, med globala titlar redan 1991 och fortfarande OS-guld 2000."
+				"en": "World-class from 1990 to 2000, from global titles in 1991 to Olympic gold in 2000: long for a sprinter.",
+				"sv": "I världsklass från 1990 till 2000, från de globala titlarna 1991 till OS-guldet 2000: länge för en sprinter."
 			}
 		},
 		"fieldDepth": {

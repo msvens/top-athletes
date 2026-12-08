@@ -26,10 +26,10 @@
 			}
 		},
 		"longevity": {
-			"value": 72,
+			"value": 78,
 			"rationale": {
-				"en": "World-class from 1911 to his 1920 Olympic marathon win, with the war erasing the Games in between.",
-				"sv": "I världsklass från 1911 till OS-segern i maraton 1920, medan kriget raderade spelen däremellan."
+				"en": "World-class from 1911 to his 1920 Olympic marathon win, a normal elite span despite the war erasing the Games between.",
+				"sv": "I världsklass från 1911 till OS-guldet i maraton 1920, en normal tid i eliten trots att kriget strök de mellanliggande spelen."
 			}
 		},
 		"fieldDepth": {

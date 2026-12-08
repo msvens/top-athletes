@@ -22,10 +22,10 @@
 			}
 		},
 		"longevity": {
-			"value": 88,
+			"value": 92,
 			"rationale": {
-				"en": "Won world or Olympic medals from 1954 to 1964, a decade at the top in a sport of short careers.",
-				"sv": "Tog VM- eller OS-medaljer från 1954 till 1964, ett decennium i toppen i en idrott med korta karriärer."
+				"en": "Won world or Olympic medals from 1954 to 1964, a decade at the top, clearly longer than a normal gymnastics career of four to eight years.",
+				"sv": "Tog VM- eller OS-medaljer från 1954 till 1964, ett decennium i toppen och klart längre än en normal gymnastikkarriär på fyra till åtta år."
 			}
 		},
 		"fieldDepth": {

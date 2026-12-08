@@ -15,17 +15,17 @@
 	},
 	"scores": {
 		"peak": {
-			"value": 89,
+			"value": 88,
 			"rationale": {
-				"en": "Dominated 1985–1987 with three straight US Opens and two French Opens, the clear world No. 1.",
-				"sv": "Dominerade 1985–1987 med tre raka titlar i US Open och två i Franska öppna, den klara världsettan."
+				"en": "Clear world No. 1 in 1985–1987 with three straight US Opens, but eight majors in all against McEnroe, Wilander and Becker.",
+				"sv": "Klar världsetta 1985–1987 med tre raka titlar i US Open, men totalt åtta Grand Slam-titlar i konkurrens med McEnroe, Wilander och Becker."
 			}
 		},
 		"longevity": {
-			"value": 88,
+			"value": 84,
 			"rationale": {
-				"en": "Reached Grand Slam finals from 1981 to 1991, including eight straight US Open finals.",
-				"sv": "Spelade Grand Slam-finaler från 1981 till 1991, däribland åtta raka finaler i US Open."
+				"en": "Reached Grand Slam finals from 1981 to 1991, including eight straight US Open finals, the upper end of a normal elite tennis career.",
+				"sv": "Spelade Grand Slam-finaler från 1981 till 1991, däribland åtta raka finaler i US Open, i den övre delen av vad som är normalt för en tenniskarriär på elitnivå."
 			}
 		},
 		"fieldDepth": {

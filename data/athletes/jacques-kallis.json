@@ -26,10 +26,10 @@
 			}
 		},
 		"longevity": {
-			"value": 95,
+			"value": 88,
 			"rationale": {
-				"en": "Nearly two decades of international cricket, elite with both bat and ball for most of it.",
-				"sv": "Nästan två decennier av internationell cricket, i eliten med både slagträ och boll under större delen av tiden."
+				"en": "Nearly two decades of international cricket, elite with bat and ball for most of it: clearly longer than normal.",
+				"sv": "Nästan två decennier av internationell cricket, i eliten med både slagträ och boll under större delen av tiden: klart längre än normalt."
 			}
 		},
 		"fieldDepth": {

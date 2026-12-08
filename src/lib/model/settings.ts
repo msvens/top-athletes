@@ -25,7 +25,9 @@ export interface Settings {
 
 export const DEFAULT_SETTINGS: Settings = {
 	weights: { D: 50, P: 25, B: 25, E: 0, C: 0 },
-	peakBalance: 0.75,
+	// 85% peak: once longevity is judged against each sport's normal career (rubric "Longevity"),
+	// a quarter of the weight let a long career outweigh a far higher peak (Kipchoge over Bolt).
+	peakBalance: 0.85,
 	eraCorrection: 1,
 	fieldDepth: 0
 };

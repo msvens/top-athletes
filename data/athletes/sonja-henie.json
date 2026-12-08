@@ -22,10 +22,10 @@
 			}
 		},
 		"longevity": {
-			"value": 90,
+			"value": 95,
 			"rationale": {
-				"en": "World champion for ten consecutive years, long for a sport where careers are usually short.",
-				"sv": "Världsmästare tio år i rad, länge i en idrott där karriärerna vanligtvis är korta."
+				"en": "World champion ten years in a row (1927–1936), well beyond a normal four-to-eight-year skating career: one of the longest reigns the sport has seen.",
+				"sv": "Världsmästare tio år i rad (1927–1936), långt mer än en normal konståkningskarriär på fyra till åtta år: en av de längsta regeringstiderna i sportens historia."
 			}
 		},
 		"fieldDepth": {

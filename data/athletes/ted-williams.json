@@ -22,10 +22,10 @@
 			}
 		},
 		"longevity": {
-			"value": 88,
+			"value": 85,
 			"rationale": {
-				"en": "Won batting titles 17 years apart, 1941 and 1958, despite losing nearly five seasons to military service.",
-				"sv": "Vann slagtitlar med 17 års mellanrum, 1941 och 1958, trots att nästan fem säsonger gick förlorade till militärtjänst."
+				"en": "Won batting titles 17 years apart, 1941 and 1958, though military service cost him nearly five seasons at the top.",
+				"sv": "Vann slagtitlar med 17 års mellanrum, 1941 och 1958, trots att militärtjänsten kostade honom nästan fem säsonger i toppen."
 			}
 		},
 		"fieldDepth": {

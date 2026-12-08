@@ -22,10 +22,10 @@
 			}
 		},
 		"longevity": {
-			"value": 80,
+			"value": 76,
 			"rationale": {
-				"en": "League MVPs from 2020 to 2026, about seven years at the very top and still going.",
-				"sv": "MVP i ligan mellan 2020 och 2026, omkring sju år i absoluta toppen och det fortsätter."
+				"en": "League MVPs from 2020 to 2026, about seven years at the very top so far, a little short of a normal elite basketball career and still going.",
+				"sv": "MVP-utmärkelser i ligan från 2020 till 2026, hittills omkring sju år i den yttersta toppen. Det är något kortare än en normal elitkarriär i basket, och karriären pågår fortfarande."
 			}
 		},
 		"fieldDepth": {

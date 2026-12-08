@@ -26,10 +26,10 @@
 			}
 		},
 		"longevity": {
-			"value": 74,
+			"value": 80,
 			"rationale": {
-				"en": "At the top from 1977 to 1984, spanning two world championships and the Olympics.",
-				"sv": "I toppen från 1977 till 1984, en period som omfattade två VM och OS."
+				"en": "At the top from 1977 to 1984, spanning two world championships and the Olympics: a normal elite swimming career.",
+				"sv": "I toppen från 1977 till 1984, en period med två VM och OS: en normal elitkarriär för en simmare."
 			}
 		},
 		"fieldDepth": {

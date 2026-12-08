@@ -26,10 +26,10 @@
 			}
 		},
 		"longevity": {
-			"value": 68,
+			"value": 74,
 			"rationale": {
-				"en": "World-class from 1991 to 1996; injuries and her Sydney 2000 withdrawal meant she never contended again before retiring in 2004.",
-				"sv": "I världsklass från 1991 till 1996; skador och avhoppet från OS i Sydney 2000 gjorde att hon aldrig mer var med i toppstriden innan hon slutade 2004."
+				"en": "World-class from 1991 to 1996, about a normal sprinter's elite span; injuries and her Sydney 2000 withdrawal meant she never contended again.",
+				"sv": "I världsklass 1991–1996, ungefär en normal tid i eliten för en sprinter; skador och avhoppet i Sydney 2000 gjorde att hon aldrig mer var med i toppstriden."
 			}
 		},
 		"fieldDepth": {

@@ -26,10 +26,10 @@
 			}
 		},
 		"longevity": {
-			"value": 70,
+			"value": 78,
 			"rationale": {
-				"en": "World champion in 1982 and 1986 and Olympic champion in 1988, with a fractured vertebra in 1985 in between.",
-				"sv": "Världsmästare 1982 och 1986 och olympisk mästare 1988, med en kotfraktur 1985 däremellan."
+				"en": "World champion in 1982 and 1986 and Olympic champion in 1988, a normal swimming span despite a fractured vertebra in 1985.",
+				"sv": "Världsmästare 1982 och 1986 och olympisk mästare 1988, en normallång simkarriär trots en kotfraktur 1985."
 			}
 		},
 		"fieldDepth": {

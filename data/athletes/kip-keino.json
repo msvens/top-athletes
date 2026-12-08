@@ -26,10 +26,10 @@
 			}
 		},
 		"longevity": {
-			"value": 78,
+			"value": 80,
 			"rationale": {
-				"en": "World-class from his 1965 world records to his 1972 Olympic medals, about eight years.",
-				"sv": "I världsklass från världsrekorden 1965 till OS-medaljerna 1972, omkring åtta år."
+				"en": "World-class from his 1965 world records to his 1972 Olympic medals, about eight years: a normal elite span.",
+				"sv": "I världsklass från världsrekorden 1965 till OS-medaljerna 1972, omkring åtta år: ett normalt spann på elitnivå."
 			}
 		},
 		"fieldDepth": {

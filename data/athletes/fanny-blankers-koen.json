@@ -26,10 +26,10 @@
 			}
 		},
 		"longevity": {
-			"value": 84,
+			"value": 90,
 			"rationale": {
-				"en": "Set world records from 1938 to 1951, but the war erased two Olympics and several championships from her prime.",
-				"sv": "Satte världsrekord från 1938 till 1951, men kriget tog bort två olympiska spel och flera mästerskap ur hennes bästa år."
+				"en": "Set world records from 1938 to 1951, thirteen years and far longer than a normal sprinter's elite span, though the war erased two Olympics from it.",
+				"sv": "Satte världsrekord från 1938 till 1951, tretton år och långt längre än en sprinters normala tid i eliten, trots att kriget strök två OS ur den perioden."
 			}
 		},
 		"fieldDepth": {

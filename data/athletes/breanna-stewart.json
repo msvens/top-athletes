@@ -22,10 +22,10 @@
 			}
 		},
 		"longevity": {
-			"value": 86,
+			"value": 80,
 			"rationale": {
-				"en": "A league star from 2016, with a WNBA title in 2024 and World Cup gold in 2026, and still going.",
-				"sv": "Stjärna i ligan sedan 2016, med en WNBA-titel 2024 och VM-guld 2026, och karriären pågår fortfarande."
+				"en": "A league star from 2016 to a World Cup gold in 2026, about a normal elite basketball career so far, and still going.",
+				"sv": "En stjärna i ligan från 2016 till ett VM-guld 2026, hittills ungefär en normal elitkarriär i basket, och den pågår fortfarande."
 			}
 		},
 		"fieldDepth": {

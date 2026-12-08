@@ -26,10 +26,10 @@
 			}
 		},
 		"longevity": {
-			"value": 80,
+			"value": 84,
 			"rationale": {
-				"en": "At the top of middle-distance running from 1995 to 2004, about nine years.",
-				"sv": "I toppen av medeldistanslöpningen från 1995 till 2004, omkring nio år."
+				"en": "At the top of middle-distance running from 1995 to 2004, about nine years, at the long end of a normal span.",
+				"sv": "I toppen på medeldistans från 1995 till 2004, omkring nio år, vilket är i den övre delen av det normala."
 			}
 		},
 		"fieldDepth": {

@@ -26,10 +26,10 @@
 			}
 		},
 		"longevity": {
-			"value": 70,
+			"value": 76,
 			"rationale": {
-				"en": "World-class for about six years, setting world records from 1967 and retiring at 22 after Munich.",
-				"sv": "I världsklass i omkring sex år, med världsrekord från 1967 och karriärslut vid 22 efter München."
+				"en": "World-class for about six years, a normal swimming span, setting world records from 1967 and retiring at 22 after Munich.",
+				"sv": "I världsklass i omkring sex år, en normal period inom simningen; satte världsrekord från 1967 och slutade som 22-åring efter OS i München."
 			}
 		},
 		"fieldDepth": {

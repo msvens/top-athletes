@@ -8,7 +8,12 @@ import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { coverage, coverageText, ERAS } from './lib/coverage';
 import { loadDataset } from './lib/data';
-import { lintPeakScarcity, untranslated, untranslatedSport } from './lib/lint';
+import {
+	lintLongevityBalance,
+	lintPeakScarcity,
+	untranslated,
+	untranslatedSport
+} from './lib/lint';
 
 const { values: opt } = parseArgs({ options: { target: { type: 'string', default: '500' } } });
 const ROOT = join(import.meta.dirname, '..');
@@ -31,6 +36,7 @@ const scarcity = lintPeakScarcity(
 	athletes,
 	new Set(data.sports.filter((s) => s.multiEvent).map((s) => s.id))
 );
+const longevity = lintLongevityBalance(athletes);
 const noSwedish = [
 	...athletes.filter((a) => untranslated(a).length > 0).map((a) => a.slug),
 	...data.sports.filter((s) => untranslatedSport(s).length > 0).map((s) => `sport:${s.id}`)
@@ -48,6 +54,7 @@ console.log(
 		`Sport values still estimates: ${estimates.length}${estimates.length ? ` (${estimates.slice(0, 8).join(', ')}${estimates.length > 8 ? ', …' : ''})` : ''}`,
 		`Without a photo: ${noPhoto.length}${noPhoto.length ? ` (${noPhoto.join(', ')})` : ''}`,
 		`Peak scarcity problems: ${scarcity.length}${scarcity.length ? `\n${scarcity.map((p) => `  - ${p.slice(0, 140)}`).join('\n')}` : ''}`,
+		`Longevity balance problems: ${longevity.length}${longevity.length ? `\n${longevity.map((p) => `  - ${p.slice(0, 90)}`).join('\n')}` : ''}`,
 		`Missing Swedish: ${noSwedish.length}${noSwedish.length ? ` (${noSwedish.slice(0, 10).join(', ')}${noSwedish.length > 10 ? ', …' : ''})` : ''}`
 	].join('\n')
 );

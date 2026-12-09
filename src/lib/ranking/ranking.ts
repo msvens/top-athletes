@@ -55,7 +55,6 @@ export function applyFilters(
 	return athletes.filter(
 		(a) =>
 			(filters.gender === 'all' || a.gender === filters.gender) &&
-			(filters.regional || !sports[a.sport]?.regional) &&
 			(filters.decade === null || activeIn(a.career, filters.decade, now)) &&
 			(filters.country === null || a.countries.includes(filters.country)) &&
 			(filters.sport === null || a.sport === filters.sport)

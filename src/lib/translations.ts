@@ -66,7 +66,6 @@ export interface Translations {
 		eraCorrection: Control;
 		fieldDepth: Control;
 		gender: { label: string; all: string; m: string; f: string };
-		regional: Control;
 		resetDefaults: string;
 		share: string;
 		copied: string;
@@ -340,10 +339,6 @@ const en: Translations = {
 			help: 'Discount eras with thin competition: few nations, segregation, amateur rules. Off by default.'
 		},
 		gender: { label: 'Gender', all: 'All', m: 'Men', f: 'Women' },
-		regional: {
-			label: 'Include regional sports',
-			help: 'Sports played seriously in only a few countries (American football, baseball, ice hockey, cricket).'
-		},
 		resetDefaults: 'Back to Balanced',
 		share: 'Share settings',
 		copied: 'Link copied',
@@ -656,10 +651,6 @@ const sv: Translations = {
 			help: 'Räkna ned epoker med tunn konkurrens: få nationer, segregation, amatörregler. Avstängd som standard.'
 		},
 		gender: { label: 'Kön', all: 'Alla', m: 'Män', f: 'Kvinnor' },
-		regional: {
-			label: 'Ta med regionala idrotter',
-			help: 'Idrotter som utövas seriöst i bara ett fåtal länder (amerikansk fotboll, baseboll, ishockey, cricket).'
-		},
 		resetDefaults: 'Tillbaka till Balanserad',
 		share: 'Dela inställningar',
 		copied: 'Länken är kopierad',

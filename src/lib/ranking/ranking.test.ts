@@ -49,7 +49,7 @@ describe('buildRows', () => {
 		expect(after[0].athlete.slug).toBe('global');
 	});
 
-	it('filters by gender and regional sports, ranking within what is shown', () => {
+	it('filters by gender, ranking within what is shown', () => {
 		const women = buildRows(
 			athletes,
 			DEFAULT_SETTINGS,
@@ -58,14 +58,6 @@ describe('buildRows', () => {
 			ctx
 		);
 		expect(women.map((r) => [r.athlete.slug, r.rank])).toEqual([['woman', 1]]);
-		const global = buildRows(
-			athletes,
-			DEFAULT_SETTINGS,
-			{ ...DEFAULT_FILTERS, regional: false },
-			sports,
-			ctx
-		);
-		expect(global.map((r) => r.athlete.slug)).not.toContain('money');
 	});
 
 	it('gives every row its overall rank as well as its rank within the filter', () => {
@@ -117,7 +109,6 @@ describe('isFiltered', () => {
 	it('is false for the defaults and true once anything narrows the list', () => {
 		expect(isFiltered(DEFAULT_FILTERS)).toBe(false);
 		expect(isFiltered({ ...DEFAULT_FILTERS, sport: 'x' })).toBe(true);
-		expect(isFiltered({ ...DEFAULT_FILTERS, regional: false })).toBe(true);
 	});
 });
 

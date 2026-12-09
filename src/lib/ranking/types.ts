@@ -24,8 +24,6 @@ export type GenderFilter = 'all' | 'm' | 'f';
 
 export interface Filters {
 	gender: GenderFilter;
-	/** Include sports flagged `regional` (NFL, MLB, NHL, cricket...). */
-	regional: boolean;
 	/** Active at some point in this decade (e.g. 1990); null for all. */
 	decade: number | null;
 	/** IOC code; matches any country the athlete competed for. */
@@ -36,7 +34,6 @@ export interface Filters {
 
 export const DEFAULT_FILTERS: Filters = {
 	gender: 'all',
-	regional: true,
 	decade: null,
 	country: null,
 	sport: null

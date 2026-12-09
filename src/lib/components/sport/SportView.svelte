@@ -7,7 +7,9 @@
 	import type { Countries, Localized, SportValue } from '$lib/model/schema';
 	import type { SportGender } from '$lib/ranking/sports';
 	import { localize } from '$lib/model/text';
+	import { matchingPreset } from '$lib/model/presets';
 	import { language } from '$lib/stores/language.svelte';
+	import { settings } from '$lib/stores/settings.svelte';
 	import { format, getTranslation } from '$lib/translations';
 
 	let {
@@ -22,6 +24,9 @@
 
 	const lang = $derived(language.current);
 	const t = $derived(getTranslation(lang));
+	// The multiplier and ranks follow the visitor's settings; say which ranking that is.
+	const preset = $derived(matchingPreset(settings.current));
+	const rankingName = $derived(preset ? t.controls.preset[preset].label : t.controls.customPreset);
 	const locale = $derived(localeOf(lang));
 	const compact = $derived(new Intl.NumberFormat(locale, { notation: 'compact' }));
 	const dollars = $derived(
@@ -93,7 +98,7 @@
 		<section class="mt-8">
 			<h2 class="text-xl font-semibold">{t.controls.gender[g.gender]}</h2>
 			<p class="mt-1 text-sm">
-				{format(t.sports.factorLine, { factor: `×${g.factor.toFixed(2)}` })}
+				{format(t.sports.factorLine, { ranking: rankingName, factor: `×${g.factor.toFixed(2)}` })}
 			</p>
 
 			<dl class="mt-4 space-y-5">

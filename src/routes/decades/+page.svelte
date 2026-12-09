@@ -4,14 +4,26 @@
 	import Table from '$lib/components/ui/Table/Table.svelte';
 	import type { TableColumn } from '$lib/components/ui/Table/tableTypes';
 	import { decadeTable, type DecadeRow } from '$lib/ranking/decades';
+	import { ranksAt } from '$lib/ranking/ranking';
 	import { dataset } from '$lib/stores/dataset.svelte';
+	import { settings } from '$lib/stores/settings.svelte';
 	import { language } from '$lib/stores/language.svelte';
 	import { format, getTranslation } from '$lib/translations';
 
 	const t = $derived(getTranslation(language.current));
 	const rows = $derived(
 		dataset.data
-			? decadeTable(dataset.data.athletes, dataset.data.defaultRank, dataset.data.ctx.currentYear)
+			? decadeTable(
+					dataset.data.athletes,
+					// Each decade's best athlete at the visitor's settings, like the rest of the site.
+					ranksAt(
+						dataset.data.athletes,
+						settings.current,
+						dataset.data.ctx,
+						dataset.data.defaultTotal
+					),
+					dataset.data.ctx.currentYear
+				)
 			: []
 	);
 

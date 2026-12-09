@@ -3,9 +3,11 @@
 	import NotFound from '$lib/components/layout/NotFound.svelte';
 	import PageHead from '$lib/components/layout/PageHead.svelte';
 	import SportView from '$lib/components/sport/SportView.svelte';
+	import { ranksAt } from '$lib/ranking/ranking';
 	import { sportDetail } from '$lib/ranking/sports';
 	import { dataset } from '$lib/stores/dataset.svelte';
 	import { language } from '$lib/stores/language.svelte';
+	import { settings } from '$lib/stores/settings.svelte';
 	import { getTranslation } from '$lib/translations';
 
 	const t = $derived(getTranslation(language.current));
@@ -18,7 +20,13 @@
 		if (!data || !sport) return null;
 		return {
 			sport,
-			genders: sportDetail(sport, data.athletes, data.defaultRank, data.ctx),
+			genders: sportDetail(
+				sport,
+				data.athletes,
+				ranksAt(data.athletes, settings.current, data.ctx, data.defaultTotal),
+				data.ctx,
+				settings.current.weights
+			),
 			countries: data.countries
 		};
 	});

@@ -99,3 +99,22 @@ export function buildRows(
 		change: (defaultRank.get(s.athlete.slug) ?? s.rank) - s.rank
 	}));
 }
+
+/**
+ * Every athlete's rank at the given settings (ties shared, broken by the Balanced ranking), for
+ * pages that list athletes outside the ranking table: sports, countries, decades.
+ */
+export function ranksAt(
+	athletes: RankingAthlete[],
+	settings: Settings,
+	ctx: ScoringContext,
+	defaultTotal: Record<string, number>
+): Record<string, number> {
+	const tieBreak = new Map(Object.entries(defaultTotal));
+	return Object.fromEntries(
+		rankWithTies(rankAthletes(athletes, settings, ctx), tieBreak).map((r) => [
+			r.athlete.slug,
+			r.rank
+		])
+	);
+}

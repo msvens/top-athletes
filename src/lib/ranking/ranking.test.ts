@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { rankingAthlete as athlete, sport, sportValues } from '$lib/model/fixtures';
-import { buildContext } from '$lib/model/score';
+import { buildContext, rankAthletes } from '$lib/model/score';
 import { DEFAULT_SETTINGS } from '$lib/model/settings';
-import { buildRows, isFiltered, rankWithTies } from './ranking';
+import { buildRows, isFiltered, rankWithTies, ranksAt } from './ranking';
 import { DEFAULT_FILTERS, type SportInfo } from './types';
 
 const rich = sport('rich', sportValues(1e6, 20, 2e7), { regional: true });
@@ -140,5 +140,25 @@ describe('rankWithTies', () => {
 			['a', 2, true],
 			['m', 4, false]
 		]);
+	});
+});
+
+describe('ranksAt', () => {
+	const total = Object.fromEntries(
+		rankAthletes(athletes, DEFAULT_SETTINGS, ctx).map((r) => [r.athlete.slug, r.total])
+	);
+
+	it('ranks every athlete at the given settings, so other pages follow the visitor', () => {
+		const balanced = ranksAt(athletes, DEFAULT_SETTINGS, ctx, total);
+		expect(balanced.global).toBeLessThan(balanced.money);
+		// Money only: the athlete from the rich sport moves ahead.
+		const money = ranksAt(
+			athletes,
+			{ ...DEFAULT_SETTINGS, weights: { D: 50, P: 0, B: 0, E: 100, C: 0 } },
+			ctx,
+			total
+		);
+		expect(money.money).toBeLessThan(money.global);
+		expect(Object.keys(money).sort()).toEqual(['global', 'money', 'woman']);
 	});
 });

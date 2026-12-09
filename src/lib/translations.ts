@@ -196,6 +196,7 @@ export interface Translations {
 		/** Shown next to a sport × gender with estimated values. */
 		estimates: string;
 		regional: string;
+		/** `{ranking}`: the preset's name, or Custom; `{factor}`. */
 		factorLine: string;
 		scaleP: string;
 		scaleB: string;
@@ -487,7 +488,7 @@ const en: Translations = {
 	sports: {
 		heading: 'Sports',
 		intro:
-			"Every sport in the ranking, for men and women separately, ordered by how much the sport's reach multiplies an athlete's score in the Balanced ranking. The best ever in the biggest sport keeps the whole score; the same dominance in a small, narrow sport keeps less.",
+			"Every sport in the ranking, for men and women separately, ordered by how much the sport's reach multiplies an athlete's score at your current settings. The best ever in the biggest sport keeps the whole score; the same dominance in a small, narrow sport keeps less.",
 		back: '← All sports',
 		columns: {
 			sport: 'Sport',
@@ -500,7 +501,7 @@ const en: Translations = {
 		estimates: 'estimated values',
 		regional:
 			'Regional sport: played seriously in only a few countries, so it can be filtered out of the ranking.',
-		factorLine: "In the Balanced ranking, an athlete's score is multiplied by {factor}.",
+		factorLine: "With {ranking}, an athlete's score is multiplied by {factor}.",
 		scaleP: 'Log scale: 100,000 players score 0, 250 million score 100.',
 		scaleB: 'Linear: 200 nations (essentially every country) score 100.',
 		scaleE: 'Log scale: $20,000 scores 0, $20 million scores 100. Off by default.',
@@ -806,7 +807,7 @@ const sv: Translations = {
 	sports: {
 		heading: 'Idrotter',
 		intro:
-			'Alla idrotter i rankningen, för män och kvinnor var för sig, ordnade efter hur mycket idrottens räckvidd multiplicerar en idrottares poäng i rankningen Balanserad. Den bästa någonsin i den största idrotten behåller hela poängen; samma dominans i en liten, smal idrott behåller mindre.',
+			'Alla idrotter i rankningen, för män och kvinnor var för sig, ordnade efter hur mycket idrottens räckvidd multiplicerar en idrottares poäng med dina nuvarande inställningar. Den bästa någonsin i den största idrotten behåller hela poängen; samma dominans i en liten, smal idrott behåller mindre.',
 		back: '← Alla idrotter',
 		columns: {
 			sport: 'Idrott',
@@ -819,7 +820,7 @@ const sv: Translations = {
 		estimates: 'uppskattade värden',
 		regional:
 			'Regional idrott: utövas på allvar i bara några länder, så den kan filtreras bort ur rankningen.',
-		factorLine: 'I rankningen Balanserad multipliceras en idrottares poäng med {factor}.',
+		factorLine: 'Med {ranking} multipliceras en idrottares poäng med {factor}.',
 		scaleP: 'Logaritmisk skala: 100 000 utövare ger 0, 250 miljoner ger 100.',
 		scaleB: 'Linjär: 200 nationer (i princip alla länder) ger 100.',
 		scaleE:

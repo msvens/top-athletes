@@ -57,6 +57,9 @@ data.
   says which levers are inert at the current settings, `$lib/model/presets.ts` holds the presets.
   Ranks are competition ranks: totals that show the same are a tie (`T2`), ordered by the default
   ranking (`rankWithTies` in `$lib/ranking/ranking.ts`).
+- **Every page follows the visitor's settings:** ranks, "best athlete" columns and the sport
+  multiplier are computed at `settings.current` (`ranksAt` in `$lib/ranking/ranking.ts`). Only
+  the athlete page also shows the Balanced rank, next to the rank at the visitor's settings.
 - **No state in the URL.** Model settings live in the `settings` store
   (`$lib/stores/settings.svelte.ts`), saved to localStorage only while they differ from the
   defaults; the root layout persists them. Filters are page state, as on chess's results page:

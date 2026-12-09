@@ -24,10 +24,15 @@ describe('sportsTable', () => {
 		expect(rows[0].factor).toBeCloseTo(1);
 		expect(rows[2].factor).toBeCloseTo(0.5125); // 10 nations still score 5 for reach
 	});
+
+	it('uses the visitor’s weights: with only dominance on, every sport keeps the whole score', () => {
+		const rows = sportsTable([small, big], athletes, ctx, { D: 100, P: 0, B: 0, E: 0, C: 0 });
+		expect(rows.every((r) => r.factor === 1)).toBe(true);
+	});
 });
 
 describe('sportDetail', () => {
-	it('lists the sport’s athletes in default-ranking order', () => {
+	it('lists the sport’s athletes in ranking order', () => {
 		const rank = { a: 7, b: 3, c: 1 };
 		const [men] = sportDetail(big, athletes, rank, ctx);
 		expect(men.gender).toBe('m');

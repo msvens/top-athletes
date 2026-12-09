@@ -8,6 +8,7 @@
 	import type { TableColumn } from '$lib/components/ui/Table/tableTypes';
 	import { sportsTable } from '$lib/ranking/sports';
 	import { dataset } from '$lib/stores/dataset.svelte';
+	import { settings } from '$lib/stores/settings.svelte';
 	import { language } from '$lib/stores/language.svelte';
 	import { format, getTranslation } from '$lib/translations';
 
@@ -15,7 +16,12 @@
 	const t = $derived(getTranslation(lang));
 	const rows = $derived(
 		dataset.data
-			? sportsTable(dataset.data.sportValues, dataset.data.athletes, dataset.data.ctx)
+			? sportsTable(
+					dataset.data.sportValues,
+					dataset.data.athletes,
+					dataset.data.ctx,
+					settings.current.weights
+				)
 			: []
 	);
 	type Row = ReturnType<typeof sportsTable>[number];

@@ -8,7 +8,9 @@
 	import { matchesQuery } from '$lib/search';
 	import type { TableColumn } from '$lib/components/ui/Table/tableTypes';
 	import { countryTable, type CountryRow } from '$lib/ranking/countries';
+	import { ranksAt } from '$lib/ranking/ranking';
 	import { dataset } from '$lib/stores/dataset.svelte';
+	import { settings } from '$lib/stores/settings.svelte';
 	import { language } from '$lib/stores/language.svelte';
 	import { format, getTranslation } from '$lib/translations';
 
@@ -16,7 +18,17 @@
 	const t = $derived(getTranslation(lang));
 	const rows = $derived(
 		dataset.data
-			? countryTable(dataset.data.athletes, dataset.data.countries, dataset.data.defaultRank)
+			? countryTable(
+					dataset.data.athletes,
+					dataset.data.countries,
+					// Each country's best athlete at the visitor's settings, like the rest of the site.
+					ranksAt(
+						dataset.data.athletes,
+						settings.current,
+						dataset.data.ctx,
+						dataset.data.defaultTotal
+					)
+				)
 			: []
 	);
 	let query = $state('');

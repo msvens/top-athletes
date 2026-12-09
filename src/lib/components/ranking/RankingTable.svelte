@@ -36,7 +36,7 @@
 	// ranking works".
 	const bandEnds = $derived(bands ? bandLineAfter(rows) : new Set<string>());
 
-	const href = (r: RankingRow) => `/athletes/${r.athlete.slug}`;
+	const href = (r: RankingRow) => `/ranking/${r.athlete.slug}`;
 	const sportName = (id: string) => sports[id]?.name[lang] ?? id;
 	const countryName = (code: string) => countries[code]?.[lang] ?? code;
 	/** The country the athlete competed for last; the athlete page lists them all. */

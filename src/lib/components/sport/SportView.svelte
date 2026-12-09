@@ -138,7 +138,7 @@
 				{#each g.athletes as a (a.slug)}
 					<li>
 						<a
-							href="/athletes/{a.slug}"
+							href="/ranking/{a.slug}"
 							class="flex items-center gap-3 py-1.5 hover:bg-neutral-100 dark:hover:bg-neutral-800/50"
 						>
 							<span class="w-10 text-right font-semibold tabular-nums" title={t.sports.rank}>

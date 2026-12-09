@@ -11,7 +11,7 @@
 		Icon,
 		InformationCircle,
 		Trophy,
-		User,
+		ListBullet,
 		type IconSource
 	} from 'svelte-hero-icons';
 	import AthletePhoto from '$lib/components/AthletePhoto.svelte';
@@ -42,7 +42,7 @@
 	const sections: Section[] = $derived(
 		(
 			[
-				['/athletes', User, t.sections.ranking],
+				['/ranking', ListBullet, t.sections.ranking],
 				['/sports', Trophy, t.sections.sports],
 				['/countries', GlobeEuropeAfrica, t.sections.countries],
 				['/decades', Calendar, t.sections.decades],
@@ -77,7 +77,7 @@
 		{#each top as row (row.athlete.slug)}
 			<li>
 				<a
-					href="/athletes/{row.athlete.slug}"
+					href="/ranking/{row.athlete.slug}"
 					class="flex items-center gap-3 rounded p-1 hover:bg-neutral-100 sm:flex-col sm:gap-1 sm:text-center dark:hover:bg-neutral-800/50"
 				>
 					<AthletePhoto
@@ -95,7 +95,7 @@
 		{/each}
 	</ol>
 	<p class="mt-3 text-right text-sm">
-		<a href="/athletes" class="inline-flex items-center gap-1 hover:underline">
+		<a href="/ranking" class="inline-flex items-center gap-1 hover:underline">
 			{format(t.seeAll, counts)}<Icon src={ArrowRight} class="size-4" />
 		</a>
 	</p>

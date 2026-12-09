@@ -4,8 +4,8 @@ import { brand, centerItems, iconActions, isActiveRoute } from './nav';
 
 describe('isActiveRoute', () => {
 	it('matches the section and paths below it', () => {
-		expect(isActiveRoute('/athletes', '/athletes')).toBe(true);
-		expect(isActiveRoute('/athletes/usain-bolt', '/athletes')).toBe(true);
+		expect(isActiveRoute('/ranking', '/ranking')).toBe(true);
+		expect(isActiveRoute('/ranking/usain-bolt', '/ranking')).toBe(true);
 	});
 
 	// The reason for the `+ '/'`: a plain startsWith would light up /sports on /sportsomething.
@@ -23,7 +23,7 @@ describe('nav structure', () => {
 
 	it('lists the sections in order, with plural routes', () => {
 		expect(centerItems('en').map((i) => i.href)).toEqual([
-			'/athletes',
+			'/ranking',
 			'/sports',
 			'/countries',
 			'/decades'
@@ -32,7 +32,7 @@ describe('nav structure', () => {
 
 	it('translates labels and gives every item an icon', () => {
 		expect(centerItems('sv').map((i) => i.label)).toEqual([
-			'Idrottare',
+			'Ranking',
 			'Idrotter',
 			'Länder',
 			'Decennier'

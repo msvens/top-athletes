@@ -34,7 +34,7 @@ describe('RankingTable', () => {
 	it('shows name, sport and country in the page language, linking to the athlete', () => {
 		language.set('sv');
 		render(RankingTable, { ...props, rows: [row('anna', 1, 0)] });
-		expect(screen.getByRole('link', { name: 'anna' })).toHaveAttribute('href', '/athletes/anna');
+		expect(screen.getByRole('link', { name: 'anna' })).toHaveAttribute('href', '/ranking/anna');
 		expect(screen.getAllByText('Testidrott').length).toBeGreaterThan(0);
 		expect(screen.getByRole('img', { name: 'Sverige' })).toBeInTheDocument();
 		// The summary lives on the athlete page, not in the table.

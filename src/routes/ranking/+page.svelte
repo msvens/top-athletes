@@ -31,7 +31,7 @@
 
 	const customised = $derived(!settings.isDefault);
 
-	// A shared link (`/athletes?c=30&pk=90`) applies its settings, which then become the
+	// A shared link (`/ranking?c=30&pk=90`) applies its settings, which then become the
 	// visitor's own, and the query is removed so the address is clean again. afterNavigate, not
 	// onMount: replaceState throws until the router is ready.
 	let fromLink = $state(false);
@@ -45,7 +45,7 @@
 
 	// "Share settings": copy a link carrying the current settings.
 	let shareStatus = $state<'idle' | 'copied' | 'failed'>('idle');
-	const shareUrl = $derived(`${location.origin}/athletes?${encodeSettings(settings.current)}`);
+	const shareUrl = $derived(`${location.origin}/ranking?${encodeSettings(settings.current)}`);
 	async function share() {
 		try {
 			await navigator.clipboard.writeText(shareUrl);
@@ -72,7 +72,7 @@
 	const shown = $derived(rows.filter((r) => matchesQuery(query, r.athlete.name)));
 </script>
 
-<PageHead title={t.navbar.athletes} description={t.meta.description} />
+<PageHead title={t.navbar.ranking} description={t.meta.description} />
 
 <main class="mx-auto max-w-5xl px-4 py-8">
 	<h1 class="text-2xl font-bold tracking-tight sm:text-3xl">{t.home.heading}</h1>

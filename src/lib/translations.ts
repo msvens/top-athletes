@@ -18,7 +18,7 @@ export interface Translations {
 		aboutDescription: string;
 	};
 	navbar: {
-		athletes: string;
+		ranking: string;
 		sports: string;
 		countries: string;
 		decades: string;
@@ -248,7 +248,7 @@ const en: Translations = {
 			'About Top Athletes: why it exists, how the data is made, who is behind it and what it is built with.'
 	},
 	navbar: {
-		athletes: 'Athletes',
+		ranking: 'Ranking',
 		sports: 'Sports',
 		countries: 'Countries',
 		decades: 'Decades',
@@ -560,7 +560,7 @@ const sv: Translations = {
 			'Om Top Athletes: varför sidan finns, hur datan tas fram, vem som står bakom den och vad den är byggd med.'
 	},
 	navbar: {
-		athletes: 'Idrottare',
+		ranking: 'Ranking',
 		sports: 'Idrotter',
 		countries: 'Länder',
 		decades: 'Decennier',

@@ -45,8 +45,11 @@ data.
 - **Head tags:** every page renders exactly one `PageHead` (title with the site suffix,
   description, noindex), ported from chess. Not-found states use `NotFound`, which adds noindex.
   While data loads, the title names the section, never "not found". The repo holds no domain.
-- **Routes are plural** for the collection and the item: `/athletes`, `/athletes/<slug>`, and the
-  same for `/sports`, `/countries` (slug = English name) and `/decades` (`1990s`). `/` is the front
+- **The ranking is `/ranking`, an athlete `/ranking/<slug>`** (their rank and why). The old
+  `/athletes` and `/athletes/<slug>` redirect there with their query (old shared links). Athlete
+  data stays at `/data/athletes/<slug>.json`.
+- **Other routes are plural** for the collection and the item:
+  `/sports`, `/countries` (slug = English name) and `/decades` (`1990s`). `/` is the front
   page (`$lib/components/home/Home.svelte`); the navbar brand links to it.
 - **Navbar:** data-driven (`$lib/components/layout/nav.ts`), ported from chess: brand left,
   sections in the middle, theme and language icon buttons right, a drawer on phones.
@@ -58,7 +61,7 @@ data.
   (`$lib/stores/settings.svelte.ts`), saved to localStorage only while they differ from the
   defaults; the root layout persists them. Filters are page state, as on chess's results page:
   not stored, reset when you leave the page.
-- **The one exception is a shared link:** "Share settings" copies `/athletes?c=30&pk=90`
+- **The one exception is a shared link:** "Share settings" copies `/ranking?c=30&pk=90`
   (`$lib/ranking/shareSettings.ts`, non-default values only). Opening it applies the settings,
   saves them, and strips the query from the address.
 - **Languages:**

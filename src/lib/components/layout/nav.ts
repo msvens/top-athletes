@@ -4,7 +4,7 @@
  * constants because the labels are translated and the theme and language buttons flip with the
  * current state; the layout calls them inside `$derived`.
  */
-import { Calendar, GlobeEuropeAfrica, Moon, Sun, Trophy, User } from 'svelte-hero-icons';
+import { Calendar, GlobeEuropeAfrica, ListBullet, Moon, Sun, Trophy } from 'svelte-hero-icons';
 import type { Language } from '$lib/i18n';
 import type { Theme } from '$lib/stores/theme.svelte';
 import { getTranslation } from '$lib/translations';
@@ -24,7 +24,7 @@ export function isActiveRoute(pathname: string, href: string): boolean {
 export function centerItems(language: Language): NavLinkItem[] {
 	const t = getTranslation(language).navbar;
 	return [
-		{ kind: 'link', id: 'athletes', href: '/athletes', icon: User, label: t.athletes },
+		{ kind: 'link', id: 'ranking', href: '/ranking', icon: ListBullet, label: t.ranking },
 		{ kind: 'link', id: 'sports', href: '/sports', icon: Trophy, label: t.sports },
 		{
 			kind: 'link',

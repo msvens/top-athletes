@@ -84,7 +84,7 @@
 {/snippet}
 
 <main class="mx-auto max-w-3xl px-4 py-8">
-	<a href="/athletes" class="text-sm text-neutral-500 hover:underline dark:text-neutral-400">
+	<a href="/ranking" class="text-sm text-neutral-500 hover:underline dark:text-neutral-400">
 		{t.athlete.back}
 	</a>
 

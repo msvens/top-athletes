@@ -55,8 +55,8 @@ data.
   sections in the middle, theme and language icon buttons right, a drawer on phones.
 - **Tune:** the dials live in one global panel (`TunePanel`, opened by "Tune" in the navbar,
   which stays in the bar on phones too and names the preset when it isn't Balanced). It has no
-  scrim, so the page behind it can be watched changing. Filters (incl. regional sports) are page
-  state on the ranking page, not dials.
+  scrim, so the page behind it can be watched changing. Filters are page state on the ranking page,
+  not dials.
 - **Levers:** era correction and field depth are on/off switches (stored as 1/0); `$lib/model/levers.ts`
   says which levers are inert at the current settings, `$lib/model/presets.ts` holds the presets.
   Ranks are competition ranks: totals that show the same are a tie (`T2`), ordered by the default

@@ -9,7 +9,7 @@
 	 *
 	 * It is `fixed`, hence PageSpacing: content would otherwise start underneath it.
 	 */
-	import { Bars3, Icon } from 'svelte-hero-icons';
+	import { AdjustmentsHorizontal, Bars3, Icon } from 'svelte-hero-icons';
 	import IconButton from '$lib/components/ui/IconButton.svelte';
 	import Link from '$lib/components/ui/Link.svelte';
 	import Flag from '$lib/components/Flag.svelte';
@@ -24,6 +24,12 @@
 		centerItems?: NavLinkItem[];
 		/** Icon buttons on the right (theme, language); in the phone row too. */
 		actions?: NavIconAction[];
+		/**
+		 * The Tune item: opens the ranking's dials. `name` is the current preset (or Custom), so
+		 * every page shows which ranking it follows. Always in the bar, on phones too, never in
+		 * the menu.
+		 */
+		tune?: { label: string; name: string | null; open: boolean; onToggle: () => void };
 		/** Accessible names for the hamburger and the drawer's scrim. */
 		menuLabel: string;
 		closeMenuLabel: string;
@@ -35,6 +41,7 @@
 		showBorder = true,
 		centerItems = [],
 		actions = [],
+		tune,
 		menuLabel,
 		closeMenuLabel
 	}: NavbarProps = $props();
@@ -57,6 +64,28 @@
 			<Flag code={action.flag} name={action.label} />
 		{/if}
 	</IconButton>
+{/snippet}
+
+{#snippet tuneItem(phone: boolean)}
+	{#if tune}
+		<button
+			type="button"
+			onclick={tune.onToggle}
+			aria-expanded={tune.open}
+			aria-controls="tune-panel"
+			title={tune.name ? `${tune.label}: ${tune.name}` : tune.label}
+			aria-label={tune.name ? `${tune.label}: ${tune.name}` : tune.label}
+			class="inline-flex h-10 items-center gap-1.5 rounded px-2 text-sm transition-colors hover:bg-neutral-100 dark:hover:bg-neutral-800 {tune.open
+				? 'text-neutral-900 dark:text-neutral-100'
+				: 'text-neutral-600 dark:text-neutral-400'}"
+		>
+			<Icon src={AdjustmentsHorizontal} class="size-5 shrink-0" aria-hidden="true" />
+			<!-- The icon says Tune; the label is the ranking itself, on one line (truncated on phones). -->
+			<span class="whitespace-nowrap {phone ? 'max-w-[6rem] truncate' : ''}">
+				{tune.name ?? tune.label}
+			</span>
+		</button>
+	{/if}
 {/snippet}
 
 {#snippet brandMark()}
@@ -95,6 +124,7 @@
 			</div>
 
 			<div class="flex items-center justify-end gap-1">
+				{@render tuneItem(false)}
 				{#each actions as action (action.id)}
 					{@render actionButton(action, 'small')}
 				{/each}
@@ -105,7 +135,8 @@
 		<div class="flex h-12 items-center justify-between md:hidden">
 			<div class="flex items-center">{@render brandMark()}</div>
 
-			<div class="flex items-center gap-1">
+			<div class="flex min-w-0 items-center gap-1">
+				{@render tuneItem(true)}
 				{#each actions as action (action.id)}
 					{@render actionButton(action, 'medium')}
 				{/each}

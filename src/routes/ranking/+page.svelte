@@ -1,10 +1,9 @@
 <script lang="ts">
-	import { AdjustmentsHorizontal, Icon, Share } from 'svelte-hero-icons';
+	import { Share } from 'svelte-hero-icons';
 	import IconButton from '$lib/components/ui/IconButton.svelte';
 	import { afterNavigate, replaceState } from '$app/navigation';
 	import { page } from '$app/state';
 	import PageHead from '$lib/components/layout/PageHead.svelte';
-	import RankingControls from '$lib/components/ranking/RankingControls.svelte';
 	import RankingBands from '$lib/components/ranking/RankingBands.svelte';
 	import RankingFilters from '$lib/components/ranking/RankingFilters.svelte';
 	import RankingTable from '$lib/components/ranking/RankingTable.svelte';
@@ -29,19 +28,19 @@
 	let filters = $state<Filters>({ ...DEFAULT_FILTERS });
 	// Page state like the filters: only hides rows, so every athlete keeps their rank.
 	let query = $state('');
-	let showControls = $state(false);
-
-	const customised = $derived(!settings.isDefault);
 
 	// A shared link (`/ranking?c=30&pk=90`) applies its settings, which then become the
 	// visitor's own, and the query is removed so the address is clean again. afterNavigate, not
 	// onMount: replaceState throws until the router is ready.
-	let fromLink = $state(false);
+	// "From a shared link" while the settings are still the ones the link brought; any change in
+	// Tune (on this page or another) makes them the visitor's own.
+	let shared = $state<string | null>(null);
+	const fromLink = $derived(shared === JSON.stringify(settings.current));
 	afterNavigate(() => {
-		const shared = decodeSettings(page.url.searchParams);
-		if (!shared) return;
-		settings.current = shared;
-		fromLink = true;
+		const fromUrl = decodeSettings(page.url.searchParams);
+		if (!fromUrl) return;
+		settings.current = fromUrl;
+		shared = JSON.stringify(fromUrl);
 		replaceState(page.url.pathname, page.state);
 	});
 
@@ -64,11 +63,6 @@
 			// Clipboard blocked (e.g. not a secure context): show the link to copy by hand.
 			shareStatus = 'failed';
 		}
-	}
-	function restore() {
-		settings.reset();
-		fromLink = false;
-		shareStatus = 'idle';
 	}
 	// The defaults, not the visitor's settings: the text describes the published ranking.
 	const balance = {
@@ -116,12 +110,6 @@
 			<!-- Always say which ranking this is: the matching preset, as in the dropdown, or Custom. -->
 			<span class="text-neutral-700 dark:text-neutral-300">{rankingName}</span>
 			{#if fromLink}{t.controls.fromLink}{/if}
-			{#if customised}
-				·
-				<button type="button" onclick={restore} class="underline hover:no-underline">
-					{t.controls.resetDefaults}
-				</button>
-			{/if}
 			<IconButton
 				icon={Share}
 				title={t.controls.share}
@@ -133,16 +121,6 @@
 				<span class="text-neutral-700 dark:text-neutral-300">✓ {t.controls.copied}</span>
 			{/if}
 		</span>
-		<button
-			type="button"
-			onclick={() => (showControls = !showControls)}
-			aria-expanded={showControls}
-			aria-controls="ranking-controls"
-			class="flex items-center gap-1.5 rounded border border-neutral-300 px-3 py-1.5 hover:bg-neutral-100 dark:border-neutral-700 dark:hover:bg-neutral-800"
-		>
-			<Icon src={AdjustmentsHorizontal} class="size-4" />
-			{showControls ? t.controls.hide : t.controls.show}
-		</button>
 	</div>
 
 	{#if shareStatus === 'failed'}
@@ -155,20 +133,6 @@
 				class="ml-1 w-full max-w-md rounded border border-neutral-300 bg-transparent px-2 py-1 text-xs dark:border-neutral-700"
 			/>
 		</p>
-	{/if}
-
-	{#if showControls}
-		<div
-			id="ranking-controls"
-			class="mt-4 rounded border border-neutral-200 p-4 dark:border-neutral-800"
-		>
-			<RankingControls
-				bind:settings={settings.current}
-				bind:filters
-				{customised}
-				onreset={settings.reset}
-			/>
-		</div>
 	{/if}
 
 	{#if data}

@@ -3,6 +3,9 @@
 	import './layout.css';
 	import Footer from '$lib/components/layout/Footer.svelte';
 	import Navbar from '$lib/components/layout/Navbar.svelte';
+	import TunePanel from '$lib/components/ranking/TunePanel.svelte';
+	import { matchingPreset } from '$lib/model/presets';
+	import { tune } from '$lib/stores/tune.svelte';
 	import { brand, centerItems, iconActions } from '$lib/components/layout/nav';
 	import { getTranslation } from '$lib/translations';
 	import { dataset } from '$lib/stores/dataset.svelte';
@@ -47,10 +50,29 @@
 	const actions = $derived(
 		iconActions(language.current, theme.current, theme.toggle, language.toggle)
 	);
+	// The navbar always names the ranking every page follows: Balanced, another preset or Custom.
+	const controls = $derived(getTranslation(language.current).controls);
+	const tuneItem = $derived.by(() => {
+		const preset = matchingPreset(settings.current);
+		return {
+			label: t.tune,
+			name: preset ? controls.preset[preset].label : controls.customPreset,
+			open: tune.open,
+			onToggle: tune.toggle
+		};
+	});
 </script>
 
 <div class="flex min-h-screen flex-col">
-	<Navbar {brand} centerItems={items} {actions} menuLabel={t.menu} closeMenuLabel={t.closeMenu} />
+	<Navbar
+		{brand}
+		centerItems={items}
+		{actions}
+		tune={tuneItem}
+		menuLabel={t.menu}
+		closeMenuLabel={t.closeMenu}
+	/>
+	<TunePanel />
 	<!-- The navbar is fixed, so content would start underneath it. -->
 	<div class="h-16 shrink-0"></div>
 	<div class="flex-1">

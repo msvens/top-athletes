@@ -109,3 +109,11 @@
 		density="compact"
 	/>
 </div>
+<!-- A filter, not a dial: it only narrows this list, so it lives here rather than in Tune. -->
+<label
+	class="mt-2 inline-flex items-center gap-2 text-xs text-neutral-600 dark:text-neutral-400"
+	title={t.controls.regional.help}
+>
+	<input type="checkbox" bind:checked={filters.regional} />
+	{t.controls.regional.label}
+</label>

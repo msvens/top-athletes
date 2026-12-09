@@ -56,4 +56,11 @@ describe('RankingFilters', () => {
 		const labels = screen.getAllByRole('option').map((o) => o.textContent?.trim());
 		expect(labels).toEqual(['All decades', '2020s', '2010s', '2000s', '1990s', '1980s', '1970s']);
 	});
+
+	it('includes or leaves out regional sports, a filter rather than a dial', async () => {
+		const filters = setup();
+		expect(filters.regional).toBe(true);
+		await userEvent.click(screen.getByRole('checkbox', { name: 'Include regional sports' }));
+		expect(filters.regional).toBe(false);
+	});
 });

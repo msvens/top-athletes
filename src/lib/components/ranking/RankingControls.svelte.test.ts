@@ -16,13 +16,13 @@ describe('RankingControls', () => {
 
 	it('disables reset while the ranking is the default', () => {
 		render(RankingControls, { ...props(), customised: false, onreset: vi.fn() });
-		expect(screen.getByRole('button', { name: 'Restore default settings' })).toBeDisabled();
+		expect(screen.getByRole('button', { name: 'Back to Balanced' })).toBeDisabled();
 	});
 
 	it('resets a customised ranking', async () => {
 		const onreset = vi.fn();
 		render(RankingControls, { ...props(), customised: true, onreset });
-		await userEvent.click(screen.getByRole('button', { name: 'Restore default settings' }));
+		await userEvent.click(screen.getByRole('button', { name: 'Back to Balanced' }));
 		expect(onreset).toHaveBeenCalledOnce();
 	});
 });
@@ -79,7 +79,7 @@ describe('RankingControls presets dropdown (phones)', () => {
 		// The dropdown trigger (aria-haspopup) names the active preset.
 		const trigger = (name: string) =>
 			screen.getAllByRole('button', { name }).find((b) => b.hasAttribute('aria-haspopup'));
-		await userEvent.click(trigger('Default')!);
+		await userEvent.click(trigger('Balanced')!);
 		await userEvent.click(screen.getByRole('option', { name: /Pure dominance/ }));
 		expect(state.settings.weights).toEqual({ D: 100, P: 0, B: 0, E: 0, C: 0 });
 		state.settings.weights.C = 10;

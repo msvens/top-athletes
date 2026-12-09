@@ -63,10 +63,10 @@ describe('RankingTable', () => {
 		expect(screen.getByText('T2')).toBeInTheDocument();
 	});
 
-	it('announces movement against the default ranking', () => {
+	it('announces movement against the Balanced ranking', () => {
 		render(RankingTable, { ...props, rows: [row('up', 1, 3), row('down', 2, -2)] });
-		expect(screen.getByText('Up 3 from the default ranking')).toBeInTheDocument();
-		expect(screen.getByText('Down 2 from the default ranking')).toBeInTheDocument();
+		expect(screen.getByText('Up 3 from Balanced')).toBeInTheDocument();
+		expect(screen.getByText('Down 2 from Balanced')).toBeInTheDocument();
 	});
 
 	it('says so when nothing matches', () => {

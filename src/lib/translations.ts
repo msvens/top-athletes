@@ -295,7 +295,7 @@ const en: Translations = {
 	controls: {
 		show: 'Adjust ranking',
 		hide: 'Hide adjustments',
-		custom: 'custom ranking (▲▼ places moved vs. default)',
+		custom: 'Custom (▲▼ places moved vs. Balanced)',
 		weights: 'Weights',
 		weightsHelp: 'Only the balance between the weights matters. The switch turns a weight off.',
 		dimensions: {
@@ -343,11 +343,11 @@ const en: Translations = {
 			label: 'Include regional sports',
 			help: 'Sports played seriously in only a few countries (American football, baseball, ice hockey, cricket).'
 		},
-		resetDefaults: 'Restore default settings',
+		resetDefaults: 'Back to Balanced',
 		share: 'Share settings',
 		copied: 'Link copied',
 		copyThis: 'Copy this link:',
-		fromLink: 'settings from a shared link',
+		fromLink: 'from a shared link',
 		off: 'off',
 		on: 'on',
 		noEffect: 'No effect at these settings.',
@@ -355,7 +355,10 @@ const en: Translations = {
 		presets: 'Presets',
 		customPreset: 'Custom',
 		preset: {
-			default: { label: 'Default', hint: 'The published ranking.' },
+			default: {
+				label: 'Balanced',
+				hint: 'Our ranking: dominance balanced against how big and global the sport is.'
+			},
 			dominance: {
 				label: 'Pure dominance',
 				hint: 'Only how far above their rivals each athlete was, whatever the sport.'
@@ -363,7 +366,7 @@ const en: Translations = {
 			peak: { label: 'Peak performers', hint: 'Only how dominant they were at their best.' },
 			depth: {
 				label: 'Deepest fields',
-				hint: 'The default, with field depth on: eras with thin competition count for less.'
+				hint: 'Balanced, with field depth on: eras with thin competition count for less.'
 			},
 			stage: {
 				label: 'Biggest stage',
@@ -412,8 +415,8 @@ const en: Translations = {
 		github: 'GitHub'
 	},
 	list: {
-		up: 'Up {n} from the default ranking',
-		down: 'Down {n} from the default ranking',
+		up: 'Up {n} from Balanced',
+		down: 'Down {n} from Balanced',
 		empty: 'No athletes match these filters.',
 		count: '{n} athletes',
 		columns: {
@@ -484,7 +487,7 @@ const en: Translations = {
 	sports: {
 		heading: 'Sports',
 		intro:
-			"Every sport in the ranking, for men and women separately, ordered by how much the sport's reach multiplies an athlete's score at the default settings. The best ever in the biggest sport keeps the whole score; the same dominance in a small, narrow sport keeps less.",
+			"Every sport in the ranking, for men and women separately, ordered by how much the sport's reach multiplies an athlete's score in the Balanced ranking. The best ever in the biggest sport keeps the whole score; the same dominance in a small, narrow sport keeps less.",
 		back: '← All sports',
 		columns: {
 			sport: 'Sport',
@@ -497,7 +500,7 @@ const en: Translations = {
 		estimates: 'estimated values',
 		regional:
 			'Regional sport: played seriously in only a few countries, so it can be filtered out of the ranking.',
-		factorLine: "At the default settings, an athlete's score is multiplied by {factor}.",
+		factorLine: "In the Balanced ranking, an athlete's score is multiplied by {factor}.",
 		scaleP: 'Log scale: 100,000 players score 0, 250 million score 100.',
 		scaleB: 'Linear: 200 nations (essentially every country) score 100.',
 		scaleE: 'Log scale: $20,000 scores 0, $20 million scores 100. Off by default.',
@@ -520,7 +523,7 @@ const en: Translations = {
 	},
 	athlete: {
 		back: '← The ranking',
-		rank: '#{rank} of {n} in the default ranking',
+		rank: '#{rank} of {n} in the Balanced ranking',
 		score: 'Score {score}',
 		career: 'Elite years',
 		active: 'active',
@@ -607,7 +610,7 @@ const sv: Translations = {
 	controls: {
 		show: 'Justera rankningen',
 		hide: 'Dölj justeringar',
-		custom: 'egen rankning (▲▼ placeringar flyttade mot standard)',
+		custom: 'Egen (▲▼ placeringar flyttade mot Balanserad)',
 		weights: 'Vikter',
 		weightsHelp:
 			'Det är bara balansen mellan vikterna som spelar roll. Reglaget stänger av en vikt.',
@@ -656,11 +659,11 @@ const sv: Translations = {
 			label: 'Ta med regionala idrotter',
 			help: 'Idrotter som utövas seriöst i bara ett fåtal länder (amerikansk fotboll, baseboll, ishockey, cricket).'
 		},
-		resetDefaults: 'Återställ standardinställningar',
+		resetDefaults: 'Tillbaka till Balanserad',
 		share: 'Dela inställningar',
 		copied: 'Länken är kopierad',
 		copyThis: 'Kopiera länken:',
-		fromLink: 'inställningar från en delad länk',
+		fromLink: 'från en delad länk',
 		off: 'av',
 		on: 'på',
 		noEffect: 'Påverkar inte med de här inställningarna.',
@@ -668,7 +671,10 @@ const sv: Translations = {
 		presets: 'Förval',
 		customPreset: 'Eget',
 		preset: {
-			default: { label: 'Standard', hint: 'Den publicerade rankningen.' },
+			default: {
+				label: 'Balanserad',
+				hint: 'Vår rankning: dominans vägd mot hur stor och global idrotten är.'
+			},
 			dominance: {
 				label: 'Ren dominans',
 				hint: 'Bara hur långt över sina rivaler varje idrottare var, oavsett idrott.'
@@ -676,7 +682,7 @@ const sv: Translations = {
 			peak: { label: 'Toppformen', hint: 'Bara hur dominanta de var när de var som bäst.' },
 			depth: {
 				label: 'Djupast konkurrens',
-				hint: 'Standard, med konkurrensdjup på: epoker med tunn konkurrens räknas lägre.'
+				hint: 'Balanserad, med konkurrensdjup på: epoker med tunn konkurrens räknas lägre.'
 			},
 			stage: {
 				label: 'Största scenen',
@@ -728,8 +734,8 @@ const sv: Translations = {
 		github: 'GitHub'
 	},
 	list: {
-		up: 'Upp {n} jämfört med standardrankningen',
-		down: 'Ned {n} jämfört med standardrankningen',
+		up: 'Upp {n} jämfört med Balanserad',
+		down: 'Ned {n} jämfört med Balanserad',
 		empty: 'Inga idrottare matchar filtren.',
 		count: '{n} idrottare',
 		columns: {
@@ -800,7 +806,7 @@ const sv: Translations = {
 	sports: {
 		heading: 'Idrotter',
 		intro:
-			'Alla idrotter i rankningen, för män och kvinnor var för sig, ordnade efter hur mycket idrottens räckvidd multiplicerar en idrottares poäng med standardinställningarna. Den bästa någonsin i den största idrotten behåller hela poängen; samma dominans i en liten, smal idrott behåller mindre.',
+			'Alla idrotter i rankningen, för män och kvinnor var för sig, ordnade efter hur mycket idrottens räckvidd multiplicerar en idrottares poäng i rankningen Balanserad. Den bästa någonsin i den största idrotten behåller hela poängen; samma dominans i en liten, smal idrott behåller mindre.',
 		back: '← Alla idrotter',
 		columns: {
 			sport: 'Idrott',
@@ -813,7 +819,7 @@ const sv: Translations = {
 		estimates: 'uppskattade värden',
 		regional:
 			'Regional idrott: utövas på allvar i bara några länder, så den kan filtreras bort ur rankningen.',
-		factorLine: 'Med standardinställningarna multipliceras en idrottares poäng med {factor}.',
+		factorLine: 'I rankningen Balanserad multipliceras en idrottares poäng med {factor}.',
 		scaleP: 'Logaritmisk skala: 100 000 utövare ger 0, 250 miljoner ger 100.',
 		scaleB: 'Linjär: 200 nationer (i princip alla länder) ger 100.',
 		scaleE:
@@ -837,7 +843,7 @@ const sv: Translations = {
 	},
 	athlete: {
 		back: '← Rankningen',
-		rank: 'Nr {rank} av {n} i standardrankningen',
+		rank: 'Nr {rank} av {n} i rankningen Balanserad',
 		score: 'Poäng {score}',
 		career: 'Elitår',
 		active: 'aktiv',

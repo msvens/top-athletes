@@ -5,19 +5,16 @@
 	import { matchingPreset, PRESETS } from '$lib/model/presets';
 	import type { Dimension } from '$lib/model/score';
 	import { DEFAULT_SETTINGS, type Settings } from '$lib/model/settings';
-	import type { Filters } from '$lib/ranking/types';
 	import { language } from '$lib/stores/language.svelte';
 	import { format, getTranslation } from '$lib/translations';
 	import { DIMENSIONS } from './dimensions';
 
 	let {
 		settings = $bindable(),
-		filters = $bindable(),
 		customised,
 		onreset
 	}: {
 		settings: Settings;
-		filters: Filters;
 		/** Whether anything differs from the defaults (enables the reset button). */
 		customised: boolean;
 		onreset: () => void;
@@ -97,7 +94,8 @@
 			{/each}
 		</div>
 	</div>
-	<div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+	<!-- One column: the dials live in the Tune panel, which is never wider than 26rem. -->
+	<div class="grid gap-6">
 		<fieldset class="space-y-3">
 			<legend class="mb-1 font-medium">{t.weights}</legend>
 			<p class={muted}>{t.weightsHelp}</p>
@@ -171,17 +169,6 @@
 					{/if}
 				</div>
 			{/each}
-		</fieldset>
-
-		<fieldset class="space-y-3">
-			<legend class="mb-1 font-medium">{t.filters}</legend>
-			<label class="flex items-start gap-2">
-				<input type="checkbox" bind:checked={filters.regional} class="mt-0.5" />
-				<span>
-					{t.regional.label}
-					<span class="block {muted}">{t.regional.help}</span>
-				</span>
-			</label>
 		</fieldset>
 	</div>
 	<div class="mt-6 flex justify-end">

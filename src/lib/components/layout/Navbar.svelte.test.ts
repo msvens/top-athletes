@@ -54,4 +54,35 @@ describe('Navbar', () => {
 		await userEvent.click(drawerLinks[drawerLinks.length - 1]);
 		expect(burger).toHaveAttribute('aria-expanded', 'false');
 	});
+
+	it('shows Tune in the desktop and the phone row, never only in the menu', async () => {
+		const onToggle = vi.fn();
+		render(Navbar, {
+			props: {
+				brand,
+				centerItems: centerItems('en'),
+				tune: { label: 'Tune', name: null, open: false, onToggle },
+				menuLabel: 'Menu',
+				closeMenuLabel: 'Close menu'
+			}
+		});
+		const items = screen.getAllByRole('button', { name: /Tune/ });
+		expect(items).toHaveLength(2);
+		await userEvent.click(items[0]);
+		expect(onToggle).toHaveBeenCalledOnce();
+	});
+
+	it('names the current ranking as part of the Tune label', () => {
+		render(Navbar, {
+			props: {
+				brand,
+				tune: { label: 'Tune', name: 'Icons', open: false, onToggle: vi.fn() },
+				menuLabel: 'Menu',
+				closeMenuLabel: 'Close menu'
+			}
+		});
+		// Desktop and phone show the name beside the icon; the accessible name still says Tune.
+		expect(screen.getAllByText('Icons')).toHaveLength(2);
+		expect(screen.getAllByRole('button', { name: 'Tune: Icons' })).toHaveLength(2);
+	});
 });

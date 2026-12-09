@@ -18,6 +18,7 @@ export interface Translations {
 		aboutDescription: string;
 	};
 	navbar: {
+		tune: string;
 		/** `{n}`: the list's rounded size ("Top 500"). */
 		ranking: string;
 		sports: string;
@@ -64,7 +65,6 @@ export interface Translations {
 		};
 		eraCorrection: Control;
 		fieldDepth: Control;
-		filters: string;
 		gender: { label: string; all: string; m: string; f: string };
 		regional: Control;
 		resetDefaults: string;
@@ -250,6 +250,7 @@ const en: Translations = {
 			'About Top Athletes: why it exists, how the data is made, who is behind it and what it is built with.'
 	},
 	navbar: {
+		tune: 'Tune',
 		ranking: 'Top {n}',
 		sports: 'Sports',
 		countries: 'Countries',
@@ -294,8 +295,8 @@ const en: Translations = {
 			'A ranking built from how dominant each athlete was, scaled by the size and global reach of their sport. Adjust the weights, or add money and cultural impact, and watch it change.'
 	},
 	controls: {
-		show: 'Adjust ranking',
-		hide: 'Hide adjustments',
+		show: 'Tune the ranking',
+		hide: 'Close',
 		custom: 'Custom (▲▼ places moved vs. Balanced)',
 		weights: 'Weights',
 		weightsHelp: 'Only the balance between the weights matters. The switch turns a weight off.',
@@ -338,7 +339,6 @@ const en: Translations = {
 			label: 'Field depth',
 			help: 'Discount eras with thin competition: few nations, segregation, amateur rules. Off by default.'
 		},
-		filters: 'Show',
 		gender: { label: 'Gender', all: 'All', m: 'Men', f: 'Women' },
 		regional: {
 			label: 'Include regional sports',
@@ -565,6 +565,7 @@ const sv: Translations = {
 			'Om Top Athletes: varför sidan finns, hur datan tas fram, vem som står bakom den och vad den är byggd med.'
 	},
 	navbar: {
+		tune: 'Justera',
 		ranking: 'Topp {n}',
 		sports: 'Idrotter',
 		countries: 'Länder',
@@ -610,7 +611,7 @@ const sv: Translations = {
 	},
 	controls: {
 		show: 'Justera rankningen',
-		hide: 'Dölj justeringar',
+		hide: 'Stäng',
 		custom: 'Egen (▲▼ placeringar flyttade mot Balanserad)',
 		weights: 'Vikter',
 		weightsHelp:
@@ -654,7 +655,6 @@ const sv: Translations = {
 			label: 'Konkurrensdjup',
 			help: 'Räkna ned epoker med tunn konkurrens: få nationer, segregation, amatörregler. Avstängd som standard.'
 		},
-		filters: 'Visa',
 		gender: { label: 'Kön', all: 'Alla', m: 'Män', f: 'Kvinnor' },
 		regional: {
 			label: 'Ta med regionala idrotter',

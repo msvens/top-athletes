@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { afterNavigate } from '$app/navigation';
 	import { page } from '$app/state';
 	import AthleteView from '$lib/components/athlete/AthleteView.svelte';
 	import NotFound from '$lib/components/layout/NotFound.svelte';
@@ -9,7 +10,11 @@
 	import { dataset } from '$lib/stores/dataset.svelte';
 	import { language } from '$lib/stores/language.svelte';
 	import { settings } from '$lib/stores/settings.svelte';
-	import { getTranslation } from '$lib/translations';
+	import { LIST_SIZE } from '$lib/model/listSize';
+	import { backTarget } from '$lib/navigation/back';
+	import { countryBySlug } from '$lib/ranking/countries';
+	import { decadeFromSlug } from '$lib/ranking/decades';
+	import { format, getTranslation } from '$lib/translations';
 
 	const t = $derived(getTranslation(language.current));
 	const slug = $derived(page.params.slug ?? '');
@@ -39,6 +44,34 @@
 		};
 	});
 
+	// The page the visitor came from, for the back link. Only navigations inside the site report
+	// one; a direct visit or reload leaves it null and the link goes to the ranking.
+	let from = $state.raw<URL | null>(null);
+	afterNavigate((nav) => {
+		if (nav.from && nav.from.url.pathname !== page.url.pathname) from = nav.from.url;
+	});
+	const back = $derived.by(() => {
+		const data = dataset.data;
+		const lang = language.current;
+		return backTarget(from, {
+			ranking: format(t.navbar.ranking, { n: LIST_SIZE }),
+			home: t.meta.title,
+			sports: t.navbar.sports,
+			countries: t.navbar.countries,
+			decades: t.navbar.decades,
+			sport: (id) => data?.sports[id]?.name[lang] ?? null,
+			country: (s) => {
+				const code = data ? countryBySlug(s, data.athletes, data.countries) : null;
+				return code ? (data?.countries[code]?.[lang] ?? null) : null;
+			},
+			decade: (s) => {
+				const d = decadeFromSlug(s);
+				return d === null ? null : format(t.filters.decadeItem, { decade: d });
+			},
+			athlete: (s) => data?.athletes.find((a) => a.slug === s)?.name ?? null
+		});
+	});
+
 	// Ranks under every preset: independent of the visitor's settings, so a separate derived
 	// that only recomputes when the athlete changes, not on every slider move.
 	const ranks = $derived(
@@ -60,7 +93,8 @@
 			currentYear: data.ctx.currentYear,
 			of: data.athletes.length,
 			sport: { id: sport.id, name: sport.name },
-			countries: data.countries
+			countries: data.countries,
+			back
 		};
 	});
 </script>

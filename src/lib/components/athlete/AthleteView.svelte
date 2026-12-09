@@ -8,6 +8,7 @@
 	import { localize } from '$lib/model/text';
 	import { countrySlug } from '$lib/ranking/countries';
 	import type { Standing } from '$lib/ranking/standing';
+	import type { BackTarget } from '$lib/navigation/back';
 	import { guidance } from '$lib/ranking/guidance';
 	import { matchingPreset, PRESETS, type PresetId } from '$lib/model/presets';
 	import { language } from '$lib/stores/language.svelte';
@@ -28,6 +29,8 @@
 			of: number;
 			sport: { id: string; name: Localized };
 			countries: Countries;
+			/** Where "←" goes: the page the visitor came from (see $lib/navigation/back.ts). */
+			back: BackTarget;
 		};
 	} = $props();
 
@@ -84,8 +87,19 @@
 {/snippet}
 
 <main class="mx-auto max-w-3xl px-4 py-8">
-	<a href="/ranking" class="text-sm text-neutral-500 hover:underline dark:text-neutral-400">
-		{t.athlete.back}
+	<!-- Back in history when the visitor came from inside the site: same scroll position, and the
+	     ranking's filters and search come back (its snapshot). Otherwise an ordinary link. -->
+	<a
+		href={data.back.href}
+		onclick={(e) => {
+			if (data.back.history) {
+				e.preventDefault();
+				history.back();
+			}
+		}}
+		class="text-sm text-neutral-500 hover:underline dark:text-neutral-400"
+	>
+		{format(t.athlete.back, { page: data.back.label })}
 	</a>
 
 	<header class="mt-4 flex gap-4 sm:gap-6">

@@ -12,6 +12,7 @@
 	import { matchesQuery } from '$lib/search';
 	import { LIST_SIZE } from '$lib/model/listSize';
 	import { DEFAULT_SETTINGS } from '$lib/model/settings';
+	import { matchingPreset } from '$lib/model/presets';
 	import { dataset } from '$lib/stores/dataset.svelte';
 	import { language } from '$lib/stores/language.svelte';
 	import { settings } from '$lib/stores/settings.svelte';
@@ -46,7 +47,15 @@
 
 	// "Share settings": copy a link carrying the current settings.
 	let shareStatus = $state<'idle' | 'copied' | 'failed'>('idle');
-	const shareUrl = $derived(`${location.origin}/ranking?${encodeSettings(settings.current)}`);
+	// The Balanced ranking has nothing to encode: its link is just /ranking.
+	const shareUrl = $derived.by(() => {
+		const query = encodeSettings(settings.current);
+		return `${location.origin}/ranking${query ? `?${query}` : ''}`;
+	});
+	const activePreset = $derived(matchingPreset(settings.current));
+	const rankingName = $derived(
+		activePreset ? t.controls.preset[activePreset].label : t.controls.custom
+	);
 	async function share() {
 		try {
 			await navigator.clipboard.writeText(shareUrl);
@@ -103,22 +112,25 @@
 
 	<div class="mt-8 flex items-center justify-between gap-4 text-sm">
 		<span class="text-neutral-500 dark:text-neutral-400">
-			{format(t.list.count, { n: rows.length })}
+			{format(t.list.count, { n: rows.length })} ·
+			<!-- Always say which ranking this is: the matching preset, as in the dropdown, or Custom. -->
+			<span class="text-neutral-700 dark:text-neutral-300">{rankingName}</span>
+			{#if fromLink}{t.controls.fromLink}{/if}
 			{#if customised}
-				· {fromLink ? t.controls.fromLink : t.controls.custom} ·
+				·
 				<button type="button" onclick={restore} class="underline hover:no-underline">
 					{t.controls.resetDefaults}
 				</button>
-				<IconButton
-					icon={Share}
-					title={t.controls.share}
-					onclick={share}
-					size="small"
-					class="align-middle"
-				/>
-				{#if shareStatus === 'copied'}
-					<span class="text-neutral-700 dark:text-neutral-300">✓ {t.controls.copied}</span>
-				{/if}
+			{/if}
+			<IconButton
+				icon={Share}
+				title={t.controls.share}
+				onclick={share}
+				size="small"
+				class="align-middle"
+			/>
+			{#if shareStatus === 'copied'}
+				<span class="text-neutral-700 dark:text-neutral-300">✓ {t.controls.copied}</span>
 			{/if}
 		</span>
 		<button
@@ -133,7 +145,7 @@
 		</button>
 	</div>
 
-	{#if customised && shareStatus === 'failed'}
+	{#if shareStatus === 'failed'}
 		<p class="mt-2 text-sm text-neutral-600 dark:text-neutral-400">
 			{t.controls.copyThis}
 			<input

@@ -3,6 +3,7 @@
 	import IconButton from '$lib/components/ui/IconButton.svelte';
 	import { afterNavigate, replaceState } from '$app/navigation';
 	import { page } from '$app/state';
+	import type { Snapshot } from '@sveltejs/kit';
 	import PageHead from '$lib/components/layout/PageHead.svelte';
 	import RankingBands from '$lib/components/ranking/RankingBands.svelte';
 	import RankingFilters from '$lib/components/ranking/RankingFilters.svelte';
@@ -28,6 +29,17 @@
 	let filters = $state<Filters>({ ...DEFAULT_FILTERS });
 	// Page state like the filters: only hides rows, so every athlete keeps their rank.
 	let query = $state('');
+
+	// Filters and search survive a round trip to an athlete and back (SvelteKit snapshots restore
+	// on back/forward only), so "← Top 500" returns to the list as it was. Still not stored or in
+	// the URL: leaving the page for good resets them.
+	export const snapshot: Snapshot<{ filters: Filters; query: string }> = {
+		capture: () => ({ filters: $state.snapshot(filters), query }),
+		restore: (saved) => {
+			filters = saved.filters;
+			query = saved.query;
+		}
+	};
 
 	// A shared link (`/ranking?c=30&pk=90`) applies its settings, which then become the
 	// visitor's own, and the query is removed so the address is clean again. afterNavigate, not

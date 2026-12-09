@@ -210,6 +210,7 @@ export interface Translations {
 		rank: string;
 	};
 	athlete: {
+		/** `{page}`: the page the visitor came from ("Athletics", "Top 500"). */
 		back: string;
 		rank: string;
 		score: string;
@@ -518,7 +519,7 @@ const en: Translations = {
 		rank: 'Overall rank'
 	},
 	athlete: {
-		back: '← The ranking',
+		back: '← {page}',
 		rank: '#{rank} of {n} in the Balanced ranking',
 		score: 'Score {score}',
 		career: 'Elite years',
@@ -834,7 +835,7 @@ const sv: Translations = {
 		rank: 'Placering totalt'
 	},
 	athlete: {
-		back: '← Rankningen',
+		back: '← {page}',
 		rank: 'Nr {rank} av {n} i rankningen Balanserad',
 		score: 'Poäng {score}',
 		career: 'Elitår',

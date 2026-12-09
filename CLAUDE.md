@@ -66,8 +66,10 @@ data.
   the athlete page also shows the Balanced rank, next to the rank at the visitor's settings.
 - **No state in the URL.** Model settings live in the `settings` store
   (`$lib/stores/settings.svelte.ts`), saved to localStorage only while they differ from the
-  defaults; the root layout persists them. Filters are page state, as on chess's results page:
-  not stored, reset when you leave the page.
+  defaults; the root layout persists them. Filters (and search) belong to the page that has
+  them (today only the ranking), as on chess's results page: not stored, never carried to other
+  pages. A page with filters exports a SvelteKit `snapshot`, so they come back on browser back
+  (e.g. from an athlete page), and are reset when the visitor leaves the page any other way.
 - **The one exception is a shared link:** "Share settings" copies `/ranking?c=30&pk=90`
   (`$lib/ranking/shareSettings.ts`, non-default values only). Opening it applies the settings,
   saves them, and strips the query from the address.

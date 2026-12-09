@@ -65,12 +65,16 @@
 		{
 			id: 'gender',
 			header: t.list.columns.gender,
+			// Phones: the gender filter is right above the table, and the athlete page has it.
+			desktopOnly: true,
 			accessor: (r) => t.list.genderShort[r.athlete.gender],
 			align: 'center'
 		},
 		{
 			id: 'career',
 			header: t.list.columns.career,
+			// Phones: the athlete page has the years, so the table fits a narrow screen.
+			desktopOnly: true,
 			accessor: careerText,
 			noWrap: true,
 			cellClassName: 'tabular-nums'

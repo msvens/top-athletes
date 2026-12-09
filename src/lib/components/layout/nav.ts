@@ -7,7 +7,8 @@
 import { Calendar, GlobeEuropeAfrica, ListBullet, Moon, Sun, Trophy } from 'svelte-hero-icons';
 import type { Language } from '$lib/i18n';
 import type { Theme } from '$lib/stores/theme.svelte';
-import { getTranslation } from '$lib/translations';
+import { LIST_SIZE } from '$lib/model/listSize';
+import { format, getTranslation } from '$lib/translations';
 import type { NavBrand, NavIconAction, NavLinkItem } from './navTypes';
 
 /** The site's name, the same in both languages. */
@@ -24,7 +25,13 @@ export function isActiveRoute(pathname: string, href: string): boolean {
 export function centerItems(language: Language): NavLinkItem[] {
 	const t = getTranslation(language).navbar;
 	return [
-		{ kind: 'link', id: 'ranking', href: '/ranking', icon: ListBullet, label: t.ranking },
+		{
+			kind: 'link',
+			id: 'ranking',
+			href: '/ranking',
+			icon: ListBullet,
+			label: format(t.ranking, { n: LIST_SIZE })
+		},
 		{ kind: 'link', id: 'sports', href: '/sports', icon: Trophy, label: t.sports },
 		{
 			kind: 'link',

@@ -10,6 +10,7 @@
 	import RankingTable from '$lib/components/ranking/RankingTable.svelte';
 	import SearchField from '$lib/components/ui/SearchField.svelte';
 	import { matchesQuery } from '$lib/search';
+	import { LIST_SIZE } from '$lib/model/listSize';
 	import { DEFAULT_SETTINGS } from '$lib/model/settings';
 	import { dataset } from '$lib/stores/dataset.svelte';
 	import { language } from '$lib/stores/language.svelte';
@@ -72,7 +73,7 @@
 	const shown = $derived(rows.filter((r) => matchesQuery(query, r.athlete.name)));
 </script>
 
-<PageHead title={t.navbar.ranking} description={t.meta.description} />
+<PageHead title={format(t.navbar.ranking, { n: LIST_SIZE })} description={t.meta.description} />
 
 <main class="mx-auto max-w-5xl px-4 py-8">
 	<h1 class="text-2xl font-bold tracking-tight sm:text-3xl">{t.home.heading}</h1>

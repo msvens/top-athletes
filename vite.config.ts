@@ -3,9 +3,17 @@ import { defineConfig } from 'vitest/config';
 import adapter from '@sveltejs/adapter-static';
 import { sveltekit } from '@sveltejs/kit/vite';
 import { svelteTesting } from '@testing-library/svelte/vite';
+import { readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
+// The size of the list, counted from the same files `pnpm data:export` reads, so the "Top 500"
+// label always matches the data a build serves (see $lib/model/listSize.ts).
+const athleteCount = readdirSync(fileURLToPath(new URL('./data/athletes', import.meta.url))).filter(
+	(f) => f.endsWith('.json')
+).length;
+
 export default defineConfig({
+	define: { __ATHLETE_COUNT__: JSON.stringify(athleteCount) },
 	plugins: [
 		tailwindcss(),
 		sveltekit({

@@ -32,7 +32,7 @@ describe('nav structure', () => {
 
 	it('translates labels and gives every item an icon', () => {
 		expect(centerItems('sv').map((i) => i.label)).toEqual([
-			'Ranking',
+			'Topp 500',
 			'Idrotter',
 			'Länder',
 			'Decennier'

@@ -18,6 +18,7 @@ export interface Translations {
 		aboutDescription: string;
 	};
 	navbar: {
+		/** `{n}`: the list's rounded size ("Top 500"). */
 		ranking: string;
 		sports: string;
 		countries: string;
@@ -248,7 +249,7 @@ const en: Translations = {
 			'About Top Athletes: why it exists, how the data is made, who is behind it and what it is built with.'
 	},
 	navbar: {
-		ranking: 'Ranking',
+		ranking: 'Top {n}',
 		sports: 'Sports',
 		countries: 'Countries',
 		decades: 'Decades',
@@ -268,7 +269,7 @@ const en: Translations = {
 		seeAll: 'See all {n}',
 		sections: {
 			ranking: {
-				title: 'The top {n}',
+				title: 'The top {top}',
 				description: 'The full ranking, with filters, search and the dials to re-weight it'
 			},
 			sports: {
@@ -560,7 +561,7 @@ const sv: Translations = {
 			'Om Top Athletes: varför sidan finns, hur datan tas fram, vem som står bakom den och vad den är byggd med.'
 	},
 	navbar: {
-		ranking: 'Ranking',
+		ranking: 'Topp {n}',
 		sports: 'Idrotter',
 		countries: 'Länder',
 		decades: 'Decennier',
@@ -580,7 +581,7 @@ const sv: Translations = {
 		seeAll: 'Se alla {n}',
 		sections: {
 			ranking: {
-				title: 'Topp {n}',
+				title: 'Topp {top}',
 				description: 'Hela rankningen, med filter, sökning och rattarna för att vikta om den'
 			},
 			sports: {

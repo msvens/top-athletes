@@ -16,6 +16,7 @@
 	} from 'svelte-hero-icons';
 	import AthletePhoto from '$lib/components/AthletePhoto.svelte';
 	import type { Dataset } from '$lib/data/dataset';
+	import { LIST_SIZE } from '$lib/model/listSize';
 	import { buildRows } from '$lib/ranking/ranking';
 	import { DEFAULT_FILTERS } from '$lib/ranking/types';
 	import { language } from '$lib/stores/language.svelte';
@@ -25,7 +26,9 @@
 	let { data }: { data: Dataset } = $props();
 
 	const t = $derived(getTranslation(language.current).front);
+	// Exact counts for the text; the section's name uses the rounded size, like the navbar.
 	const counts = $derived({
+		top: LIST_SIZE,
 		n: data.athletes.length,
 		sports: new Set(data.athletes.map((a) => a.sport)).size
 	});

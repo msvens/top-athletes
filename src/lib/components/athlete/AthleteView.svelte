@@ -172,7 +172,7 @@
 									PRESETS.find((p) => p.id === note.preset)!.settings
 								))}
 						>
-							{format(t.athlete.presetRank, {
+							{format(note.best ? t.athlete.presetRankBest : t.athlete.presetRank, {
 								preset: presetName(note.preset),
 								rank: note.rank
 							})}

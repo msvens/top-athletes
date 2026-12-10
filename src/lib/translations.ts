@@ -225,6 +225,8 @@ export interface Translations {
 		byPreset: string;
 		/** After a note: the preset that ranks the athlete higher, `{preset}` and `{rank}`. */
 		presetRank: string;
+		/** The same for the preset that ranks the athlete highest of all. */
+		presetRankBest: string;
 		note: Record<GuidanceKind, string>;
 		/** `{sport}`, `{factor}` (e.g. ×0.89). */
 		factorLine: string;
@@ -531,7 +533,9 @@ const en: Translations = {
 		why: 'Why this rank',
 		byPreset: 'Rank by preset',
 		presetRank: '{preset} ranks them higher: #{rank}.',
+		presetRankBest: '{preset} ranks them highest: #{rank}.',
 		note: {
+			bestPreset: '',
 			smallSport:
 				'Among the most dominant athletes in their sport, which has a smaller reach than the biggest sports: at your settings it multiplies the score by ×{factor}.',
 			shortCareer: 'An exceptional peak over a short career ({years} years at the elite level).',
@@ -847,7 +851,9 @@ const sv: Translations = {
 		why: 'Varför den här placeringen',
 		byPreset: 'Placering per förval',
 		presetRank: '{preset} rankar dem högre: nr {rank}.',
+		presetRankBest: '{preset} rankar dem högst: nr {rank}.',
 		note: {
+			bestPreset: '',
 			smallSport:
 				'En av de mest dominanta i sin idrott, som har mindre räckvidd än de största idrotterna: med dina inställningar multipliceras poängen med ×{factor}.',
 			shortCareer: 'En exceptionell topp under en kort karriär ({years} år på elitnivå).',

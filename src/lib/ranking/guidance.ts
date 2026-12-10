@@ -22,13 +22,15 @@ export function presetRanks(data: Dataset, slug: string): Record<PresetId, numbe
 	return out;
 }
 
-export type GuidanceKind = 'smallSport' | 'shortCareer' | 'icon' | 'richSport';
+export type GuidanceKind = 'bestPreset' | 'smallSport' | 'shortCareer' | 'icon' | 'richSport';
 
 export interface Note {
 	kind: GuidanceKind;
 	/** The preset that shows the effect, and the athlete's rank under it. */
 	preset: PresetId;
 	rank: number;
+	/** The preset ranks the athlete highest of all presets ("ranks them highest"). */
+	best: boolean;
 	/** Values the text needs: the multiplier, years at the elite level, the decade. */
 	params: Record<string, string | number>;
 }
@@ -61,9 +63,13 @@ export function guidance(input: GuidanceInput): Note[] {
 	const s_ = a.scores;
 	const dominance = s.values.D;
 	const notes: Note[] = [];
+	// The preset that ranks the athlete highest (ties: the first in PRESETS), if it lifts them.
+	const candidates = PRESETS.map((p) => p.id).filter((id) => id !== activePreset);
+	const top = candidates.reduce((x, y) => (ranks[y] < ranks[x] ? y : x), candidates[0]);
+	const best = top && lifts(s.rank, ranks[top]) ? top : null;
 	const add = (kind: GuidanceKind, preset: PresetId, params: Note['params'] = {}) => {
 		if (activePreset !== preset && lifts(s.rank, ranks[preset]))
-			notes.push({ kind, preset, rank: ranks[preset], params });
+			notes.push({ kind, preset, rank: ranks[preset], best: preset === best, params });
 	};
 	const factor = s.factor.toFixed(2);
 	const years = (a.career.end ?? currentYear) - a.career.start;
@@ -78,5 +84,9 @@ export function guidance(input: GuidanceInput): Note[] {
 		add('icon', 'icons');
 	if (s.values.E >= 80 && settings.weights.E === 0) add('richSport', 'fame');
 
+	// Biggest lift first; when no note explains the best preset, say which it is, as a fact.
+	notes.sort((x, y) => x.rank - y.rank);
+	if (best && !notes.some((n) => n.preset === best))
+		notes.unshift({ kind: 'bestPreset', preset: best, rank: ranks[best], best: true, params: {} });
 	return notes.slice(0, MAX_NOTES);
 }

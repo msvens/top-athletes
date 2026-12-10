@@ -253,7 +253,9 @@ The owner wants new criteria raised proactively. Add them here with a one-line c
   factors count (others greyed out), and the rank at the visitor's settings next to the default.
 - **"Why this rank"** notes are generated too (`$lib/ranking/guidance.ts`): dominance held down by a
   small sport, a short career, an icon, a rich sport. Each points to a preset that ranks the
-  athlete clearly higher, never to one that would lower them (decided 2026-12-08), and "Rank by preset" lists the athlete's rank under every preset.
+  athlete clearly higher, never to one that would lower them (decided 2026-12-08). The notes lead
+  with the preset that ranks the athlete highest, named as a fact when no note explains it, and
+  the rest follow by how much their preset lifts (decided 2026-12-09), and "Rank by preset" lists the athlete's rank under every preset.
 - **Multi-event sports** (`multiEvent` in `sports.json`: athletics, swimming, boxing…) have wider
   peak caps, so the best ever in each event can sit at 90–95 (decided 2026-12-08).
 - **Longevity is relative to the sport's normal elite career** (rubric "Longevity"), and

@@ -5,7 +5,7 @@
 	import Flag from '$lib/components/Flag.svelte';
 	import Table from '$lib/components/ui/Table/Table.svelte';
 	import type { TableColumn } from '$lib/components/ui/Table/tableTypes';
-	import { bandLineAfter } from '$lib/ranking/explain';
+	import { bandLineAfter } from '$lib/ranking/bandLines';
 	import type { RankingRow } from '$lib/ranking/ranking';
 	import type { Countries, SportInfo } from '$lib/ranking/types';
 	import { format, getTranslation } from '$lib/translations';

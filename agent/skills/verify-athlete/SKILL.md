@@ -44,6 +44,9 @@ Read:
 3. **Check the summary:**
    - It follows the rubric: lever-neutral, about dominance only. It never names the sport's
      pool, reach, nations or money as what lifts or holds the athlete back.
+     **Check the story** (rubric "Career story"): every claim is in the article, the wording is
+     the writer's own (rewrite any sentence that follows the article closely), and it is
+     lever-neutral. Remove what the article doesn't support.
 4. **Fix small things** in place: a wrong number, a score a band too high, a rule broken. When you
    change an English text, **delete its `sv`** so it is translated again. Then run
    `pnpm data:check <slug>`.

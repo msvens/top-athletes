@@ -54,6 +54,36 @@ Rules:
 - Example: "23 Olympic golds, the most of any athlete, and world records across four strokes. No
   swimmer has come close to his peak in Beijing 2008."
 
+## Career story
+
+Every athlete has a `story`: their career in **our own words**, 120–200 words, shown on their page
+under "Career". The summary is the tl;dr; the story is the career a reader would want told. Research
+writes it in English; the translate step adds the Swedish.
+
+**Our words, Wikipedia's facts.** The athlete's English Wikipedia article is the source of facts,
+never of sentences. Read it, close it, then write. No sentence is copied or lightly reworded, and the
+order and framing are ours. Every fact must be confirmed by the article (or a source it cites):
+dates, scores, titles, records, opponents. If the article doesn't support a claim, leave it out.
+
+What it tells, in order, in plain prose (no lists, no headings):
+
+1. **The start:** where they came from and how they broke through.
+2. **The peak:** the titles, records and defining moments, with concrete details (the year, the
+   opponent, the margin) rather than adjectives.
+3. **Rivals and setbacks:** who pushed them, injuries, defeats, bans, comebacks.
+4. **The end:** how the career closed, or, for an active athlete, where it stands now (present
+   tense for active careers, past tense otherwise).
+
+Rules, as for the summary:
+
+- **Lever-neutral:** never the sport's player pool, reach, nations or money as what makes them
+  great, and no prize money or earnings (`pnpm data:check` flags such words).
+- **No rank positions** and no claims about this site's ranking ("ranks #3", "the greatest of all
+  time"). What others have called them is fine when the article says it ("named Sportsman of the
+  Century by the IOC").
+- **Plain language** for a general reader, 120–200 words (the check allows 110–220).
+- No private life beyond what shaped the career (a war, a ban, a serious illness).
+
 ## Athlete scores (0–100, each with a one-sentence rationale)
 
 Each rationale is **one short sentence (≤25 words)**. Research writes it in English; the translate

@@ -6,6 +6,7 @@ import {
 	lintLongevityBalance,
 	lintPeakScarcity,
 	peakCaps,
+	untranslated,
 	untranslatedSport
 } from './lint';
 import type { PersonSummary } from './wikidataParse';
@@ -163,6 +164,35 @@ describe('lintAgainstWikidata', () => {
 			expect.stringContaining('dying in 2020'),
 			expect.stringContaining('should be "Bertil"')
 		]);
+	});
+});
+
+describe('career story', () => {
+	const story = (en: string, sv?: string) => ({ ...good, story: { en, ...(sv && { sv }) } });
+	const text = (n: number, word = 'won') => Array.from({ length: n }, () => word).join(' ');
+
+	it('accepts a story of 110–220 words, and a file without one (for now)', () => {
+		expect(lintAthlete(story(text(150), text(170)))).toEqual([]);
+		expect(lintAthlete(good)).toEqual([]);
+	});
+
+	it('flags a story that is too short or too long, in either language', () => {
+		expect(lintAthlete(story(text(60)))).toEqual([
+			expect.stringContaining('story.en has 60 words')
+		]);
+		expect(lintAthlete(story(text(150), text(300)))).toEqual([
+			expect.stringContaining('story.sv has 300 words')
+		]);
+	});
+
+	it('keeps the story lever-neutral: no sport size or money, no rank positions', () => {
+		const reach = `${text(140)} in a sport with a huge global player pool`;
+		expect(lintAthlete(story(reach))[0]).toMatch(/story\.en mentions/);
+		expect(lintAthlete(story(`${text(140)} now ranked #3`))[0]).toMatch(/rank position/);
+	});
+
+	it('asks for the Swedish story like any other text', () => {
+		expect(untranslated(story(text(150)))).toEqual(['story']);
 	});
 });
 

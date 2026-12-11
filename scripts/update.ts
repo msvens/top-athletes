@@ -17,6 +17,10 @@
  *   --concurrency <n>   parallel skill runs (default 8)
  *   --recalibrate       calibrate every sport, not just those that gained athletes
  *   --sports <a,b>      limit --recalibrate and --rescore-longevity to these sport ids
+ *   --write-stories     write the career story for every athlete without one (rubric "Career
+ *                       story"; resumable: a missing story is the to-do list)
+ *   --verify-stories    fact-check every story not yet verified, in a separate run (resumable)
+ *   --only <a,b>        limit --write-stories and --verify-stories to these athlete slugs
  *   --expand-achievements  add achievements to every athlete with fewer than four (four to six,
  *                       from Wikipedia; resumable: the check is the to-do list)
  *   --rescore-longevity re-judge every athlete's longevity against the sport's normal elite career
@@ -78,6 +82,8 @@ const REVIEWED = join(DIR, 'reviewed-sports.json');
 /** sport:gender rows already done by --source-sports; delete the file to source everything again. */
 const SOURCED = join(DIR, 'sourced-sports.json');
 const RESCORED = join(DIR, 'rescored-longevity.json');
+/** Slugs whose current story verify-story has checked; writing a story removes its slug. */
+const VERIFIED_STORIES = join(DIR, 'verified-stories.json');
 
 /** Turn limits per skill: research and verify browse a lot; calibration only reads files. */
 const MAX_TURNS: Record<string, number> = {
@@ -87,12 +93,20 @@ const MAX_TURNS: Record<string, number> = {
 	'verify-athlete': 80,
 	'calibrate-sport': 60,
 	'expand-achievements': 120,
+	'write-story': 120,
+	'verify-story': 120,
 	// One Edit per athlete, and athletics has 70+.
 	'rescore-longevity': 200,
 	'rewrite-summary': 60,
 	'review-sport-values': 60,
 	translate: 60
 };
+
+/**
+ * Minutes before a run is stopped, where the default 15 is too short: a story run reads five
+ * Wikipedia articles closely, and slows down a lot when many run in parallel.
+ */
+const TIMEOUT_MINUTES: Record<string, number> = { 'write-story': 45, 'verify-story': 45 };
 
 /** Athletes per research/verify run: the rubric and anchors are read once per batch. */
 const BATCH = 5;
@@ -107,6 +121,9 @@ const { values: opt } = parseArgs({
 		recalibrate: { type: 'boolean', default: false },
 		'rescore-longevity': { type: 'boolean', default: false },
 		'expand-achievements': { type: 'boolean', default: false },
+		'write-stories': { type: 'boolean', default: false },
+		'verify-stories': { type: 'boolean', default: false },
+		only: { type: 'string' },
 		sports: { type: 'string' },
 		recheck: { type: 'boolean', default: false },
 		'source-sports': { type: 'boolean', default: false },
@@ -170,6 +187,7 @@ async function skill(name: string, args: string, model = opt.model): Promise<Run
 	const res = await runSkill(name, args, {
 		root: ROOT,
 		maxTurns: MAX_TURNS[name],
+		...(TIMEOUT_MINUTES[name] && { timeoutMs: TIMEOUT_MINUTES[name] * 60_000 }),
 		...(model && { model })
 	});
 	run.calls++;
@@ -487,6 +505,68 @@ async function translate() {
 	}
 }
 
+/**
+ * Athletes per story run: one Wikipedia article each, read closely and often in several fetches,
+ * so small batches; a slow or retried run then loses little.
+ */
+const STORY_BATCH = 2;
+
+/** The athletes --only names, or all. */
+function onlySlugs(slugs: string[]): string[] {
+	const only = opt.only?.split(',');
+	return only ? slugs.filter((s) => only.includes(s)) : slugs;
+}
+
+/** Write a career story for every athlete without one (rubric "Career story"). */
+async function writeStories() {
+	const todo = onlySlugs(
+		loadDataset()
+			.athletes.map((a) => a.athlete)
+			.filter((a) => !a.story)
+			.map((a) => a.slug)
+			.sort()
+	);
+	if (todo.length === 0) return;
+	console.log(`write stories: ${todo.length} athletes in batches of ${STORY_BATCH}`);
+	if (dryRun) return;
+	await pool(chunk(todo, STORY_BATCH), async (slugs) => {
+		const res = await skill('write-story', slugs.join(' '));
+		if (parseResult(res.text)?.status !== 'written')
+			run.failures.push(`write-story ${slugs.join(' ')}`);
+		// A new story needs checking again.
+		const verified = new Set(readJson<string[]>(VERIFIED_STORIES, []));
+		for (const s of slugs) verified.delete(s);
+		writeJson(VERIFIED_STORIES, [...verified]);
+	});
+}
+
+/**
+ * Fact-check every story not yet verified, in runs separate from the writer's (resumable: the
+ * verified slugs are recorded).
+ */
+async function verifyStories() {
+	const verified = new Set(readJson<string[]>(VERIFIED_STORIES, []));
+	const todo = onlySlugs(
+		loadDataset()
+			.athletes.map((a) => a.athlete)
+			.filter((a) => a.story && !verified.has(a.slug))
+			.map((a) => a.slug)
+			.sort()
+	);
+	if (todo.length === 0) return;
+	console.log(`verify stories: ${todo.length} athletes in batches of ${STORY_BATCH}`);
+	if (dryRun) return;
+	await pool(chunk(todo, STORY_BATCH), async (slugs) => {
+		const res = await skill('verify-story', slugs.join(' '));
+		if (parseResult(res.text)?.status !== 'verified') {
+			run.failures.push(`verify-story ${slugs.join(' ')}`);
+			return;
+		}
+		for (const s of slugs) verified.add(s);
+		writeJson(VERIFIED_STORIES, [...verified]);
+	});
+}
+
 /** Athletes per expand-achievements run: one Wikipedia article each. */
 const EXPAND_BATCH = 10;
 
@@ -585,6 +665,8 @@ if (opt.recheck) await recheck();
 if (opt['rewrite-texts']) await rewriteTexts();
 if (opt['rescore-longevity']) await rescoreLongevity();
 if (opt['expand-achievements']) await expandAchievements();
+if (opt['write-stories']) await writeStories();
+if (opt['verify-stories']) await verifyStories();
 
 const newlyVerified = queue.filter((q) => q.status === 'verified' && !verifiedBefore.has(q.slug));
 await calibrate(

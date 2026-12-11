@@ -65,6 +65,8 @@ Read the contract:
    - The scores `peak`, `longevity`, `fieldDepth` and `culturalImpact`, placed in the rubric bands
      and calibrated against the anchors. Each gets a rationale of **one short sentence
      (≤25 words)**. Use the full bands: most athletes here are great but not the greatest.
+   - `story`: the career in your own words, 120–200 words, following the rubric's "Career
+     story" rules: facts from the article, never its sentences.
    - `summary`: follow the rubric's Summary rules exactly (≤35 words): lever-neutral, about
      dominance only, never the sport's pool, reach or money.
    - `researched`: today's date.

@@ -32,6 +32,7 @@ const estimates = data.sports.flatMap((s) =>
 	)
 );
 const noPhoto = athletes.filter((a) => !a.image).map((a) => a.slug);
+const noStory = athletes.filter((a) => !a.story).length;
 const scarcity = lintPeakScarcity(
 	athletes,
 	new Set(data.sports.filter((s) => s.multiEvent).map((s) => s.id))
@@ -52,6 +53,7 @@ console.log(
 		...rows,
 		'',
 		`Sport values still estimates: ${estimates.length}${estimates.length ? ` (${estimates.slice(0, 8).join(', ')}${estimates.length > 8 ? ', …' : ''})` : ''}`,
+		`Without a career story: ${noStory}`,
 		`Without a photo: ${noPhoto.length}${noPhoto.length ? ` (${noPhoto.join(', ')})` : ''}`,
 		`Peak scarcity problems: ${scarcity.length}${scarcity.length ? `\n${scarcity.map((p) => `  - ${p.slice(0, 140)}`).join('\n')}` : ''}`,
 		`Longevity balance problems: ${longevity.length}${longevity.length ? `\n${longevity.map((p) => `  - ${p.slice(0, 90)}`).join('\n')}` : ''}`,

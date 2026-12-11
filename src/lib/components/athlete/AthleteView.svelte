@@ -1,5 +1,6 @@
 <script lang="ts">
 	/** Everything we have on one athlete. The route fetches the data; this only lays it out. */
+	import { ChevronRight, Icon } from 'svelte-hero-icons';
 	import PageHead from '$lib/components/layout/PageHead.svelte';
 	import AthletePhoto from '$lib/components/AthletePhoto.svelte';
 	import Flag from '$lib/components/Flag.svelte';
@@ -155,6 +156,28 @@
 	</header>
 
 	<p class="mt-6 text-neutral-800 dark:text-neutral-200">{localize(a.summary, lang)}</p>
+
+	{#if a.story}
+		<!-- The career in our own words (rubric "Career story"), folded by default; paragraphs are
+		split by blank lines. -->
+		<details class="group mt-6">
+			<summary
+				class="flex cursor-pointer list-none items-center gap-1 [&::-webkit-details-marker]:hidden"
+			>
+				<Icon
+					src={ChevronRight}
+					class="h-4 w-4 shrink-0 transition-transform group-open:rotate-90"
+					aria-hidden="true"
+				/>
+				<h2 class="font-semibold">{t.athlete.story}</h2>
+			</summary>
+			<div class="mt-2 space-y-3 text-sm text-neutral-700 sm:text-base dark:text-neutral-300">
+				{#each localize(a.story, lang).split(/\n\s*\n/) as paragraph, i (i)}
+					<p>{paragraph}</p>
+				{/each}
+			</div>
+		</details>
+	{/if}
 
 	<!-- Generated from the numbers and the visitor's settings, never written by hand. -->
 	<section class="mt-6">

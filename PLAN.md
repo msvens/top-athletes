@@ -194,7 +194,14 @@ find → score missing sports → research → verify → calibrate → translat
 
 - **Skills are prompts, not selection code.** They live in `agent/skills/` (a Claude Code
   plugin): `find-athletes`, `research-athlete`, `verify-athlete`, `score-sport`,
-  `calibrate-sport`, `translate`. All of them treat `data/rubric.md` as the contract.
+  `calibrate-sport`, `translate`, and for one-off passes `write-story`, `verify-story`,
+  `expand-achievements`, `rescore-longevity`. All of them treat `data/rubric.md` as the contract.
+- **Career stories** (`story`, 120–200 words, shown as "Career" on the athlete page): written in
+  our own words from the English Wikipedia article (facts only, never its sentences) by
+  `write-story`, then fact-checked against the article by an independent `verify-story` run that
+  corrects or removes anything unsupported (60% of the first 500 got at least one fix). Batches of
+  2 with a 45-minute timeout; `research/verified-stories.json` tracks what has been checked, and a
+  rewrite clears it. New athletes get their story from `research-athlete`.
 - **Fast by design:** research and verify work in English only, from the model's own knowledge
   with one Wikipedia check, and drop a doubtful athlete rather than dig. Each call handles a batch
   of 5 athletes, and up to 8 calls run in parallel. A separate `translate` step adds the Swedish
@@ -220,7 +227,8 @@ find → score missing sports → research → verify → calibrate → translat
   `log.jsonl`, `runs/`). An interrupted run continues where it stopped. Rejected names are never
   proposed again.
 - **Options:** `--target 500`, `--limit n`, `--concurrency 8`, `--refresh-active` (re-research
-  active athletes after six months), `--no-find`, `--model`, `--translate-model sonnet`,
+  active athletes after six months), `--write-stories`, `--verify-stories`, `--only <slug,…>`,
+  `--no-find`, `--model`, `--translate-model sonnet`,
   `--dry-run`.
 - **Scripts:**
   - `data:wikidata` (lookup with IOC codes and a slug)

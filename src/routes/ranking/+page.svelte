@@ -5,7 +5,6 @@
 	import { page } from '$app/state';
 	import type { Snapshot } from '@sveltejs/kit';
 	import PageHead from '$lib/components/layout/PageHead.svelte';
-	import RankingBands from '$lib/components/ranking/RankingBands.svelte';
 	import RankingFilters from '$lib/components/ranking/RankingFilters.svelte';
 	import RankingTable from '$lib/components/ranking/RankingTable.svelte';
 	import SearchField from '$lib/components/ui/SearchField.svelte';
@@ -103,14 +102,6 @@
 				<li>{format(point, balance)}</li>
 			{/each}
 		</ul>
-		<h2 class="mt-4 font-medium text-neutral-800 dark:text-neutral-200">
-			{t.explain.bandsHeading}
-		</h2>
-		<div class="mt-2 text-neutral-600 dark:text-neutral-400">
-			{#if data}
-				<RankingBands {rows} settings={settings.current} sports={data.sports} />
-			{/if}
-		</div>
 		<p class="mt-3">
 			<a href="/method" class="underline hover:no-underline">{t.explain.readMore}</a>
 		</p>

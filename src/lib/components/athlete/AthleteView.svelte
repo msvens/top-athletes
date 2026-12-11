@@ -156,6 +156,18 @@
 
 	<p class="mt-6 text-neutral-800 dark:text-neutral-200">{localize(a.summary, lang)}</p>
 
+	{#if a.story}
+		<!-- The career in our own words (rubric "Career story"); paragraphs are split by blank lines. -->
+		<section class="mt-6">
+			<h2 class="font-semibold">{t.athlete.story}</h2>
+			<div class="mt-2 space-y-3 text-sm text-neutral-700 sm:text-base dark:text-neutral-300">
+				{#each localize(a.story, lang).split(/\n\s*\n/) as paragraph, i (i)}
+					<p>{paragraph}</p>
+				{/each}
+			</div>
+		</section>
+	{/if}
+
 	<!-- Generated from the numbers and the visitor's settings, never written by hand. -->
 	<section class="mt-6">
 		{#if notes.length}

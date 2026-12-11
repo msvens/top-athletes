@@ -18,10 +18,16 @@ export const RATIONALE_MAX_WORDS = 30;
 const MONEY_WORDS = /\b(money|prize|paid|pays?|earn\w*|salar\w*|lucrative|commercial\w*|purse)\b/i;
 const REACH_WORDS = /\b(player pool|pool|reach|nations|niche|regional|global\w*|TV|television)\b/i;
 
-export function sportFactorWord(text: string, field: 'summary' | 'fieldDepth'): string | null {
-	const m = MONEY_WORDS.exec(text) ?? (field === 'summary' ? REACH_WORDS.exec(text) : null);
+export function sportFactorWord(
+	text: string,
+	field: 'summary' | 'story' | 'fieldDepth'
+): string | null {
+	const m = MONEY_WORDS.exec(text) ?? (field === 'fieldDepth' ? null : REACH_WORDS.exec(text));
 	return m ? m[0] : null;
 }
+
+/** The career story's length in words (rubric "Career story"); Swedish runs a little longer. */
+export const STORY_WORDS = { min: 110, max: 220 };
 
 export const CAREER_MAX_YEARS = 25;
 /** Youngest plausible start and oldest plausible end of an elite career, by birth year. */
@@ -35,6 +41,7 @@ type Text = { en: string; sv?: string };
 export function athleteTexts(a: Athlete): [string, Text][] {
 	return [
 		['summary', a.summary],
+		...(a.story ? [['story', a.story] as [string, Text]] : []),
 		...(a.discipline ? [['discipline', a.discipline] as [string, Text]] : []),
 		...(a.career.note ? [['career.note', a.career.note] as [string, Text]] : []),
 		...Object.entries(a.scores).map(
@@ -90,6 +97,26 @@ export function lintAthlete(a: Athlete, now = new Date().getFullYear()): string[
 		problems.push(
 			`summary.en mentions "${summaryWord}": summaries are lever-neutral, about the athlete's dominance only, never the sport's pool, reach or money (rubric "Summary")`
 		);
+	}
+	if (a.story) {
+		for (const lang of ['en', 'sv'] as const) {
+			const text = a.story[lang];
+			if (text === undefined) continue;
+			const n = words(text);
+			if (n < STORY_WORDS.min || n > STORY_WORDS.max)
+				problems.push(
+					`story.${lang} has ${n} words; keep it ${STORY_WORDS.min}–${STORY_WORDS.max} (rubric "Career story")`
+				);
+			if (/#\s?\d|\brank(ed|s)?\s+(no\.?\s*)?\d/i.test(text))
+				problems.push(
+					`story.${lang} mentions a rank position; the ranking moves (rubric "Career story")`
+				);
+		}
+		const storyWord = sportFactorWord(a.story.en, 'story');
+		if (storyWord)
+			problems.push(
+				`story.en mentions "${storyWord}": the story is lever-neutral, never the sport's pool, reach or money (rubric "Career story")`
+			);
 	}
 	const depthWord = sportFactorWord(a.scores.fieldDepth.rationale.en, 'fieldDepth');
 	if (depthWord) {

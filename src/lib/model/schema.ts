@@ -98,9 +98,13 @@ export const Athlete = z
 		id: z.string().regex(/^Q\d+$/),
 		slug,
 		name: z.string().min(1),
-		/** Why this athlete ranks where they do: what they did, and how the sport's pool, reach,
-		 * money and era place them (see data/rubric.md "Summary"). Shown in the ranking list. */
+		/** The tl;dr: what the athlete did relative to their rivals, lever-neutral (rubric
+		 * "Summary"). */
 		summary: Text,
+		/** The career in our own words, 120–200 words, every fact confirmed by the athlete's
+		 * Wikipedia article, lever-neutral (rubric "Career story"). Optional until every athlete
+		 * has one. */
+		story: Text.optional(),
 		sport: slug,
 		discipline: Text.optional(),
 		gender: z.enum(GENDERS),

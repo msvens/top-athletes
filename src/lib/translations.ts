@@ -229,6 +229,8 @@ export interface Translations {
 		/** `{sport}`, `{factor}` (e.g. ×0.89). */
 		factorLine: string;
 		notCounted: string;
+		/** Heading of the career story. */
+		story: string;
 		achievements: string;
 		source: string;
 		wikipedia: string;
@@ -540,6 +542,7 @@ const en: Translations = {
 		},
 		factorLine: "At your settings, {sport} multiplies the athlete's score by {factor}.",
 		notCounted: 'not counted at your settings',
+		story: 'Career',
 		achievements: 'Achievements',
 		source: 'source',
 		wikipedia: 'Wikipedia',
@@ -857,6 +860,7 @@ const sv: Translations = {
 		},
 		factorLine: 'Med dina inställningar multiplicerar {sport} idrottarens poäng med {factor}.',
 		notCounted: 'räknas inte med dina inställningar',
+		story: 'Karriär',
 		achievements: 'Meriter',
 		source: 'källa',
 		wikipedia: 'Wikipedia',

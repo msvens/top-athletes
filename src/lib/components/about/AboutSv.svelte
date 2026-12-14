@@ -34,8 +34,9 @@
 			märkta som källbelagda eller uppskattade på varje idrotts sida.
 		</p>
 		<p class="mt-3">
-			Det betyder att fel kan förekomma. Hittar du ett, rapportera det gärna som ett
-			<Link href="https://github.com/msvens/top-athletes/issues">issue på GitHub</Link>.
+			Det betyder att fel kan förekomma. Hittar du ett, berätta gärna på
+			<Link href="/feedback">sidan för synpunkter</Link> (du behöver logga in), eller rapportera det som
+			ett <Link href="https://github.com/msvens/top-athletes/issues">issue på GitHub</Link>.
 		</p>
 	</div>
 

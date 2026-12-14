@@ -34,7 +34,8 @@
 			or estimated on each sport's page.
 		</p>
 		<p class="mt-3">
-			That means mistakes are possible. If you find one, please report it as an
+			That means mistakes are possible. If you find one, please tell us on the
+			<Link href="/feedback">feedback page</Link> (it needs you to sign in), or report it as an
 			<Link href="https://github.com/msvens/top-athletes/issues">issue on GitHub</Link>.
 		</p>
 	</div>

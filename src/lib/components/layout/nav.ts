@@ -4,7 +4,15 @@
  * constants because the labels are translated and the theme and language buttons flip with the
  * current state; the layout calls them inside `$derived`.
  */
-import { Calendar, GlobeEuropeAfrica, ListBullet, Moon, Sun, Trophy } from 'svelte-hero-icons';
+import {
+	Calendar,
+	GlobeEuropeAfrica,
+	ListBullet,
+	Moon,
+	Sun,
+	Trophy,
+	UserCircle
+} from 'svelte-hero-icons';
 import type { Language } from '$lib/i18n';
 import type { Theme } from '$lib/stores/theme.svelte';
 import { LIST_SIZE } from '$lib/model/listSize';
@@ -70,4 +78,17 @@ export function iconActions(
 			onClick: onToggleLanguage
 		}
 	];
+}
+
+/**
+ * The account button, after theme and language: "Sign in" when signed out, the account page when
+ * signed in. One icon either way, so the phone row keeps its width.
+ */
+export function accountAction(
+	language: Language,
+	signedIn: boolean,
+	onClick: () => void
+): NavIconAction {
+	const t = getTranslation(language).navbar;
+	return { id: 'account', icon: UserCircle, label: signedIn ? t.account : t.signIn, onClick };
 }

@@ -14,9 +14,11 @@
 </script>
 
 <footer class="w-full">
-	<div class="mx-auto flex max-w-7xl items-center justify-center px-4 py-6">
+	<div class="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-y-2 px-4 py-6">
 		<Link href="/about" color="gray" underline="never" class={linkClass}>{t.about}</Link>
 		<Link href="/method" color="gray" underline="never" class={linkClass}>{t.method}</Link>
+		<Link href="/feedback" color="gray" underline="never" class={linkClass}>{t.feedback}</Link>
+		<Link href="/privacy" color="gray" underline="never" class={linkClass}>{t.privacy}</Link>
 		<Link
 			href="https://github.com/msvens/top-athletes"
 			color="gray"

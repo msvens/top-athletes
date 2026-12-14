@@ -1,6 +1,6 @@
 import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'vitest/config';
-import adapter from '@sveltejs/adapter-static';
+import adapter from '@sveltejs/adapter-node';
 import { sveltekit } from '@sveltejs/kit/vite';
 import { svelteTesting } from '@testing-library/svelte/vite';
 import { readdirSync } from 'node:fs';
@@ -22,9 +22,15 @@ export default defineConfig({
 				runes: ({ filename }) =>
 					filename.split(/[/\\]/).includes('node_modules') ? undefined : true
 			},
-			// A client-only SPA like msvens/chess and mphotos-svelte: one shell served for every
-			// path, data fetched from /data/ at runtime (see `pnpm data:export`).
-			adapter: adapter({ fallback: 'index.html' })
+			// A Node server, but the pages are still a client-only SPA (`ssr = false` in the root
+			// layout): the ranking data is static (/data/, see `pnpm data:export`) and computed
+			// in the browser. The server only handles sign-in, /api and /admin (DEPLOY.md).
+			adapter: adapter(),
+			experimental: {
+				// Env vars are declared in src/env.ts and imported from $app/env/private, so
+				// their types don't depend on the local .env or shell (as in msvens/cv).
+				explicitEnvironmentVariables: true
+			}
 		}),
 		// Renders Svelte components into jsdom for @testing-library/svelte tests
 		// (resolve.conditions tweak + auto-cleanup between tests). Test-only.

@@ -6,7 +6,9 @@
 	import TunePanel from '$lib/components/ranking/TunePanel.svelte';
 	import { matchingPreset } from '$lib/model/presets';
 	import { tune } from '$lib/stores/tune.svelte';
-	import { brand, centerItems, iconActions } from '$lib/components/layout/nav';
+	import { goto } from '$app/navigation';
+	import { accountAction, brand, centerItems, iconActions } from '$lib/components/layout/nav';
+	import { session } from '$lib/stores/session.svelte';
 	import { getTranslation } from '$lib/translations';
 	import { dataset } from '$lib/stores/dataset.svelte';
 	import { initLanguage, language } from '$lib/stores/language.svelte';
@@ -24,6 +26,7 @@
 	onMount(() => {
 		initTheme();
 		dataset.load();
+		session.load();
 	});
 
 	// Theme effects run after initTheme, so this never clears the class the pre-paint script in
@@ -47,9 +50,12 @@
 	// buttons show the state they would switch to.
 	const t = $derived(getTranslation(language.current).navbar);
 	const items = $derived(centerItems(language.current));
-	const actions = $derived(
-		iconActions(language.current, theme.current, theme.toggle, language.toggle)
-	);
+	const actions = $derived([
+		...iconActions(language.current, theme.current, theme.toggle, language.toggle),
+		accountAction(language.current, !!session.user, () =>
+			goto(session.user ? '/account' : '/signin')
+		)
+	]);
 	// The navbar always names the ranking every page follows: Balanced, another preset or Custom.
 	const controls = $derived(getTranslation(language.current).controls);
 	const tuneItem = $derived.by(() => {

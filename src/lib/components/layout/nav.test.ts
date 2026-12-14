@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
 import { Moon, Sun } from 'svelte-hero-icons';
-import { brand, centerItems, iconActions, isActiveRoute } from './nav';
+import { accountAction, brand, centerItems, iconActions, isActiveRoute } from './nav';
 
 describe('isActiveRoute', () => {
 	it('matches the section and paths below it', () => {
@@ -60,5 +60,12 @@ describe('iconActions', () => {
 		lang.onClick();
 		expect(onTheme).toHaveBeenCalledOnce();
 		expect(onLanguage).toHaveBeenCalledOnce();
+	});
+});
+
+describe('accountAction', () => {
+	it('says sign in when signed out and names the account when signed in', () => {
+		expect(accountAction('en', false, vi.fn()).label).toBe('Sign in');
+		expect(accountAction('sv', true, vi.fn()).label).toBe('Ditt konto');
 	});
 });

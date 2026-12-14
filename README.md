@@ -17,24 +17,28 @@ See [PLAN.md](PLAN.md) for decisions and what's next, and
 
 ## Stack
 
-- **Framework:** SvelteKit 2 + Svelte 5 (runes), TypeScript, a client-only SPA built with
-  `adapter-static`
+- **Framework:** SvelteKit 2 + Svelte 5 (runes), TypeScript. The pages are a client-only SPA,
+  served by `adapter-node`
+- **Accounts:** Better Auth (Google or an emailed code) and Postgres via Drizzle, only for
+  visitors' feedback and its moderation
 - **Styling:** Tailwind CSS v4
-- **Data:** JSON files in this repo, with no database. Researched by an unattended Claude Code
-  pipeline and validated by scripts.
+- **Data:** JSON files in this repo, never in the database. Researched by an unattended Claude
+  Code pipeline and validated by scripts.
 - **Images:** Wikimedia Commons, self-hosted with attribution
 - **Testing:** Vitest + Testing Library
 - **CI:** GitHub Actions (type check, lint, test, build)
 
 ## Development
 
-Requires Node 24 and pnpm 11.
+Requires Node 24, pnpm 11 and a local Postgres.
 
 ```sh
 pnpm install
-pnpm dev        # http://localhost:3005
-pnpm check      # type check + lint + test + build
-pnpm build      # static site in build/
+createdb top_athletes
+cp .env.example .env   # fill in BETTER_AUTH_SECRET and placeholders, see the comments
+pnpm db:migrate
+pnpm dev        # http://localhost:3005; sign-in codes are printed in this terminal
+pnpm check      # type check + lint + test + build (tests use an in-memory Postgres)
 ```
 
 ## Updating the data
@@ -60,16 +64,8 @@ ignored on purpose). It leaves its changes in the working tree; review them with
 
 ## Deploying
 
-`pnpm build` writes a static SPA to `build/` (the data it fetches is in `build/data/`); serve it
-with nginx, answering every path with the app:
-
-```nginx
-root /path/to/build;
-location / { try_files $uri $uri/ /index.html; }
-gzip on;
-gzip_types text/css application/javascript application/json image/svg+xml application/xml;
-location /_app/immutable/ { expires 1y; add_header Cache-Control "public, immutable"; }
-```
+A Node server plus a Postgres database; [DEPLOY.md](DEPLOY.md) lists everything it needs (environment,
+migrations, reverse proxy, the one-time Google setup).
 
 Language and theme are browser preferences, so every URL is the same for every visitor.
 

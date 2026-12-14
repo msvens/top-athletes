@@ -2,6 +2,7 @@ import type { Language } from '$lib/i18n';
 import type { PresetId } from '$lib/model/presets';
 import type { Dimension } from '$lib/model/score';
 import type { GuidanceKind } from '$lib/ranking/guidance';
+import type { FeedbackKind, FeedbackStatus } from '$lib/model/feedback';
 
 interface Control {
 	label: string;
@@ -30,6 +31,8 @@ export interface Translations {
 		english: string;
 		menu: string;
 		closeMenu: string;
+		signIn: string;
+		account: string;
 	};
 	home: {
 		heading: string;
@@ -98,6 +101,8 @@ export interface Translations {
 		about: string;
 		method: string;
 		github: string;
+		feedback: string;
+		privacy: string;
 	};
 	list: {
 		up: string;
@@ -231,6 +236,115 @@ export interface Translations {
 		wikipedia: string;
 		photo: string;
 		researched: string;
+		/** The feedback link in the athlete page's footer. */
+		report: string;
+	};
+	signin: {
+		title: string;
+		intro: string;
+		google: string;
+		or: string;
+		email: string;
+		sendCode: string;
+		sending: string;
+		/** `{email}`. */
+		codeSent: string;
+		code: string;
+		verify: string;
+		otherEmail: string;
+		wrongCode: string;
+		sendFailed: string;
+		tooMany: string;
+		locked: string;
+		blocked: string;
+		failed: string;
+		privacy: string;
+	};
+	feedback: {
+		title: string;
+		/** `{name}`: the athlete. */
+		titleAthlete: string;
+		intro: string;
+		kind: string;
+		kinds: Record<FeedbackKind, string>;
+		body: string;
+		placeholder: string;
+		send: string;
+		sending: string;
+		sent: string;
+		another: string;
+		signInFirst: string;
+		failed: string;
+		limit: string;
+		/** Under the ranking table. */
+		missingAthlete: string;
+	};
+	account: {
+		title: string;
+		/** `{email}`. */
+		signedInAs: string;
+		mine: string;
+		none: string;
+		/** `{name}`: the athlete the report is about. */
+		about: string;
+		status: Record<FeedbackStatus, string>;
+		signOut: string;
+		admin: string;
+		deleteHeading: string;
+		deleteText: string;
+		delete: string;
+		deleteConfirm: string;
+		deleteYes: string;
+		cancel: string;
+		deleted: string;
+		failed: string;
+	};
+	privacy: {
+		title: string;
+		description: string;
+	};
+	/** The owner's moderation pages. */
+	admin: {
+		title: string;
+		feedback: string;
+		users: string;
+		mail: string;
+		allOpen: string;
+		allKinds: string;
+		filter: string;
+		includeBanned: string;
+		none: string;
+		/** `{name}`, `{email}`. */
+		by: string;
+		banned: string;
+		note: string;
+		save: string;
+		hide: string;
+		delete: string;
+		ban: string;
+		banUser: string;
+		banReason: string;
+		unban: string;
+		reports: string;
+		joined: string;
+		deleteUser: string;
+		/** `{name}`. */
+		confirmDeleteUser: string;
+		confirm: string;
+		cancel: string;
+		done: string;
+		mailIntro: string;
+		/** `{email}`, `{date}`. */
+		connectedAs: string;
+		notConnected: string;
+		connect: string;
+		reconnect: string;
+		disconnect: string;
+		test: string;
+		/** `{email}`. */
+		testSent: string;
+		connected: string;
+		problems: { denied: string; state: string; failed: string };
 	};
 }
 
@@ -257,7 +371,9 @@ const en: Translations = {
 		swedish: 'Svenska',
 		english: 'English',
 		menu: 'Menu',
-		closeMenu: 'Close menu'
+		closeMenu: 'Close menu',
+		signIn: 'Sign in',
+		account: 'Your account'
 	},
 	front: {
 		title: 'Who is the greatest athlete of all time?',
@@ -394,7 +510,9 @@ const en: Translations = {
 	footer: {
 		about: 'About',
 		method: 'How it works',
-		github: 'GitHub'
+		github: 'GitHub',
+		feedback: 'Feedback',
+		privacy: 'Privacy'
 	},
 	list: {
 		up: 'Up {n} from Balanced',
@@ -532,7 +650,124 @@ const en: Translations = {
 		source: 'source',
 		wikipedia: 'Wikipedia',
 		photo: 'Photo: {author}, {license}',
-		researched: 'Researched {date}'
+		researched: 'Researched {date}',
+		report: 'Report an error or suggest a change'
+	},
+	signin: {
+		title: 'Sign in',
+		intro:
+			'Sign in to report errors, missing athletes or anything else about the ranking. We only use your email to keep track of what you sent.',
+		google: 'Continue with Google',
+		or: 'or get a code by email',
+		email: 'Email',
+		sendCode: 'Send code',
+		sending: 'Sending…',
+		codeSent: 'We sent a six-digit code to {email}. It is valid for 10 minutes.',
+		code: 'Code',
+		verify: 'Sign in',
+		otherEmail: 'Use another email',
+		wrongCode: "That code didn't work. Check it, or ask for a new one.",
+		sendFailed: "We couldn't send the code right now. Try again later, or sign in with Google.",
+		tooMany: 'Too many attempts. Wait a minute and try again.',
+		locked: 'Too many wrong codes. Ask for a new one.',
+		blocked: 'This account has been blocked.',
+		failed: 'Something went wrong. Try again.',
+		privacy: 'What we store and why'
+	},
+	feedback: {
+		title: 'Feedback',
+		titleAthlete: 'Feedback on {name}',
+		intro:
+			'Spotted an error, a missing athlete or a placement that looks wrong? Tell us. Every report is read and checked against the sources before anything changes.',
+		kind: 'What is it about?',
+		kinds: {
+			'missing-athlete': 'A missing athlete',
+			'fact-error': 'An error in the facts or the story',
+			placement: 'A placement that looks wrong',
+			dimension: 'Something the ranking should take into account',
+			other: 'Something else'
+		},
+		body: 'Your report',
+		placeholder: 'What is wrong, and where can it be checked?',
+		send: 'Send',
+		sending: 'Sending…',
+		sent: 'Thanks! You can follow your report on your account page.',
+		another: 'Send another',
+		signInFirst: 'Sign in to send feedback',
+		failed: "Your report couldn't be sent. Try again.",
+		limit: "That's the most reports one person can send in a day. Thanks for all the help!",
+		missingAthlete: 'Missing an athlete? Tell us'
+	},
+	account: {
+		title: 'Your account',
+		signedInAs: 'Signed in as {email}',
+		mine: 'Your reports',
+		none: "You haven't sent anything yet.",
+		about: 'About {name}',
+		status: {
+			new: 'Received',
+			accepted: 'Accepted',
+			rejected: 'Not changed',
+			done: 'Done',
+			hidden: 'Removed'
+		},
+		signOut: 'Sign out',
+		admin: 'Admin',
+		deleteHeading: 'Delete your account',
+		deleteText: 'This deletes your account and everything you have sent. It cannot be undone.',
+		delete: 'Delete my account',
+		deleteConfirm: 'Delete your account and all your reports for good?',
+		deleteYes: 'Yes, delete',
+		cancel: 'Cancel',
+		deleted: 'Your account has been deleted.',
+		failed: 'Something went wrong. Try again.'
+	},
+	privacy: {
+		title: 'Privacy',
+		description: 'What Top Athletes stores about you when you sign in, why, and how to delete it.'
+	},
+	admin: {
+		title: 'Admin',
+		feedback: 'Feedback',
+		users: 'Users',
+		mail: 'Email',
+		allOpen: 'All but hidden',
+		allKinds: 'All kinds',
+		filter: 'Filter',
+		includeBanned: 'Include banned users',
+		none: 'Nothing here.',
+		by: '{name} ({email})',
+		banned: 'banned',
+		note: 'Note (shown to the author)',
+		save: 'Save',
+		hide: 'Hide',
+		delete: 'Delete',
+		ban: 'Ban author',
+		banUser: 'Ban',
+		banReason: 'Reason',
+		unban: 'Unban',
+		reports: 'Reports',
+		joined: 'Joined',
+		deleteUser: 'Delete user',
+		confirmDeleteUser: 'Delete {name} and all their reports for good?',
+		confirm: 'Yes, delete',
+		cancel: 'Cancel',
+		done: 'Done.',
+		mailIntro:
+			'Sign-in codes are sent through a Gmail account connected here. Until one is, they are only written to the server log.',
+		connectedAs: 'Sending as {email}, connected {date}.',
+		notConnected: 'No sender connected: codes go to the server log only.',
+		connect: 'Connect a Gmail account',
+		reconnect: 'Reconnect',
+		disconnect: 'Disconnect',
+		test: 'Send a test email to me',
+		testSent: 'Test email sent to {email}.',
+		connected: 'Connected.',
+		problems: {
+			denied: 'Google was not given permission.',
+			state: 'The answer from Google did not match. Try again.',
+			failed: 'Connecting failed (see the server log). Make sure "send email" is allowed.'
+		}
 	}
 };
 
@@ -559,7 +794,9 @@ const sv: Translations = {
 		swedish: 'Svenska',
 		english: 'English',
 		menu: 'Meny',
-		closeMenu: 'Stäng menyn'
+		closeMenu: 'Stäng menyn',
+		signIn: 'Logga in',
+		account: 'Ditt konto'
 	},
 	front: {
 		title: 'Vem är tidernas största idrottare?',
@@ -700,7 +937,9 @@ const sv: Translations = {
 	footer: {
 		about: 'Om',
 		method: 'Så fungerar det',
-		github: 'GitHub'
+		github: 'GitHub',
+		feedback: 'Synpunkter',
+		privacy: 'Integritet'
 	},
 	list: {
 		up: 'Upp {n} jämfört med Balanserad',
@@ -840,7 +1079,126 @@ const sv: Translations = {
 		source: 'källa',
 		wikipedia: 'Wikipedia',
 		photo: 'Foto: {author}, {license}',
-		researched: 'Researchad {date}'
+		researched: 'Researchad {date}',
+		report: 'Rapportera ett fel eller föreslå en ändring'
+	},
+	signin: {
+		title: 'Logga in',
+		intro:
+			'Logga in för att rapportera fel, idrottare som saknas eller annat om rankningen. Vi använder bara din e-post för att hålla reda på vad du har skickat.',
+		google: 'Fortsätt med Google',
+		or: 'eller få en kod via e-post',
+		email: 'E-post',
+		sendCode: 'Skicka kod',
+		sending: 'Skickar…',
+		codeSent: 'Vi har skickat en sexsiffrig kod till {email}. Den gäller i 10 minuter.',
+		code: 'Kod',
+		verify: 'Logga in',
+		otherEmail: 'Använd en annan e-post',
+		wrongCode: 'Koden fungerade inte. Kontrollera den, eller be om en ny.',
+		sendFailed:
+			'Vi kunde inte skicka koden just nu. Försök igen senare, eller logga in med Google.',
+		tooMany: 'För många försök. Vänta en minut och försök igen.',
+		locked: 'För många felaktiga koder. Be om en ny.',
+		blocked: 'Det här kontot har stängts av.',
+		failed: 'Något gick fel. Försök igen.',
+		privacy: 'Vad vi sparar och varför'
+	},
+	feedback: {
+		title: 'Synpunkter',
+		titleAthlete: 'Synpunkter på {name}',
+		intro:
+			'Har du hittat ett fel, en idrottare som saknas eller en placering som verkar fel? Berätta. Varje rapport läses och kontrolleras mot källorna innan något ändras.',
+		kind: 'Vad gäller det?',
+		kinds: {
+			'missing-athlete': 'En idrottare som saknas',
+			'fact-error': 'Ett fel i fakta eller karriärtexten',
+			placement: 'En placering som verkar fel',
+			dimension: 'Något som rankningen borde ta hänsyn till',
+			other: 'Något annat'
+		},
+		body: 'Din rapport',
+		placeholder: 'Vad är fel, och var kan det kontrolleras?',
+		send: 'Skicka',
+		sending: 'Skickar…',
+		sent: 'Tack! Du kan följa din rapport på din kontosida.',
+		another: 'Skicka en till',
+		signInFirst: 'Logga in för att skicka synpunkter',
+		failed: 'Din rapport kunde inte skickas. Försök igen.',
+		limit: 'Det är max antal rapporter per person och dag. Tack för all hjälp!',
+		missingAthlete: 'Saknar du en idrottare? Berätta'
+	},
+	account: {
+		title: 'Ditt konto',
+		signedInAs: 'Inloggad som {email}',
+		mine: 'Dina rapporter',
+		none: 'Du har inte skickat något än.',
+		about: 'Om {name}',
+		status: {
+			new: 'Mottagen',
+			accepted: 'Godkänd',
+			rejected: 'Inte ändrad',
+			done: 'Klar',
+			hidden: 'Borttagen'
+		},
+		signOut: 'Logga ut',
+		admin: 'Admin',
+		deleteHeading: 'Radera ditt konto',
+		deleteText: 'Det här raderar ditt konto och allt du har skickat. Det går inte att ångra.',
+		delete: 'Radera mitt konto',
+		deleteConfirm: 'Radera ditt konto och alla dina rapporter för gott?',
+		deleteYes: 'Ja, radera',
+		cancel: 'Avbryt',
+		deleted: 'Ditt konto har raderats.',
+		failed: 'Något gick fel. Försök igen.'
+	},
+	privacy: {
+		title: 'Integritet',
+		description: 'Vad Top Athletes sparar om dig när du loggar in, varför och hur du raderar det.'
+	},
+	admin: {
+		title: 'Admin',
+		feedback: 'Synpunkter',
+		users: 'Användare',
+		mail: 'E-post',
+		allOpen: 'Alla utom dolda',
+		allKinds: 'Alla typer',
+		filter: 'Filtrera',
+		includeBanned: 'Ta med avstängda användare',
+		none: 'Inget här.',
+		by: '{name} ({email})',
+		banned: 'avstängd',
+		note: 'Anteckning (visas för avsändaren)',
+		save: 'Spara',
+		hide: 'Dölj',
+		delete: 'Radera',
+		ban: 'Stäng av avsändaren',
+		banUser: 'Stäng av',
+		banReason: 'Anledning',
+		unban: 'Häv avstängning',
+		reports: 'Rapporter',
+		joined: 'Gick med',
+		deleteUser: 'Radera användaren',
+		confirmDeleteUser: 'Radera {name} och alla rapporter för gott?',
+		confirm: 'Ja, radera',
+		cancel: 'Avbryt',
+		done: 'Klart.',
+		mailIntro:
+			'Inloggningskoder skickas via ett Gmail-konto som kopplas här. Tills dess skrivs de bara till serverns logg.',
+		connectedAs: 'Skickar som {email}, kopplat {date}.',
+		notConnected: 'Ingen avsändare kopplad: koderna hamnar bara i serverns logg.',
+		connect: 'Koppla ett Gmail-konto',
+		reconnect: 'Koppla om',
+		disconnect: 'Koppla från',
+		test: 'Skicka ett testmejl till mig',
+		testSent: 'Testmejl skickat till {email}.',
+		connected: 'Kopplat.',
+		problems: {
+			denied: 'Google fick inte tillstånd.',
+			state: 'Svaret från Google stämde inte. Försök igen.',
+			failed:
+				'Kopplingen misslyckades (se serverns logg). Kontrollera att "skicka e-post" är tillåtet.'
+		}
 	}
 };
 

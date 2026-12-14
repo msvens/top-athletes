@@ -320,5 +320,8 @@
 			</p>
 		{/if}
 		<p>{format(t.athlete.researched, { date: researched })}</p>
+		<p>
+			<a href="/feedback/{a.slug}" class="underline hover:no-underline">{t.athlete.report}</a>
+		</p>
 	</footer>
 </main>

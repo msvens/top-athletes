@@ -6,10 +6,12 @@ era correction). Visitors can re-weight or switch off each factor. **`PLAN.md` i
 truth for decisions and what's next. Read it before starting work.** The ranking methodology is
 in `docs/methodology.md`.
 
-It is a client-only SvelteKit SPA, like the owner's other apps (msvens/chess). All data lives as files in this repo
-(`data/`). There is no database, no backend and no admin UI. **Data is changed only through
-the repo**, by hand, with the Claude Code research skills (`agent/skills/`) or with the
-`pnpm data:*` scripts. Hosting is the owner's own nginx, which serves `build/`.
+The pages are a client-side SvelteKit SPA, like the owner's other apps (msvens/chess). All
+athlete and sport data lives as files in this repo (`data/`). **Data is changed only through the
+repo**, by hand, with the Claude Code research skills (`agent/skills/`) or with the `pnpm data:*`
+scripts. A small Node backend (adapter-node + Postgres, after msvens/cv) handles only sign-in,
+visitors' feedback and its moderation; it never touches `data/`. `DEPLOY.md` says what running it
+needs.
 
 `pre-claude/` holds the original LLM-generated datasets. They are inconsistent (duplicates, and
 sport-level values that vary per athlete). Use them as a candidate name list only, never as
@@ -19,7 +21,11 @@ data.
 
 - Gate (run before committing): `pnpm check` (svelte-check + prettier + eslint + tests + build)
 - Dev server: `pnpm dev`, **port 3005** (chess 3001, cv 3004, mphotos-svelte 3000)
-- Build / preview: `pnpm build` · `pnpm preview` (also port 3005)
+- Build / preview: `pnpm build` · `pnpm preview` (also port 3005) · production: `pnpm start`
+- Database: `pnpm db:generate` (after changing `src/lib/server/db/schema.ts`) · `pnpm db:migrate`
+  · `pnpm db:studio`. Dev needs a local Postgres and `.env` (`.env.example`); sign-in codes are
+  printed in the dev server's terminal. One-time setup: `pnpm admin:google-id <email>`, then
+  connect the Gmail sender in `/admin/mail` (DEPLOY.md).
 - Test: `pnpm test` (Vitest, `TZ=Europe/Stockholm`) · watch: `pnpm test:watch`
 - Format: `pnpm format`
 - Data: `pnpm data:validate` (part of `pnpm check`) · `pnpm data:rank [--gender m|f] [--set wE=0 ...]`
@@ -34,9 +40,24 @@ data.
 - **Svelte 5 runes only.** Runes mode is forced in `vite.config.ts`.
 - **Follow msvens/chess.** For architecture (rendering, routing, state, i18n, head tags), check
   how `../chess` does it and match it, or raise the difference with the owner first.
-- **Rendering:** a client-only SPA. `adapter-static` with `fallback: 'index.html'`, and
-  `ssr = false`, `prerender = false` in the root `+layout.ts`. nginx serves the shell for every
-  path. No server `load`, `+page.server.ts` or `+server.ts`.
+- **Rendering:** the pages are a client-only SPA: `ssr = false`, `prerender = false` in the root
+  `+layout.ts`, served by `adapter-node` (the same shell for every page). The ranking and all
+  public pages never need the server beyond static files.
+- **The backend is only for accounts** (after msvens/cv): sign-in (`/api/auth/*`, Better Auth with
+  Google or an emailed code), `/api/*` for signed-in users, `/account` and `/admin`. Server code
+  lives in `$lib/server/` (db, auth, mail, services); routes stay thin. Server `load`s and
+  `+server.ts` are for those routes only.
+  - Who may reach what is one pure function, `checkRequest` in `$lib/server/auth/guard.ts`
+    (tested); `hooks.server.ts` only applies it. Every admin load and action also calls
+    `requireAdmin`.
+  - **The admin** is the user linked to the Google account `ADMIN_GOOGLE_ID` (environment only,
+    never in the repo). No stored roles.
+  - Env vars are declared and validated in `src/env.ts`, read from `$app/env/private`.
+  - The database holds users, sessions and feedback, never athlete data. Migrations in
+    `drizzle/migrations/` are generated, committed and never edited; they run as a deploy step.
+    Service tests use PGlite (`$lib/server/testing/testDb.ts`).
+  - **Feedback never changes `data/`.** It is read and judged (later by the pipeline); data
+    still changes only through the repo.
 - **Data loading:** `pnpm data:export` (run by `predev` and `prebuild`) validates `data/` with zod
   and writes `static/data/` (gitignored): `ranking.json` (slim athletes, see
   `$lib/ranking/types.ts`), `sports.json`, `credits.json` and `athletes/<slug>.json`. The
@@ -119,9 +140,9 @@ data.
   Images come only from Wikimedia Commons, self-hosted as WebP renditions with attribution
   stored in the data, in `static/photos/<slug>/`. Never commit downloaded originals (they go in
   `.cache/`).
-- **No static folder at a route's path.** `static/x/<slug>/` next to a `/x/<slug>` page makes nginx
-  (`try_files $uri $uri/`) answer 403 for the page; that is why photos live in `/photos`, not
-  `/athletes`.
+- **No static folder at a route's path.** `static/x/<slug>/` next to a `/x/<slug>` page clashes
+  with the page (it made nginx answer 403 when it served the static build); that is why photos
+  live in `/photos`, not `/athletes`.
 - After changing model code, defaults or anchors, run `pnpm data:rank` (with `--set`
   variants) and check that the anchors still look sane.
 

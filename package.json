@@ -14,6 +14,7 @@
 		"prebuild": "tsx scripts/export-data.ts",
 		"build": "vite build",
 		"preview": "vite preview",
+		"start": "node --env-file-if-exists=.env build",
 		"prepare": "svelte-kit sync || echo ''",
 		"check": "pnpm check:svelte && pnpm lint && pnpm data:validate && pnpm test && pnpm build",
 		"check:svelte": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
@@ -29,11 +30,16 @@
 		"data:wikidata": "tsx scripts/wikidata.ts",
 		"update-athletes": "tsx scripts/update.ts",
 		"data:enrich": "tsx scripts/enrich.ts",
-		"data:report": "tsx scripts/report.ts"
+		"data:report": "tsx scripts/report.ts",
+		"db:generate": "drizzle-kit generate",
+		"db:migrate": "tsx scripts/migrate.ts",
+		"db:studio": "drizzle-kit studio",
+		"admin:google-id": "tsx scripts/admin-google-id.ts"
 	},
 	"devDependencies": {
+		"@electric-sql/pglite": "^0.5.17",
 		"@eslint/js": "^10.0.1",
-		"@sveltejs/adapter-static": "^3.0.10",
+		"@sveltejs/adapter-node": "^5.5.8",
 		"@sveltejs/kit": "^2.70.3",
 		"@sveltejs/vite-plugin-svelte": "^7.3.1",
 		"@tailwindcss/vite": "^4.3.3",
@@ -41,6 +47,8 @@
 		"@testing-library/svelte": "^5.4.2",
 		"@testing-library/user-event": "^14.6.7",
 		"@types/node": "^24.19.0",
+		"dotenv": "^18.0.10",
+		"drizzle-kit": "^0.31.11",
 		"eslint": "^10.11.0",
 		"eslint-config-prettier": "^10.1.8",
 		"eslint-plugin-svelte": "^3.23.0",
@@ -61,5 +69,10 @@
 		"vite": "^8.3.1",
 		"vitest": "^5.0.2",
 		"zod": "^4.6.7"
+	},
+	"dependencies": {
+		"better-auth": "^1.7.30",
+		"drizzle-orm": "^0.45.4",
+		"postgres": "^3.4.11"
 	}
 }

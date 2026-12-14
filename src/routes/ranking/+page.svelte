@@ -164,6 +164,9 @@
 				sports={data.sports}
 				countries={data.countries}
 			/>
+			<p class="mt-4 text-sm text-neutral-600 dark:text-neutral-400">
+				<a href="/feedback" class="underline hover:no-underline">{t.feedback.missingAthlete}</a>
+			</p>
 		</div>
 	{:else}
 		<p class="mt-8 text-center text-neutral-500">

@@ -6,6 +6,7 @@
 	import { afterNavigate, goto } from '$app/navigation';
 	import { page } from '$app/state';
 	import { authClient } from '$lib/auth/client';
+	import { EMAIL_SIGNIN } from '$app/env/public';
 	import PageHead from '$lib/components/layout/PageHead.svelte';
 	import { button, errorText, input, primaryButton } from '$lib/components/ui/formStyles';
 	import { language } from '$lib/stores/language.svelte';
@@ -102,46 +103,51 @@
 		{t.google}
 	</button>
 
-	<p class="mt-6 text-center text-sm text-neutral-500 dark:text-neutral-400">{t.or}</p>
+	<!-- Code sign-in only when EMAIL_SIGNIN=on (src/env.ts); otherwise Google only. -->
+	{#if EMAIL_SIGNIN}
+		<p class="mt-6 text-center text-sm text-neutral-500 dark:text-neutral-400">{t.or}</p>
 
-	{#if step === 'email'}
-		<form class="mt-3 space-y-3" onsubmit={sendCode}>
-			<label class="block text-sm">
-				<span class="mb-1 block">{t.email}</span>
-				<input class={input} type="email" autocomplete="email" required bind:value={email} />
-			</label>
-			<button type="submit" class="{button} w-full py-2" disabled={busy}>
-				{busy ? t.sending : t.sendCode}
-			</button>
-		</form>
-	{:else}
-		<form class="mt-3 space-y-3" onsubmit={verify}>
-			<p class="text-sm">{format(t.codeSent, { email: email.trim() })}</p>
-			<label class="block text-sm">
-				<span class="mb-1 block">{t.code}</span>
-				<input
-					class="{input} tracking-widest"
-					inputmode="numeric"
-					autocomplete="one-time-code"
-					pattern={'[0-9]{6}'}
-					maxlength="6"
-					required
-					bind:value={code}
-				/>
-			</label>
-			<button type="submit" class="{primaryButton} w-full py-2" disabled={busy}>{t.verify}</button>
-			<button
-				type="button"
-				class="text-sm underline hover:no-underline"
-				onclick={() => {
-					step = 'email';
-					code = '';
-					problem = null;
-				}}
-			>
-				{t.otherEmail}
-			</button>
-		</form>
+		{#if step === 'email'}
+			<form class="mt-3 space-y-3" onsubmit={sendCode}>
+				<label class="block text-sm">
+					<span class="mb-1 block">{t.email}</span>
+					<input class={input} type="email" autocomplete="email" required bind:value={email} />
+				</label>
+				<button type="submit" class="{button} w-full py-2" disabled={busy}>
+					{busy ? t.sending : t.sendCode}
+				</button>
+			</form>
+		{:else}
+			<form class="mt-3 space-y-3" onsubmit={verify}>
+				<p class="text-sm">{format(t.codeSent, { email: email.trim() })}</p>
+				<label class="block text-sm">
+					<span class="mb-1 block">{t.code}</span>
+					<input
+						class="{input} tracking-widest"
+						inputmode="numeric"
+						autocomplete="one-time-code"
+						pattern={'[0-9]{6}'}
+						maxlength="6"
+						required
+						bind:value={code}
+					/>
+				</label>
+				<button type="submit" class="{primaryButton} w-full py-2" disabled={busy}>
+					{t.verify}
+				</button>
+				<button
+					type="button"
+					class="text-sm underline hover:no-underline"
+					onclick={() => {
+						step = 'email';
+						code = '';
+						problem = null;
+					}}
+				>
+					{t.otherEmail}
+				</button>
+			</form>
+		{/if}
 	{/if}
 
 	{#if shown}

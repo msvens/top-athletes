@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { checkRequest, type RequestFacts } from './guard';
+import { checkRequest, codeSignInClosed, type RequestFacts } from './guard';
 
 const OWN = 'https://site.test';
 const facts = (f: Partial<RequestFacts>): RequestFacts => ({
@@ -102,5 +102,14 @@ describe('checkRequest', () => {
 				noStore: true
 			});
 		});
+	});
+});
+
+describe('codeSignInClosed', () => {
+	it('closes the code endpoints while code sign-in is off, and only those', () => {
+		expect(codeSignInClosed('/api/auth/email-otp/send-verification-otp', false)).toBe(true);
+		expect(codeSignInClosed('/api/auth/sign-in/email-otp', false)).toBe(true);
+		expect(codeSignInClosed('/api/auth/sign-in/social', false)).toBe(false);
+		expect(codeSignInClosed('/api/auth/email-otp/send-verification-otp', true)).toBe(false);
 	});
 });

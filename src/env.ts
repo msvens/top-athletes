@@ -20,6 +20,15 @@ export const variables = defineEnvVars({
 		description: 'Google OAuth client ID (sign-in, and connecting the Gmail sender in /admin/mail)'
 	},
 	GOOGLE_CLIENT_SECRET: { description: 'Google OAuth client secret' },
+	EMAIL_SIGNIN: {
+		public: true,
+		schema: z
+			.enum(['on', 'off'])
+			.optional()
+			.transform((v) => v === 'on'),
+		description:
+			"Offer sign-in with an emailed code: 'on' or 'off' (default). Keep it off while the Google app is in Testing: the Gmail sender's token (gmail.send) expires after 7 days there. Google sign-in works meanwhile."
+	},
 	ADMIN_GOOGLE_ID: {
 		schema: z.string().regex(/^\d+$/, 'numeric Google account ID'),
 		description:

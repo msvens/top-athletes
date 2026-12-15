@@ -52,3 +52,15 @@ export function checkRequest(f: RequestFacts): Verdict {
 	// Anything sent to a signed-in visitor may carry private data, so no shared cache may keep it.
 	return { allow: true, noStore: f.signedIn };
 }
+
+/**
+ * The code sign-in endpoints, while EMAIL_SIGNIN is off: they must not exist, whatever calls them.
+ * Checked before Better Auth's handler, which answers /api/auth/* itself (checkRequest never sees
+ * those requests).
+ */
+export function codeSignInClosed(path: string, emailSignIn: boolean): boolean {
+	return (
+		!emailSignIn &&
+		(under(path, '/api/auth/email-otp') || under(path, '/api/auth/sign-in/email-otp'))
+	);
+}

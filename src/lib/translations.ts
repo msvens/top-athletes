@@ -253,6 +253,10 @@ export interface Translations {
 		/** What signing in lets you do (a short list). */
 		benefits: string[];
 		emailOnly: string;
+		/** `{terms}` and `{privacy}` are links. */
+		accept: string;
+		termsLink: string;
+		privacyLink: string;
 		google: string;
 		or: string;
 		email: string;
@@ -314,6 +318,10 @@ export interface Translations {
 		failed: string;
 	};
 	privacy: {
+		title: string;
+		description: string;
+	};
+	terms: {
 		title: string;
 		description: string;
 	};
@@ -729,6 +737,9 @@ const en: Translations = {
 			'follow what happens to what you sent'
 		],
 		emailOnly: 'We only use your email for this: no newsletters, nothing shared.',
+		accept: 'By signing in you accept the {terms} and the {privacy}.',
+		termsLink: 'terms of service',
+		privacyLink: 'privacy policy',
 		google: 'Continue with Google',
 		or: 'or get a code by email',
 		email: 'Email',
@@ -800,6 +811,10 @@ const en: Translations = {
 	privacy: {
 		title: 'Privacy',
 		description: 'What Top Athletes stores about you when you sign in, why, and how to delete it.'
+	},
+	terms: {
+		title: 'Terms of service',
+		description: 'The terms for signing in to Top Athletes to vote and send feedback.'
 	},
 	talk: {
 		vote: { higher: 'Should rank higher', lower: 'Should rank lower' },
@@ -1220,6 +1235,9 @@ const sv: Translations = {
 			'följa vad som händer med det du skickat'
 		],
 		emailOnly: 'Vi använder bara din e-post till det här: inga nyhetsbrev, inget delas.',
+		accept: 'Genom att logga in godkänner du {terms} och {privacy}.',
+		termsLink: 'användarvillkoren',
+		privacyLink: 'integritetspolicyn',
 		google: 'Fortsätt med Google',
 		or: 'eller få en kod via e-post',
 		email: 'E-post',
@@ -1292,6 +1310,10 @@ const sv: Translations = {
 	privacy: {
 		title: 'Integritet',
 		description: 'Vad Top Athletes sparar om dig när du loggar in, varför och hur du raderar det.'
+	},
+	terms: {
+		title: 'Användarvillkor',
+		description: 'Villkoren för att logga in på Top Athletes för att rösta och skicka synpunkter.'
 	},
 	talk: {
 		vote: { higher: 'Borde rankas högre', lower: 'Borde rankas lägre' },

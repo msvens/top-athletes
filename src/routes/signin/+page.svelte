@@ -149,6 +149,13 @@
 	{/if}
 
 	<p class="mt-8 text-xs text-neutral-500 dark:text-neutral-400">
-		<a href="/privacy" class="underline hover:no-underline">{t.privacy}</a>
+		{#each t.accept.split(/(\{terms\}|\{privacy\})/) as part, i (i)}{#if part === '{terms}'}<a
+					href="/terms"
+					class="underline hover:no-underline"
+				>
+					{t.termsLink}
+				</a>{:else if part === '{privacy}'}<a href="/privacy" class="underline hover:no-underline">
+					{t.privacyLink}
+				</a>{:else}{part}{/if}{/each}
 	</p>
 </main>

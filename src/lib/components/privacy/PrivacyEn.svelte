@@ -36,6 +36,21 @@
 	</div>
 
 	<div class="pt-6">
+		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">
+			Signing in with Google
+		</h2>
+		<p>
+			If you sign in with Google, Google shares your name, email address and Google account ID with
+			us. We use them only to sign you in and to show your own account to you; we don't ask for
+			anything else, and we never sell or share them. Top Athletes' use and transfer of information
+			received from Google APIs adheres to the
+			<Link href="https://developers.google.com/terms/api-services-user-data-policy">
+				Google API Services User Data Policy
+			</Link>, including the Limited Use requirements.
+		</p>
+	</div>
+
+	<div class="pt-6">
 		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Why</h2>
 		<p>
 			To know who sent a report, to let you follow what happened to it, and to stop spam: every

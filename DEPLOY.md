@@ -22,16 +22,17 @@ process, a Postgres database and a reverse proxy are available.
 All variables are declared and validated in `src/env.ts`; `.env.example` explains each one.
 `pnpm start` reads `.env` in the working directory if it exists, otherwise the process environment.
 
-| Variable                                                                                         | Required | What                                                                     |
-| ------------------------------------------------------------------------------------------------ | -------- | ------------------------------------------------------------------------ |
-| `DATABASE_URL`                                                                                   | yes      | Postgres connection string                                               |
-| `BETTER_AUTH_SECRET`                                                                             | yes      | ≥ 32 characters: `openssl rand -base64 32`                               |
-| `BETTER_AUTH_URL`                                                                                | yes      | The public origin, e.g. `https://example.org`                            |
-| `ORIGIN`                                                                                         | yes      | The same public origin (adapter-node; form posts are checked against it) |
-| `PORT`                                                                                           | no       | Port to listen on (default 3000)                                         |
-| `GOOGLE_CLIENT_ID`                                                                               | yes      | Google OAuth client                                                      |
-| `GOOGLE_CLIENT_SECRET`                                                                           | yes      | Google OAuth client secret                                               |
-| `ADMIN_GOOGLE_ID`                                                                                | yes      | The admin's Google account ID (`pnpm admin:google-id <email>`)           |
+| Variable                                                                                         | Required | What                                                                                   |
+| ------------------------------------------------------------------------------------------------ | -------- | -------------------------------------------------------------------------------------- |
+| `DATABASE_URL`                                                                                   | yes      | Postgres connection string                                                             |
+| `BETTER_AUTH_SECRET`                                                                             | yes      | ≥ 32 characters: `openssl rand -base64 32`                                             |
+| `BETTER_AUTH_URL`                                                                                | yes      | The public origin, e.g. `https://example.org`                                          |
+| `ORIGIN`                                                                                         | yes      | The same public origin (adapter-node; form posts are checked against it)               |
+| `PORT`                                                                                           | no       | Port to listen on (default 3000)                                                       |
+| `GOOGLE_CLIENT_ID`                                                                               | yes      | Google OAuth client                                                                    |
+| `GOOGLE_CLIENT_SECRET`                                                                           | yes      | Google OAuth client secret                                                             |
+| `ADMIN_GOOGLE_ID`                                                                                | yes      | The admin's Google account ID (`pnpm admin:google-id <email>`)                         |
+| `EMAIL_SIGNIN`                                                                                   | no       | `on` offers sign-in with an emailed code (default `off`; see the email sender section) |
 | The Gmail account that sends sign-in codes isn't configured here: the admin connects it in       |
 | `/admin/mail` (below). Until then the server starts fine, but codes are only written to its log. |
 
@@ -88,6 +89,11 @@ speed. Everything under `/_app/immutable/` can be cached forever.
    account at Google. Allow "send email". Google sends you back to the site, which stores the
    account and its refresh token (encrypted with a key derived from `BETTER_AUTH_SECRET`).
 3. "Send a test email to me" checks it end to end.
+
+Sign-in with an emailed code stays hidden until `EMAIL_SIGNIN=on`. Turn it on once the app is
+published ("In production") and the sender is connected: while it is in "Testing", the sender's
+token expires after 7 days and codes would quietly stop arriving. Google sign-in works for everyone
+meanwhile.
 
 If sending ever fails (the log says "Reconnect the sender in /admin/mail"), click Reconnect there.
 Changing `BETTER_AUTH_SECRET` also means reconnecting, since the stored token can't be decrypted.

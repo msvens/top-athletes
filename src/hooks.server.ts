@@ -1,7 +1,8 @@
 import { error, redirect, type Handle } from '@sveltejs/kit';
 import { sequence } from '@sveltejs/kit/hooks';
+import { EMAIL_SIGNIN } from '$app/env/public';
 import { authHandle } from '$lib/server/auth';
-import { checkRequest } from '$lib/server/auth/guard';
+import { checkRequest, codeSignInClosed } from '$lib/server/auth/guard';
 
 /** Applies the rules in guard.ts; the rules themselves live (and are tested) there. */
 const guardHandle: Handle = async ({ event, resolve }) => {
@@ -23,5 +24,12 @@ const guardHandle: Handle = async ({ event, resolve }) => {
 	return response;
 };
 
-// The session first (it also serves /api/auth/*), then the rules that use it.
-export const handle = sequence(authHandle, guardHandle);
+/** Code sign-in switched off (EMAIL_SIGNIN): its endpoints answer 404 before Better Auth sees them. */
+const codeSignInGate: Handle = ({ event, resolve }) => {
+	if (codeSignInClosed(event.url.pathname, EMAIL_SIGNIN)) error(404, 'Not found');
+	return resolve(event);
+};
+
+// The code sign-in gate before Better Auth, then the session (which also serves /api/auth/*), then
+// the rules that use it.
+export const handle = sequence(codeSignInGate, authHandle, guardHandle);

@@ -40,6 +40,21 @@
 	</div>
 
 	<div class="pt-6">
+		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">
+			Logga in med Google
+		</h2>
+		<p>
+			Om du loggar in med Google delar Google ditt namn, din e-postadress och ditt Google-konto-id
+			med oss. Vi använder dem bara för att logga in dig och visa ditt eget konto för dig; vi ber
+			inte om något annat, och vi säljer eller delar dem aldrig. Top Athletes användning och
+			överföring av information från Googles API:er följer
+			<Link href="https://developers.google.com/terms/api-services-user-data-policy">
+				Google API Services User Data Policy
+			</Link>, inklusive kraven på begränsad användning (Limited Use).
+		</p>
+	</div>
+
+	<div class="pt-6">
 		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Varför</h2>
 		<p>
 			För att veta vem som skickade en rapport, låta dig följa vad som hände med den och stoppa

@@ -22,7 +22,7 @@ await migrate(db, { migrationsFolder: 'drizzle/migrations' });
 /** Empty every table, for a clean slate between tests in one file. */
 export async function resetDb(): Promise<void> {
 	await db.execute(
-		sql`TRUNCATE mail_sender, feedback, rate_limit, verification, account, session, "user" RESTART IDENTITY CASCADE`
+		sql`TRUNCATE athlete_vote, mail_sender, feedback, rate_limit, verification, account, session, "user" RESTART IDENTITY CASCADE`
 	);
 }
 

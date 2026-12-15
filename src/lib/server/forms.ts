@@ -6,6 +6,7 @@ import { fail } from '@sveltejs/kit';
 import type { z } from 'zod';
 import { FeedbackError } from './feedback';
 import { UserError } from './users';
+import { VoteError } from './votes';
 
 export async function parseForm<T extends z.ZodType>(request: Request, schema: T) {
 	const parsed = schema.safeParse(Object.fromEntries(await request.formData()));
@@ -17,7 +18,7 @@ export async function run(action: () => Promise<unknown>) {
 		await action();
 		return { ok: true };
 	} catch (err) {
-		if (err instanceof FeedbackError || err instanceof UserError)
+		if (err instanceof FeedbackError || err instanceof UserError || err instanceof VoteError)
 			return fail(400, { error: err.message });
 		throw err;
 	}

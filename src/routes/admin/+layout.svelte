@@ -10,6 +10,7 @@
 
 	const tabs = $derived([
 		{ href: '/admin/feedback', label: t.feedback },
+		{ href: '/admin/votes', label: t.votes },
 		{ href: '/admin/users', label: t.users },
 		{ href: '/admin/mail', label: t.mail }
 	]);

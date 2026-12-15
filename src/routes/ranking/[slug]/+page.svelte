@@ -9,6 +9,7 @@
 	import { presetRanks } from '$lib/ranking/guidance';
 	import { dataset } from '$lib/stores/dataset.svelte';
 	import { language } from '$lib/stores/language.svelte';
+	import { sectionFlag } from '$lib/stores/sectionFlag.svelte';
 	import { settings } from '$lib/stores/settings.svelte';
 	import { LIST_SIZE } from '$lib/model/listSize';
 	import { backTarget } from '$lib/navigation/back';
@@ -35,6 +36,8 @@
 	$effect(() => {
 		const current = slug;
 		athlete = null;
+		// A report form open on one athlete doesn't follow the visitor to the next.
+		sectionFlag.close();
 		let cancelled = false;
 		fetchAthlete(current).then((result) => {
 			if (!cancelled) athlete = result;
@@ -48,7 +51,10 @@
 	// one; a direct visit or reload leaves it null and the link goes to the ranking.
 	let from = $state.raw<URL | null>(null);
 	afterNavigate((nav) => {
-		if (nav.from && nav.from.url.pathname !== page.url.pathname) from = nav.from.url;
+		// On the first page load `from` exists but its url is null. Reading it threw, which stopped
+		// SvelteKit's router: every link on an athlete page then reloaded the whole site.
+		const url = nav.from?.url;
+		if (url && url.pathname !== page.url.pathname) from = url;
 	});
 	const back = $derived.by(() => {
 		const data = dataset.data;

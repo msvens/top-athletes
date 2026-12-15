@@ -86,6 +86,16 @@ describe('checkRequest', () => {
 			});
 		});
 
+		it('lets anyone read /api/public, but not write there', () => {
+			expect(checkRequest(facts({ path: '/api/public/votes/x' }))).toEqual({
+				allow: true,
+				noStore: false
+			});
+			expect(
+				checkRequest(facts({ method: 'POST', path: '/api/public/votes/x', origin: OWN }))
+			).toMatchObject({ status: 401 });
+		});
+
 		it('lets a signed-in user write', () => {
 			expect(checkRequest(facts({ ...write, signedIn: true }))).toEqual({
 				allow: true,

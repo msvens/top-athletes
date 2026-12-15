@@ -39,7 +39,11 @@ export function checkRequest(f: RequestFacts): Verdict {
 		if (!f.isAdmin) return { allow: false, status: 403, message: 'Forbidden' };
 	}
 
-	// Every /api route belongs to a signed-in user; a banned one can't write.
+	// Public reads (e.g. an athlete's talk label) need no session; writing there is never public.
+	if (under(f.path, '/api/public') && READS.has(f.method))
+		return { allow: true, noStore: f.signedIn };
+
+	// Every other /api route belongs to a signed-in user; a banned one can't write.
 	if (under(f.path, '/api')) {
 		if (!f.signedIn) return { allow: false, status: 401, message: 'Sign in first' };
 		if (f.banned && writes) return { allow: false, status: 403, message: 'Account blocked' };

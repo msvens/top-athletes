@@ -4,6 +4,9 @@
 	import PageHead from '$lib/components/layout/PageHead.svelte';
 	import AthletePhoto from '$lib/components/AthletePhoto.svelte';
 	import Flag from '$lib/components/Flag.svelte';
+	import FlagButton from './FlagButton.svelte';
+	import FlagForm from './FlagForm.svelte';
+	import RankVote from './RankVote.svelte';
 	import { localeOf } from '$lib/i18n';
 	import type { Athlete, Countries, Localized } from '$lib/model/schema';
 	import { localize } from '$lib/model/text';
@@ -124,7 +127,7 @@
 					· {localize(a.discipline, lang)}{/if}
 			</p>
 			<p
-				class="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-neutral-600 dark:text-neutral-400"
+				class="group/flag mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-neutral-600 dark:text-neutral-400"
 			>
 				{#each a.countries as code (code)}
 					<a
@@ -135,6 +138,7 @@
 					</a>
 				{/each}
 				<span>· {t.athlete.career} {a.career.start}–{a.career.end ?? t.athlete.active}</span>
+				<FlagButton section="career" />
 			</p>
 			{#if a.career.note}
 				<p class="mt-1 text-xs text-neutral-500 dark:text-neutral-400">
@@ -152,15 +156,21 @@
 			<p class="text-sm text-neutral-500 tabular-nums dark:text-neutral-400">
 				{format(t.athlete.score, { score: data.standing.total.toFixed(1) })}
 			</p>
+			<RankVote slug={a.slug} />
 		</div>
 	</header>
+	<FlagForm slug={a.slug} section="career" />
 
-	<p class="mt-6 text-neutral-800 dark:text-neutral-200">{localize(a.summary, lang)}</p>
+	<div class="group/flag mt-6 flex items-start gap-1">
+		<p class="text-neutral-800 dark:text-neutral-200">{localize(a.summary, lang)}</p>
+		<FlagButton section="summary" />
+	</div>
+	<FlagForm slug={a.slug} section="summary" />
 
 	{#if a.story}
 		<!-- The career in our own words (rubric "Career story"), folded by default; paragraphs are
 		split by blank lines. -->
-		<details class="group mt-6">
+		<details class="group group/flag mt-6">
 			<summary
 				class="flex cursor-pointer list-none items-center gap-1 [&::-webkit-details-marker]:hidden"
 			>
@@ -170,6 +180,7 @@
 					aria-hidden="true"
 				/>
 				<h2 class="font-semibold">{t.athlete.story}</h2>
+				<FlagButton section="story" />
 			</summary>
 			<div class="mt-2 space-y-3 text-sm text-neutral-700 sm:text-base dark:text-neutral-300">
 				{#each localize(a.story, lang).split(/\n\s*\n/) as paragraph, i (i)}
@@ -177,6 +188,7 @@
 				{/each}
 			</div>
 		</details>
+		<FlagForm slug={a.slug} section="story" />
 	{/if}
 
 	<!-- Generated from the numbers and the visitor's settings, never written by hand. -->
@@ -221,8 +233,12 @@
 		</p>
 	</section>
 
-	<section class="mt-8">
-		<h2 class="font-semibold">{t.athlete.scores}</h2>
+	<section class="group/flag mt-8">
+		<div class="flex items-center gap-1">
+			<h2 class="font-semibold">{t.athlete.scores}</h2>
+			<FlagButton section="scores" />
+		</div>
+		<FlagForm slug={a.slug} section="scores" />
 		<dl class="mt-3 space-y-4">
 			{#each scoreRows as row (row.label)}
 				<div class={row.counted ? '' : 'opacity-50'}>
@@ -244,8 +260,12 @@
 		</dl>
 	</section>
 
-	<section class="mt-8">
-		<h2 class="font-semibold">{t.athlete.sport}</h2>
+	<section class="group/flag mt-8">
+		<div class="flex items-center gap-1">
+			<h2 class="font-semibold">{t.athlete.sport}</h2>
+			<FlagButton section="sport" />
+		</div>
+		<FlagForm slug={a.slug} section="sport" />
 		<p class="mt-1 text-sm">
 			{format(t.athlete.factorLine, {
 				sport: data.sport.name[lang],
@@ -272,8 +292,12 @@
 		</dl>
 	</section>
 
-	<section class="mt-8">
-		<h2 class="font-semibold">{t.athlete.achievements}</h2>
+	<section class="group/flag mt-8">
+		<div class="flex items-center gap-1">
+			<h2 class="font-semibold">{t.athlete.achievements}</h2>
+			<FlagButton section="achievements" />
+		</div>
+		<FlagForm slug={a.slug} section="achievements" />
 		<ul class="mt-2 list-disc space-y-1 pl-5 text-sm">
 			{#each a.achievements as item, i (i)}
 				<li>
@@ -313,11 +337,13 @@
 			{/if}
 		</p>
 		{#if a.image}
-			<p>
+			<p class="group/flag flex items-center gap-1">
 				<a href={a.image.page} rel="external noopener" class="hover:underline">
 					{format(t.athlete.photo, { author: a.image.author, license: a.image.license })}
 				</a>
+				<FlagButton section="photo" />
 			</p>
+			<FlagForm slug={a.slug} section="photo" />
 		{/if}
 		<p>{format(t.athlete.researched, { date: researched })}</p>
 		<p>

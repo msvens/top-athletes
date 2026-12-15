@@ -165,6 +165,7 @@
 				countries={data.countries}
 			/>
 			<p class="mt-4 text-sm text-neutral-600 dark:text-neutral-400">
+				{t.feedback.disagree}
 				<a href="/feedback" class="underline hover:no-underline">{t.feedback.missingAthlete}</a>
 			</p>
 		</div>

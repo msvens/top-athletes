@@ -8,6 +8,7 @@ import { db } from '$lib/server/db/client';
 import {
 	FEEDBACK_KINDS,
 	FEEDBACK_MAX_LENGTH,
+	FEEDBACK_SECTIONS,
 	FEEDBACK_STATUSES,
 	feedback,
 	user,
@@ -33,6 +34,10 @@ export const feedbackInput = z.object({
 	athleteSlug: z
 		.string()
 		.regex(/^[a-z0-9-]{1,100}$/)
+		.nullish()
+		.transform((s) => s ?? null),
+	section: z
+		.enum(FEEDBACK_SECTIONS)
 		.nullish()
 		.transform((s) => s ?? null),
 	body: z.string().trim().min(1).max(FEEDBACK_MAX_LENGTH)
@@ -61,6 +66,7 @@ export function feedbackOf(userId: string) {
 			id: feedback.id,
 			kind: feedback.kind,
 			athleteSlug: feedback.athleteSlug,
+			section: feedback.section,
 			body: feedback.body,
 			status: feedback.status,
 			note: feedback.note,
@@ -95,6 +101,7 @@ export function listFeedback(filter: FeedbackFilter = {}) {
 			id: feedback.id,
 			kind: feedback.kind,
 			athleteSlug: feedback.athleteSlug,
+			section: feedback.section,
 			body: feedback.body,
 			status: feedback.status,
 			note: feedback.note,

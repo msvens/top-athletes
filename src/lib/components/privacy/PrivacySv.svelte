@@ -22,7 +22,12 @@
 			<li>
 				Om du loggar in med Google: ditt Google-konto-id, så att vi känner igen dig nästa gång.
 			</li>
-			<li>Rapporterna du skickar och deras status.</li>
+			<li>Rapporterna du skickar och deras status. Bara du och sidans ägare ser dem.</li>
+			<li>
+				Dina röster om att en idrottare borde rankas högre eller lägre, med din motivering.
+				Motiveringen visas för inloggade besökare, <strong>utan ditt namn</strong>; antalet röster
+				visas bara som en etikett som "Omdebatterad".
+			</li>
 			<li>
 				Dina inloggningar: när du loggade in, och från vilken IP-adress och webbläsare, för att
 				hålla kontot säkert och begränsa missbruk.
@@ -46,7 +51,8 @@
 		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Ta bort det</h2>
 		<p>
 			På <Link href="/account">din kontosida</Link> kan du radera ditt konto. Det raderar din e-post,
-			ditt namn, dina inloggningar och alla rapporter du har skickat, direkt och för gott.
+			ditt namn, dina inloggningar och alla rapporter och röster du har skickat, direkt och för gott.
+			Du kan också ta tillbaka en enskild röst där.
 		</p>
 	</div>
 

@@ -20,6 +20,7 @@
 	import { buildRows } from '$lib/ranking/ranking';
 	import { DEFAULT_FILTERS } from '$lib/ranking/types';
 	import { language } from '$lib/stores/language.svelte';
+	import { session } from '$lib/stores/session.svelte';
 	import { settings } from '$lib/stores/settings.svelte';
 	import { format, getTranslation } from '$lib/translations';
 
@@ -103,6 +104,22 @@
 		</a>
 	</p>
 </section>
+
+<!-- Why sign up: shown once the session is known, so it never flashes the wrong version. -->
+{#if session.loaded}
+	<p
+		class="mx-auto mt-6 max-w-3xl text-center text-sm text-balance text-neutral-600 dark:text-neutral-400"
+	>
+		{#if session.user}
+			{t.join.signedIn}
+		{:else}
+			{t.join.text}
+			<a href="/signin" class="inline-flex items-center gap-1 font-medium hover:underline">
+				{t.join.link}<Icon src={ArrowRight} class="size-4" />
+			</a>
+		{/if}
+	</p>
+{/if}
 
 <nav class="mx-auto mt-12 grid max-w-3xl gap-6 sm:grid-cols-2">
 	{#each sections as section (section.href)}

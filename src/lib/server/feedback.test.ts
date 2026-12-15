@@ -17,7 +17,12 @@ const {
 const { banUser, deleteAccount, deleteUser, listUsers, unbanUser, UserError } =
 	await import('./users');
 
-const report = { kind: 'fact-error' as const, athleteSlug: 'usain-bolt', body: 'Wrong year' };
+const report = {
+	kind: 'fact-error' as const,
+	athleteSlug: 'usain-bolt',
+	section: null,
+	body: 'Wrong year'
+};
 
 beforeEach(resetDb);
 
@@ -26,8 +31,14 @@ describe('feedbackInput', () => {
 		expect(feedbackInput.parse({ kind: 'other', body: '  hi  ' })).toEqual({
 			kind: 'other',
 			athleteSlug: null,
+			section: null,
 			body: 'hi'
 		});
+	});
+
+	it('takes the section a flag points at, and nothing else', () => {
+		expect(feedbackInput.parse({ ...report, section: 'story' }).section).toBe('story');
+		expect(feedbackInput.safeParse({ ...report, section: 'database' }).success).toBe(false);
 	});
 
 	it('refuses empty text, unknown kinds and odd slugs', () => {

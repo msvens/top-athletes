@@ -1,6 +1,6 @@
 <script lang="ts">
 	/** The signed-in visitor's reports and their status, sign out, and deleting the account. */
-	import { goto } from '$app/navigation';
+	import { goto, invalidateAll } from '$app/navigation';
 	import PageHead from '$lib/components/layout/PageHead.svelte';
 	import { button, dangerButton, errorText } from '$lib/components/ui/formStyles';
 	import { localeOf } from '$lib/i18n';
@@ -25,6 +25,14 @@
 	async function signOut() {
 		await session.signOut();
 		goto('/');
+	}
+
+	async function withdraw(slug: string) {
+		await fetch(`/api/votes/${slug}`, {
+			method: 'DELETE',
+			headers: { accept: 'application/json' }
+		}).catch(() => null);
+		await invalidateAll();
 	}
 
 	async function deleteAccount() {
@@ -61,6 +69,34 @@
 			<button type="button" class={button} onclick={signOut}>{t.account.signOut}</button>
 		</p>
 
+		<h2 class="mt-8 font-semibold">{t.account.votes}</h2>
+		{#if data.votes.length === 0}
+			<p class="mt-2 text-sm text-neutral-600 dark:text-neutral-400">{t.account.noVotes}</p>
+		{:else}
+			<ul class="mt-3 space-y-4">
+				{#each data.votes as v (v.athleteSlug)}
+					<li class="border-l-2 border-neutral-300 pl-3 text-sm dark:border-neutral-700">
+						<p class="text-neutral-500 dark:text-neutral-400">
+							{date.format(new Date(v.updatedAt))} ·
+							<a href="/ranking/{v.athleteSlug}" class="underline hover:no-underline">
+								{nameOf(v.athleteSlug)}
+							</a>
+							· <span class="font-medium">{t.talk.vote[v.direction]}</span>
+							·
+							<button
+								type="button"
+								class="underline hover:no-underline"
+								onclick={() => withdraw(v.athleteSlug)}
+							>
+								{t.talk.withdraw}
+							</button>
+						</p>
+						<p class="mt-1 whitespace-pre-line">{v.reason}</p>
+					</li>
+				{/each}
+			</ul>
+		{/if}
+
 		<h2 class="mt-8 font-semibold">{t.account.mine}</h2>
 		{#if data.feedback.length === 0}
 			<p class="mt-2 text-sm text-neutral-600 dark:text-neutral-400">{t.account.none}</p>
@@ -75,6 +111,7 @@
 									{format(t.account.about, { name: nameOf(f.athleteSlug) })}
 								</a>
 							{/if}
+							{#if f.section}· {t.sections[f.section]}{/if}
 							· <span class="font-medium">{t.account.status[f.status]}</span>
 						</p>
 						<p class="mt-1 whitespace-pre-line">{f.body}</p>

@@ -18,7 +18,12 @@
 		<ul class="list-disc space-y-1 pl-5">
 			<li>Your email address and name (from Google, or the email you signed in with).</li>
 			<li>If you sign in with Google: your Google account ID, so we know it is you next time.</li>
-			<li>The reports you send, and their status.</li>
+			<li>The reports you send, and their status. Only you and the site's owner see them.</li>
+			<li>
+				Your votes on whether an athlete should rank higher or lower, with your reason. The reason
+				is shown to signed-in visitors, <strong>without your name</strong>; the number of votes is
+				only shown as a label such as "Debated".
+			</li>
 			<li>
 				Your sessions: when you signed in, and the IP address and browser that did, to keep the
 				account safe and to limit abuse.
@@ -42,7 +47,8 @@
 		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Removing it</h2>
 		<p>
 			On <Link href="/account">your account page</Link> you can delete your account. That deletes your
-			email, name, sessions and every report you sent, at once and for good.
+			email, name, sessions and every report and vote you sent, at once and for good. You can also withdraw
+			a single vote there.
 		</p>
 	</div>
 

@@ -2,7 +2,13 @@ import type { Language } from '$lib/i18n';
 import type { PresetId } from '$lib/model/presets';
 import type { Dimension } from '$lib/model/score';
 import type { GuidanceKind } from '$lib/ranking/guidance';
-import type { FeedbackKind, FeedbackStatus } from '$lib/model/feedback';
+import type {
+	FeedbackKind,
+	FeedbackSection,
+	FeedbackStatus,
+	TalkLabel,
+	VoteDirection
+} from '$lib/model/feedback';
 
 interface Control {
 	label: string;
@@ -46,6 +52,8 @@ export interface Translations {
 		/** After the top five when the visitor's settings aren't the default. */
 		atYourSettings: string;
 		seeAll: string;
+		/** The sign-up nudge: why, and a link (signed out) or where to go (signed in). */
+		join: { text: string; link: string; signedIn: string };
 		sections: Record<
 			'ranking' | 'sports' | 'countries' | 'decades' | 'method',
 			{ title: string; description: string }
@@ -242,6 +250,9 @@ export interface Translations {
 	signin: {
 		title: string;
 		intro: string;
+		/** What signing in lets you do (a short list). */
+		benefits: string[];
+		emailOnly: string;
 		google: string;
 		or: string;
 		email: string;
@@ -278,6 +289,7 @@ export interface Translations {
 		limit: string;
 		/** Under the ranking table. */
 		missingAthlete: string;
+		disagree: string;
 	};
 	account: {
 		title: string;
@@ -290,6 +302,8 @@ export interface Translations {
 		status: Record<FeedbackStatus, string>;
 		signOut: string;
 		admin: string;
+		votes: string;
+		noVotes: string;
 		deleteHeading: string;
 		deleteText: string;
 		delete: string;
@@ -303,12 +317,59 @@ export interface Translations {
 		title: string;
 		description: string;
 	};
+	/** "Should rank higher/lower" on the athlete page. */
+	talk: {
+		vote: Record<VoteDirection, string>;
+		/** `{direction}`. */
+		yours: string;
+		reason: string;
+		placeholder: string;
+		/** `{n}`: characters still needed. */
+		needMore: string;
+		send: string;
+		cancel: string;
+		change: string;
+		withdraw: string;
+		signIn: string;
+		labels: Record<TalkLabel, string>;
+		/** `{n}`. */
+		votes: string;
+		whatPeopleSay: string;
+		signInToRead: string;
+		noneYet: string;
+		limit: string;
+		failed: string;
+		/** The one-time hint; `{flag}` is where the flag icon goes. */
+		hintRank: string;
+		hintFlag: string;
+		hintClose: string;
+	};
+	/** The flags beside each section of the athlete page. */
+	flag: {
+		/** `{section}`. */
+		label: string;
+		prompt: string;
+		send: string;
+		sending: string;
+		sent: string;
+		signIn: string;
+		cancel: string;
+		failed: string;
+		limit: string;
+	};
+	sections: Record<FeedbackSection, string>;
 	/** The owner's moderation pages. */
 	admin: {
 		title: string;
 		feedback: string;
 		users: string;
 		mail: string;
+		votes: string;
+		noVotes: string;
+		hidden: string;
+		unhide: string;
+		/** `{name}`: an athlete. */
+		votesOn: string;
 		allOpen: string;
 		allKinds: string;
 		filter: string;
@@ -382,6 +443,11 @@ const en: Translations = {
 		top: 'The top five right now',
 		atYourSettings: 'at your settings',
 		seeAll: 'See all {n}',
+		join: {
+			text: 'Disagree with a placement? Sign in to say which athletes should rank higher or lower, and why, and to read what others think.',
+			link: 'Sign in',
+			signedIn: 'Disagree with a placement? Open any athlete and say why, or report an error there.'
+		},
 		sections: {
 			ranking: {
 				title: 'The top {top}',
@@ -655,8 +721,14 @@ const en: Translations = {
 	},
 	signin: {
 		title: 'Sign in',
-		intro:
-			'Sign in to report errors, missing athletes or anything else about the ranking. We only use your email to keep track of what you sent.',
+		intro: 'With an account you can:',
+		benefits: [
+			'say that an athlete should rank higher or lower, and why',
+			'read what others think of a placement',
+			'report an error straight from the athlete’s page',
+			'follow what happens to what you sent'
+		],
+		emailOnly: 'We only use your email for this: no newsletters, nothing shared.',
 		google: 'Continue with Google',
 		or: 'or get a code by email',
 		email: 'Email',
@@ -696,7 +768,8 @@ const en: Translations = {
 		signInFirst: 'Sign in to send feedback',
 		failed: "Your report couldn't be sent. Try again.",
 		limit: "That's the most reports one person can send in a day. Thanks for all the help!",
-		missingAthlete: 'Missing an athlete? Tell us'
+		missingAthlete: 'Missing an athlete? Tell us',
+		disagree: 'Disagree with a placement? Open the athlete and tell us why.'
 	},
 	account: {
 		title: 'Your account',
@@ -713,6 +786,8 @@ const en: Translations = {
 		},
 		signOut: 'Sign out',
 		admin: 'Admin',
+		votes: 'Your votes',
+		noVotes: "You haven't voted on any athlete yet.",
 		deleteHeading: 'Delete your account',
 		deleteText: 'This deletes your account and everything you have sent. It cannot be undone.',
 		delete: 'Delete my account',
@@ -726,11 +801,58 @@ const en: Translations = {
 		title: 'Privacy',
 		description: 'What Top Athletes stores about you when you sign in, why, and how to delete it.'
 	},
+	talk: {
+		vote: { higher: 'Should rank higher', lower: 'Should rank lower' },
+		yours: 'Your vote: {direction}',
+		reason: 'Why? Your reason is shown to signed-in visitors, without your name.',
+		placeholder: 'What makes you think so?',
+		needMore: '{n} more characters',
+		send: 'Send',
+		cancel: 'Cancel',
+		change: 'Change',
+		withdraw: 'Withdraw',
+		signIn: 'Sign in to vote',
+		labels: { 'talked-about': 'Talked about', debated: 'Debated' },
+		votes: '{n} votes',
+		whatPeopleSay: 'What people say',
+		signInToRead: 'Sign in to read what people say',
+		noneYet: 'No one has said anything yet.',
+		limit: "That's the most votes one person can cast in a day.",
+		failed: "Your vote couldn't be saved. Try again.",
+		hintRank: 'Think the rank is wrong? Say why.',
+		hintFlag: 'See an error? Use the {flag} beside each section.',
+		hintClose: 'Got it'
+	},
+	flag: {
+		label: 'Report something wrong or missing: {section}',
+		prompt: 'What is wrong or missing?',
+		send: 'Send',
+		sending: 'Sending…',
+		sent: 'Thanks! You can follow it on your account page.',
+		signIn: 'Sign in to report',
+		cancel: 'Cancel',
+		failed: "Your report couldn't be sent. Try again.",
+		limit: "That's the most reports one person can send in a day."
+	},
+	sections: {
+		summary: 'Summary',
+		career: 'Career facts',
+		story: 'Career story',
+		scores: 'Scores',
+		sport: 'Sport',
+		achievements: 'Achievements',
+		photo: 'Photo'
+	},
 	admin: {
 		title: 'Admin',
 		feedback: 'Feedback',
 		users: 'Users',
 		mail: 'Email',
+		votes: 'Votes',
+		noVotes: 'No votes yet.',
+		hidden: 'hidden',
+		unhide: 'Show again',
+		votesOn: 'Votes on {name}',
 		allOpen: 'All but hidden',
 		allKinds: 'All kinds',
 		filter: 'Filter',
@@ -805,6 +927,12 @@ const sv: Translations = {
 		top: 'Topp fem just nu',
 		atYourSettings: 'med dina inställningar',
 		seeAll: 'Se alla {n}',
+		join: {
+			text: 'Håller du inte med om en placering? Logga in för att säga vilka idrottare som borde rankas högre eller lägre, och varför, och för att läsa vad andra tycker.',
+			link: 'Logga in',
+			signedIn:
+				'Håller du inte med om en placering? Öppna en idrottare och säg varför, eller rapportera ett fel där.'
+		},
 		sections: {
 			ranking: {
 				title: 'Topp {top}',
@@ -1084,8 +1212,14 @@ const sv: Translations = {
 	},
 	signin: {
 		title: 'Logga in',
-		intro:
-			'Logga in för att rapportera fel, idrottare som saknas eller annat om rankningen. Vi använder bara din e-post för att hålla reda på vad du har skickat.',
+		intro: 'Med ett konto kan du:',
+		benefits: [
+			'säga att en idrottare borde rankas högre eller lägre, och varför',
+			'läsa vad andra tycker om en placering',
+			'rapportera ett fel direkt från idrottarens sida',
+			'följa vad som händer med det du skickat'
+		],
+		emailOnly: 'Vi använder bara din e-post till det här: inga nyhetsbrev, inget delas.',
 		google: 'Fortsätt med Google',
 		or: 'eller få en kod via e-post',
 		email: 'E-post',
@@ -1126,7 +1260,8 @@ const sv: Translations = {
 		signInFirst: 'Logga in för att skicka synpunkter',
 		failed: 'Din rapport kunde inte skickas. Försök igen.',
 		limit: 'Det är max antal rapporter per person och dag. Tack för all hjälp!',
-		missingAthlete: 'Saknar du en idrottare? Berätta'
+		missingAthlete: 'Saknar du en idrottare? Berätta',
+		disagree: 'Håller du inte med om en placering? Öppna idrottaren och säg varför.'
 	},
 	account: {
 		title: 'Ditt konto',
@@ -1143,6 +1278,8 @@ const sv: Translations = {
 		},
 		signOut: 'Logga ut',
 		admin: 'Admin',
+		votes: 'Dina röster',
+		noVotes: 'Du har inte röstat på någon idrottare än.',
 		deleteHeading: 'Radera ditt konto',
 		deleteText: 'Det här raderar ditt konto och allt du har skickat. Det går inte att ångra.',
 		delete: 'Radera mitt konto',
@@ -1156,11 +1293,58 @@ const sv: Translations = {
 		title: 'Integritet',
 		description: 'Vad Top Athletes sparar om dig när du loggar in, varför och hur du raderar det.'
 	},
+	talk: {
+		vote: { higher: 'Borde rankas högre', lower: 'Borde rankas lägre' },
+		yours: 'Din röst: {direction}',
+		reason: 'Varför? Din motivering visas för inloggade besökare, utan ditt namn.',
+		placeholder: 'Vad får dig att tycka så?',
+		needMore: '{n} tecken till',
+		send: 'Skicka',
+		cancel: 'Avbryt',
+		change: 'Ändra',
+		withdraw: 'Ta tillbaka',
+		signIn: 'Logga in för att rösta',
+		labels: { 'talked-about': 'Omtalad', debated: 'Omdebatterad' },
+		votes: '{n} röster',
+		whatPeopleSay: 'Vad folk säger',
+		signInToRead: 'Logga in för att läsa vad folk säger',
+		noneYet: 'Ingen har sagt något än.',
+		limit: 'Det är max antal röster per person och dag.',
+		failed: 'Din röst kunde inte sparas. Försök igen.',
+		hintRank: 'Tycker du att placeringen är fel? Säg varför.',
+		hintFlag: 'Ser du ett fel? Använd {flag} vid varje avsnitt.',
+		hintClose: 'Uppfattat'
+	},
+	flag: {
+		label: 'Rapportera något som är fel eller saknas: {section}',
+		prompt: 'Vad är fel eller saknas?',
+		send: 'Skicka',
+		sending: 'Skickar…',
+		sent: 'Tack! Du kan följa den på din kontosida.',
+		signIn: 'Logga in för att rapportera',
+		cancel: 'Avbryt',
+		failed: 'Din rapport kunde inte skickas. Försök igen.',
+		limit: 'Det är max antal rapporter per person och dag.'
+	},
+	sections: {
+		summary: 'Sammanfattning',
+		career: 'Karriärfakta',
+		story: 'Karriärtext',
+		scores: 'Poäng',
+		sport: 'Idrott',
+		achievements: 'Meriter',
+		photo: 'Foto'
+	},
 	admin: {
 		title: 'Admin',
 		feedback: 'Synpunkter',
 		users: 'Användare',
 		mail: 'E-post',
+		votes: 'Röster',
+		noVotes: 'Inga röster än.',
+		hidden: 'dold',
+		unhide: 'Visa igen',
+		votesOn: 'Röster på {name}',
 		allOpen: 'Alla utom dolda',
 		allKinds: 'Alla typer',
 		filter: 'Filtrera',

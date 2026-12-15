@@ -74,6 +74,7 @@
 							{nameOf(f.athleteSlug)}
 						</a>
 					{/if}
+					{#if f.section}· {t.sections[f.section]}{/if}
 					· {f.userName
 						? format(t.admin.by, { name: f.userName, email: f.userEmail })
 						: f.userEmail}

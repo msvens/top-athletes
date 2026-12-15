@@ -56,8 +56,10 @@ data.
   - The database holds users, sessions and feedback, never athlete data. Migrations in
     `drizzle/migrations/` are generated, committed and never edited; they run as a deploy step.
     Service tests use PGlite (`$lib/server/testing/testDb.ts`).
-  - **Feedback never changes `data/`.** It is read and judged (later by the pipeline); data
-    still changes only through the repo.
+  - **Feedback never changes `data/`.** Reports and the athlete page's higher/lower votes are
+    read and judged (later by the pipeline); they never move a score or a rank, and data still
+    changes only through the repo. Vote reasons are public to signed-in visitors without names;
+    counts only show as a label (`talkLabel` in `$lib/model/feedback.ts`).
 - **Data loading:** `pnpm data:export` (run by `predev` and `prebuild`) validates `data/` with zod
   and writes `static/data/` (gitignored): `ranking.json` (slim athletes, see
   `$lib/ranking/types.ts`), `sports.json`, `credits.json` and `athletes/<slug>.json`. The

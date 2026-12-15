@@ -91,6 +91,12 @@
 <main class="mx-auto max-w-md px-4 py-8">
 	<h1 class="text-2xl font-bold tracking-tight sm:text-3xl">{t.title}</h1>
 	<p class="mt-3 text-sm text-neutral-600 dark:text-neutral-400">{t.intro}</p>
+	<ul class="mt-2 list-disc space-y-1 pl-5 text-sm text-neutral-600 dark:text-neutral-400">
+		{#each t.benefits as benefit (benefit)}
+			<li>{benefit}</li>
+		{/each}
+	</ul>
+	<p class="mt-2 text-xs text-neutral-500 dark:text-neutral-400">{t.emailOnly}</p>
 
 	<button type="button" class="{primaryButton} mt-6 w-full py-2" onclick={google}>
 		{t.google}

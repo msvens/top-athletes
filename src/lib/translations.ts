@@ -452,7 +452,7 @@ const en: Translations = {
 		atYourSettings: 'at your settings',
 		seeAll: 'See all {n}',
 		join: {
-			text: 'Disagree with a placement? Sign in to say which athletes should rank higher or lower, and why, and to read what others think.',
+			text: 'Disagree with a placement? Open any athlete to read what others think, and sign in to add your own view.',
 			link: 'Sign in',
 			signedIn: 'Disagree with a placement? Open any athlete and say why, or report an error there.'
 		},
@@ -732,7 +732,6 @@ const en: Translations = {
 		intro: 'With an account you can:',
 		benefits: [
 			'say that an athlete should rank higher or lower, and why',
-			'read what others think of a placement',
 			'report an error straight from the athlete’s page',
 			'follow what happens to what you sent'
 		],
@@ -943,7 +942,7 @@ const sv: Translations = {
 		atYourSettings: 'med dina inställningar',
 		seeAll: 'Se alla {n}',
 		join: {
-			text: 'Håller du inte med om en placering? Logga in för att säga vilka idrottare som borde rankas högre eller lägre, och varför, och för att läsa vad andra tycker.',
+			text: 'Håller du inte med om en placering? Öppna en idrottare och läs vad andra tycker, och logga in för att säga din mening.',
 			link: 'Logga in',
 			signedIn:
 				'Håller du inte med om en placering? Öppna en idrottare och säg varför, eller rapportera ett fel där.'
@@ -1230,7 +1229,6 @@ const sv: Translations = {
 		intro: 'Med ett konto kan du:',
 		benefits: [
 			'säga att en idrottare borde rankas högre eller lägre, och varför',
-			'läsa vad andra tycker om en placering',
 			'rapportera ett fel direkt från idrottarens sida',
 			'följa vad som händer med det du skickat'
 		],

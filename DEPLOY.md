@@ -112,7 +112,9 @@ The ID never goes into the repository.
 
 - A local Postgres and a database for the app, e.g. `createdb top_athletes`.
 - `cp .env.example .env`, fill in `BETTER_AUTH_SECRET` and placeholders for the Google variables.
-- `pnpm db:migrate`, then `pnpm dev` (port 3005). Sign-in codes are printed in the terminal.
+- `pnpm db:migrate`, then `pnpm dev` (port 3005). `pnpm db:seed` adds fake users, votes and
+  reports so the vote labels and the admin pages have something to show (local databases only;
+  safe to run again). Sign-in codes are printed in the terminal.
 - Opening the dev server through a local proxy instead (say on port 8063)? Set
   `BETTER_AUTH_URL` to the proxy's origin (`http://localhost:8063`): sign-in works only on that
   one address. The proxy must keep the port in the Host header (`proxy_set_header Host

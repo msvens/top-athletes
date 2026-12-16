@@ -33,6 +33,7 @@
 		"data:report": "tsx scripts/report.ts",
 		"db:generate": "drizzle-kit generate",
 		"db:migrate": "tsx scripts/migrate.ts",
+		"db:seed": "tsx scripts/seed-dev.ts",
 		"db:studio": "drizzle-kit studio",
 		"admin:google-id": "tsx scripts/admin-google-id.ts"
 	},

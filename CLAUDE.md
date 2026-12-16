@@ -23,7 +23,7 @@ data.
 - Dev server: `pnpm dev`, **port 3005** (chess 3001, cv 3004, mphotos-svelte 3000)
 - Build / preview: `pnpm build` · `pnpm preview` (also port 3005) · production: `pnpm start`
 - Database: `pnpm db:generate` (after changing `src/lib/server/db/schema.ts`) · `pnpm db:migrate`
-  · `pnpm db:studio`. Dev needs a local Postgres and `.env` (`.env.example`); sign-in codes are
+  · `pnpm db:studio` · `pnpm db:seed` (fake users, votes and reports; local databases only). Dev needs a local Postgres and `.env` (`.env.example`); sign-in codes are
   printed in the dev server's terminal. One-time setup: `pnpm admin:google-id <email>`, then
   connect the Gmail sender in `/admin/mail` (DEPLOY.md).
 - Test: `pnpm test` (Vitest, `TZ=Europe/Stockholm`) · watch: `pnpm test:watch`

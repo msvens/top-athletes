@@ -88,7 +88,7 @@ export async function voteTotals(slug: string): Promise<{ higher: number; lower:
 	return { higher: of('higher'), lower: of('lower') };
 }
 
-/** What people say, for signed-in visitors: no user fields at all, newest first. */
+/** What people say, public: no user fields at all, newest first. */
 export function reasonsFor(slug: string) {
 	return db
 		.select({

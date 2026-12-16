@@ -21,8 +21,8 @@
 			<li>The reports you send, and their status. Only you and the site's owner see them.</li>
 			<li>
 				Your votes on whether an athlete should rank higher or lower, with your reason. The reason
-				is shown to signed-in visitors, <strong>without your name</strong>; the number of votes is
-				only shown as a label such as "Debated".
+				is shown to every visitor, <strong>without your name</strong>; the number of votes is only
+				shown as a label such as "Debated".
 			</li>
 			<li>
 				Your sessions: when you signed in, and the IP address and browser that did, to keep the

@@ -37,6 +37,7 @@ pnpm install
 createdb top_athletes
 cp .env.example .env   # fill in BETTER_AUTH_SECRET and placeholders, see the comments
 pnpm db:migrate
+pnpm db:seed     # optional: fake users, votes and reports to look at
 pnpm dev        # http://localhost:3005; sign-in codes are printed in this terminal
 pnpm check      # type check + lint + test + build (tests use an in-memory Postgres)
 ```

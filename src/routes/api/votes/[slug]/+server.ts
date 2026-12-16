@@ -2,7 +2,6 @@ import { error, json } from '@sveltejs/kit';
 import { requireUser } from '$lib/server/auth/require';
 import {
 	castVote,
-	reasonsFor,
 	slugInput,
 	voteInput,
 	voteOf,
@@ -20,16 +19,15 @@ function slugOf(params: { slug: string }) {
 	return slug.data;
 }
 
-/** Your vote, what people say (no names), and for the admin the exact totals. */
+/** Your vote, and for the admin the exact totals. (What people say is public: /api/public.) */
 export const GET: RequestHandler = async (event) => {
 	const user = requireUser(event);
 	const slug = slugOf(event.params);
-	const [mine, reasons, totals] = await Promise.all([
+	const [mine, totals] = await Promise.all([
 		voteOf(user.id, slug),
-		reasonsFor(slug),
 		event.locals.isAdmin ? voteTotals(slug) : null
 	]);
-	return json({ mine, reasons, totals });
+	return json({ mine, totals });
 };
 
 export const PUT: RequestHandler = async (event) => {

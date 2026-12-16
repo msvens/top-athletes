@@ -25,8 +25,8 @@
 			<li>Rapporterna du skickar och deras status. Bara du och sidans ägare ser dem.</li>
 			<li>
 				Dina röster om att en idrottare borde rankas högre eller lägre, med din motivering.
-				Motiveringen visas för inloggade besökare, <strong>utan ditt namn</strong>; antalet röster
-				visas bara som en etikett som "Omdebatterad".
+				Motiveringen visas för alla besökare, <strong>utan ditt namn</strong>; antalet röster visas
+				bara som en etikett som "Omdebatterad".
 			</li>
 			<li>
 				Dina inloggningar: när du loggade in, och från vilken IP-adress och webbläsare, för att

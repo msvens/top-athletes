@@ -38,8 +38,8 @@
 		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Det du skriver</h2>
 		<ul class="list-disc space-y-1 pl-5">
 			<li>
-				En röst kräver en motivering. Motiveringar visas för inloggade besökare utan ditt namn;
-				rapporter ser bara du och sajtens ägare.
+				En röst kräver en motivering. Motiveringar visas för alla besökare utan ditt namn; rapporter
+				ser bara du och sajtens ägare.
 			</li>
 			<li>
 				Skriv om idrottarna och rankningen: inga förolämpningar, trakasserier, spam, reklam eller

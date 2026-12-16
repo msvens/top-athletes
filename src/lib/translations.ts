@@ -343,7 +343,7 @@ export interface Translations {
 		/** `{n}`. */
 		votes: string;
 		whatPeopleSay: string;
-		signInToRead: string;
+		addYourView: string;
 		noneYet: string;
 		limit: string;
 		failed: string;
@@ -819,7 +819,7 @@ const en: Translations = {
 	talk: {
 		vote: { higher: 'Should rank higher', lower: 'Should rank lower' },
 		yours: 'Your vote: {direction}',
-		reason: 'Why? Your reason is shown to signed-in visitors, without your name.',
+		reason: 'Why? Your reason is shown to everyone, without your name.',
 		placeholder: 'What makes you think so?',
 		needMore: '{n} more characters',
 		send: 'Send',
@@ -830,7 +830,7 @@ const en: Translations = {
 		labels: { 'talked-about': 'Talked about', debated: 'Debated' },
 		votes: '{n} votes',
 		whatPeopleSay: 'What people say',
-		signInToRead: 'Sign in to read what people say',
+		addYourView: 'Sign in to add your view',
 		noneYet: 'No one has said anything yet.',
 		limit: "That's the most votes one person can cast in a day.",
 		failed: "Your vote couldn't be saved. Try again.",
@@ -1318,7 +1318,7 @@ const sv: Translations = {
 	talk: {
 		vote: { higher: 'Borde rankas högre', lower: 'Borde rankas lägre' },
 		yours: 'Din röst: {direction}',
-		reason: 'Varför? Din motivering visas för inloggade besökare, utan ditt namn.',
+		reason: 'Varför? Din motivering visas för alla, utan ditt namn.',
 		placeholder: 'Vad får dig att tycka så?',
 		needMore: '{n} tecken till',
 		send: 'Skicka',
@@ -1329,7 +1329,7 @@ const sv: Translations = {
 		labels: { 'talked-about': 'Omtalad', debated: 'Omdebatterad' },
 		votes: '{n} röster',
 		whatPeopleSay: 'Vad folk säger',
-		signInToRead: 'Logga in för att läsa vad folk säger',
+		addYourView: 'Logga in för att säga din mening',
 		noneYet: 'Ingen har sagt något än.',
 		limit: 'Det är max antal röster per person och dag.',
 		failed: 'Din röst kunde inte sparas. Försök igen.',

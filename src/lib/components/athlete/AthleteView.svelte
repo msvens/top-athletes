@@ -7,6 +7,7 @@
 	import FlagButton from './FlagButton.svelte';
 	import FlagForm from './FlagForm.svelte';
 	import RankVote from './RankVote.svelte';
+	import TalkPanel from './TalkPanel.svelte';
 	import { localeOf } from '$lib/i18n';
 	import type { Athlete, Countries, Localized } from '$lib/model/schema';
 	import { localize } from '$lib/model/text';
@@ -159,6 +160,7 @@
 			<RankVote slug={a.slug} />
 		</div>
 	</header>
+	<TalkPanel />
 	<FlagForm slug={a.slug} section="career" />
 
 	<div class="group/flag mt-6 flex items-start gap-1">

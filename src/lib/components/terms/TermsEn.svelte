@@ -38,8 +38,8 @@
 		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">What you write</h2>
 		<ul class="list-disc space-y-1 pl-5">
 			<li>
-				Votes need a reason. Reasons are shown to signed-in visitors without your name; reports are
-				only seen by you and the site's owner.
+				Votes need a reason. Reasons are shown to every visitor without your name; reports are only
+				seen by you and the site's owner.
 			</li>
 			<li>
 				Write about the athletes and the ranking: no insults, harassment, spam, advertising, or

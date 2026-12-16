@@ -1,82 +1,40 @@
 <script lang="ts">
 	/**
 	 * "Should rank higher / lower" under the athlete's rank, with a required reason. Beside it the
-	 * public label ("Debated · 12 votes"); signed-in visitors can open what people say (no names).
+	 * public label ("Debated · 12 votes"), which opens what people say (TalkPanel, full width under
+	 * the header; the data is shared through the talk store).
 	 * The admin also sees the exact totals. A signal, never a lever: nothing here moves the rank.
 	 */
 	import { ArrowDown, ArrowUp, Flag, Icon, XMark } from 'svelte-hero-icons';
 	import { button, errorText, input, primaryButton } from '$lib/components/ui/formStyles';
-	import { localeOf } from '$lib/i18n';
-	import {
-		VOTE_DIRECTIONS,
-		VOTE_REASON,
-		type TalkLabel,
-		type VoteDirection
-	} from '$lib/model/feedback';
+	import { VOTE_DIRECTIONS, VOTE_REASON, type VoteDirection } from '$lib/model/feedback';
 	import { language } from '$lib/stores/language.svelte';
 	import { feedbackHint } from '$lib/stores/feedbackHint.svelte';
 	import { session } from '$lib/stores/session.svelte';
+	import { talk } from '$lib/stores/talk.svelte';
 	import { format, getTranslation } from '$lib/translations';
 
 	let { slug }: { slug: string } = $props();
 
 	const lang = $derived(language.current);
 	const t = $derived(getTranslation(lang).talk);
-	const date = $derived(new Intl.DateTimeFormat(localeOf(lang), { dateStyle: 'medium' }));
-
-	interface Mine {
-		direction: VoteDirection;
-		reason: string;
-	}
-	interface Reason {
-		direction: VoteDirection;
-		reason: string;
-		updatedAt: string;
-	}
-
-	let label = $state<{ label: TalkLabel | null; count: number } | null>(null);
-	let mine = $state<Mine | null>(null);
-	let reasons = $state<Reason[]>([]);
-	let totals = $state<{ higher: number; lower: number } | null>(null);
 
 	// The open form: the direction being voted, with the reason being written.
 	let editing = $state<VoteDirection | null>(null);
 	let reason = $state('');
 	let saving = $state(false);
 	let problem = $state<string | null>(null);
-	let showReasons = $state(false);
-
-	async function getJson<T>(url: string): Promise<T | null> {
-		const res = await fetch(url, { headers: { accept: 'application/json' } }).catch(() => null);
-		return res?.ok ? ((await res.json()) as T) : null;
-	}
-
-	async function refresh(current: string, signedIn: boolean) {
-		label = await getJson(`/api/public/votes/${current}`);
-		if (!signedIn) {
-			mine = null;
-			reasons = [];
-			totals = null;
-			return;
-		}
-		const data = await getJson<{ mine: Mine | null; reasons: Reason[]; totals: typeof totals }>(
-			`/api/votes/${current}`
-		);
-		mine = data?.mine ?? null;
-		reasons = data?.reasons ?? [];
-		totals = data?.totals ?? null;
-	}
 
 	$effect(() => {
 		const signedIn = !!session.user;
 		editing = null;
-		showReasons = false;
-		refresh(slug, signedIn);
+		talk.load(slug, signedIn);
 	});
 
 	function start(direction: VoteDirection) {
 		editing = direction;
-		reason = mine?.direction === direction ? mine.reason : '';
+		const own = talk.mine;
+		reason = own?.direction === direction ? own.reason : '';
 		problem = null;
 	}
 
@@ -99,7 +57,7 @@
 		}
 		editing = null;
 		feedbackHint.dismiss();
-		await refresh(slug, true);
+		await talk.load(slug, true);
 	}
 
 	async function withdraw() {
@@ -107,7 +65,7 @@
 			method: 'DELETE',
 			headers: { accept: 'application/json' }
 		}).catch(() => null);
-		await refresh(slug, true);
+		await talk.load(slug, true);
 	}
 
 	const directionIcon = { higher: ArrowUp, lower: ArrowDown } as const;
@@ -123,8 +81,8 @@
 			{#if session.user}
 				<button
 					type="button"
-					class={mine?.direction === direction || editing === direction ? chosen : plain}
-					aria-pressed={mine?.direction === direction}
+					class={talk.mine?.direction === direction || editing === direction ? chosen : plain}
+					aria-pressed={talk.mine?.direction === direction}
 					onclick={() => start(direction)}
 				>
 					<Icon src={directionIcon[direction]} class="h-3.5 w-3.5" aria-hidden="true" />
@@ -137,14 +95,14 @@
 				</a>
 			{/if}
 		{/each}
-		{#if totals}
+		{#if talk.totals}
 			<span class="text-xs text-neutral-500 tabular-nums dark:text-neutral-400">
-				▲ {totals.higher} · ▼ {totals.lower}
+				▲ {talk.totals.higher} · ▼ {talk.totals.lower}
 			</span>
 		{/if}
 	</div>
 
-	{#if feedbackHint.visible && !mine && !editing}
+	{#if feedbackHint.visible && !talk.mine && !editing}
 		<!-- Until the visitor has used it: what can be done here, then never again. -->
 		<p class="flex items-start gap-2 text-xs text-neutral-500 dark:text-neutral-400">
 			<span>
@@ -167,13 +125,14 @@
 		</p>
 	{/if}
 
-	{#if mine && !editing}
+	{#if talk.mine && !editing}
 		<p class="text-xs text-neutral-600 dark:text-neutral-400">
-			{format(t.yours, { direction: t.vote[mine.direction].toLowerCase() })}: “{mine.reason}”
+			{format(t.yours, { direction: t.vote[talk.mine.direction].toLowerCase() })}: “{talk.mine
+				.reason}”
 			<button
 				type="button"
 				class="underline hover:no-underline"
-				onclick={() => start(mine!.direction)}
+				onclick={() => talk.mine && start(talk.mine.direction)}
 			>
 				{t.change}
 			</button>
@@ -211,50 +170,18 @@
 		</form>
 	{/if}
 
-	{#if label?.label || (session.user && reasons.length)}
+	{#if talk.label || talk.reasons.length}
 		<div>
-			{#if session.user}
-				<button
-					type="button"
-					class="text-xs underline hover:no-underline"
-					aria-expanded={showReasons}
-					onclick={() => (showReasons = !showReasons)}
-				>
-					{label?.label
-						? `${t.labels[label.label]} · ${format(t.votes, { n: label.count })}`
-						: t.whatPeopleSay}
-				</button>
-			{:else if label?.label}
-				<a href="/signin" class="text-xs underline hover:no-underline" title={t.signInToRead}>
-					{t.labels[label.label]} · {format(t.votes, { n: label.count })}
-				</a>
-			{/if}
+			<button
+				type="button"
+				class="text-xs underline hover:no-underline"
+				aria-expanded={talk.open}
+				onclick={() => talk.toggle()}
+			>
+				{talk.label
+					? `${t.labels[talk.label]} · ${format(t.votes, { n: talk.count })}`
+					: t.whatPeopleSay}
+			</button>
 		</div>
-	{/if}
-
-	{#if showReasons}
-		<section class="rounded border border-neutral-200 p-3 dark:border-neutral-800">
-			<h2 class="text-sm font-semibold">{t.whatPeopleSay}</h2>
-			{#if reasons.length === 0}
-				<p class="mt-1 text-xs text-neutral-500">{t.noneYet}</p>
-			{/if}
-			{#each VOTE_DIRECTIONS as direction (direction)}
-				{@const said = reasons.filter((r) => r.direction === direction)}
-				{#if said.length}
-					<h3 class="mt-2 flex items-center gap-1 text-xs font-medium">
-						<Icon src={directionIcon[direction]} class="h-3.5 w-3.5" aria-hidden="true" />
-						{t.vote[direction]} ({said.length})
-					</h3>
-					<ul class="mt-1 space-y-1">
-						{#each said as r, i (i)}
-							<li class="text-xs text-neutral-700 dark:text-neutral-300">
-								“{r.reason}”
-								<span class="text-neutral-500"> · {date.format(new Date(r.updatedAt))}</span>
-							</li>
-						{/each}
-					</ul>
-				{/if}
-			{/each}
-		</section>
 	{/if}
 </div>

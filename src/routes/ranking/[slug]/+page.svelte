@@ -10,6 +10,7 @@
 	import { dataset } from '$lib/stores/dataset.svelte';
 	import { language } from '$lib/stores/language.svelte';
 	import { sectionFlag } from '$lib/stores/sectionFlag.svelte';
+	import { talk } from '$lib/stores/talk.svelte';
 	import { settings } from '$lib/stores/settings.svelte';
 	import { LIST_SIZE } from '$lib/model/listSize';
 	import { backTarget } from '$lib/navigation/back';
@@ -38,6 +39,7 @@
 		athlete = null;
 		// A report form open on one athlete doesn't follow the visitor to the next.
 		sectionFlag.close();
+		talk.close();
 		let cancelled = false;
 		fetchAthlete(current).then((result) => {
 			if (!cancelled) athlete = result;

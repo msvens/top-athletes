@@ -76,7 +76,7 @@ export const mailSender = pgTable('mail_sender', {
 
 /**
  * "Should rank higher/lower", one per user and athlete, with a required reason. Reasons are shown
- * to signed-in visitors without names; the counts only as a label (talkLabel). Never a lever.
+ * to every visitor without names; the counts only as a label (talkLabel). Never a lever.
  */
 export const athleteVote = pgTable(
 	'athlete_vote',

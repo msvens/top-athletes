@@ -1,7 +1,7 @@
 <script lang="ts">
 	/** Every athlete with votes (exact totals), most recently active first; open one for the reasons. */
 	import { enhance } from '$app/forms';
-	import { button, dangerButton, errorText, inlineInput } from '$lib/components/ui/formStyles';
+	import { Button, Notice, TextField } from '@msvens/mellow-ui';
 	import { localeOf } from '$lib/i18n';
 	import { talkLabel } from '$lib/model/feedback';
 	import { dataset } from '$lib/stores/dataset.svelte';
@@ -23,7 +23,7 @@
 </script>
 
 {#if form?.error}
-	<p class="{errorText} mt-3" role="alert">{form.error}</p>
+	<Notice tone="error" variant="line" align="start" live class="mt-3">{form.error}</Notice>
 {/if}
 
 {#if data.summary.length === 0}
@@ -45,7 +45,7 @@
 					{#if s.hidden}<span class="text-neutral-500">({s.hidden} {t.admin.hidden})</span>{/if}
 				</button>
 				{#if open === s.athleteSlug}
-					<ul class="mt-2 space-y-4 border-l-2 border-neutral-300 pl-3 dark:border-neutral-700">
+					<ul class="mt-2 space-y-4 border-l-2 border-line pl-3">
 						{#each data.votes[s.athleteSlug] ?? [] as v (v.id)}
 							<li class={v.hidden ? 'opacity-50' : ''}>
 								<p class="text-neutral-500 dark:text-neutral-400">
@@ -63,21 +63,29 @@
 									<form method="POST" action="?/hide" use:enhance>
 										<input type="hidden" name="id" value={v.id} />
 										<input type="hidden" name="hidden" value={v.hidden ? 'false' : 'true'} />
-										<button class={button}>{v.hidden ? t.admin.unhide : t.admin.hide}</button>
+										<Button type="submit" variant="outlined" compact>
+											{v.hidden ? t.admin.unhide : t.admin.hide}
+										</Button>
 									</form>
 									<form method="POST" action="?/delete" use:enhance>
 										<input type="hidden" name="id" value={v.id} />
-										<button class={dangerButton}>{t.admin.delete}</button>
+										<Button type="submit" color="error" variant="outlined" compact>
+											{t.admin.delete}
+										</Button>
 									</form>
 									{#if !v.userBanned}
 										<form method="POST" action="?/ban" use:enhance class="flex items-center gap-2">
 											<input type="hidden" name="userId" value={v.userId} />
-											<input
+											<TextField
 												name="reason"
-												class="{inlineInput} w-40"
+												compact
+												class="w-40"
 												placeholder={t.admin.banReason}
+												aria-label={t.admin.banReason}
 											/>
-											<button class={dangerButton}>{t.admin.ban}</button>
+											<Button type="submit" color="error" variant="outlined" compact>
+												{t.admin.ban}
+											</Button>
 										</form>
 									{/if}
 								</div>

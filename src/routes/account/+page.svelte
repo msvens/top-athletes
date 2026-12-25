@@ -2,7 +2,7 @@
 	/** The signed-in visitor's reports and their status, sign out, and deleting the account. */
 	import { goto, invalidateAll } from '$app/navigation';
 	import PageHead from '$lib/components/layout/PageHead.svelte';
-	import { button, dangerButton, errorText } from '$lib/components/ui/formStyles';
+	import { Button, Link, Notice } from '@msvens/mellow-ui';
 	import { localeOf } from '$lib/i18n';
 	import { dataset } from '$lib/stores/dataset.svelte';
 	import { language } from '$lib/stores/language.svelte';
@@ -62,11 +62,11 @@
 			{format(t.account.signedInAs, { email: data.email })}
 		</p>
 		<p class="mt-4 flex flex-wrap gap-3">
-			<a href="/feedback" class={button}>{t.footer.feedback}</a>
+			<Button href="/feedback" variant="outlined" compact>{t.footer.feedback}</Button>
 			{#if data.isAdmin}
-				<a href="/admin" class={button}>{t.account.admin}</a>
+				<Button href="/admin" variant="outlined" compact>{t.account.admin}</Button>
 			{/if}
-			<button type="button" class={button} onclick={signOut}>{t.account.signOut}</button>
+			<Button variant="outlined" compact onclick={signOut}>{t.account.signOut}</Button>
 		</p>
 
 		<h2 class="mt-8 font-semibold">{t.account.votes}</h2>
@@ -75,21 +75,17 @@
 		{:else}
 			<ul class="mt-3 space-y-4">
 				{#each data.votes as v (v.athleteSlug)}
-					<li class="border-l-2 border-neutral-300 pl-3 text-sm dark:border-neutral-700">
+					<li class="border-l-2 border-line pl-3 text-sm">
 						<p class="text-neutral-500 dark:text-neutral-400">
 							{date.format(new Date(v.updatedAt))} ·
-							<a href="/ranking/{v.athleteSlug}" class="underline hover:no-underline">
+							<Link href="/ranking/{v.athleteSlug}" color="inherit" underline="always">
 								{nameOf(v.athleteSlug)}
-							</a>
+							</Link>
 							· <span class="font-medium">{t.talk.vote[v.direction]}</span>
 							·
-							<button
-								type="button"
-								class="underline hover:no-underline"
-								onclick={() => withdraw(v.athleteSlug)}
-							>
+							<Link color="inherit" underline="always" onclick={() => withdraw(v.athleteSlug)}>
 								{t.talk.withdraw}
-							</button>
+							</Link>
 						</p>
 						<p class="mt-1 whitespace-pre-line">{v.reason}</p>
 					</li>
@@ -103,13 +99,13 @@
 		{:else}
 			<ul class="mt-3 space-y-4">
 				{#each data.feedback as f (f.id)}
-					<li class="border-l-2 border-neutral-300 pl-3 text-sm dark:border-neutral-700">
+					<li class="border-l-2 border-line pl-3 text-sm">
 						<p class="text-neutral-500 dark:text-neutral-400">
 							{date.format(new Date(f.createdAt))} · {t.feedback.kinds[f.kind]}
 							{#if f.athleteSlug}
-								· <a href="/ranking/{f.athleteSlug}" class="underline hover:no-underline">
+								· <Link href="/ranking/{f.athleteSlug}" color="inherit" underline="always">
 									{format(t.account.about, { name: nameOf(f.athleteSlug) })}
-								</a>
+								</Link>
 							{/if}
 							{#if f.section}· {t.sections[f.section]}{/if}
 							· <span class="font-medium">{t.account.status[f.status]}</span>
@@ -123,26 +119,30 @@
 			</ul>
 		{/if}
 
-		<section class="mt-10 border-t border-neutral-200 pt-6 dark:border-neutral-800">
+		<section class="mt-10 border-t border-line pt-6">
 			<h2 class="font-semibold">{t.account.deleteHeading}</h2>
 			<p class="mt-2 text-sm text-neutral-600 dark:text-neutral-400">{t.account.deleteText}</p>
 			{#if confirming}
 				<p class="mt-3 text-sm font-medium">{t.account.deleteConfirm}</p>
 				<p class="mt-3 flex gap-3">
-					<button type="button" class={dangerButton} onclick={deleteAccount}>
-						{t.account.deleteYes}
-					</button>
-					<button type="button" class={button} onclick={() => (confirming = false)}>
+					<Button color="error" compact onclick={deleteAccount}>{t.account.deleteYes}</Button>
+					<Button variant="outlined" compact onclick={() => (confirming = false)}>
 						{t.account.cancel}
-					</button>
+					</Button>
 				</p>
 			{:else}
-				<button type="button" class="{dangerButton} mt-3" onclick={() => (confirming = true)}>
+				<Button
+					color="error"
+					variant="outlined"
+					compact
+					class="mt-3"
+					onclick={() => (confirming = true)}
+				>
 					{t.account.delete}
-				</button>
+				</Button>
 			{/if}
 			{#if problem}
-				<p class="{errorText} mt-3" role="alert">{problem}</p>
+				<Notice tone="error" variant="line" align="start" live class="mt-3">{problem}</Notice>
 			{/if}
 		</section>
 	{/if}

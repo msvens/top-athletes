@@ -1,11 +1,9 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
 	import PageHead from '$lib/components/layout/PageHead.svelte';
-	import SearchField from '$lib/components/ui/SearchField.svelte';
-	import Table from '$lib/components/ui/Table/Table.svelte';
 	import { localeOf } from '$lib/i18n';
 	import { matchesQuery } from '$lib/search';
-	import type { TableColumn } from '$lib/components/ui/Table/tableTypes';
+	import { Table, type TableColumn, TextField } from '@msvens/mellow-ui';
 	import { sportsTable } from '$lib/ranking/sports';
 	import { dataset } from '$lib/stores/dataset.svelte';
 	import { settings } from '$lib/stores/settings.svelte';
@@ -59,7 +57,7 @@
 			sortValue: (r) => r.scores.P,
 			firstSort: 'desc',
 			align: 'right',
-			cellClassName: 'tabular-nums'
+			cellClass: 'tabular-nums'
 		},
 		{
 			id: 'reach',
@@ -68,7 +66,7 @@
 			sortValue: (r) => r.scores.B,
 			firstSort: 'desc',
 			align: 'right',
-			cellClassName: 'tabular-nums'
+			cellClass: 'tabular-nums'
 		},
 		{
 			id: 'money',
@@ -77,7 +75,7 @@
 			sortValue: (r) => r.scores.E,
 			firstSort: 'desc',
 			align: 'right',
-			cellClassName: 'tabular-nums text-neutral-400 dark:text-neutral-500'
+			cellClass: 'tabular-nums text-neutral-400 dark:text-neutral-500'
 		},
 		{
 			id: 'factor',
@@ -86,7 +84,7 @@
 			sortValue: (r) => r.factor,
 			firstSort: 'desc',
 			align: 'right',
-			cellClassName: 'tabular-nums font-semibold'
+			cellClass: 'tabular-nums font-semibold'
 		}
 	]);
 </script>
@@ -103,23 +101,22 @@
 <main class="mx-auto max-w-5xl px-4 py-8">
 	<h1 class="text-2xl font-bold tracking-tight sm:text-3xl">{t.sports.heading}</h1>
 	<p class="mt-3 text-sm text-neutral-600 sm:text-base dark:text-neutral-400">{t.sports.intro}</p>
-	{#if dataset.status === 'error'}
-		<p class="mt-8 text-center text-neutral-500">{t.notFound.loadError}</p>
-	{/if}
-	<SearchField
+	<TextField
+		type="search"
 		bind:value={query}
 		placeholder={t.filters.findSport}
+		aria-label={t.filters.findSport}
+		compact
 		clearLabel={t.filters.clearSearch}
 		class="mt-6 max-w-sm"
 	/>
 	<Table
 		data={shown}
 		{columns}
-		emptyMessage={dataset.status === 'loading'
-			? t.notFound.loading
-			: query.trim()
-				? format(t.filters.noMatches, { query })
-				: ''}
+		loading={dataset.status === 'loading' ? t.notFound.loading : undefined}
+		error={dataset.status === 'error' ? t.notFound.loadError : undefined}
+		empty={query.trim() ? format(t.filters.noMatches, { query }) : ''}
+		phoneDensity="micro"
 		getRowKey={(r) => `${r.id}:${r.gender}`}
 		onRowClick={(r) => goto(href(r))}
 		class="mt-4"

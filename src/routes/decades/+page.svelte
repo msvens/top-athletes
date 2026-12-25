@@ -1,8 +1,7 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
 	import PageHead from '$lib/components/layout/PageHead.svelte';
-	import Table from '$lib/components/ui/Table/Table.svelte';
-	import type { TableColumn } from '$lib/components/ui/Table/tableTypes';
+	import { Table, type TableColumn } from '@msvens/mellow-ui';
 	import { decadeTable, type DecadeRow } from '$lib/ranking/decades';
 	import { ranksAt } from '$lib/ranking/ranking';
 	import { dataset } from '$lib/stores/dataset.svelte';
@@ -54,13 +53,13 @@
 		{t.groups.decadesIntro}
 	</p>
 	<p class="mt-2 text-sm text-neutral-500 dark:text-neutral-400">{t.groups.decadesNote}</p>
-	{#if dataset.status === 'error'}
-		<p class="mt-8 text-center text-neutral-500">{t.notFound.loadError}</p>
-	{/if}
 	<Table
 		data={rows}
 		{columns}
-		emptyMessage={dataset.status === 'loading' ? t.notFound.loading : ''}
+		loading={dataset.status === 'loading' ? t.notFound.loading : undefined}
+		error={dataset.status === 'error' ? t.notFound.loadError : undefined}
+		empty=""
+		phoneDensity="micro"
 		getRowKey={(r) => r.slug}
 		onRowClick={(r) => goto(`/decades/${r.slug}`)}
 		class="mt-6"

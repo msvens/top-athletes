@@ -3,7 +3,7 @@
 	 * The report form for one section of an athlete, shown in place while its flag is open. Sends a
 	 * fact-error report about the athlete and the section; signed out, it offers sign-in instead.
 	 */
-	import { button, errorText, input, primaryButton } from '$lib/components/ui/formStyles';
+	import { Button, Link, Notice, TextField } from '@msvens/mellow-ui';
 	import { FEEDBACK_MAX_LENGTH, type FeedbackSection } from '$lib/model/feedback';
 	import { language } from '$lib/stores/language.svelte';
 	import { feedbackHint } from '$lib/stores/feedbackHint.svelte';
@@ -47,30 +47,29 @@
 </script>
 
 {#if sectionFlag.open === section}
-	<div class="mt-2 rounded border border-neutral-200 p-3 text-sm dark:border-neutral-800">
+	<div class="mt-2 rounded border border-line p-3 text-sm">
 		{#if !session.user}
-			<a href="/signin" class="underline hover:no-underline">{t.signIn}</a>
+			<Link href="/signin" color="inherit" underline="always">{t.signIn}</Link>
 		{:else if sent}
 			<p role="status">{t.sent}</p>
 		{:else}
 			<form class="space-y-2" onsubmit={send}>
-				<label class="block">
-					<span class="mb-1 block font-medium">{t.prompt}</span>
-					<textarea
-						class="{input} min-h-24"
-						required
-						maxlength={FEEDBACK_MAX_LENGTH}
-						bind:value={body}></textarea>
-				</label>
+				<TextField
+					label={t.prompt}
+					rows={4}
+					required
+					maxlength={FEEDBACK_MAX_LENGTH}
+					bind:value={body}
+				/>
 				<div class="flex gap-2">
-					<button type="submit" class={primaryButton} disabled={sending || !body.trim()}>
+					<Button type="submit" color="primary" compact disabled={sending || !body.trim()}>
 						{sending ? t.sending : t.send}
-					</button>
-					<button type="button" class={button} onclick={() => sectionFlag.close()}>
+					</Button>
+					<Button variant="outlined" compact onclick={() => sectionFlag.close()}>
 						{t.cancel}
-					</button>
+					</Button>
 				</div>
-				{#if problem}<p class={errorText} role="alert">{problem}</p>{/if}
+				{#if problem}<Notice tone="error" variant="line" align="start" live>{problem}</Notice>{/if}
 			</form>
 		{/if}
 	</div>

@@ -1,6 +1,5 @@
 <script lang="ts">
-	import SelectableList from '$lib/components/ui/SelectableList.svelte';
-	import Toggle from '$lib/components/ui/Toggle.svelte';
+	import { Select, Toggle } from '@msvens/mellow-ui';
 	import { inertLevers } from '$lib/model/levers';
 	import { matchingPreset, PRESETS } from '$lib/model/presets';
 	import type { Dimension } from '$lib/model/score';
@@ -43,11 +42,11 @@
 	const CUSTOM = 'custom';
 	const presetItems = $derived([
 		...PRESETS.map((p) => ({
-			id: p.id,
+			value: p.id as string,
 			label: t.preset[p.id].label,
 			subtitle: t.preset[p.id].hint
 		})),
-		...(activePreset ? [] : [{ id: CUSTOM, label: t.customPreset }])
+		...(activePreset ? [] : [{ value: CUSTOM, label: t.customPreset, disabled: true }])
 	]);
 
 	function applyPreset(next: Settings) {
@@ -65,16 +64,15 @@
 		<p class="mb-2 font-medium">{t.presets}</p>
 		<!-- Phones: one dropdown line, like the filters above. -->
 		<div class="md:hidden">
-			<SelectableList
-				variant="dropdown"
-				items={presetItems}
-				selectedId={activePreset ?? CUSTOM}
-				onSelect={(id) => {
+			<Select
+				options={presetItems}
+				value={activePreset ?? CUSTOM}
+				onchange={(id) => {
 					const preset = PRESETS.find((p) => p.id === id);
 					if (preset) applyPreset(preset.settings);
 				}}
-				placeholder={t.customPreset}
-				density="compact"
+				aria-label={t.presets}
+				compact
 			/>
 		</div>
 		<!-- Wider screens: all presets visible as buttons. -->
@@ -104,8 +102,7 @@
 				<div>
 					<div class="flex items-center justify-between gap-2" title={t.dimensions[dim].help}>
 						<Toggle
-							checked={on}
-							onChange={(next) => setWeightOn(dim, next)}
+							bind:checked={() => on, (next) => setWeightOn(dim, next)}
 							label={t.dimensions[dim].label}
 						/>
 						<span class="text-neutral-500 tabular-nums dark:text-neutral-400">
@@ -159,8 +156,7 @@
 			{#each switches as key (key)}
 				<div class={inert.has(key) ? 'opacity-50' : ''}>
 					<Toggle
-						checked={settings[key] > 0}
-						onChange={(on) => (settings[key] = on ? 1 : 0)}
+						bind:checked={() => settings[key] > 0, (on) => (settings[key] = on ? 1 : 0)}
 						label={t[key].label}
 					/>
 					<p class="mt-1 {muted}">{t[key].help}</p>

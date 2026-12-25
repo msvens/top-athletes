@@ -4,9 +4,7 @@
 	 * The filters above the table: gender, decade, country and sport. Each narrows the list; the
 	 * table then shows the rank within the filter with the overall rank in brackets.
 	 */
-	import SearchableSelectableList from '$lib/components/ui/SearchableSelectableList.svelte';
-	import SelectableList from '$lib/components/ui/SelectableList.svelte';
-	import type { SelectableListItem } from '$lib/components/ui/listItems';
+	import { Select, type SelectLabels, type SelectOption } from '@msvens/mellow-ui';
 	import { localeOf } from '$lib/i18n';
 	import type {
 		Countries,
@@ -38,74 +36,72 @@
 	const ALL = 'all';
 
 	const genderItems = $derived(
-		(['all', 'm', 'f'] as GenderFilter[]).map((g) => ({ id: g, label: t.controls.gender[g] }))
+		(['all', 'm', 'f'] as GenderFilter[]).map((g) => ({ value: g, label: t.controls.gender[g] }))
 	);
 
 	// Newest first: 2020s, 2010s, … back to the earliest career in the data.
 	const decadeItems = $derived.by(() => {
 		const first = Math.floor(Math.min(...athletes.map((a) => a.career.start)) / 10) * 10;
-		const items: SelectableListItem[] = [{ id: ALL, label: t.filters.allDecades }];
+		const items: SelectOption<string | number>[] = [{ value: ALL, label: t.filters.allDecades }];
 		for (let d = Math.floor(currentYear / 10) * 10; d >= first; d -= 10)
-			items.push({ id: d, label: format(t.filters.decadeItem, { decade: d }) });
+			items.push({ value: d, label: format(t.filters.decadeItem, { decade: d }) });
 		return items;
 	});
 
 	const countryItems = $derived.by(() => {
 		const codes = [...new Set(athletes.flatMap((a) => a.countries))];
 		const items = codes
-			.map((c) => ({ id: c, label: countries[c]?.[lang] ?? c, subtitle: c }))
+			.map((c) => ({ value: c, label: countries[c]?.[lang] ?? c, subtitle: c }))
 			.sort((a, b) => collator.compare(a.label, b.label));
-		return [{ id: ALL, label: t.filters.allCountries }, ...items];
+		return [{ value: ALL, label: t.filters.allCountries }, ...items];
 	});
 
 	const sportItems = $derived.by(() => {
 		const ids = [...new Set(athletes.map((a) => a.sport))];
 		const items = ids
-			.map((id) => ({ id, label: sports[id]?.name[lang] ?? id }))
+			.map((id) => ({ value: id, label: sports[id]?.name[lang] ?? id }))
 			.sort((a, b) => collator.compare(a.label, b.label));
-		return [{ id: ALL, label: t.filters.allSports }, ...items];
+		return [{ value: ALL, label: t.filters.allSports }, ...items];
+	});
+
+	const searchLabels = $derived<SelectLabels>({
+		search: t.filters.search,
+		noResults: t.filters.noResults,
+		count: (shown, total) => format(t.filters.resultCount, { shown, total })
 	});
 </script>
 
 <div class="grid grid-cols-2 gap-2 md:grid-cols-4">
-	<SelectableList
-		variant="dropdown"
-		items={genderItems}
-		selectedId={filters.gender}
-		onSelect={(id) => (filters.gender = id as GenderFilter)}
-		title={t.controls.gender.label}
-		placeholder={t.controls.gender.all}
-		density="compact"
+	<Select
+		options={genderItems}
+		value={filters.gender}
+		onchange={(value) => (filters.gender = value)}
+		aria-label={t.controls.gender.label}
+		compact
 	/>
-	<SelectableList
-		variant="dropdown"
-		items={decadeItems}
-		selectedId={filters.decade ?? ALL}
-		onSelect={(id) => (filters.decade = id === ALL ? null : Number(id))}
-		title={t.filters.decade}
-		placeholder={t.filters.allDecades}
-		density="compact"
+	<Select
+		options={decadeItems}
+		value={filters.decade ?? ALL}
+		onchange={(value) => (filters.decade = value === ALL ? null : Number(value))}
+		aria-label={t.filters.decade}
+		compact
 	/>
-	<SearchableSelectableList
-		items={countryItems}
-		selectedId={filters.country ?? ALL}
-		onSelect={(id) => (filters.country = id === ALL ? null : String(id))}
-		title={t.filters.country}
-		placeholder={t.filters.allCountries}
-		filterPlaceholder={t.filters.search}
-		noResultsLabel={t.filters.noResults}
-		resultCountTemplate={t.filters.resultCount}
-		density="compact"
+	<Select
+		options={countryItems}
+		value={filters.country ?? ALL}
+		onchange={(value) => (filters.country = value === ALL ? null : value)}
+		aria-label={t.filters.country}
+		search
+		labels={searchLabels}
+		compact
 	/>
-	<SearchableSelectableList
-		items={sportItems}
-		selectedId={filters.sport ?? ALL}
-		onSelect={(id) => (filters.sport = id === ALL ? null : String(id))}
-		title={t.filters.sport}
-		placeholder={t.filters.allSports}
-		filterPlaceholder={t.filters.search}
-		noResultsLabel={t.filters.noResults}
-		resultCountTemplate={t.filters.resultCount}
-		density="compact"
+	<Select
+		options={sportItems}
+		value={filters.sport ?? ALL}
+		onchange={(value) => (filters.sport = value === ALL ? null : value)}
+		aria-label={t.filters.sport}
+		search
+		labels={searchLabels}
+		compact
 	/>
 </div>

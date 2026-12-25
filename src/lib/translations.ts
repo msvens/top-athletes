@@ -36,7 +36,6 @@ export interface Translations {
 		swedish: string;
 		english: string;
 		menu: string;
-		closeMenu: string;
 		signIn: string;
 		account: string;
 	};
@@ -380,6 +379,7 @@ export interface Translations {
 		votesOn: string;
 		allOpen: string;
 		allKinds: string;
+		status: string;
 		filter: string;
 		includeBanned: string;
 		none: string;
@@ -440,7 +440,6 @@ const en: Translations = {
 		swedish: 'Svenska',
 		english: 'English',
 		menu: 'Menu',
-		closeMenu: 'Close menu',
 		signIn: 'Sign in',
 		account: 'Your account'
 	},
@@ -869,6 +868,7 @@ const en: Translations = {
 		votesOn: 'Votes on {name}',
 		allOpen: 'All but hidden',
 		allKinds: 'All kinds',
+		status: 'Status',
 		filter: 'Filter',
 		includeBanned: 'Include banned users',
 		none: 'Nothing here.',
@@ -930,7 +930,6 @@ const sv: Translations = {
 		swedish: 'Svenska',
 		english: 'English',
 		menu: 'Meny',
-		closeMenu: 'Stäng menyn',
 		signIn: 'Logga in',
 		account: 'Ditt konto'
 	},
@@ -1367,6 +1366,7 @@ const sv: Translations = {
 		votesOn: 'Röster på {name}',
 		allOpen: 'Alla utom dolda',
 		allKinds: 'Alla typer',
+		status: 'Status',
 		filter: 'Filtrera',
 		includeBanned: 'Ta med avstängda användare',
 		none: 'Inget här.',

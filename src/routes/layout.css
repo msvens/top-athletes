@@ -1,18 +1,11 @@
 @import 'tailwindcss';
+@import '@msvens/mellow-ui/theme.css';
 
-/* Class-based dark mode, toggled by theme.svelte.ts (Tailwind v4's documented form). */
-@custom-variant dark (&:where(.dark, .dark *));
-
-/* Native UI (scrollbars, form controls) follows the theme too. */
-:root {
-	color-scheme: light;
-}
-:root.dark {
-	color-scheme: dark;
-}
+/* Class-based dark mode and color-scheme come from mellow-ui's theme.css: the pre-paint script
+   in app.html and the theme store toggle `.dark` on <html>. */
 
 body {
-	@apply bg-white text-neutral-900 antialiased dark:bg-neutral-950 dark:text-neutral-100;
+	@apply bg-surface text-fg antialiased;
 }
 
 button {

@@ -1,13 +1,12 @@
 <script lang="ts">
 	import { Share } from 'svelte-hero-icons';
-	import IconButton from '$lib/components/ui/IconButton.svelte';
+	import { IconButton, TextField } from '@msvens/mellow-ui';
 	import { afterNavigate, replaceState } from '$app/navigation';
 	import { page } from '$app/state';
 	import type { Snapshot } from '@sveltejs/kit';
 	import PageHead from '$lib/components/layout/PageHead.svelte';
 	import RankingFilters from '$lib/components/ranking/RankingFilters.svelte';
 	import RankingTable from '$lib/components/ranking/RankingTable.svelte';
-	import SearchField from '$lib/components/ui/SearchField.svelte';
 	import { matchesQuery } from '$lib/search';
 	import { LIST_SIZE } from '$lib/model/listSize';
 	import { DEFAULT_SETTINGS } from '$lib/model/settings';
@@ -140,9 +139,12 @@
 
 	{#if data}
 		<div class="mt-6">
-			<SearchField
+			<TextField
+				type="search"
 				bind:value={query}
 				placeholder={t.filters.findAthlete}
+				aria-label={t.filters.findAthlete}
+				compact
 				clearLabel={t.filters.clearSearch}
 				class="mb-2"
 			/>

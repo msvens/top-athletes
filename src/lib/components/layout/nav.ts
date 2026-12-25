@@ -1,6 +1,6 @@
 /**
- * The navbar's contents, as data. Ported from msvens/chess (`layout/nav.ts`): a plain module, so
- * the structure and the active-route rule are tested without rendering. Functions rather than
+ * The navbar's contents, as data for mellow-ui's `Navbar` (as in msvens/chess): a plain module, so
+ * the structure is tested without rendering. Functions rather than
  * constants because the labels are translated and the theme and language buttons flip with the
  * current state; the layout calls them inside `$derived`.
  */
@@ -13,42 +13,49 @@ import {
 	Trophy,
 	UserCircle
 } from 'svelte-hero-icons';
+import type { IconSource } from 'svelte-hero-icons';
+import type { NavLink } from '@msvens/mellow-ui';
 import type { Language } from '$lib/i18n';
 import type { Theme } from '$lib/stores/theme.svelte';
 import { LIST_SIZE } from '$lib/model/listSize';
 import { format, getTranslation } from '$lib/translations';
-import type { NavBrand, NavIconAction, NavLinkItem } from './navTypes';
+
+export interface NavBrand {
+	href: string;
+	/** Rendered as stacked lines, e.g. ['top', 'athletes']. */
+	lines: string[];
+}
+
+/**
+ * A round icon button in the top bar (theme, language, account). Shows `icon`, or the flag of
+ * `flag` (an IOC code); `label` is its tooltip and name.
+ */
+export interface NavIconAction {
+	id: string;
+	icon?: IconSource;
+	flag?: string;
+	label: string;
+	onClick: () => void;
+}
 
 /** The site's name, the same in both languages. */
 export const brand: NavBrand = { href: '/', lines: ['top', 'athletes'] };
 
-/**
- * Is `href` the section the current path is in? An exact hit or a path below it; the `+ '/'`
- * stops `/sports` from also matching `/sportsomething`.
- */
-export function isActiveRoute(pathname: string, href: string): boolean {
-	return pathname === href || pathname.startsWith(href + '/');
-}
-
-export function centerItems(language: Language): NavLinkItem[] {
+export function centerItems(language: Language): NavLink[] {
 	const t = getTranslation(language).navbar;
 	return [
 		{
-			kind: 'link',
-			id: 'ranking',
 			href: '/ranking',
 			icon: ListBullet,
 			label: format(t.ranking, { n: LIST_SIZE })
 		},
-		{ kind: 'link', id: 'sports', href: '/sports', icon: Trophy, label: t.sports },
+		{ href: '/sports', icon: Trophy, label: t.sports },
 		{
-			kind: 'link',
-			id: 'countries',
 			href: '/countries',
 			icon: GlobeEuropeAfrica,
 			label: t.countries
 		},
-		{ kind: 'link', id: 'decades', href: '/decades', icon: Calendar, label: t.decades }
+		{ href: '/decades', icon: Calendar, label: t.decades }
 	];
 }
 

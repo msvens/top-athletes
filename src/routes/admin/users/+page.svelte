@@ -1,7 +1,7 @@
 <script lang="ts">
 	/** Every user with their number of reports: ban, unban, delete (with a confirmation step). */
 	import { enhance } from '$app/forms';
-	import { button, dangerButton, errorText, inlineInput } from '$lib/components/ui/formStyles';
+	import { Button, Notice, TextField } from '@msvens/mellow-ui';
 	import { localeOf } from '$lib/i18n';
 	import { language } from '$lib/stores/language.svelte';
 	import { format, getTranslation } from '$lib/translations';
@@ -17,7 +17,7 @@
 </script>
 
 {#if form?.error}
-	<p class="{errorText} mt-3" role="alert">{form.error}</p>
+	<Notice tone="error" variant="line" align="start" live class="mt-3">{form.error}</Notice>
 {/if}
 
 {#if data.users.length === 0}
@@ -25,12 +25,12 @@
 {:else}
 	<ul class="mt-6 space-y-5">
 		{#each data.users as u (u.id)}
-			<li class="border-l-2 border-neutral-300 pl-3 text-sm dark:border-neutral-700">
+			<li class="border-l-2 border-line pl-3 text-sm">
 				<p>
 					{#if u.name}<span class="font-medium">{u.name}</span>{/if}
 					<span class="text-neutral-500 dark:text-neutral-400">{u.email}</span>
 					{#if u.banned}
-						<span class="text-red-700 dark:text-red-400">
+						<span class="text-danger-text">
 							· {t.banned}{u.banReason ? `: ${u.banReason}` : ''}
 						</span>
 					{/if}
@@ -43,13 +43,19 @@
 					{#if u.banned}
 						<form method="POST" action="?/unban" use:enhance>
 							<input type="hidden" name="userId" value={u.id} />
-							<button class={button}>{t.unban}</button>
+							<Button type="submit" variant="outlined" compact>{t.unban}</Button>
 						</form>
 					{:else}
 						<form method="POST" action="?/ban" use:enhance class="flex items-center gap-2">
 							<input type="hidden" name="userId" value={u.id} />
-							<input name="reason" class="{inlineInput} w-40" placeholder={t.banReason} />
-							<button class={dangerButton}>{t.banUser}</button>
+							<TextField
+								name="reason"
+								compact
+								class="w-40"
+								placeholder={t.banReason}
+								aria-label={t.banReason}
+							/>
+							<Button type="submit" color="error" variant="outlined" compact>{t.banUser}</Button>
 						</form>
 					{/if}
 					{#if confirmDelete === u.id}
@@ -64,15 +70,15 @@
 								}}
 						>
 							<input type="hidden" name="userId" value={u.id} />
-							<button class={dangerButton}>{t.confirm}</button>
+							<Button type="submit" color="error" variant="outlined" compact>{t.confirm}</Button>
 						</form>
-						<button type="button" class={button} onclick={() => (confirmDelete = null)}>
+						<Button variant="outlined" compact onclick={() => (confirmDelete = null)}>
 							{t.cancel}
-						</button>
+						</Button>
 					{:else}
-						<button type="button" class={dangerButton} onclick={() => (confirmDelete = u.id)}>
+						<Button color="error" variant="outlined" compact onclick={() => (confirmDelete = u.id)}>
 							{t.deleteUser}
-						</button>
+						</Button>
 					{/if}
 				</div>
 			</li>

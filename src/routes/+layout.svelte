@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
+	import { preventFieldZoom } from '@msvens/mellow-ui';
 	import './layout.css';
 	import Footer from '$lib/components/layout/Footer.svelte';
 	import Navbar from '$lib/components/layout/Navbar.svelte';
@@ -7,13 +8,14 @@
 	import { matchingPreset } from '$lib/model/presets';
 	import { tune } from '$lib/stores/tune.svelte';
 	import { goto } from '$app/navigation';
+	import { page } from '$app/state';
 	import { accountAction, brand, centerItems, iconActions } from '$lib/components/layout/nav';
 	import { session } from '$lib/stores/session.svelte';
 	import { getTranslation } from '$lib/translations';
 	import { dataset } from '$lib/stores/dataset.svelte';
 	import { initLanguage, language } from '$lib/stores/language.svelte';
 	import { initSettings, persistSettings, settings } from '$lib/stores/settings.svelte';
-	import { initTheme, theme } from '$lib/stores/theme.svelte';
+	import { theme } from '$lib/stores/theme.svelte';
 
 	let { children } = $props();
 
@@ -24,15 +26,11 @@
 
 	// The layout owns the side effects; the stores stay effect-free.
 	onMount(() => {
-		initTheme();
+		preventFieldZoom();
 		dataset.load();
 		session.load();
-	});
-
-	// Theme effects run after initTheme, so this never clears the class the pre-paint script in
-	// app.html already set.
-	$effect(() => {
-		document.documentElement.classList.toggle('dark', theme.current === 'dark');
+		// Applies the class itself and follows the OS while no choice is stored.
+		return theme.init();
 	});
 
 	$effect(() => {
@@ -72,15 +70,13 @@
 <div class="flex min-h-screen flex-col">
 	<Navbar
 		{brand}
+		currentPath={page.url.pathname}
 		centerItems={items}
 		{actions}
 		tune={tuneItem}
 		menuLabel={t.menu}
-		closeMenuLabel={t.closeMenu}
 	/>
 	<TunePanel />
-	<!-- The navbar is fixed, so content would start underneath it. -->
-	<div class="h-16 shrink-0"></div>
 	<div class="flex-1">
 		{@render children()}
 	</div>

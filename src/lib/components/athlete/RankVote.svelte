@@ -6,7 +6,7 @@
 	 * The admin also sees the exact totals. A signal, never a lever: nothing here moves the rank.
 	 */
 	import { ArrowDown, ArrowUp, Flag, Icon, XMark } from 'svelte-hero-icons';
-	import { button, errorText, input, primaryButton } from '$lib/components/ui/formStyles';
+	import { Button, Link, Notice, TextField } from '@msvens/mellow-ui';
 	import { VOTE_DIRECTIONS, VOTE_REASON, type VoteDirection } from '$lib/model/feedback';
 	import { language } from '$lib/stores/language.svelte';
 	import { feedbackHint } from '$lib/stores/feedbackHint.svelte';
@@ -129,59 +129,57 @@
 		<p class="text-xs text-neutral-600 dark:text-neutral-400">
 			{format(t.yours, { direction: t.vote[talk.mine.direction].toLowerCase() })}: “{talk.mine
 				.reason}”
-			<button
-				type="button"
-				class="underline hover:no-underline"
+			<Link
+				color="inherit"
+				underline="always"
 				onclick={() => talk.mine && start(talk.mine.direction)}
 			>
 				{t.change}
-			</button>
+			</Link>
 			·
-			<button type="button" class="underline hover:no-underline" onclick={withdraw}>
-				{t.withdraw}
-			</button>
+			<Link color="inherit" underline="always" onclick={withdraw}>{t.withdraw}</Link>
 		</p>
 	{/if}
 
 	{#if editing}
 		<form class="space-y-2" onsubmit={save}>
-			<label class="block">
-				<span class="mb-1 block text-xs text-neutral-600 dark:text-neutral-400">{t.reason}</span>
-				<textarea
-					class="{input} min-h-20"
-					required
-					minlength={VOTE_REASON.min}
-					maxlength={VOTE_REASON.max}
-					placeholder={t.placeholder}
-					bind:value={reason}></textarea>
-			</label>
+			<TextField
+				label={t.reason}
+				rows={3}
+				required
+				minlength={VOTE_REASON.min}
+				maxlength={VOTE_REASON.max}
+				placeholder={t.placeholder}
+				bind:value={reason}
+			/>
 			<div class="flex flex-wrap items-center gap-2">
-				<button type="submit" class={primaryButton} disabled={saving || missing > 0}>
+				<Button type="submit" color="primary" compact disabled={saving || missing > 0}>
 					{t.send}
-				</button>
-				<button type="button" class={button} onclick={() => (editing = null)}>{t.cancel}</button>
+				</Button>
+				<Button variant="outlined" compact onclick={() => (editing = null)}>{t.cancel}</Button>
 				{#if missing > 0}
 					<span class="text-xs text-neutral-500 dark:text-neutral-400">
 						{format(t.needMore, { n: missing })}
 					</span>
 				{/if}
 			</div>
-			{#if problem}<p class={errorText} role="alert">{problem}</p>{/if}
+			{#if problem}<Notice tone="error" variant="line" align="start" live>{problem}</Notice>{/if}
 		</form>
 	{/if}
 
 	{#if talk.label || talk.reasons.length}
 		<div>
-			<button
-				type="button"
-				class="text-xs underline hover:no-underline"
+			<Link
+				color="inherit"
+				underline="always"
+				class="text-xs"
 				aria-expanded={talk.open}
 				onclick={() => talk.toggle()}
 			>
 				{talk.label
 					? `${t.labels[talk.label]} · ${format(t.votes, { n: talk.count })}`
 					: t.whatPeopleSay}
-			</button>
+			</Link>
 		</div>
 	{/if}
 </div>

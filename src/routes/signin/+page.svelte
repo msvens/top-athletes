@@ -8,7 +8,7 @@
 	import { authClient } from '$lib/auth/client';
 	import { EMAIL_SIGNIN } from '$app/env/public';
 	import PageHead from '$lib/components/layout/PageHead.svelte';
-	import { button, errorText, input, primaryButton } from '$lib/components/ui/formStyles';
+	import { Button, Link, Notice, TextField } from '@msvens/mellow-ui';
 	import { language } from '$lib/stores/language.svelte';
 	import { session } from '$lib/stores/session.svelte';
 	import { format, getTranslation } from '$lib/translations';
@@ -99,9 +99,7 @@
 	</ul>
 	<p class="mt-2 text-xs text-neutral-500 dark:text-neutral-400">{t.emailOnly}</p>
 
-	<button type="button" class="{primaryButton} mt-6 w-full py-2" onclick={google}>
-		{t.google}
-	</button>
+	<Button color="primary" fullWidth class="mt-6" onclick={google}>{t.google}</Button>
 
 	<!-- Code sign-in only when EMAIL_SIGNIN=on (src/env.ts); otherwise Google only. -->
 	{#if EMAIL_SIGNIN}
@@ -109,35 +107,29 @@
 
 		{#if step === 'email'}
 			<form class="mt-3 space-y-3" onsubmit={sendCode}>
-				<label class="block text-sm">
-					<span class="mb-1 block">{t.email}</span>
-					<input class={input} type="email" autocomplete="email" required bind:value={email} />
-				</label>
-				<button type="submit" class="{button} w-full py-2" disabled={busy}>
+				<TextField label={t.email} type="email" autocomplete="email" required bind:value={email} />
+				<Button type="submit" variant="outlined" fullWidth disabled={busy}>
 					{busy ? t.sending : t.sendCode}
-				</button>
+				</Button>
 			</form>
 		{:else}
 			<form class="mt-3 space-y-3" onsubmit={verify}>
 				<p class="text-sm">{format(t.codeSent, { email: email.trim() })}</p>
-				<label class="block text-sm">
-					<span class="mb-1 block">{t.code}</span>
-					<input
-						class="{input} tracking-widest"
-						inputmode="numeric"
-						autocomplete="one-time-code"
-						pattern={'[0-9]{6}'}
-						maxlength="6"
-						required
-						bind:value={code}
-					/>
-				</label>
-				<button type="submit" class="{primaryButton} w-full py-2" disabled={busy}>
-					{t.verify}
-				</button>
-				<button
-					type="button"
-					class="text-sm underline hover:no-underline"
+				<TextField
+					label={t.code}
+					class="[&_input]:tracking-widest"
+					inputmode="numeric"
+					autocomplete="one-time-code"
+					pattern={'[0-9]{6}'}
+					maxlength={6}
+					required
+					bind:value={code}
+				/>
+				<Button type="submit" color="primary" fullWidth disabled={busy}>{t.verify}</Button>
+				<Link
+					color="inherit"
+					underline="always"
+					class="text-sm"
 					onclick={() => {
 						step = 'email';
 						code = '';
@@ -145,23 +137,28 @@
 					}}
 				>
 					{t.otherEmail}
-				</button>
+				</Link>
 			</form>
 		{/if}
 	{/if}
 
 	{#if shown}
-		<p class="{errorText} mt-4" role="alert">{shown}</p>
+		<Notice tone="error" variant="line" align="start" live class="mt-4">{shown}</Notice>
 	{/if}
 
 	<p class="mt-8 text-xs text-neutral-500 dark:text-neutral-400">
-		{#each t.accept.split(/(\{terms\}|\{privacy\})/) as part, i (i)}{#if part === '{terms}'}<a
+		{#each t.accept.split(/(\{terms\}|\{privacy\})/) as part, i (i)}{#if part === '{terms}'}<Link
 					href="/terms"
-					class="underline hover:no-underline"
+					color="inherit"
+					underline="always"
 				>
 					{t.termsLink}
-				</a>{:else if part === '{privacy}'}<a href="/privacy" class="underline hover:no-underline">
+				</Link>{:else if part === '{privacy}'}<Link
+					href="/privacy"
+					color="inherit"
+					underline="always"
+				>
 					{t.privacyLink}
-				</a>{:else}{part}{/if}{/each}
+				</Link>{:else}{part}{/if}{/each}
 	</p>
 </main>

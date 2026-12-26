@@ -2,7 +2,7 @@
 	/** The Gmail account sign-in codes are sent from: connect, reconnect, test, disconnect. */
 	import { enhance } from '$app/forms';
 	import { page } from '$app/state';
-	import { button, dangerButton, errorText, primaryButton } from '$lib/components/ui/formStyles';
+	import { Button, Notice } from '@msvens/mellow-ui';
 	import { localeOf } from '$lib/i18n';
 	import { language } from '$lib/stores/language.svelte';
 	import { format, getTranslation } from '$lib/translations';
@@ -27,7 +27,7 @@
 	<p class="text-neutral-600 dark:text-neutral-400">{t.mailIntro}</p>
 
 	{#if outcome?.error}
-		<p class={errorText} role="alert">{outcome.error}</p>
+		<Notice tone="error" variant="line" align="start">{outcome.error}</Notice>
 	{:else if outcome?.ok}
 		<p role="status">{outcome.ok}</p>
 	{/if}
@@ -41,21 +41,25 @@
 		</p>
 		<div class="flex flex-wrap gap-2">
 			<form method="POST" action="?/test" use:enhance>
-				<button class={button}>{t.test}</button>
+				<Button type="submit" variant="outlined" compact>{t.test}</Button>
 			</form>
 			<!-- A plain link: the connect route answers with a redirect to Google. -->
-			<a href="/admin/gmail/connect" data-sveltekit-reload class={button}>{t.reconnect}</a>
+			<Button href="/admin/gmail/connect" data-sveltekit-reload variant="outlined" compact>
+				{t.reconnect}
+			</Button>
 			<form method="POST" action="?/disconnect" use:enhance>
-				<button class={dangerButton}>{t.disconnect}</button>
+				<Button type="submit" color="error" variant="outlined" compact>{t.disconnect}</Button>
 			</form>
 		</div>
 	{:else}
 		<p class="font-medium">{t.notConnected}</p>
-		<a href="/admin/gmail/connect" data-sveltekit-reload class={primaryButton}>{t.connect}</a>
+		<Button href="/admin/gmail/connect" data-sveltekit-reload color="primary" compact>
+			{t.connect}
+		</Button>
 	{/if}
 
 	{#if form && 'error' in form && form.error}
-		<p class={errorText} role="alert">{form.error}</p>
+		<Notice tone="error" variant="line" align="start" live>{form.error}</Notice>
 	{:else if form && 'sent' in form && form.sent}
 		<p role="status">{format(t.testSent, { email: form.sent })}</p>
 	{/if}

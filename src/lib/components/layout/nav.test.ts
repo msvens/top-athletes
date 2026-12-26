@@ -1,19 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
 import { Moon, Sun } from 'svelte-hero-icons';
-import { accountAction, brand, centerItems, iconActions, isActiveRoute } from './nav';
-
-describe('isActiveRoute', () => {
-	it('matches the section and paths below it', () => {
-		expect(isActiveRoute('/ranking', '/ranking')).toBe(true);
-		expect(isActiveRoute('/ranking/usain-bolt', '/ranking')).toBe(true);
-	});
-
-	// The reason for the `+ '/'`: a plain startsWith would light up /sports on /sportsomething.
-	it('does not match another section sharing the prefix', () => {
-		expect(isActiveRoute('/sportsomething', '/sports')).toBe(false);
-		expect(isActiveRoute('/countries', '/sports')).toBe(false);
-	});
-});
+import { accountAction, brand, centerItems, iconActions } from './nav';
 
 describe('nav structure', () => {
 	it('brands to the front page with the stacked name', () => {

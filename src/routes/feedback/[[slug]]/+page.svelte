@@ -6,7 +6,7 @@
 	 */
 	import { page } from '$app/state';
 	import PageHead from '$lib/components/layout/PageHead.svelte';
-	import { errorText, input, primaryButton, button } from '$lib/components/ui/formStyles';
+	import { Button, Notice, RadioGroup, TextField } from '@msvens/mellow-ui';
 	import { FEEDBACK_KINDS, FEEDBACK_MAX_LENGTH, type FeedbackKind } from '$lib/model/feedback';
 	import { dataset } from '$lib/stores/dataset.svelte';
 	import { language } from '$lib/stores/language.svelte';
@@ -55,42 +55,37 @@
 	{#if !session.loaded}
 		<!-- Waiting for the session, so a signed-in visitor never sees the sign-in link flash. -->
 	{:else if !session.user}
-		<p class="mt-6"><a href="/signin" class={primaryButton}>{t.signInFirst}</a></p>
+		<p class="mt-6"><Button href="/signin" color="primary" compact>{t.signInFirst}</Button></p>
 	{:else if sent}
 		<p class="mt-6 text-sm" role="status">
 			{t.sent}
 		</p>
 		<p class="mt-4 flex gap-3">
-			<button type="button" class={button} onclick={() => (sent = false)}>{t.another}</button>
-			<a href="/account" class={button}>{getTranslation(language.current).navbar.account}</a>
+			<Button variant="outlined" compact onclick={() => (sent = false)}>{t.another}</Button>
+			<Button href="/account" variant="outlined" compact>
+				{getTranslation(language.current).navbar.account}
+			</Button>
 		</p>
 	{:else}
 		<form class="mt-6 space-y-5" onsubmit={send}>
-			<fieldset>
-				<legend class="mb-2 text-sm font-medium">{t.kind}</legend>
-				<div class="space-y-1.5">
-					{#each FEEDBACK_KINDS as k (k)}
-						<label class="flex items-center gap-2 text-sm">
-							<input type="radio" name="kind" value={k} bind:group={kind} />
-							{t.kinds[k]}
-						</label>
-					{/each}
-				</div>
-			</fieldset>
-			<label class="block text-sm">
-				<span class="mb-1 block font-medium">{t.body}</span>
-				<textarea
-					class="{input} min-h-40"
-					required
-					maxlength={FEEDBACK_MAX_LENGTH}
-					placeholder={t.placeholder}
-					bind:value={body}></textarea>
-			</label>
-			<button type="submit" class={primaryButton} disabled={sending || !body.trim()}>
+			<RadioGroup
+				label={t.kind}
+				options={FEEDBACK_KINDS.map((k) => ({ value: k, label: t.kinds[k] }))}
+				bind:value={() => kind, (next) => (kind = next)}
+			/>
+			<TextField
+				label={t.body}
+				rows={8}
+				required
+				maxlength={FEEDBACK_MAX_LENGTH}
+				placeholder={t.placeholder}
+				bind:value={body}
+			/>
+			<Button type="submit" color="primary" compact disabled={sending || !body.trim()}>
 				{sending ? t.sending : t.send}
-			</button>
+			</Button>
 			{#if problem}
-				<p class={errorText} role="alert">{problem}</p>
+				<Notice tone="error" variant="line" align="start" live>{problem}</Notice>
 			{/if}
 		</form>
 	{/if}

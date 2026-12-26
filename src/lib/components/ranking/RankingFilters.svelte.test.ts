@@ -43,8 +43,8 @@ describe('RankingFilters', () => {
 
 	it('narrows to a country picked by typing in the search box', async () => {
 		const filters = setup();
-		await userEvent.click(screen.getByRole('button', { name: 'All countries' }));
-		await userEvent.type(screen.getByRole('textbox'), 'rus');
+		await userEvent.click(screen.getByRole('button', { name: 'Country' }));
+		await userEvent.type(screen.getByRole('combobox', { name: 'Search…' }), 'rus');
 		expect(screen.getAllByRole('option').map((o) => o.textContent?.trim())).toEqual(['Russia RUS']);
 		await userEvent.click(screen.getByRole('option'));
 		expect(filters.country).toBe('RUS');
@@ -52,7 +52,7 @@ describe('RankingFilters', () => {
 
 	it('offers the decades from now back to the earliest career', async () => {
 		setup();
-		await userEvent.click(screen.getByRole('button', { name: 'All decades' }));
+		await userEvent.click(screen.getByRole('combobox', { name: 'Active in' }));
 		const labels = screen.getAllByRole('option').map((o) => o.textContent?.trim());
 		expect(labels).toEqual(['All decades', '2020s', '2010s', '2000s', '1990s', '1980s', '1970s']);
 	});

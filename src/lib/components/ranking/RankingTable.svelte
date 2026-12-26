@@ -3,8 +3,7 @@
 	import { goto } from '$app/navigation';
 	import AthletePhoto from '$lib/components/AthletePhoto.svelte';
 	import Flag from '$lib/components/Flag.svelte';
-	import Table from '$lib/components/ui/Table/Table.svelte';
-	import type { TableColumn } from '$lib/components/ui/Table/tableTypes';
+	import { Table, type TableColumn } from '@msvens/mellow-ui';
 	import { bandLineAfter } from '$lib/ranking/bandLines';
 	import type { RankingRow } from '$lib/ranking/ranking';
 	import type { Countries, SportInfo } from '$lib/ranking/types';
@@ -66,7 +65,7 @@
 			id: 'gender',
 			header: t.list.columns.gender,
 			// Phones: the gender filter is right above the table, and the athlete page has it.
-			desktopOnly: true,
+			hideOnPhone: true,
 			accessor: (r) => t.list.genderShort[r.athlete.gender],
 			align: 'center'
 		},
@@ -74,17 +73,17 @@
 			id: 'career',
 			header: t.list.columns.career,
 			// Phones: the athlete page has the years, so the table fits a narrow screen.
-			desktopOnly: true,
+			hideOnPhone: true,
 			accessor: careerText,
 			noWrap: true,
-			cellClassName: 'tabular-nums'
+			cellClass: 'tabular-nums'
 		},
 		{
 			id: 'score',
 			header: t.list.columns.score,
 			accessor: (r) => r.total.toFixed(1),
 			align: 'right',
-			cellClassName: 'tabular-nums'
+			cellClass: 'tabular-nums'
 		}
 	]);
 </script>
@@ -148,7 +147,8 @@
 <Table
 	data={rows}
 	{columns}
-	emptyMessage={emptyMessage ?? t.list.empty}
+	empty={emptyMessage ?? t.list.empty}
+	phoneDensity="micro"
 	getRowKey={(r) => r.athlete.slug}
 	onRowClick={(r) => goto(href(r))}
 	rowDivider={(r) => bandEnds.has(r.athlete.slug)}

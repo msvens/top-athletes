@@ -74,8 +74,9 @@ data.
 - **Other routes are plural** for the collection and the item:
   `/sports`, `/countries` (slug = English name) and `/decades` (`1990s`). `/` is the front
   page (`$lib/components/home/Home.svelte`); the navbar brand links to it.
-- **Navbar:** data-driven (`$lib/components/layout/nav.ts`), ported from chess: brand left,
-  sections in the middle, theme and language icon buttons right, a drawer on phones.
+- **Navbar:** mellow-ui's `Navbar` (`position="fixed"`), wrapped in `layout/Navbar.svelte` and
+  fed from data (`$lib/components/layout/nav.ts`), as in chess: brand left, sections in the
+  middle, Tune and the theme, language and account buttons right, a menu on phones.
 - **Tune:** the dials live in one global panel (`TunePanel`, opened by "Tune" in the navbar,
   which stays in the bar on phones too and names the preset when it isn't Balanced). It has no
   scrim, so the page behind it can be watched changing. Filters are page state on the ranking page,
@@ -106,14 +107,20 @@ data.
   - Translatable data fields are `{ en, sv }` objects. Athlete texts may lack `sv` (added by the
     pipeline's translate step); show them with `localize` from `$lib/model/text.ts`, which falls
     back to English.
-- **Theme:** class-based dark mode. An explicit choice is stored in `localStorage.theme`;
-  otherwise the OS preference applies (as in mphotos-svelte; chess defaults to dark).
-  localStorage goes through the safe wrappers in `$lib/storage.ts`. The pre-paint script in `app.html` and
-  `$lib/stores/theme.svelte.ts` must agree.
+- **Theme:** class-based dark mode, from mellow-ui's `createTheme`. An explicit choice is stored in
+  `localStorage.theme`; otherwise the OS preference applies (as in mphotos-svelte; chess defaults to
+  dark). Other localStorage goes through the safe wrappers in `$lib/storage.ts`. The pre-paint
+  script in `app.html` and `$lib/stores/theme.svelte.ts` must agree.
 - **Stores hold state + actions only.** No `$effect` in stores, so they can be unit-tested. The
   root layout owns the side effects.
-- **Styling:** Tailwind v4 via `@tailwindcss/vite`, stylesheet at `src/routes/layout.css`. Use no
-  dynamic class strings; use explicit class maps instead. Icons come from `svelte-hero-icons`.
+- **Components come from mellow-ui** (`@msvens/mellow-ui`, a git tag in `package.json`; the
+  owner's shared library, also used by chess). Check its COMPONENTS.md before building a UI
+  component. What it lacks is reported to the library, not patched around in the app; app-only
+  parts (Tune panel, flags, photos) stay in `$lib/components`.
+- **Styling:** Tailwind v4 via `@tailwindcss/vite`, stylesheet at `src/routes/layout.css`, which
+  imports mellow-ui's `theme.css`. Prefer its role colours (`surface`, `fg`, `fg-muted`, `line`,
+  `accent`, `danger-text`) to fixed greys. Use no dynamic class strings; use explicit class maps
+  instead. Icons come from `svelte-hero-icons`.
 - **Tests:** `*.svelte.test.ts` run in jsdom (the `client` project). All other `*.test.ts` run in
   Node (the `server` project), including `scripts/**`. Keep logic (scoring, i18n, data
   validation) in pure functions tested without rendering. Test our logic, not the libraries.

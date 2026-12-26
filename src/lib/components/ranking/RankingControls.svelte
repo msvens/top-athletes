@@ -1,6 +1,5 @@
 <script lang="ts">
-	import SelectableList from '$lib/components/ui/SelectableList.svelte';
-	import Toggle from '$lib/components/ui/Toggle.svelte';
+	import { Select, Slider, Toggle } from '@msvens/mellow-ui';
 	import { inertLevers } from '$lib/model/levers';
 	import { matchingPreset, PRESETS } from '$lib/model/presets';
 	import type { Dimension } from '$lib/model/score';
@@ -43,11 +42,11 @@
 	const CUSTOM = 'custom';
 	const presetItems = $derived([
 		...PRESETS.map((p) => ({
-			id: p.id,
+			value: p.id as string,
 			label: t.preset[p.id].label,
 			subtitle: t.preset[p.id].hint
 		})),
-		...(activePreset ? [] : [{ id: CUSTOM, label: t.customPreset }])
+		...(activePreset ? [] : [{ value: CUSTOM, label: t.customPreset, disabled: true }])
 	]);
 
 	function applyPreset(next: Settings) {
@@ -65,16 +64,15 @@
 		<p class="mb-2 font-medium">{t.presets}</p>
 		<!-- Phones: one dropdown line, like the filters above. -->
 		<div class="md:hidden">
-			<SelectableList
-				variant="dropdown"
-				items={presetItems}
-				selectedId={activePreset ?? CUSTOM}
-				onSelect={(id) => {
+			<Select
+				options={presetItems}
+				value={activePreset ?? CUSTOM}
+				onchange={(id) => {
 					const preset = PRESETS.find((p) => p.id === id);
 					if (preset) applyPreset(preset.settings);
 				}}
-				placeholder={t.customPreset}
-				density="compact"
+				aria-label={t.presets}
+				compact
 			/>
 		</div>
 		<!-- Wider screens: all presets visible as buttons. -->
@@ -102,25 +100,20 @@
 			{#each DIMENSIONS as dim (dim)}
 				{@const on = settings.weights[dim] > 0}
 				<div>
-					<div class="flex items-center justify-between gap-2" title={t.dimensions[dim].help}>
+					<div title={t.dimensions[dim].help}>
 						<Toggle
-							checked={on}
-							onChange={(next) => setWeightOn(dim, next)}
+							bind:checked={() => on, (next) => setWeightOn(dim, next)}
 							label={t.dimensions[dim].label}
 						/>
-						<span class="text-neutral-500 tabular-nums dark:text-neutral-400">
-							{on ? `${share(settings.weights[dim])}%` : t.off}
-						</span>
 					</div>
-					<input
-						id="w-{dim}"
-						type="range"
-						min="0"
-						max="100"
+					<!-- Named by the toggle above it; the help stays for screen readers only. -->
+					<Slider
 						bind:value={settings.weights[dim]}
 						aria-label={t.dimensions[dim].label}
-						class="mt-1 w-full accent-neutral-700 dark:accent-neutral-300 {on ? '' : 'opacity-40'}"
 						aria-describedby="w-{dim}-help"
+						valueText={() => (on ? `${share(settings.weights[dim])}%` : t.off)}
+						inactive={!on}
+						class="mt-1"
 					/>
 					<p id="w-{dim}-help" class="sr-only">{t.dimensions[dim].help}</p>
 				</div>
@@ -129,38 +122,23 @@
 
 		<fieldset class="space-y-3">
 			<legend class="mb-1 font-medium">{t.adjustments}</legend>
-			<div class={inert.has('peakBalance') ? 'opacity-50' : ''}>
-				<label for="peak-balance">{t.peakBalance.label}</label>
-				<!-- Peak on the left, as the label reads; the stored value is the peak share. -->
-				<input
-					id="peak-balance"
-					type="range"
-					min="0"
-					max="100"
-					value={Math.round((1 - settings.peakBalance) * 100)}
-					oninput={(e) => (settings.peakBalance = 1 - e.currentTarget.valueAsNumber / 100)}
-					class="w-full accent-neutral-700 dark:accent-neutral-300"
-					aria-describedby="peak-balance-help"
-				/>
-				<div class="flex justify-between {muted}">
-					<span>{t.peakBalance.peak}</span>
-					<span>{t.peakBalance.longevity}</span>
-				</div>
-				<p class="mt-1 text-xs tabular-nums">
-					{format(t.split, {
-						peak: Math.round(settings.peakBalance * 100),
-						longevity: Math.round((1 - settings.peakBalance) * 100)
-					})}
-				</p>
-				<p id="peak-balance-help" class="mt-1 {muted}">
-					{inert.has('peakBalance') ? t.noEffect : t.peakBalance.help}
-				</p>
-			</div>
+			<!-- Peak on the left, as the label reads; the stored value is the peak share. -->
+			<Slider
+				label={t.peakBalance.label}
+				bind:value={
+					() => Math.round((1 - settings.peakBalance) * 100),
+					(longevity) => (settings.peakBalance = 1 - longevity / 100)
+				}
+				startLabel={t.peakBalance.peak}
+				endLabel={t.peakBalance.longevity}
+				valueText={(longevity) => format(t.split, { peak: 100 - longevity, longevity })}
+				hint={inert.has('peakBalance') ? t.noEffect : t.peakBalance.help}
+				inactive={inert.has('peakBalance')}
+			/>
 			{#each switches as key (key)}
 				<div class={inert.has(key) ? 'opacity-50' : ''}>
 					<Toggle
-						checked={settings[key] > 0}
-						onChange={(on) => (settings[key] = on ? 1 : 0)}
+						bind:checked={() => settings[key] > 0, (on) => (settings[key] = on ? 1 : 0)}
 						label={t[key].label}
 					/>
 					<p class="mt-1 {muted}">{t[key].help}</p>

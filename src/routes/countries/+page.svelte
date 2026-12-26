@@ -2,11 +2,9 @@
 	import { goto } from '$app/navigation';
 	import Flag from '$lib/components/Flag.svelte';
 	import PageHead from '$lib/components/layout/PageHead.svelte';
-	import SearchField from '$lib/components/ui/SearchField.svelte';
-	import Table from '$lib/components/ui/Table/Table.svelte';
 	import { localeOf } from '$lib/i18n';
 	import { matchesQuery } from '$lib/search';
-	import type { TableColumn } from '$lib/components/ui/Table/tableTypes';
+	import { Table, type TableColumn, TextField } from '@msvens/mellow-ui';
 	import { countryTable, type CountryRow } from '$lib/ranking/countries';
 	import { ranksAt } from '$lib/ranking/ranking';
 	import { dataset } from '$lib/stores/dataset.svelte';
@@ -92,23 +90,22 @@
 	<p class="mt-3 text-sm text-neutral-600 sm:text-base dark:text-neutral-400">
 		{t.groups.countriesIntro}
 	</p>
-	{#if dataset.status === 'error'}
-		<p class="mt-8 text-center text-neutral-500">{t.notFound.loadError}</p>
-	{/if}
-	<SearchField
+	<TextField
+		type="search"
 		bind:value={query}
 		placeholder={t.filters.findCountry}
+		aria-label={t.filters.findCountry}
+		compact
 		clearLabel={t.filters.clearSearch}
 		class="mt-6 max-w-sm"
 	/>
 	<Table
 		data={shown}
 		{columns}
-		emptyMessage={dataset.status === 'loading'
-			? t.notFound.loading
-			: query.trim()
-				? format(t.filters.noMatches, { query })
-				: ''}
+		loading={dataset.status === 'loading' ? t.notFound.loading : undefined}
+		error={dataset.status === 'error' ? t.notFound.loadError : undefined}
+		empty={query.trim() ? format(t.filters.noMatches, { query }) : ''}
+		phoneDensity="micro"
 		getRowKey={(r) => r.code}
 		onRowClick={(r) => goto(`/countries/${r.slug}`)}
 		class="mt-4"

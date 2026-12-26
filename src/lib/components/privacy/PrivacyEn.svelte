@@ -2,7 +2,7 @@
 	English text of the privacy page. Prose with markup, so a component per language, like About.
 -->
 <script lang="ts">
-	import Link from '$lib/components/ui/Link.svelte';
+	import { Link } from '@msvens/mellow-ui';
 </script>
 
 <h1 class="mb-6 text-2xl font-light text-neutral-900 sm:text-3xl dark:text-neutral-200">Privacy</h1>

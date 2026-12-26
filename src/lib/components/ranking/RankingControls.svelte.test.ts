@@ -39,7 +39,7 @@ describe('RankingControls levers', () => {
 	it('switches a weight off and back on to its previous value', async () => {
 		const state = setup();
 		state.settings.weights.P = 40;
-		const pool = screen.getByRole('checkbox', { name: 'Player pool' });
+		const pool = screen.getByRole('switch', { name: 'Player pool' });
 		await userEvent.click(pool);
 		expect(state.settings.weights.P).toBe(0);
 		await userEvent.click(pool);
@@ -76,14 +76,14 @@ describe('RankingControls presets dropdown (phones)', () => {
 	it('shows the matching preset, or Custom, and applies a choice', async () => {
 		const state = $state({ ...props(), customised: false, onreset: vi.fn() });
 		render(RankingControls, { props: state });
-		// The dropdown trigger (aria-haspopup) names the active preset.
-		const trigger = (name: string) =>
-			screen.getAllByRole('button', { name }).find((b) => b.hasAttribute('aria-haspopup'));
-		await userEvent.click(trigger('Balanced')!);
+		// The phone dropdown is named Presets and shows the active preset.
+		const trigger = () => screen.getByRole('combobox', { name: 'Presets' });
+		expect(trigger()).toHaveTextContent('Balanced');
+		await userEvent.click(trigger());
 		await userEvent.click(screen.getByRole('option', { name: /Pure dominance/ }));
 		expect(state.settings.weights).toEqual({ D: 100, P: 0, B: 0, E: 0, C: 0 });
 		state.settings.weights.C = 10;
 		await new Promise((r) => setTimeout(r));
-		expect(trigger('Custom')).toBeTruthy();
+		expect(trigger()).toHaveTextContent('Custom');
 	});
 });

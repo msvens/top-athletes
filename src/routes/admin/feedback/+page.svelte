@@ -92,7 +92,11 @@
 				<form
 					method="POST"
 					action="?/status"
-					use:enhance
+					use:enhance={() =>
+						// Keep the chosen status after saving: a reset would put the Select back to
+						// the status the page opened with, and a later save would send that.
+						async ({ update }) =>
+							update({ reset: false })}
 					class="mt-2 flex flex-wrap items-center gap-2"
 				>
 					<input type="hidden" name="id" value={f.id} />

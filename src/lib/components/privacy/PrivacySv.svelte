@@ -5,18 +5,16 @@
 	import { Link } from '@msvens/mellow-ui';
 </script>
 
-<h1 class="mb-6 text-2xl font-light text-neutral-900 sm:text-3xl dark:text-neutral-200">
-	Integritet
-</h1>
+<h1 class="mb-6 text-2xl font-light text-fg sm:text-3xl">Integritet</h1>
 
-<div class="space-y-4 text-neutral-600 dark:text-neutral-400">
+<div class="space-y-4 text-fg-muted">
 	<p>
 		Allt på Top Athletes går att läsa utan konto. Du loggar bara in för att skicka synpunkter, och
 		den här sidan berättar vad det sparar.
 	</p>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Vad vi sparar</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Vad vi sparar</h2>
 		<ul class="list-disc space-y-1 pl-5">
 			<li>Din e-postadress och ditt namn (från Google, eller e-posten du loggade in med).</li>
 			<li>
@@ -40,9 +38,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">
-			Logga in med Google
-		</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Logga in med Google</h2>
 		<p>
 			Om du loggar in med Google delar Google ditt namn, din e-postadress och ditt Google-konto-id
 			med oss. Vi använder dem bara för att logga in dig och visa ditt eget konto för dig; vi ber
@@ -55,7 +51,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Varför</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Varför</h2>
 		<p>
 			För att veta vem som skickade en rapport, låta dig följa vad som hände med den och stoppa
 			spam: varje rapport hör till ett konto, och ett konto som missbrukar sidan kan stängas av.
@@ -63,7 +59,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Ta bort det</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Ta bort det</h2>
 		<p>
 			På <Link href="/account">din kontosida</Link> kan du radera ditt konto. Det raderar din e-post,
 			ditt namn, dina inloggningar och alla rapporter och röster du har skickat, direkt och för gott.
@@ -72,7 +68,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Frågor</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Frågor</h2>
 		<p>
 			Skapa ett <Link href="https://github.com/msvens/top-athletes/issues">ärende på GitHub</Link>,
 			eller skicka dem via sidan för synpunkter.

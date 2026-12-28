@@ -22,8 +22,8 @@
 	aria-label={label}
 	aria-expanded={open}
 	class={open
-		? 'inline-flex shrink-0 items-center rounded p-1 text-neutral-900 dark:text-neutral-100'
-		: 'inline-flex shrink-0 items-center rounded p-1 text-neutral-400 group-hover/flag:text-neutral-700 hover:text-neutral-900 dark:text-neutral-500 dark:group-hover/flag:text-neutral-300 dark:hover:text-neutral-100'}
+		? 'inline-flex shrink-0 items-center rounded-icon p-1 text-fg'
+		: 'inline-flex shrink-0 items-center rounded-icon p-1 text-fg-muted group-hover/flag:text-fg hover:text-fg'}
 	onclick={(event) => {
 		// Inside a <summary> (the career story), a click would also fold the section.
 		event.preventDefault();

@@ -21,7 +21,7 @@
 {#if data && code}
 	<PageHead title={name} />
 	<main class="mx-auto max-w-5xl px-4 py-8">
-		<a href="/countries" class="text-sm text-neutral-500 hover:underline dark:text-neutral-400">
+		<a href="/countries" class="text-sm text-fg-muted hover:underline">
 			{t.groups.backCountries}
 		</a>
 		<h1 class="mt-4 flex items-center gap-3 text-2xl font-bold tracking-tight sm:text-3xl">
@@ -36,7 +36,7 @@
 	</main>
 {:else}
 	<PageHead title={t.groups.countries} />
-	<p class="py-12 text-center text-neutral-500">
+	<p class="py-12 text-center text-fg-muted">
 		{dataset.status === 'error' ? t.notFound.loadError : t.notFound.loading}
 	</p>
 {/if}

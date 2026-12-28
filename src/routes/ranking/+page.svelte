@@ -90,13 +90,13 @@
 
 <main class="mx-auto max-w-5xl px-4 py-8">
 	<h1 class="text-2xl font-bold tracking-tight sm:text-3xl">{t.home.heading}</h1>
-	<p class="mt-3 text-sm text-neutral-600 sm:text-base dark:text-neutral-400">{t.home.intro}</p>
+	<p class="mt-3 text-sm text-fg-muted sm:text-base">{t.home.intro}</p>
 
 	<details class="mt-4 text-sm">
-		<summary class="cursor-pointer text-neutral-600 hover:underline dark:text-neutral-400">
+		<summary class="cursor-pointer text-fg-muted hover:underline">
 			{t.explain.howHeading}
 		</summary>
-		<ul class="mt-2 list-disc space-y-1 pl-5 text-neutral-600 dark:text-neutral-400">
+		<ul class="mt-2 list-disc space-y-1 pl-5 text-fg-muted">
 			{#each t.explain.how as point (point)}
 				<li>{format(point, balance)}</li>
 			{/each}
@@ -107,10 +107,10 @@
 	</details>
 
 	<div class="mt-8 flex items-center justify-between gap-4 text-sm">
-		<span class="text-neutral-500 dark:text-neutral-400">
+		<span class="text-fg-muted">
 			{format(t.list.count, { n: rows.length })} ·
 			<!-- Always say which ranking this is: the matching preset, as in the dropdown, or Custom. -->
-			<span class="text-neutral-700 dark:text-neutral-300">{rankingName}</span>
+			<span class="text-fg">{rankingName}</span>
 			{#if fromLink}{t.controls.fromLink}{/if}
 			<IconButton
 				icon={Share}
@@ -120,19 +120,19 @@
 				class="align-middle"
 			/>
 			{#if shareStatus === 'copied'}
-				<span class="text-neutral-700 dark:text-neutral-300">✓ {t.controls.copied}</span>
+				<span class="text-fg">✓ {t.controls.copied}</span>
 			{/if}
 		</span>
 	</div>
 
 	{#if shareStatus === 'failed'}
-		<p class="mt-2 text-sm text-neutral-600 dark:text-neutral-400">
+		<p class="mt-2 text-sm text-fg-muted">
 			{t.controls.copyThis}
 			<input
 				readonly
 				value={shareUrl}
 				onfocus={(e) => e.currentTarget.select()}
-				class="ml-1 w-full max-w-md rounded border border-neutral-300 bg-transparent px-2 py-1 text-xs dark:border-neutral-700"
+				class="ml-1 w-full max-w-md rounded-field border-(length:--ui-border-width) border-line bg-transparent px-2 py-1 text-xs"
 			/>
 		</p>
 	{/if}
@@ -156,7 +156,7 @@
 				currentYear={data.ctx.currentYear}
 			/>
 			{#if isFiltered(filters)}
-				<p class="mt-2 text-xs text-neutral-500 dark:text-neutral-400">{t.filters.rankNote}</p>
+				<p class="mt-2 text-xs text-fg-muted">{t.filters.rankNote}</p>
 			{/if}
 			<RankingTable
 				rows={shown}
@@ -166,13 +166,13 @@
 				sports={data.sports}
 				countries={data.countries}
 			/>
-			<p class="mt-4 text-sm text-neutral-600 dark:text-neutral-400">
+			<p class="mt-4 text-sm text-fg-muted">
 				{t.feedback.disagree}
 				<a href="/feedback" class="underline hover:no-underline">{t.feedback.missingAthlete}</a>
 			</p>
 		</div>
 	{:else}
-		<p class="mt-8 text-center text-neutral-500">
+		<p class="mt-8 text-center text-fg-muted">
 			{dataset.status === 'error' ? t.notFound.loadError : t.notFound.loading}
 		</p>
 	{/if}

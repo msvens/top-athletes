@@ -41,7 +41,7 @@
 	</main>
 {:else}
 	<PageHead title={t.sports.heading} />
-	<p class="py-12 text-center text-neutral-500">
+	<p class="py-12 text-center text-fg-muted">
 		{dataset.status === 'error' ? t.notFound.loadError : t.notFound.loading}
 	</p>
 {/if}

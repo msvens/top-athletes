@@ -61,12 +61,11 @@ describe('RankingControls levers', () => {
 
 	it('applies a preset and highlights it', async () => {
 		const state = setup();
-		// The desktop buttons carry aria-pressed; the phone dropdown is the other element.
-		const chip = () =>
-			screen.getAllByRole('button', { name: 'Icons' }).find((b) => b.hasAttribute('aria-pressed'))!;
+		// On wider screens the presets are a radio group; the phone dropdown is a combobox.
+		const chip = () => screen.getByRole('radio', { name: 'Icons' });
 		await userEvent.click(chip());
 		expect(state.settings.weights.C).toBe(50);
-		expect(chip()).toHaveAttribute('aria-pressed', 'true');
+		expect(chip()).toBeChecked();
 	});
 });
 

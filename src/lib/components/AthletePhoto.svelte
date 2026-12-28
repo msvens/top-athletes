@@ -36,13 +36,13 @@
 		height={size}
 		loading="lazy"
 		decoding="async"
-		class="shrink-0 rounded-full bg-neutral-100 object-cover dark:bg-neutral-800 {sizeClass ?? ''}"
+		class="shrink-0 rounded-full bg-surface-hover object-cover {sizeClass ?? ''}"
 		{style}
 	/>
 {:else}
 	<span
 		aria-hidden="true"
-		class="grid shrink-0 place-items-center rounded-full bg-neutral-200 font-medium text-neutral-600 dark:bg-neutral-800 dark:text-neutral-300 {sizeClass
+		class="grid shrink-0 place-items-center rounded-full bg-surface-hover font-medium text-fg-muted {sizeClass
 			? 'text-[0.6rem] md:text-xs'
 			: 'text-sm'} {sizeClass ?? ''}"
 		{style}

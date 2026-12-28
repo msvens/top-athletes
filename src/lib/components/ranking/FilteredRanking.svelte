@@ -26,8 +26,8 @@
 	const men = $derived(rows.filter((r) => r.athlete.gender === 'm').length);
 </script>
 
-<p class="mt-2 text-sm text-neutral-600 dark:text-neutral-400">
+<p class="mt-2 text-sm text-fg-muted">
 	{format(t.groups.counts, { n: rows.length, m: men, w: rows.length - men })}
 </p>
-<p class="mt-1 text-xs text-neutral-500 dark:text-neutral-400">{t.filters.rankNote}</p>
+<p class="mt-1 text-xs text-fg-muted">{t.filters.rankNote}</p>
 <RankingTable {rows} filtered sports={data.sports} countries={data.countries} />

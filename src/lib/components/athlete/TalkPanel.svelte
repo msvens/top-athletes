@@ -5,6 +5,7 @@
 	 * by the label beside the vote buttons. Signed out, it ends with a way in.
 	 */
 	import { ArrowDown, ArrowUp, Icon } from 'svelte-hero-icons';
+	import { Card } from '@msvens/mellow-ui';
 	import { localeOf } from '$lib/i18n';
 	import { VOTE_DIRECTIONS } from '$lib/model/feedback';
 	import { language } from '$lib/stores/language.svelte';
@@ -19,10 +20,10 @@
 </script>
 
 {#if talk.open}
-	<section class="mt-4 rounded border border-neutral-200 p-3 dark:border-neutral-800">
+	<Card as="section" class="mt-4 p-3">
 		<h2 class="text-sm font-semibold">{t.whatPeopleSay}</h2>
 		{#if talk.reasons.length === 0}
-			<p class="mt-1 text-xs text-neutral-500">{t.noneYet}</p>
+			<p class="mt-1 text-xs text-fg-muted">{t.noneYet}</p>
 		{/if}
 		{#each VOTE_DIRECTIONS as direction (direction)}
 			{@const said = talk.reasons.filter((r) => r.direction === direction)}
@@ -33,9 +34,9 @@
 				</h3>
 				<ul class="mt-1 space-y-1">
 					{#each said as r, i (i)}
-						<li class="text-sm text-neutral-700 dark:text-neutral-300">
+						<li class="text-sm text-fg">
 							“{r.reason}”
-							<span class="text-xs text-neutral-500"> · {date.format(new Date(r.updatedAt))}</span>
+							<span class="text-xs text-fg-muted"> · {date.format(new Date(r.updatedAt))}</span>
 						</li>
 					{/each}
 				</ul>
@@ -46,5 +47,5 @@
 				<a href="/signin" class="underline hover:no-underline">{t.addYourView}</a>
 			</p>
 		{/if}
-	</section>
+	</Card>
 {/if}

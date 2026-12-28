@@ -50,7 +50,7 @@
 	<h1 class="text-2xl font-bold tracking-tight sm:text-3xl">
 		{athleteName ? format(t.titleAthlete, { name: athleteName }) : t.title}
 	</h1>
-	<p class="mt-3 text-sm text-neutral-600 sm:text-base dark:text-neutral-400">{t.intro}</p>
+	<p class="mt-3 text-sm text-fg-muted sm:text-base">{t.intro}</p>
 
 	{#if !session.loaded}
 		<!-- Waiting for the session, so a signed-in visitor never sees the sign-in link flash. -->

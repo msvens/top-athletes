@@ -6,18 +6,16 @@
 	import { Link } from '@msvens/mellow-ui';
 </script>
 
-<h1 class="mb-6 text-2xl font-light text-neutral-900 sm:text-3xl dark:text-neutral-200">
-	Användarvillkor
-</h1>
+<h1 class="mb-6 text-2xl font-light text-fg sm:text-3xl">Användarvillkor</h1>
 
-<div class="space-y-4 text-neutral-600 dark:text-neutral-400">
+<div class="space-y-4 text-fg-muted">
 	<p>
 		Top Athletes är en gratis hobbysajt utan kommersiellt syfte. Det behövs inget konto för att läsa
 		den. Villkoren gäller när du loggar in för att rösta eller skicka synpunkter.
 	</p>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Rankningen</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Rankningen</h2>
 		<p>
 			Rankningen är en åsikt, gjord av en öppen modell utifrån researchade data. Uppgifterna
 			kontrolleras mot offentliga källor men kan innehålla fel, och inget på sajten är ett
@@ -26,7 +24,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Ditt konto</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Ditt konto</h2>
 		<p>
 			Du loggar in med Google eller med en kod som skickas till din e-post. Ett konto per person. Du
 			kan när som helst radera ditt konto, och allt du skickat med det, på
@@ -35,7 +33,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Det du skriver</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Det du skriver</h2>
 		<ul class="list-disc space-y-1 pl-5">
 			<li>
 				En röst kräver en motivering. Motiveringar visas för alla besökare utan ditt namn; rapporter
@@ -58,7 +56,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Moderering</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Moderering</h2>
 		<p>
 			Ägaren kan dölja eller radera sådant som bryter mot villkoren, och stänga av eller radera
 			konton som missbrukar sajten, utan förvarning. Gränser för hur mycket ett konto kan skicka per
@@ -67,7 +65,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Inga garantier</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Inga garantier</h2>
 		<p>
 			Sajten tillhandahålls i befintligt skick, utan garantier, och kan ändras eller upphöra när som
 			helst. I den mån lagen tillåter ansvarar ägaren inte för förluster som uppstår av att använda
@@ -76,9 +74,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">
-			Ändringar och kontakt
-		</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Ändringar och kontakt</h2>
 		<p>
 			Villkoren kan uppdateras; versionen på den här sidan gäller. Frågor: skapa ett
 			<Link href="https://github.com/msvens/top-athletes/issues">ärende på GitHub</Link>, eller

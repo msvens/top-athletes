@@ -27,7 +27,7 @@
 {/if}
 
 {#if data.summary.length === 0}
-	<p class="mt-6 text-sm text-neutral-600 dark:text-neutral-400">{t.admin.noVotes}</p>
+	<p class="mt-6 text-sm text-fg-muted">{t.admin.noVotes}</p>
 {:else}
 	<ul class="mt-6 space-y-3 text-sm">
 		{#each data.summary as s (s.athleteSlug)}
@@ -41,19 +41,21 @@
 				>
 					<span class="font-medium">{nameOf(s.athleteSlug)}</span>
 					<span class="tabular-nums">▲ {s.higher} · ▼ {s.lower}</span>
-					{#if label}<span class="text-neutral-500">{t.talk.labels[label]}</span>{/if}
-					{#if s.hidden}<span class="text-neutral-500">({s.hidden} {t.admin.hidden})</span>{/if}
+					{#if label}<span class="text-fg-muted">{t.talk.labels[label]}</span>{/if}
+					{#if s.hidden}<span class="text-fg-muted">({s.hidden} {t.admin.hidden})</span>{/if}
 				</button>
 				{#if open === s.athleteSlug}
-					<ul class="mt-2 space-y-4 border-l-2 border-line pl-3">
+					<ul
+						class="mt-2 space-y-4 border-l-[length:calc(var(--ui-border-width)*2)] border-line pl-3"
+					>
 						{#each data.votes[s.athleteSlug] ?? [] as v (v.id)}
 							<li class={v.hidden ? 'opacity-50' : ''}>
-								<p class="text-neutral-500 dark:text-neutral-400">
+								<p class="text-fg-muted">
 									{date.format(new Date(v.updatedAt))} · {t.talk.vote[v.direction]} ·
 									{v.userName
 										? format(t.admin.by, { name: v.userName, email: v.userEmail })
 										: v.userEmail}
-									{#if v.userBanned}<span class="text-red-700 dark:text-red-400">
+									{#if v.userBanned}<span class="text-danger-text">
 											({t.admin.banned})
 										</span>{/if}
 									{#if v.hidden}({t.admin.hidden}){/if}

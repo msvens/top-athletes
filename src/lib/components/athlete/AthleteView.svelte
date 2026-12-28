@@ -86,8 +86,8 @@
 <PageHead title={a.name} description={localize(a.summary, lang)} />
 
 {#snippet bar(value: number)}
-	<div class="h-1.5 w-full rounded bg-neutral-200 dark:bg-neutral-800">
-		<div class="h-1.5 rounded bg-neutral-500 dark:bg-neutral-400" style="width: {value}%"></div>
+	<div class="h-1.5 w-full rounded-full bg-line">
+		<div class="h-1.5 rounded-full bg-fg-muted" style="width: {value}%"></div>
 	</div>
 {/snippet}
 
@@ -102,7 +102,7 @@
 				history.back();
 			}
 		}}
-		class="text-sm text-neutral-500 hover:underline dark:text-neutral-400"
+		class="text-sm text-fg-muted hover:underline"
 	>
 		{format(t.athlete.back, { page: data.back.label })}
 	</a>
@@ -114,22 +114,20 @@
 				alt={a.name}
 				width="480"
 				height="600"
-				class="h-40 w-32 shrink-0 rounded object-cover sm:h-60 sm:w-48"
+				class="h-40 w-32 shrink-0 rounded-box object-cover sm:h-60 sm:w-48"
 			/>
 		{:else}
 			<AthletePhoto slug={a.slug} name={a.name} photo={false} size={96} />
 		{/if}
 		<div class="min-w-0">
 			<h1 class="text-2xl font-bold tracking-tight sm:text-3xl">{a.name}</h1>
-			<p class="mt-1 text-neutral-600 dark:text-neutral-400">
+			<p class="mt-1 text-fg-muted">
 				<a href="/sports/{data.sport.id}" class="hover:underline">
 					{data.sport.name[lang]}
 				</a>{#if a.discipline}
 					· {localize(a.discipline, lang)}{/if}
 			</p>
-			<p
-				class="group/flag mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-neutral-600 dark:text-neutral-400"
-			>
+			<p class="group/flag mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-fg-muted">
 				{#each a.countries as code (code)}
 					<a
 						href="/countries/{countrySlug(code, data.countries)}"
@@ -142,7 +140,7 @@
 				<FlagButton section="career" />
 			</p>
 			{#if a.career.note}
-				<p class="mt-1 text-xs text-neutral-500 dark:text-neutral-400">
+				<p class="mt-1 text-xs text-fg-muted">
 					{localize(a.career.note, lang)}
 				</p>
 			{/if}
@@ -154,7 +152,7 @@
 					{format(t.athlete.atYourSettings, { rank: data.standing.rank })}
 				</p>
 			{/if}
-			<p class="text-sm text-neutral-500 tabular-nums dark:text-neutral-400">
+			<p class="text-sm text-fg-muted tabular-nums">
 				{format(t.athlete.score, { score: data.standing.total.toFixed(1) })}
 			</p>
 			<RankVote slug={a.slug} />
@@ -164,7 +162,7 @@
 	<FlagForm slug={a.slug} section="career" />
 
 	<div class="group/flag mt-6 flex items-start gap-1">
-		<p class="text-neutral-800 dark:text-neutral-200">{localize(a.summary, lang)}</p>
+		<p class="text-fg">{localize(a.summary, lang)}</p>
 		<FlagButton section="summary" />
 	</div>
 	<FlagForm slug={a.slug} section="summary" />
@@ -184,7 +182,7 @@
 				<h2 class="font-semibold">{t.athlete.story}</h2>
 				<FlagButton section="story" />
 			</summary>
-			<div class="mt-2 space-y-3 text-sm text-neutral-700 sm:text-base dark:text-neutral-300">
+			<div class="mt-2 space-y-3 text-sm text-fg sm:text-base">
 				{#each localize(a.story, lang).split(/\n\s*\n/) as paragraph, i (i)}
 					<p>{paragraph}</p>
 				{/each}
@@ -197,7 +195,7 @@
 	<section class="mt-6">
 		{#if notes.length}
 			<h2 class="font-semibold">{t.athlete.why}</h2>
-			<ul class="mt-2 list-disc space-y-1 pl-5 text-sm text-neutral-700 dark:text-neutral-300">
+			<ul class="mt-2 list-disc space-y-1 pl-5 text-sm text-fg">
 				{#each notes as note (note.kind)}
 					<li>
 						{format(t.athlete.note[note.kind], note.params)}
@@ -218,16 +216,14 @@
 				{/each}
 			</ul>
 		{/if}
-		<p class="mt-3 text-xs text-neutral-500 dark:text-neutral-400">
+		<p class="mt-3 text-xs text-fg-muted">
 			<span class="font-medium">{t.athlete.byPreset}:</span>
 			{#each PRESETS as preset, i (preset.id)}
 				{#if i > 0}<span aria-hidden="true">&nbsp;· </span>{/if}
 				<button
 					type="button"
 					onclick={() => (settings.current = structuredClone(preset.settings))}
-					class="hover:underline {activePreset === preset.id
-						? 'font-semibold text-neutral-900 dark:text-neutral-100'
-						: ''}"
+					class="hover:underline {activePreset === preset.id ? 'font-semibold text-fg' : ''}"
 				>
 					{presetName(preset.id)} #{data.ranks[preset.id]}
 				</button>
@@ -248,13 +244,13 @@
 						<dt class="font-medium">
 							{row.label}
 							{#if !row.counted}
-								<span class="font-normal text-neutral-500">· {t.athlete.notCounted}</span>
+								<span class="font-normal text-fg-muted">· {t.athlete.notCounted}</span>
 							{/if}
 						</dt>
 						<dd class="tabular-nums">{row.score.value}</dd>
 					</div>
 					{@render bar(row.score.value)}
-					<dd class="mt-1 text-sm text-neutral-600 dark:text-neutral-400">
+					<dd class="mt-1 text-sm text-fg-muted">
 						{localize(row.score.rationale, lang)}
 					</dd>
 				</div>
@@ -274,7 +270,7 @@
 				factor: `×${data.standing.factor.toFixed(2)}`
 			})}
 		</p>
-		<p class="mt-1 text-sm text-neutral-500 dark:text-neutral-400">{t.athlete.sportHelp}</p>
+		<p class="mt-1 text-sm text-fg-muted">{t.athlete.sportHelp}</p>
 		<dl class="mt-3 space-y-4">
 			{#each sportRows as row (row.label)}
 				<div class={row.counted ? '' : 'opacity-50'}>
@@ -282,13 +278,13 @@
 						<dt class="font-medium">
 							{row.label}
 							{#if !row.counted}
-								<span class="font-normal text-neutral-500">· {t.athlete.notCounted}</span>
+								<span class="font-normal text-fg-muted">· {t.athlete.notCounted}</span>
 							{/if}
 						</dt>
 						<dd class="tabular-nums">{Math.round(row.value)}</dd>
 					</div>
 					{@render bar(row.value)}
-					<dd class="mt-1 text-sm text-neutral-600 dark:text-neutral-400">{row.help}</dd>
+					<dd class="mt-1 text-sm text-fg-muted">{row.help}</dd>
 				</div>
 			{/each}
 		</dl>
@@ -304,11 +300,7 @@
 			{#each a.achievements as item, i (i)}
 				<li>
 					{localize(item.text, lang)}
-					<a
-						href={item.source}
-						rel="external noopener"
-						class="text-neutral-500 hover:underline dark:text-neutral-400"
-					>
+					<a href={item.source} rel="external noopener" class="text-fg-muted hover:underline">
 						({t.athlete.source})
 					</a>
 				</li>
@@ -317,7 +309,7 @@
 	</section>
 
 	<footer
-		class="mt-8 space-y-1 border-t border-neutral-200 pt-4 text-xs text-neutral-500 dark:border-neutral-800 dark:text-neutral-400"
+		class="mt-8 space-y-1 border-t-(length:--ui-border-width) border-line pt-4 text-xs text-fg-muted"
 	>
 		<p>
 			{t.athlete.wikipedia}:

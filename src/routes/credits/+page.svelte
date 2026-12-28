@@ -23,15 +23,15 @@
 
 <main class="mx-auto max-w-3xl px-4 py-8">
 	<h1 class="text-2xl font-bold tracking-tight">{t.heading}</h1>
-	<p class="mt-3 text-sm text-neutral-600 dark:text-neutral-400">{t.intro}</p>
+	<p class="mt-3 text-sm text-fg-muted">{t.intro}</p>
 
-	<ul class="mt-6 divide-y divide-neutral-200 text-sm dark:divide-neutral-800">
+	<ul class="mt-6 divide-y-(length:--ui-border-width) divide-line text-sm">
 		{#each credits ?? [] as c (c.slug)}
 			<li class="flex items-center gap-3 py-3">
 				<AthletePhoto slug={c.slug} name={c.name} photo={true} size={40} />
 				<div class="min-w-0">
 					<div class="font-medium">{c.name}</div>
-					<div class="text-neutral-500 dark:text-neutral-400">
+					<div class="text-fg-muted">
 						{t.photo}:
 						{#if c.image.authorUrl}
 							<a href={c.image.authorUrl} class="underline hover:no-underline" rel="noopener">
@@ -52,6 +52,6 @@
 		{/each}
 	</ul>
 	{#if !credits}
-		<p class="py-8 text-center text-neutral-500">{failed ? loading.loadError : loading.loading}</p>
+		<p class="py-8 text-center text-fg-muted">{failed ? loading.loadError : loading.loading}</p>
 	{/if}
 </main>

@@ -6,18 +6,16 @@
 	import { Link } from '@msvens/mellow-ui';
 </script>
 
-<h1 class="mb-6 text-2xl font-light text-neutral-900 sm:text-3xl dark:text-neutral-200">
-	Terms of service
-</h1>
+<h1 class="mb-6 text-2xl font-light text-fg sm:text-3xl">Terms of service</h1>
 
-<div class="space-y-4 text-neutral-600 dark:text-neutral-400">
+<div class="space-y-4 text-fg-muted">
 	<p>
 		Top Athletes is a free, non-commercial hobby site. Reading it needs no account. These terms
 		apply when you sign in to vote or send feedback.
 	</p>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">The ranking</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">The ranking</h2>
 		<p>
 			The ranking is an opinion, made by an open model from researched data. The data is checked
 			against public sources but can contain mistakes, and nothing on the site is a statement of
@@ -26,7 +24,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Your account</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Your account</h2>
 		<p>
 			You sign in with Google or with a code sent to your email. One account per person. You can
 			delete your account, and everything you sent with it, at any time on
@@ -35,7 +33,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">What you write</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">What you write</h2>
 		<ul class="list-disc space-y-1 pl-5">
 			<li>
 				Votes need a reason. Reasons are shown to every visitor without your name; reports are only
@@ -57,7 +55,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Moderation</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Moderation</h2>
 		<p>
 			The owner may hide or delete anything that breaks these terms, and block or delete accounts
 			that abuse the site, without notice. Limits on how much one account can send each day keep
@@ -66,7 +64,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">No warranty</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">No warranty</h2>
 		<p>
 			The site is provided as is, without any warranty, and may change or stop at any time. To the
 			extent the law allows, its owner is not liable for any loss from using it.
@@ -74,9 +72,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">
-			Changes and contact
-		</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Changes and contact</h2>
 		<p>
 			These terms may be updated; the version on this page applies. Questions: open an
 			<Link href="https://github.com/msvens/top-athletes/issues">issue on GitHub</Link>, or use the

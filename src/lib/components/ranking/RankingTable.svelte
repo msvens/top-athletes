@@ -93,7 +93,7 @@
 		{row.tied ? `T${row.rank}` : row.rank}
 		{#if filtered}
 			<!-- Filtered: the rank within the filter, then the overall rank in brackets. -->
-			<span class="text-[8px] font-normal text-neutral-500 md:text-xs dark:text-neutral-400">
+			<span class="text-[8px] font-normal text-fg-muted md:text-xs">
 				({row.overallRank})
 			</span>
 		{/if}
@@ -102,7 +102,7 @@
 		{@const label = format(row.change > 0 ? t.list.up : t.list.down, {
 			n: Math.abs(row.change)
 		})}
-		<div class="text-[8px] text-neutral-500 tabular-nums md:text-[0.65rem]" title={label}>
+		<div class="text-[8px] text-fg-muted tabular-nums md:text-[0.65rem]" title={label}>
 			<span aria-hidden="true">{row.change > 0 ? '▲' : '▼'}{Math.abs(row.change)}</span>
 			<span class="sr-only">{label}</span>
 		</div>
@@ -140,7 +140,7 @@
 	{@const code = latest(row)}
 	<span class="inline-flex items-center gap-1">
 		<Flag {code} name={countryName(code)} />
-		<span class="text-neutral-500 dark:text-neutral-400">{code}</span>
+		<span class="text-fg-muted">{code}</span>
 	</span>
 {/snippet}
 

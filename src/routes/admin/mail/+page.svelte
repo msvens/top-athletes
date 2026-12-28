@@ -24,7 +24,7 @@
 </script>
 
 <section class="mt-6 max-w-2xl space-y-4 text-sm">
-	<p class="text-neutral-600 dark:text-neutral-400">{t.mailIntro}</p>
+	<p class="text-fg-muted">{t.mailIntro}</p>
 
 	{#if outcome?.error}
 		<Notice tone="error" variant="line" align="start">{outcome.error}</Notice>

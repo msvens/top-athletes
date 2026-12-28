@@ -75,7 +75,7 @@
 			sortValue: (r) => r.scores.E,
 			firstSort: 'desc',
 			align: 'right',
-			cellClass: 'tabular-nums text-neutral-400 dark:text-neutral-500'
+			cellClass: 'tabular-nums text-fg-muted'
 		},
 		{
 			id: 'factor',
@@ -94,13 +94,13 @@
 {#snippet sportCell(row: Row)}
 	<a href={href(row)} class="font-semibold hover:underline">{sportName(row)}</a>
 	{#if row.estimates > 0}
-		<span class="text-neutral-400 dark:text-neutral-500" title={t.sports.estimates}>*</span>
+		<span class="text-fg-muted" title={t.sports.estimates}>*</span>
 	{/if}
 {/snippet}
 
 <main class="mx-auto max-w-5xl px-4 py-8">
 	<h1 class="text-2xl font-bold tracking-tight sm:text-3xl">{t.sports.heading}</h1>
-	<p class="mt-3 text-sm text-neutral-600 sm:text-base dark:text-neutral-400">{t.sports.intro}</p>
+	<p class="mt-3 text-sm text-fg-muted sm:text-base">{t.sports.intro}</p>
 	<TextField
 		type="search"
 		bind:value={query}
@@ -121,5 +121,5 @@
 		onRowClick={(r) => goto(href(r))}
 		class="mt-4"
 	/>
-	<p class="mt-3 text-xs text-neutral-500 dark:text-neutral-400">* {t.sports.estimates}</p>
+	<p class="mt-3 text-xs text-fg-muted">* {t.sports.estimates}</p>
 </main>

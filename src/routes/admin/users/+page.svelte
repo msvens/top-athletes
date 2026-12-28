@@ -21,21 +21,21 @@
 {/if}
 
 {#if data.users.length === 0}
-	<p class="mt-6 text-sm text-neutral-600 dark:text-neutral-400">{t.none}</p>
+	<p class="mt-6 text-sm text-fg-muted">{t.none}</p>
 {:else}
 	<ul class="mt-6 space-y-5">
 		{#each data.users as u (u.id)}
-			<li class="border-l-2 border-line pl-3 text-sm">
+			<li class="border-l-[length:calc(var(--ui-border-width)*2)] border-line pl-3 text-sm">
 				<p>
 					{#if u.name}<span class="font-medium">{u.name}</span>{/if}
-					<span class="text-neutral-500 dark:text-neutral-400">{u.email}</span>
+					<span class="text-fg-muted">{u.email}</span>
 					{#if u.banned}
 						<span class="text-danger-text">
 							· {t.banned}{u.banReason ? `: ${u.banReason}` : ''}
 						</span>
 					{/if}
 				</p>
-				<p class="text-neutral-500 dark:text-neutral-400">
+				<p class="text-fg-muted">
 					{t.joined}
 					{date.format(new Date(u.createdAt))} · {t.reports}: {u.feedback}
 				</p>

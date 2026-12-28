@@ -87,7 +87,7 @@
 
 <main class="mx-auto max-w-5xl px-4 py-8">
 	<h1 class="text-2xl font-bold tracking-tight sm:text-3xl">{t.groups.countries}</h1>
-	<p class="mt-3 text-sm text-neutral-600 sm:text-base dark:text-neutral-400">
+	<p class="mt-3 text-sm text-fg-muted sm:text-base">
 		{t.groups.countriesIntro}
 	</p>
 	<TextField

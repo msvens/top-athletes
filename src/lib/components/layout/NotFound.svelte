@@ -24,7 +24,7 @@
 <div class="mx-auto max-w-md py-12 text-center">
 	<h1 class="text-2xl font-semibold">{title ?? t.title}</h1>
 	{#if message !== undefined || title === undefined}
-		<p class="mt-3 text-neutral-600 dark:text-neutral-400">{message ?? t.message}</p>
+		<p class="mt-3 text-fg-muted">{message ?? t.message}</p>
 	{/if}
 	<a {href} class="mt-6 inline-block underline hover:no-underline">{linkLabel ?? t.home}</a>
 </div>

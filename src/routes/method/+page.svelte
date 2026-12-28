@@ -45,12 +45,9 @@
 	}
 	.method :global(pre) {
 		overflow-x: auto;
-		border-radius: 0.25rem;
+		border-radius: var(--ui-radius-box);
 		padding: 0.75rem;
 		font-size: 0.8rem;
-		background: var(--color-neutral-100);
-	}
-	:global(.dark) .method :global(pre) {
-		background: var(--color-neutral-900);
+		background: var(--ui-surface-hover);
 	}
 </style>

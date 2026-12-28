@@ -24,11 +24,11 @@
 {#if data && exists && decade !== null}
 	<PageHead title={label} />
 	<main class="mx-auto max-w-5xl px-4 py-8">
-		<a href="/decades" class="text-sm text-neutral-500 hover:underline dark:text-neutral-400">
+		<a href="/decades" class="text-sm text-fg-muted hover:underline">
 			{t.groups.backDecades}
 		</a>
 		<h1 class="mt-4 text-2xl font-bold tracking-tight sm:text-3xl">{label}</h1>
-		<p class="mt-2 text-sm text-neutral-500 dark:text-neutral-400">{t.groups.decadesNote}</p>
+		<p class="mt-2 text-sm text-fg-muted">{t.groups.decadesNote}</p>
 		<FilteredRanking {data} filter={{ decade }} />
 	</main>
 {:else if data}
@@ -38,7 +38,7 @@
 	</main>
 {:else}
 	<PageHead title={t.groups.decades} />
-	<p class="py-12 text-center text-neutral-500">
+	<p class="py-12 text-center text-fg-muted">
 		{dataset.status === 'error' ? t.notFound.loadError : t.notFound.loading}
 	</p>
 {/if}

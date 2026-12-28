@@ -69,34 +69,33 @@
 	}
 
 	const directionIcon = { higher: ArrowUp, lower: ArrowDown } as const;
-	const chosen =
-		'inline-flex items-center gap-1 rounded border border-neutral-900 bg-neutral-900 px-2 py-1 text-xs text-white dark:border-neutral-100 dark:bg-neutral-100 dark:text-neutral-900';
-	const plain =
-		'inline-flex items-center gap-1 rounded border border-neutral-300 px-2 py-1 text-xs hover:bg-neutral-100 dark:border-neutral-700 dark:hover:bg-neutral-800';
 </script>
 
 <div class="mt-3 space-y-2 text-sm">
 	<div class="flex flex-wrap items-center gap-2">
 		{#each VOTE_DIRECTIONS as direction (direction)}
 			{#if session.user}
-				<button
-					type="button"
-					class={talk.mine?.direction === direction || editing === direction ? chosen : plain}
+				{@const picked = talk.mine?.direction === direction || editing === direction}
+				<Button
+					compact
+					class="gap-1"
+					variant={picked ? 'contained' : 'outlined'}
+					color={picked ? 'primary' : 'default'}
 					aria-pressed={talk.mine?.direction === direction}
 					onclick={() => start(direction)}
 				>
 					<Icon src={directionIcon[direction]} class="h-3.5 w-3.5" aria-hidden="true" />
 					{t.vote[direction]}
-				</button>
+				</Button>
 			{:else}
-				<a href="/signin" class={plain} title={t.signIn}>
+				<Button href="/signin" compact variant="outlined" class="gap-1" title={t.signIn}>
 					<Icon src={directionIcon[direction]} class="h-3.5 w-3.5" aria-hidden="true" />
 					{t.vote[direction]}
-				</a>
+				</Button>
 			{/if}
 		{/each}
 		{#if talk.totals}
-			<span class="text-xs text-neutral-500 tabular-nums dark:text-neutral-400">
+			<span class="text-xs text-fg-muted tabular-nums">
 				▲ {talk.totals.higher} · ▼ {talk.totals.lower}
 			</span>
 		{/if}
@@ -104,7 +103,7 @@
 
 	{#if feedbackHint.visible && !talk.mine && !editing}
 		<!-- Until the visitor has used it: what can be done here, then never again. -->
-		<p class="flex items-start gap-2 text-xs text-neutral-500 dark:text-neutral-400">
+		<p class="flex items-start gap-2 text-xs text-fg-muted">
 			<span>
 				{t.hintRank}
 				{#each t.hintFlag.split('{flag}') as part, i (i)}{#if i > 0}<Icon
@@ -115,7 +114,7 @@
 			</span>
 			<button
 				type="button"
-				class="shrink-0 rounded p-0.5 hover:text-neutral-900 dark:hover:text-neutral-100"
+				class="shrink-0 rounded-icon p-0.5 hover:text-fg"
 				title={t.hintClose}
 				aria-label={t.hintClose}
 				onclick={() => feedbackHint.dismiss()}
@@ -126,7 +125,7 @@
 	{/if}
 
 	{#if talk.mine && !editing}
-		<p class="text-xs text-neutral-600 dark:text-neutral-400">
+		<p class="text-xs text-fg-muted">
 			{format(t.yours, { direction: t.vote[talk.mine.direction].toLowerCase() })}: “{talk.mine
 				.reason}”
 			<Link
@@ -158,7 +157,7 @@
 				</Button>
 				<Button variant="outlined" compact onclick={() => (editing = null)}>{t.cancel}</Button>
 				{#if missing > 0}
-					<span class="text-xs text-neutral-500 dark:text-neutral-400">
+					<span class="text-xs text-fg-muted">
 						{format(t.needMore, { n: missing })}
 					</span>
 				{/if}

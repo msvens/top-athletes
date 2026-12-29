@@ -58,7 +58,7 @@
 	{#if deleted}
 		<p class="mt-4" role="status">{t.account.deleted}</p>
 	{:else}
-		<p class="mt-3 text-sm text-neutral-600 dark:text-neutral-400">
+		<p class="mt-3 text-sm text-fg-muted">
 			{format(t.account.signedInAs, { email: data.email })}
 		</p>
 		<p class="mt-4 flex flex-wrap gap-3">
@@ -71,12 +71,12 @@
 
 		<h2 class="mt-8 font-semibold">{t.account.votes}</h2>
 		{#if data.votes.length === 0}
-			<p class="mt-2 text-sm text-neutral-600 dark:text-neutral-400">{t.account.noVotes}</p>
+			<p class="mt-2 text-sm text-fg-muted">{t.account.noVotes}</p>
 		{:else}
 			<ul class="mt-3 space-y-4">
 				{#each data.votes as v (v.athleteSlug)}
-					<li class="border-l-2 border-line pl-3 text-sm">
-						<p class="text-neutral-500 dark:text-neutral-400">
+					<li class="border-l-[length:calc(var(--ui-border-width)*2)] border-line pl-3 text-sm">
+						<p class="text-fg-muted">
 							{date.format(new Date(v.updatedAt))} ·
 							<Link href="/ranking/{v.athleteSlug}" color="inherit" underline="always">
 								{nameOf(v.athleteSlug)}
@@ -95,12 +95,12 @@
 
 		<h2 class="mt-8 font-semibold">{t.account.mine}</h2>
 		{#if data.feedback.length === 0}
-			<p class="mt-2 text-sm text-neutral-600 dark:text-neutral-400">{t.account.none}</p>
+			<p class="mt-2 text-sm text-fg-muted">{t.account.none}</p>
 		{:else}
 			<ul class="mt-3 space-y-4">
 				{#each data.feedback as f (f.id)}
-					<li class="border-l-2 border-line pl-3 text-sm">
-						<p class="text-neutral-500 dark:text-neutral-400">
+					<li class="border-l-[length:calc(var(--ui-border-width)*2)] border-line pl-3 text-sm">
+						<p class="text-fg-muted">
 							{date.format(new Date(f.createdAt))} · {t.feedback.kinds[f.kind]}
 							{#if f.athleteSlug}
 								· <Link href="/ranking/{f.athleteSlug}" color="inherit" underline="always">
@@ -112,16 +112,16 @@
 						</p>
 						<p class="mt-1 whitespace-pre-line">{f.body}</p>
 						{#if f.note}
-							<p class="mt-1 text-neutral-600 italic dark:text-neutral-400">{f.note}</p>
+							<p class="mt-1 text-fg-muted italic">{f.note}</p>
 						{/if}
 					</li>
 				{/each}
 			</ul>
 		{/if}
 
-		<section class="mt-10 border-t border-line pt-6">
+		<section class="mt-10 border-t-(length:--ui-border-width) border-line pt-6">
 			<h2 class="font-semibold">{t.account.deleteHeading}</h2>
-			<p class="mt-2 text-sm text-neutral-600 dark:text-neutral-400">{t.account.deleteText}</p>
+			<p class="mt-2 text-sm text-fg-muted">{t.account.deleteText}</p>
 			{#if confirming}
 				<p class="mt-3 text-sm font-medium">{t.account.deleteConfirm}</p>
 				<p class="mt-3 flex gap-3">

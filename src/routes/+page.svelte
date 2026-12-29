@@ -14,7 +14,7 @@
 	{#if dataset.data}
 		<Home data={dataset.data} />
 	{:else}
-		<p class="mt-8 text-center text-neutral-500">
+		<p class="mt-8 text-center text-fg-muted">
 			{dataset.status === 'error' ? t.notFound.loadError : t.notFound.loading}
 		</p>
 	{/if}

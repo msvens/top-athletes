@@ -91,19 +91,19 @@
 
 <main class="mx-auto max-w-md px-4 py-8">
 	<h1 class="text-2xl font-bold tracking-tight sm:text-3xl">{t.title}</h1>
-	<p class="mt-3 text-sm text-neutral-600 dark:text-neutral-400">{t.intro}</p>
-	<ul class="mt-2 list-disc space-y-1 pl-5 text-sm text-neutral-600 dark:text-neutral-400">
+	<p class="mt-3 text-sm text-fg-muted">{t.intro}</p>
+	<ul class="mt-2 list-disc space-y-1 pl-5 text-sm text-fg-muted">
 		{#each t.benefits as benefit (benefit)}
 			<li>{benefit}</li>
 		{/each}
 	</ul>
-	<p class="mt-2 text-xs text-neutral-500 dark:text-neutral-400">{t.emailOnly}</p>
+	<p class="mt-2 text-xs text-fg-muted">{t.emailOnly}</p>
 
 	<Button color="primary" fullWidth class="mt-6" onclick={google}>{t.google}</Button>
 
 	<!-- Code sign-in only when EMAIL_SIGNIN=on (src/env.ts); otherwise Google only. -->
 	{#if EMAIL_SIGNIN}
-		<p class="mt-6 text-center text-sm text-neutral-500 dark:text-neutral-400">{t.or}</p>
+		<p class="mt-6 text-center text-sm text-fg-muted">{t.or}</p>
 
 		{#if step === 'email'}
 			<form class="mt-3 space-y-3" onsubmit={sendCode}>
@@ -146,7 +146,7 @@
 		<Notice tone="error" variant="line" align="start" live class="mt-4">{shown}</Notice>
 	{/if}
 
-	<p class="mt-8 text-xs text-neutral-500 dark:text-neutral-400">
+	<p class="mt-8 text-xs text-fg-muted">
 		{#each t.accept.split(/(\{terms\}|\{privacy\})/) as part, i (i)}{#if part === '{terms}'}<Link
 					href="/terms"
 					color="inherit"

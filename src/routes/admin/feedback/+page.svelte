@@ -67,12 +67,12 @@
 {/if}
 
 {#if shown.length === 0}
-	<p class="mt-6 text-sm text-neutral-600 dark:text-neutral-400">{t.admin.none}</p>
+	<p class="mt-6 text-sm text-fg-muted">{t.admin.none}</p>
 {:else}
 	<ul class="mt-6 space-y-6">
 		{#each shown as f (f.id)}
-			<li class="border-l-2 border-line pl-3 text-sm">
-				<p class="text-neutral-500 dark:text-neutral-400">
+			<li class="border-l-[length:calc(var(--ui-border-width)*2)] border-line pl-3 text-sm">
+				<p class="text-fg-muted">
 					#{f.id} · {date.format(new Date(f.createdAt))} · {t.feedback.kinds[f.kind]}
 					{#if f.athleteSlug}
 						· <Link href="/ranking/{f.athleteSlug}" color="inherit" underline="always">

@@ -6,11 +6,9 @@
 	import { Link } from '@msvens/mellow-ui';
 </script>
 
-<h1 class="mb-6 text-2xl font-light text-neutral-900 sm:text-3xl dark:text-neutral-200">
-	About Top Athletes
-</h1>
+<h1 class="mb-6 text-2xl font-light text-fg sm:text-3xl">About Top Athletes</h1>
 
-<div class="space-y-4 text-neutral-600 dark:text-neutral-400">
+<div class="space-y-4 text-fg-muted">
 	<p>
 		Who is the greatest athlete of all time? Lists that answer it usually hide their reasoning. Top
 		Athletes tries the opposite: an open model where every factor is visible, and where you can
@@ -23,9 +21,7 @@
 	</p>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">
-			How the data is made
-		</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">How the data is made</h2>
 		<p>
 			The 500 athletes are researched by Claude, Anthropic's AI model, running unattended: it writes
 			each athlete from its own knowledge, checked against Wikipedia and Wikidata. A second,
@@ -41,7 +37,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Photos</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Photos</h2>
 		<p>
 			All photos come from <Link href="https://commons.wikimedia.org">Wikimedia Commons</Link> and are
 			used under their free licences; cropped versions keep the original licence. Every photographer and
@@ -50,9 +46,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">
-			Thank you, Wikimedia
-		</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Thank you, Wikimedia</h2>
 		<p>
 			This site could not exist without the volunteers of
 			<Link href="https://www.wikipedia.org">Wikipedia</Link>,
@@ -71,7 +65,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Who's behind it</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Who's behind it</h2>
 		<p>
 			Top Athletes is built and maintained by Martin Svensson. You can find me on
 			<Link href="https://linkedin.com/in/msvens">LinkedIn</Link>.
@@ -79,9 +73,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">
-			Technical details
-		</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Technical details</h2>
 		<p class="mb-3">
 			The site and its data are open source:
 			<Link href="https://github.com/msvens/top-athletes">msvens/top-athletes</Link>. It is built
@@ -105,7 +97,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Other projects</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Other projects</h2>
 		<ul class="ml-2 list-inside list-disc space-y-2">
 			<li>
 				<Link href="https://chess.msvens.com">msvens chess</Link> — Swedish chess results and players

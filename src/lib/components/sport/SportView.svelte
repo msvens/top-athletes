@@ -1,5 +1,6 @@
 <script lang="ts">
 	/** One sport: its values per gender, how they score, and its athletes. Data from the route. */
+	import { Badge } from '@msvens/mellow-ui';
 	import PageHead from '$lib/components/layout/PageHead.svelte';
 	import AthletePhoto from '$lib/components/AthletePhoto.svelte';
 	import Flag from '$lib/components/Flag.svelte';
@@ -37,11 +38,11 @@
 			maximumFractionDigits: 1
 		})
 	);
-	// Written out so Tailwind sees every class.
+	// How sure a value is: filled when sourced, outlined when derived, dashed when estimated.
 	const badge = {
-		sourced: 'bg-neutral-200 dark:bg-neutral-700',
-		derived: 'border border-neutral-400 dark:border-neutral-500',
-		estimate: 'border border-dashed border-neutral-300 text-neutral-500 dark:border-neutral-700'
+		sourced: { variant: 'tinted', class: 'ml-1' },
+		derived: { variant: 'outlined', class: 'ml-1' },
+		estimate: { variant: 'outlined', class: 'ml-1 border-dashed text-fg-muted' }
 	} as const;
 	const latest = (codes: string[]) => codes[codes.length - 1];
 	const countryName = (code: string) => data.countries[code]?.[lang] ?? code;
@@ -80,18 +81,18 @@
 />
 
 {#snippet bar(value: number)}
-	<div class="h-1.5 w-full rounded bg-neutral-200 dark:bg-neutral-800">
-		<div class="h-1.5 rounded bg-neutral-500 dark:bg-neutral-400" style="width: {value}%"></div>
+	<div class="h-1.5 w-full rounded-full bg-line">
+		<div class="h-1.5 rounded-full bg-fg-muted" style="width: {value}%"></div>
 	</div>
 {/snippet}
 
 <main class="mx-auto max-w-3xl px-4 py-8">
-	<a href="/sports" class="text-sm text-neutral-500 hover:underline dark:text-neutral-400">
+	<a href="/sports" class="text-sm text-fg-muted hover:underline">
 		{t.sports.back}
 	</a>
 	<h1 class="mt-4 text-2xl font-bold tracking-tight sm:text-3xl">{data.sport.name[lang]}</h1>
 	{#if data.sport.regional}
-		<p class="mt-2 text-sm text-neutral-600 dark:text-neutral-400">{t.sports.regional}</p>
+		<p class="mt-2 text-sm text-fg-muted">{t.sports.regional}</p>
 	{/if}
 
 	{#each data.genders as g (g.gender)}
@@ -111,18 +112,19 @@
 						{@render bar(m.score)}
 						<dd class="mt-1 text-sm">
 							{m.raw}
-							<span
-								class="ml-1 rounded px-1 text-xs {badge[m.value.confidence]}"
-								title={t.sports.confidenceHelp[m.value.confidence]}
+							<Badge
+								variant={badge[m.value.confidence].variant}
+								class={badge[m.value.confidence].class}
+								tooltip={t.sports.confidenceHelp[m.value.confidence]}
 							>
 								{t.sports.confidence[m.value.confidence]}
-							</span>
+							</Badge>
 						</dd>
-						<dd class="mt-1 text-xs text-neutral-600 dark:text-neutral-400">
+						<dd class="mt-1 text-xs text-fg-muted">
 							<span class="font-medium">{t.sports.basis}:</span>
 							{localize(m.value.basis, lang)}
 						</dd>
-						<dd class="text-xs text-neutral-500 dark:text-neutral-400">
+						<dd class="text-xs text-fg-muted">
 							{t.sports.sources}:
 							{#each m.value.sources as src, i (src)}
 								{#if i > 0}·{/if}
@@ -133,18 +135,18 @@
 								{t.sports.noSources}
 							{/each}
 						</dd>
-						<dd class="text-xs text-neutral-500 dark:text-neutral-400">{m.scale}</dd>
+						<dd class="text-xs text-fg-muted">{m.scale}</dd>
 					</div>
 				{/each}
 			</dl>
 
 			<h3 class="mt-6 font-semibold">{t.sports.athletes} ({g.athletes.length})</h3>
-			<ol class="mt-2 divide-y divide-neutral-200 text-sm dark:divide-neutral-800">
+			<ol class="mt-2 divide-y-(length:--ui-border-width) divide-line text-sm">
 				{#each g.athletes as a (a.slug)}
 					<li>
 						<a
 							href="/ranking/{a.slug}"
-							class="flex items-center gap-3 py-1.5 hover:bg-neutral-100 dark:hover:bg-neutral-800/50"
+							class="flex items-center gap-3 py-1.5 hover:bg-surface-hover"
 						>
 							<span class="w-10 text-right font-semibold tabular-nums" title={t.sports.rank}>
 								{a.rank}
@@ -152,9 +154,7 @@
 							<AthletePhoto slug={a.slug} name={a.name} photo={a.photo} size={28} />
 							<span class="min-w-0 flex-1 truncate font-medium">{a.name}</span>
 							<Flag code={latest(a.countries)} name={countryName(latest(a.countries))} />
-							<span
-								class="w-24 text-right text-xs text-neutral-500 tabular-nums dark:text-neutral-400"
-							>
+							<span class="w-24 text-right text-xs text-fg-muted tabular-nums">
 								{a.career.start}–{a.career.end ?? ''}
 							</span>
 						</a>

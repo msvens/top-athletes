@@ -58,7 +58,7 @@
 			title={name}
 			aria-label={name}
 			class={[
-				'inline-flex h-10 items-center gap-1.5 rounded px-2 text-sm transition-colors hover:bg-surface-hover',
+				'inline-flex h-10 items-center gap-1.5 rounded-button px-2 text-sm transition-colors hover:bg-surface-hover',
 				tune.open ? 'text-fg' : 'text-fg-muted'
 			]}
 		>

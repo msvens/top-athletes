@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { Select, Slider, Toggle } from '@msvens/mellow-ui';
+	import { Button, SegmentedControl, Select, Slider, Toggle } from '@msvens/mellow-ui';
 	import { inertLevers } from '$lib/model/levers';
 	import { matchingPreset, PRESETS } from '$lib/model/presets';
 	import type { Dimension } from '$lib/model/score';
@@ -48,6 +48,19 @@
 		})),
 		...(activePreset ? [] : [{ value: CUSTOM, label: t.customPreset, disabled: true }])
 	]);
+	// Wider screens show every preset as a chip; none is chosen while the settings are custom.
+	const presetChips = $derived(
+		PRESETS.map((p) => ({
+			value: p.id as string,
+			label: t.preset[p.id].label,
+			title: t.preset[p.id].hint
+		}))
+	);
+
+	function choosePreset(id: string) {
+		const preset = PRESETS.find((p) => p.id === id);
+		if (preset) applyPreset(preset.settings);
+	}
 
 	function applyPreset(next: Settings) {
 		settings = structuredClone(next);
@@ -56,7 +69,7 @@
 	// Era correction and field depth are switches: full strength or none.
 	const switches = ['eraCorrection', 'fieldDepth'] as const;
 
-	const muted = 'text-xs text-neutral-500 dark:text-neutral-400';
+	const muted = 'text-xs text-fg-muted';
 </script>
 
 <div class="text-sm">
@@ -67,29 +80,20 @@
 			<Select
 				options={presetItems}
 				value={activePreset ?? CUSTOM}
-				onchange={(id) => {
-					const preset = PRESETS.find((p) => p.id === id);
-					if (preset) applyPreset(preset.settings);
-				}}
+				onchange={choosePreset}
 				aria-label={t.presets}
 				compact
 			/>
 		</div>
-		<!-- Wider screens: all presets visible as buttons. -->
-		<div class="hidden flex-wrap gap-2 md:flex">
-			{#each PRESETS as preset (preset.id)}
-				<button
-					type="button"
-					onclick={() => applyPreset(preset.settings)}
-					title={t.preset[preset.id].hint}
-					aria-pressed={activePreset === preset.id}
-					class="rounded-full border px-3 py-1 text-xs transition-colors {activePreset === preset.id
-						? 'border-neutral-900 bg-neutral-900 text-white dark:border-neutral-100 dark:bg-neutral-100 dark:text-neutral-900'
-						: 'border-neutral-300 hover:bg-neutral-100 dark:border-neutral-700 dark:hover:bg-neutral-800'}"
-				>
-					{t.preset[preset.id].label}
-				</button>
-			{/each}
+		<!-- Wider screens: all presets in view. -->
+		<div class="hidden md:block">
+			<SegmentedControl
+				variant="chips"
+				label={t.presets}
+				options={presetChips}
+				value={activePreset ?? undefined}
+				onchange={choosePreset}
+			/>
 		</div>
 	</div>
 	<!-- One column: the dials live in the Tune panel, which is never wider than 26rem. -->
@@ -150,13 +154,8 @@
 		</fieldset>
 	</div>
 	<div class="mt-6 flex justify-end">
-		<button
-			type="button"
-			onclick={onreset}
-			disabled={!customised}
-			class="rounded border border-neutral-300 px-3 py-1.5 hover:bg-neutral-100 disabled:opacity-40 disabled:hover:bg-transparent dark:border-neutral-700 dark:hover:bg-neutral-800"
-		>
+		<Button variant="outlined" onclick={onreset} disabled={!customised}>
 			{t.resetDefaults}
-		</button>
+		</Button>
 	</div>
 </div>

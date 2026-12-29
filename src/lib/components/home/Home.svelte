@@ -14,6 +14,7 @@
 		ListBullet,
 		type IconSource
 	} from 'svelte-hero-icons';
+	import { Card } from '@msvens/mellow-ui';
 	import AthletePhoto from '$lib/components/AthletePhoto.svelte';
 	import type { Dataset } from '$lib/data/dataset';
 	import { LIST_SIZE } from '$lib/model/listSize';
@@ -63,17 +64,13 @@
 
 <div class="text-center">
 	<h1 class="text-2xl font-bold tracking-tight sm:text-3xl">{t.title}</h1>
-	<p
-		class="mx-auto mt-4 max-w-2xl text-sm text-neutral-600 sm:text-base md:text-lg dark:text-neutral-400"
-	>
+	<p class="mx-auto mt-4 max-w-2xl text-sm text-fg-muted sm:text-base md:text-lg">
 		{format(t.intro, counts)}
 	</p>
 </div>
 
-<section
-	class="mx-auto mt-12 max-w-3xl rounded border border-neutral-200 p-4 dark:border-neutral-800"
->
-	<h2 class="text-sm font-medium text-neutral-500 dark:text-neutral-400">
+<Card as="section" class="mx-auto mt-12 max-w-3xl">
+	<h2 class="text-sm font-medium text-fg-muted">
 		{t.top}{#if !settings.isDefault}
 			· {t.atYourSettings}{/if}
 	</h2>
@@ -82,7 +79,7 @@
 			<li>
 				<a
 					href="/ranking/{row.athlete.slug}"
-					class="flex items-center gap-3 rounded p-1 hover:bg-neutral-100 sm:flex-col sm:gap-1 sm:text-center dark:hover:bg-neutral-800/50"
+					class="flex items-center gap-3 rounded-field p-1 hover:bg-surface-hover sm:flex-col sm:gap-1 sm:text-center"
 				>
 					<AthletePhoto
 						slug={row.athlete.slug}
@@ -103,13 +100,11 @@
 			{format(t.seeAll, counts)}<Icon src={ArrowRight} class="size-4" />
 		</a>
 	</p>
-</section>
+</Card>
 
 <!-- Why sign up: shown once the session is known, so it never flashes the wrong version. -->
 {#if session.loaded}
-	<p
-		class="mx-auto mt-6 max-w-3xl text-center text-sm text-balance text-neutral-600 dark:text-neutral-400"
-	>
+	<p class="mx-auto mt-6 max-w-3xl text-center text-sm text-balance text-fg-muted">
 		{#if session.user}
 			{t.join.signedIn}
 		{:else}
@@ -126,12 +121,12 @@
 		<a href={section.href} class="group flex items-center gap-4">
 			<Icon
 				src={section.icon}
-				class="size-8 shrink-0 stroke-[1.5] text-neutral-400 transition-colors group-hover:text-neutral-900 dark:text-neutral-500 dark:group-hover:text-neutral-200"
+				class="size-8 shrink-0 stroke-[1.5] text-fg-muted transition-colors group-hover:text-fg"
 				aria-hidden="true"
 			/>
 			<span>
 				<span class="block font-medium group-hover:underline">{section.title}</span>
-				<span class="block text-sm text-neutral-500 dark:text-neutral-400">
+				<span class="block text-sm text-fg-muted">
 					{section.description}
 				</span>
 			</span>

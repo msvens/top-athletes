@@ -6,11 +6,9 @@
 	import { Link } from '@msvens/mellow-ui';
 </script>
 
-<h1 class="mb-6 text-2xl font-light text-neutral-900 sm:text-3xl dark:text-neutral-200">
-	Om Top Athletes
-</h1>
+<h1 class="mb-6 text-2xl font-light text-fg sm:text-3xl">Om Top Athletes</h1>
 
-<div class="space-y-4 text-neutral-600 dark:text-neutral-400">
+<div class="space-y-4 text-fg-muted">
 	<p>
 		Vem är tidernas största idrottare? Listor som svarar på det brukar dölja hur de har resonerat.
 		Top Athletes försöker göra tvärtom: en öppen modell där varje faktor syns, och där du själv kan
@@ -23,9 +21,7 @@
 	</p>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">
-			Hur datan tas fram
-		</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Hur datan tas fram</h2>
 		<p>
 			De 500 idrottarna researchas av Claude, Anthropics AI-modell, utan manuell granskning: den
 			skriver varje idrottare utifrån egen kunskap, kontrollerad mot Wikipedia och Wikidata. Ett
@@ -41,7 +37,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Foton</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Foton</h2>
 		<p>
 			Alla foton kommer från <Link href="https://commons.wikimedia.org">Wikimedia Commons</Link> och används
 			under sina fria licenser; beskurna versioner behåller originallicensen. Alla fotografer och licenser
@@ -50,7 +46,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Tack, Wikimedia</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Tack, Wikimedia</h2>
 		<p>
 			Sajten hade inte funnits utan de frivilliga bakom
 			<Link href="https://www.wikipedia.org">Wikipedia</Link>,
@@ -69,7 +65,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Vem står bakom</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Vem står bakom</h2>
 		<p>
 			Top Athletes byggs och underhålls av Martin Svensson. Du hittar mig på
 			<Link href="https://linkedin.com/in/msvens">LinkedIn</Link>.
@@ -77,7 +73,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Teknik</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Teknik</h2>
 		<p class="mb-3">
 			Sidan och dess data är öppen källkod:
 			<Link href="https://github.com/msvens/top-athletes">msvens/top-athletes</Link>. Den är byggd
@@ -101,7 +97,7 @@
 	</div>
 
 	<div class="pt-6">
-		<h2 class="mb-4 text-xl font-medium text-neutral-900 dark:text-neutral-200">Andra projekt</h2>
+		<h2 class="mb-4 text-xl font-medium text-fg">Andra projekt</h2>
 		<ul class="ml-2 list-inside list-disc space-y-2">
 			<li>
 				<Link href="https://chess.msvens.com">msvens chess</Link> — svenska schackresultat och spelare

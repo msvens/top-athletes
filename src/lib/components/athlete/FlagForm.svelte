@@ -3,7 +3,7 @@
 	 * The report form for one section of an athlete, shown in place while its flag is open. Sends a
 	 * fact-error report about the athlete and the section; signed out, it offers sign-in instead.
 	 */
-	import { Button, Link, Notice, TextField } from '@msvens/mellow-ui';
+	import { Button, Card, Link, Notice, TextField } from '@msvens/mellow-ui';
 	import { FEEDBACK_MAX_LENGTH, type FeedbackSection } from '$lib/model/feedback';
 	import { language } from '$lib/stores/language.svelte';
 	import { feedbackHint } from '$lib/stores/feedbackHint.svelte';
@@ -47,7 +47,7 @@
 </script>
 
 {#if sectionFlag.open === section}
-	<div class="mt-2 rounded border border-line p-3 text-sm">
+	<Card class="mt-2 p-3 text-sm">
 		{#if !session.user}
 			<Link href="/signin" color="inherit" underline="always">{t.signIn}</Link>
 		{:else if sent}
@@ -72,5 +72,5 @@
 				{#if problem}<Notice tone="error" variant="line" align="start" live>{problem}</Notice>{/if}
 			</form>
 		{/if}
-	</div>
+	</Card>
 {/if}
